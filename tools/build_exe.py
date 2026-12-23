@@ -638,19 +638,14 @@ def main():
     (out / 'report.json').write_text(json.dumps(report))
     (out / 'origin.bin').write_bytes(exe.origin)
     wrong = [k for k, o in enumerate(exe.origin) if o and exe.data[k] != pe.data[k]]
-    lfanew, = struct.unpack_from('<I', pe.data, 0x3c)
-    table = range(lfanew + 248, lfanew + 248 + 40 * len(pe.sections))
-    names = [k for k in wrong if k in table and (k - table.start) % 40 < 8]
-    same = len(wrong) == len(names)     # an unwrapped copy can hold stray letters after a section's name
     for name in ('FalloutNV.exe', 'FalloutNV.incomplete.exe'):
         (out / name).unlink(missing_ok=True)
-    (out / ('FalloutNV.exe' if same and not missing else 'FalloutNV.incomplete.exe')).write_bytes(exe.data)
-    print('built: %d of %d bytes (%.2f%%); built bytes that differ from the reference: %d, '
-          'and %d stray letters in its section names'
-          % (len(pe.data) - missing, len(pe.data), 100 * (len(pe.data) - missing) / len(pe.data), len(wrong) - len(names), len(names)))
-    if not same:
-        print('differ at file offsets', [hex(k) for k in wrong if k not in names][:20])
-    return 0 if same and not missing else 1
+    (out / ('FalloutNV.exe' if not wrong and not missing else 'FalloutNV.incomplete.exe')).write_bytes(exe.data)
+    print('built: %d of %d bytes (%.2f%%); built bytes that differ from the reference: %d'
+          % (len(pe.data) - missing, len(pe.data), 100 * (len(pe.data) - missing) / len(pe.data), len(wrong)))
+    if wrong:
+        print('differ at file offsets', [hex(k) for k in wrong][:20])
+    return 0 if not wrong and not missing else 1
 
 
 if __name__ == '__main__':
