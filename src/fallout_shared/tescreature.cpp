@@ -445,7 +445,6 @@ bool FUN_005f90a0_shell::TESCreature_GetNoShadow()
     return GetFlag(0x80000);
 }
 
-extern int DAT_01000000;
 
 struct CreatureFlagQueries
 {
@@ -457,7 +456,7 @@ struct CreatureFlagQueries
 // pdb: TESCreature::GetTiltFrontBack | TESCreature.obj | debug, object-file gap fill, medium
 bool CreatureFlagQueries::HasFlag01000000()
 {
-    return ((TESActorBaseData*)((char*)this + 0x30))->GetFlag((unsigned int)&DAT_01000000);
+    return ((TESActorBaseData*)((char*)this + 0x30))->GetFlag(0x1000000u);
 }
 
 // @fnv 0x005f90e0

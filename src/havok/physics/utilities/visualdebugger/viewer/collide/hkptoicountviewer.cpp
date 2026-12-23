@@ -916,8 +916,6 @@ FUN_00d68230::FUN_00d68230()
 
 namespace fnv_00d67c30 {
 extern "C" hkMemoryRouter* __cdecl hkMemoryRouter_getInstance();
-extern "C" char DAT_01000001;
-extern "C" char DAT_00ffffff;
 
 struct Entry
 {
@@ -986,17 +984,17 @@ void FUN_00d67c30_cls::hkpToiCountViewer_contactPointCallback(ArgBlock* event)
             {
                 uiHigh = 0xff;
             }
-            unsigned int uiLow = (uiFlags & (unsigned int)&DAT_00ffffff) + 1;
-            if (uiLow >= (unsigned int)&DAT_00ffffff)
+            unsigned int uiLow = (uiFlags & 0xffffffu) + 1;
+            if (uiLow >= 0xffffffu)
             {
-                uiLow = (unsigned int)&DAT_00ffffff;
+                uiLow = 0xffffffu;
             }
             *pFlags = (uiHigh << 0x18) | uiLow;
         }
         else
         {
             hkMemoryRouter* h = hkMemoryRouter_getInstance();
-            t->Attach((int)h->m_heap, (int)item, (int)&DAT_01000001);
+            t->Attach((int)h->m_heap, (int)item, 0x1000001);
             char* owner = ((char*)this - 0x28) != 0 ? (char*)this + 8 : 0;
             item->Apply((int)owner);
         }

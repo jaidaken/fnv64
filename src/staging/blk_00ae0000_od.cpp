@@ -5040,7 +5040,6 @@ struct FUN_00aee580_cls
 };
 
 extern double DAT_010290f8;
-extern int DAT_01000000;
 
 // @fnv 0x00aee580
 bool FUN_00aee580_cls::UpdateStreamBuffer(int aiUnused)
@@ -5191,7 +5190,7 @@ bool FUN_00aee580_cls::UpdateStreamBuffer(int aiUnused)
             else
                 pStream->uiLastPos = dwPlayCursor;
         }
-        else if (v04() && (bool)(uiFlags08 & (unsigned int)&DAT_01000000 ? 1 : 0))
+        else if (v04() && (bool)(uiFlags08 & 0x1000000u ? 1 : 0))
         {
             if (!(bool)(uiFlags10 & 0x100000 ? 1 : 0) &&
                 (bool)((pAudioMgr = DAT_011f6d98)->SynchTimer.iFlags & 1 ? 1 : 0))

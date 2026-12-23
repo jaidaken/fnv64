@@ -2450,7 +2450,6 @@ void* FUN_00877bb0::DeleteThis(unsigned int flags)
     return this;
 }
 
-extern char const* const g_011c5bbc_arg1;
 struct FUN_00878360_Class
 {
     int m_00;
@@ -2460,13 +2459,13 @@ struct FUN_00878360_Class
     unsigned int m_10;
     bool MemoryLevelManager_WasLastCheckedMemLevelCloseToLow();
 };
-// Returns true unless m_10 exceeds m_08 and the difference is greater than the address of g_011c5bbc_arg1.
+// Returns true unless m_10 exceeds m_08 and the difference is greater than 0x500000 (5 MB).
 // @fnv 0x00878360
 // src: COMMUNITY 0x00878360
 bool FUN_00878360_Class::MemoryLevelManager_WasLastCheckedMemLevelCloseToLow()
 {
     bool b = true;
-    if (m_10 > m_08 && (char const* const)(m_10 - m_08) > (char const* const)&g_011c5bbc_arg1)
+    if (m_10 > m_08 && (char const* const)(m_10 - m_08) > (char const* const)0x500000)
         b = false;
     return b;
 }
@@ -3532,7 +3531,6 @@ FUN_00877fc0::~FUN_00877fc0()
 }
 
 // MemoryLevelManager_MemoryLevelManager : resets a game object and returns it.
-extern char FUN_00a00000;
 
 struct Member14_b3616
 {
@@ -3558,7 +3556,7 @@ FUN_00878030_cls* FUN_00878030_cls::MemoryLevelManager_MemoryLevelManager()
     m_Sub14.Object_InitializeCriticalSection_Thunk();
     m_pDatA = reinterpret_cast<char*>(0x01400000u);
     m_uiFlags1 = 0xf00000;
-    m_pDatB = &FUN_00a00000;
+    m_pDatB = (char*)0xa00000;
     m_uiFlags2 = 0x200000;
     m_uiFlags3 = 0xffffffff;
     return this;

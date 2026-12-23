@@ -5449,7 +5449,6 @@ unsigned int FUN_0049f210_class::AddItem(const CellPoint3& kPos)
 }
 }  // namespace fnv_0049f210
 
-extern int DAT_00ffffff;
 int __cdecl GetCellCoordKey(int, int);
 
 
@@ -5463,12 +5462,11 @@ unsigned int TESObjectCELL::GetGroupBlockKey()
     if (!IsCellInterior())
         iblockkey = GetCellCoordKey(GetCellGridX(), GetCellGridY());
     else
-        iblockkey = (GetHavokWorldObjectCountInSceneGraph_0084e3a0() & (unsigned int)&DAT_00ffffff) % 10;
+        iblockkey = (GetHavokWorldObjectCountInSceneGraph_0084e3a0() & 0xffffffu) % 10;
     return iblockkey;
 }
 
 int __cdecl TESObjectCELL_CalcExtGroupSubBlockKey(int, int);
-extern int DAT_00ffffff;
 struct ref_0084e3a0
 {
     unsigned int _ref_0084e3a0();
@@ -5484,7 +5482,7 @@ unsigned int TESObjectCELL::GetGroupSubBlockKey()
         iblockkey = TESObjectCELL_CalcExtGroupSubBlockKey(((TESObjectCELL*)this)->GetCellGridX(), ((TESObjectCELL*)this)->GetCellGridY());
     else
     {
-        iblockkey = (((ref_0084e3a0*)this)->_ref_0084e3a0() & (unsigned int)&DAT_00ffffff) % 100;
+        iblockkey = (((ref_0084e3a0*)this)->_ref_0084e3a0() & 0xffffffu) % 100;
         iblockkey = iblockkey / 10;
     }
     return iblockkey;

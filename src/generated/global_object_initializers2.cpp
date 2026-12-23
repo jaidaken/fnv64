@@ -149,27 +149,27 @@ GlobalObject2_0096a2d0 g_011c5b30;
 // @fnv 0x00f3de10
 // @fnv 0x00fc8dd0
 // pdb: `dynamic initializer for 'uGeometryMemoryBudgetCap'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c5bbc(g_011c5bbc_arg0, g_011c5bbc_arg1);
+GlobalObject2_0045cfe0 g_011c5bbc(g_011c5bbc_arg0, (const char*)0x500000);
 // @fnv 0x00f3de70
 // @fnv 0x00fc8df0
 // pdb: `dynamic initializer for 'uWaterMemoryBudgetCap'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c5c50(g_011c5c50_arg0, g_011c5c50_arg1);
+GlobalObject2_0045cfe0 g_011c5c50(g_011c5c50_arg0, (const char*)0x500000);
 // @fnv 0x00f3e110
 // @fnv 0x00fc8ed0
 // pdb: `dynamic initializer for 'uGeometryMemoryBudgetCapInterior'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c5c80(g_011c5c80_arg0, g_011c5c80_arg1);
+GlobalObject2_0045cfe0 g_011c5c80(g_011c5c80_arg0, (const char*)0xa00000);
 // @fnv 0x00f3e170
 // @fnv 0x00fc8ef0
 // pdb: `dynamic initializer for 'uWaterMemoryBudgetCapInterior'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c5a4c(g_011c5a4c_arg0, g_011c5a4c_arg1);
+GlobalObject2_0045cfe0 g_011c5a4c(g_011c5a4c_arg0, (const char*)0xa00000);
 // @fnv 0x00f3e560
 // @fnv 0x00fc9040
 // pdb: `dynamic initializer for 'uCityLODBudgetAdjustment'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c5c04(g_011c5c04_arg0, g_011c5c04_arg1);
+GlobalObject2_0045cfe0 g_011c5c04(g_011c5c04_arg0, (const char*)0x500000);
 // @fnv 0x00f3e590
 // @fnv 0x00fc9050
 // pdb: `dynamic initializer for 'uActorMemoryBudgetCap'' | BGSSceneInfo.obj | debug, unique string literal, high
-GlobalObject2_0045cfe0 g_011c59e0(g_011c59e0_arg0, g_011c59e0_arg1);
+GlobalObject2_0045cfe0 g_011c59e0(g_011c59e0_arg0, (const char*)0xa00000);
 // @fnv 0x00f41470
 // @fnv 0x00fc9990
 // pdb: `dynamic initializer for 'Renderer::sD3DDevice'' | Renderer.obj | debug, unique string literal, high

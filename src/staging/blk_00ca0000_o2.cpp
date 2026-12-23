@@ -10222,13 +10222,12 @@ unsigned int __cdecl hkColor_getRandomColor(RNG_cabbd0* rand)
 }
 
 extern int DAT_011b1a58[8];
-extern char DAT_00ffffff;
 // @fnv 0x00cabcb0
 // pdb: hkMath::floor | hkColor.obj | debug, object-file run extension, low
 // pdb params: r
 int __cdecl CombineIndexedMaskAndShift(int aiIndex, int aiHighByte)
 {
-    return (DAT_011b1a58[aiIndex & 0x1F] & (int)&DAT_00ffffff) | (aiHighByte << 0x18);
+    return (DAT_011b1a58[aiIndex & 0x1F] & 0xffffff) | (aiHighByte << 0x18);
 }
 
 struct SomeClass

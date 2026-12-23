@@ -2289,7 +2289,6 @@ int SearchObject::NiFrustumPlanes_Set_(unsigned int arg0)
     return (int)callResult0;
 }
 
-extern int DAT_00ff0000;
 
 struct FUN_00a77110_info
 {
@@ -2307,7 +2306,7 @@ void __cdecl NiDevImageConverter_ConvertRGBA32To24(unsigned int width, unsigned 
     if (info->m_flags != 0xff00)
         return;
     unsigned int key = info->m_eVertexFormat;
-    if (key == (unsigned int)&DAT_00ff0000)
+    if (key == 0xff0000u)
     {
         if (rows <= 0)
             return;
@@ -2439,19 +2438,14 @@ void ConvertPixelsToBytes(unsigned int count, unsigned int rows, unsigned int au
 }
 
 namespace fnv_00a77460 {
-#ifdef __clang__   // clang: one name, one language linkage; this declaration takes the earlier one's
-extern "C++" unsigned char DAT_00ff0000 __asm__("_DAT_00ff0000");
-#else
-extern "C" unsigned char DAT_00ff0000;
-#endif
-// Converts a width-by-height RGB source image to RGBA in dst, writing 0xFF alpha and swapping channels when mask[0] matches DAT_00ff0000.
+// Converts a width-by-height RGB source image to RGBA in dst, writing 0xFF alpha and swapping channels when mask[0] is 0xff0000.
 // @fnv 0x00a77460
 void __cdecl ConvertRgbToRgba(unsigned int width, unsigned int height, int, unsigned char* dst, int, int,
                               const unsigned char* src, const unsigned int* mask)
 {
     if (mask[1] == 0xFF00)
     {
-        if (mask[0] == (unsigned int)&DAT_00ff0000)
+        if (mask[0] == 0xff0000u)
         {
             if (height > 0)
             {

@@ -7412,7 +7412,6 @@ extern PL_007d69f0 DAT_011e0e80;
 extern TIM_007d69f0* DAT_011cb6a0;
 extern StartMenu* DAT_011daac0;
 extern InvSetting_007d69f0 DAT_011d3ad4;
-extern int DAT_01000000;
 
 void __cdecl MessageMenu_ClearMessageQueue();
 void __cdecl Interface_CloseMessageMenu();
@@ -7442,7 +7441,7 @@ void __cdecl StartMenu_LoadDownloadedContent()
     DLC_007d69f0* kPDLC = FUN_00af2640()->FUN_005dfa10();
     if (!kPDLC->FUN_007d6bb0()->FUN_008256d0())
     {
-        static_cast<OptionMenuOperations*>(DAT_011daac0)->StartMenu_SetFlag((int)&DAT_01000000, 1);
+        static_cast<OptionMenuOperations*>(DAT_011daac0)->StartMenu_SetFlag(0x1000000, 1);
     }
     DAT_011daac0->m_kOptionIndexList.RemoveAll();
     DAT_011daac0->m_kOptionIndexList.AddItem(-1, DAT_011d3ad4.FUN_00403df0(), 0, 0);

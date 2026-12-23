@@ -980,7 +980,6 @@ bool TES::IsRefUsable(TESObjectREFR* apRef)
     return !((RefH*)apRef)->IsDeleted() && !((RefH*)apRef)->GetDisabled();
 }
 
-extern int DAT_01000000;
 
 struct FUN_00452370_shell
 {
@@ -991,7 +990,7 @@ struct FUN_00452370_shell
 // src: XBOX_PDB 0x00452370
 bool FUN_00452370_shell::TESForm_GetDestructible() const
 {
-    return (*(const unsigned int*)((const char*)this + 8) & (unsigned int)&DAT_01000000) ? true : false;
+    return (*(const unsigned int*)((const char*)this + 8) & 0x1000000u) ? true : false;
 }
 
 class BGSLoadGameBuffer;

@@ -942,7 +942,6 @@ struct MyForm
 {
     void FUN_00470650();
 };
-extern int DAT_00ffffff;
 bool FUN_00484b40(unsigned int formID);
 extern "C" void* __cdecl memset(void*, int, size_t);
 
@@ -974,12 +973,12 @@ bool TESFile::ReadFormHeader()
             pMaster = GetMasterFile((this->m_currentform.iFormID >> 24) + 1);
         if (pMaster)
             this->m_currentform.iFormID = (pMaster->GetFileCompileIndex() << 24) |
-                                                 (this->m_currentform.iFormID & (unsigned int)&fnv_00472bc0::DAT_00ffffff);
+                                                 (this->m_currentform.iFormID & 0xffffffu);
         else
             this->m_currentform.iFormID = (this->cCompileIndex << 24) |
-                                                 (this->m_currentform.iFormID & (unsigned int)&fnv_00472bc0::DAT_00ffffff);
-        if (FUN_00484b40(this->m_currentform.iFormID & (unsigned int)&fnv_00472bc0::DAT_00ffffff))
-            this->m_currentform.iFormID = this->m_currentform.iFormID & (unsigned int)&fnv_00472bc0::DAT_00ffffff;
+                                                 (this->m_currentform.iFormID & 0xffffffu);
+        if (FUN_00484b40(this->m_currentform.iFormID & 0xffffffu))
+            this->m_currentform.iFormID = this->m_currentform.iFormID & 0xffffffu;
     }
     return true;
 }
@@ -1129,7 +1128,6 @@ struct SoundListView
 
 
 extern unsigned int DAT_01187014;
-extern int DAT_00ffffff;
 
 }  // namespace fnv_00471400
 
@@ -1167,7 +1165,7 @@ int TESFile::ReadTESInfo()
                 fileHeaderInfo.m_uiNextObjectID = 0x800;
             fileHeaderInfo.m_uiNextObjectID =
                 (*((unsigned char*)this + 0x40c) << 24) |
-                (fileHeaderInfo.m_uiNextObjectID & (unsigned int)&fnv_00471400::DAT_00ffffff);
+                (fileHeaderInfo.m_uiNextObjectID & 0xffffffu);
             break;
             break;
         case 0x4d414e43: {

@@ -1926,7 +1926,6 @@ void* FUN_00852fd0_cls::InitializeBuffer(void* aiCount)
     return this;
 }
 
-int __cdecl DAT_00ffffff;
 
 
 // @fnv 0x00857bf0
@@ -1940,7 +1939,7 @@ unsigned int TESSaveLoadGame::ConvertNumericID(unsigned int auiPacked)
     {
         c = ((unsigned char*)m_pFileIndexArray)[b];
         if (c != 0xff)
-            return (auiPacked & (int)&DAT_00ffffff) + (c << 24);
+            return (auiPacked & 0xffffff) + (c << 24);
     }
     return 0;
 }
@@ -3005,7 +3004,6 @@ FUN_008562c0_cls* FUN_008562c0_cls::InitializeFields_008562c0()
     return this;
 }
 
-extern int DAT_00ffffff;
 
 
 // @fnv 0x00857c70
@@ -3033,7 +3031,7 @@ unsigned int TESSaveLoadGame::ReverseConvertNumericID(unsigned int value)
         }
 
         if (foundIndex != 0xFF)
-            return (value & static_cast<unsigned int>(reinterpret_cast<unsigned int>(&DAT_00ffffff))) +
+            return (value & 0xffffffu) +
                    (static_cast<unsigned int>(foundIndex) << 24);
 
         return 0;

@@ -51,7 +51,6 @@ void __thiscall FUN_00484d20_Class::ForwardToSaveLoadGame(int apNumericID, int a
     g_TESSaveLoadGame->TESSaveLoadGame_SaveNumericID(apNumericID, aiSize);
 }
 
-extern int DAT_00ffffff;
 
 struct FUN_00485bc0_class
 {
@@ -62,7 +61,7 @@ struct FUN_00485bc0_class
 // src: XBOX_PDB 0x00485bc0
 int __thiscall FUN_00485bc0_class::TESForm_GetFormIDWithoutIndex()
 {
-    return ((int*)this)[3] & (int)&DAT_00ffffff;
+    return ((int*)this)[3] & 0xffffff;
 }
 
 namespace fnv_string { int __cdecl CompareIgnoreCase(const char*, const char*); }

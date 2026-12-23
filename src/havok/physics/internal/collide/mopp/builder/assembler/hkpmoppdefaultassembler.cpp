@@ -1105,7 +1105,6 @@ void __thiscall FUN_00e06cb0_cls::hkpMoppDefaultAssembler_addRescale(const Pkt* 
     }
 }
 
-extern char DAT_01000000;
 
 struct S_00e06e00_Item
 {
@@ -1220,7 +1219,7 @@ int S_00e06e00_Cls::hkpMoppDefaultAssembler_addTerminals(S_00e06e00_A0* thisNode
     {
         buf->hkpMoppCodeGenerator_addCommand16(0x51, v);
     }
-    else if (v < (unsigned int)&DAT_01000000)
+    else if (v < 0x1000000u)
     {
         buf->hkpMoppCodeGenerator_addCommand24(0x52, v);
     }

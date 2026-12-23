@@ -98,7 +98,6 @@ void ImpactMixer_PlayHitSound()
                                  0x10F);
 }
 
-extern int DAT_01000000;
 struct DummyFlags
 {
     int FUN_00621270(int);
@@ -107,13 +106,13 @@ struct FUN_00838750_shell
 {
     bool bhkCharacterController_QOnStairs();
 };
-// Calls FUN_00621270 on the DummyFlags sub-object at offset 0x410 with DAT_01000000 and returns whether the result is non-zero.
+// Calls FUN_00621270 on the DummyFlags sub-object at offset 0x410 with 0x1000000 and returns whether the result is non-zero.
 // @fnv 0x00838750
 // src: XBOX_DEBUG_PDB 0x00838750 (was COMMUNITY)
 // pdb: bhkCharacterController::QOnStairs | ImpactMixer.obj | debug, call graph (shared callers), high
 bool FUN_00838750_shell::bhkCharacterController_QOnStairs()
 {
-    return ((DummyFlags*)((char*)this + 0x410))->FUN_00621270((int)&DAT_01000000) != 0;
+    return ((DummyFlags*)((char*)this + 0x410))->FUN_00621270(0x1000000) != 0;
 }
 
 struct FUN_00541570_shell

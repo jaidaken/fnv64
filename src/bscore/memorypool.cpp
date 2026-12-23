@@ -440,7 +440,6 @@ void FUN_00aa7260_holder::MemoryPool_SortFreeBlockList()
 struct MemoryPool;
 extern MemoryPool* ms_pPoolAddressMap[];
 extern MemoryPool* DAT_011f67b8[];
-extern int DAT_01000000;
 
 struct FUN_00aa6a10_shell
 {
@@ -465,7 +464,7 @@ void FUN_00aa6a10_shell::ClearPoolSlots()
     DAT_011f67b8[base] = 0;
 
     count = f50 >> 24;
-    if (f50 % (unsigned int)&DAT_01000000)
+    if (f50 % 0x1000000u)
         count++;
 
     unsigned int index = f4 >> 24;

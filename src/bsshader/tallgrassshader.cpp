@@ -932,7 +932,6 @@ void FUN_00ba9380_cls::BSShaderProperty_SaveBinary(void* kStream)
 }
 
 extern int DAT_010b8480;
-extern int DAT_00ffdead;
 
 struct S_00ba9520_Heap
 {
@@ -973,7 +972,7 @@ struct FUN_00ba9520 : S_00ba9520_Base
     ~FUN_00ba9520();
 };
 
-// Frees each non-null entry and its unk0c buffer, then sets unk10 to DAT_00ffdead before the base destructor runs.
+// Frees each non-null entry and its unk0c buffer, then sets unk10 to 0xffdead before the base destructor runs.
 // @fnv 0x00ba9520
 // pdb: BSShaderProperty::RenderPassArray::~RenderPassArray | BSShaderProperty.obj | retail, call graph, high
 // pdb locals: i
@@ -994,7 +993,7 @@ FUN_00ba9520::~FUN_00ba9520()
             DAT_011f6238.MemoryManager_Deallocate(pEntry);
         }
     }
-    unk10 = &DAT_00ffdead;
+    unk10 = (int*)0xffdead;
 }
 
 

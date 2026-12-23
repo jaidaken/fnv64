@@ -557,7 +557,6 @@ int FUN_009369a0_shell::ResponseListWrapper_GetListCount()
     return m_next ? GetResponseCount(m_next) : 0;
 }
 
-extern int DAT_01000000;
 struct FUN_00456630_helper
 {
     bool NiAVObject_GetBit(unsigned int);
@@ -570,7 +569,7 @@ struct FUN_00936fb0_shell
 // src: COMMUNITY 0x00936fb0
 void FUN_00936fb0_shell::NiAVObject_GetHighDetail()
 {
-    ((FUN_00456630_helper*)this)->NiAVObject_GetBit((unsigned int)&DAT_01000000);
+    ((FUN_00456630_helper*)this)->NiAVObject_GetBit(0x1000000u);
 }
 
 // Retained: the shared modifier list does not declare its constructor.

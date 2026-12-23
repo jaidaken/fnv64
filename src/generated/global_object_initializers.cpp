@@ -6849,27 +6849,27 @@ GlobalObject_0040c150 g_011d4a50(g_011d4a50_arg0, g_011d4a50_arg1);
 // @fnv 0x00f72270
 // @fnv 0x00fd4310
 // pdb: `dynamic initializer for 'iHairColor00'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d4b04(g_011d4b04_arg0, g_011d4b04_arg1);
+GlobalObject_0040c150 g_011d4b04(g_011d4b04_arg0, (const char*)0x7e7e7e);
 // @fnv 0x00f72300
 // @fnv 0x00fd4340
 // pdb: `dynamic initializer for 'iHairColor03'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d3c1c(g_011d3c1c_arg0, g_011d3c1c_arg1);
+GlobalObject_0040c150 g_011d3c1c(g_011d3c1c_arg0, (const char*)0x41727a);
 // @fnv 0x00f72330
 // @fnv 0x00fd4350
 // pdb: `dynamic initializer for 'iHairColor04'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d1f80(g_011d1f80_arg0, g_011d1f80_arg1);
+GlobalObject_0040c150 g_011d1f80(g_011d1f80_arg0, (const char*)0x476c85);
 // @fnv 0x00f72420
 // @fnv 0x00fd43a0
 // pdb: `dynamic initializer for 'iHairColor09'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d36b4(g_011d36b4_arg0, g_011d36b4_arg1);
+GlobalObject_0040c150 g_011d36b4(g_011d36b4_arg0, (const char*)0x416a81);
 // @fnv 0x00f72510
 // @fnv 0x00fd43f0
 // pdb: `dynamic initializer for 'iHairColor14'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d3450(g_011d3450_arg0, g_011d3450_arg1);
+GlobalObject_0040c150 g_011d3450(g_011d3450_arg0, (const char*)0x6e6e6e);
 // @fnv 0x00f72540
 // @fnv 0x00fd4400
 // pdb: `dynamic initializer for 'iHairColor15'' | MenuGamesettings.obj | debug, unique string literal, high
-GlobalObject_0040c150 g_011d46a8(g_011d46a8_arg0, g_011d46a8_arg1);
+GlobalObject_0040c150 g_011d46a8(g_011d46a8_arg0, (const char*)0x52667c);
 // @fnv 0x00f72570
 // @fnv 0x00fd4410
 // pdb: `dynamic initializer for 'sRSMCustom'' | MenuGamesettings.obj | debug, unique string literal, high

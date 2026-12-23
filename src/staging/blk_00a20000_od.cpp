@@ -95,7 +95,6 @@ unsigned int FUN_00a24f10_Class::Controls_GetKeybind(unsigned int uiIndex)
     return v;
 }
 
-extern int DAT_00ff0000;
 
 struct FUN_00a24f60_Class
 {
@@ -107,7 +106,7 @@ struct FUN_00a24f60_Class
 // src: COMMUNITY 0x00a24f60
 void FUN_00a24f60_Class::Controls_SetKeybind(int aiIndex, unsigned int b)
 {
-    *(char*)((char*)this + aiIndex + 0x1b94) = (char)((b & (unsigned int)&DAT_00ff0000) >> 0x10);
+    *(char*)((char*)this + aiIndex + 0x1b94) = (char)((b & 0xff0000u) >> 0x10);
     *(char*)((char*)this + aiIndex + 0x1bb0) = (char)((b & 0xff00) >> 8);
     *(char*)((char*)this + aiIndex + 0x1be8) = (char)(b & 0xff);
 }

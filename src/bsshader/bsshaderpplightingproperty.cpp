@@ -1288,7 +1288,6 @@ NewObj* __cdecl CreateNewObj()
 }
 
 extern const double DAT_01012060;
-extern int DAT_01000000;
 
 struct FUN_0066b0d0
 {
@@ -1390,7 +1389,7 @@ inline float NiClamp_b68(float fValue, float fMin, float fScaledValue)
 void ShaderProp_b68::BSShaderPPLightingProperty_PostLinkObject(ShaderProp_b68* kStream)
 {
     BSShaderProperty_PostLinkObject(kStream);
-    if (!((m_uiValue1 & (unsigned int)&DAT_01000000) > 0))
+    if (!((m_uiValue1 & 0x1000000u) > 0))
     {
         if (!m_spTextureSet)
             m_spTextureSet = new BSShaderTextureSet;

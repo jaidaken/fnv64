@@ -1450,7 +1450,6 @@ FUN_00436720::~FUN_00436720()
 }
 }  // namespace fnv_00436720
 
-extern int DAT_00ffffff;
 // @fnv 0x004696f0
 void TESDataHandler::RemoveIDFromDataHandler(unsigned int value)
 {
@@ -1458,7 +1457,7 @@ void TESDataHandler::RemoveIDFromDataHandler(unsigned int value)
     desired = iNumCompile;
     desired = 0xff;
     if (value && (value >> 0x18) == desired && !bDontRemoveIDs &&
-        value < iNextID && (value & (unsigned int)&DAT_00ffffff) > 0x7ff)
+        value < iNextID && (value & 0xffffffu) > 0x7ff)
         iNextID = value;
 }
 

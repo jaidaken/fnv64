@@ -801,13 +801,13 @@ void TESActorBaseData::UpdateFlagBit(int aiFlag, bool abVal, bool abAddChange)
             int r = FUN_00ec43fb(this, 0, DAT_01186cb4, DAT_01183028, 0);
             if (r != 0)
             {
-                if (!DAT_011ddf38->Test(r, NameRef("")))
+                if (!DAT_011ddf38->Test(r, NameRef((const char*)0x1000000)))
                 {
-                    AddFormChange(reinterpret_cast<int>(""));
+                    AddFormChange(0x1000000);
                 }
                 else
                 {
-                    RemoveFormChange(reinterpret_cast<int>(""));
+                    RemoveFormChange(0x1000000);
                 }
             }
         }

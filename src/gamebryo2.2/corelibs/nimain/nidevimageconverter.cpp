@@ -692,7 +692,6 @@ void __cdecl ConvertPalettizedToFormat(unsigned int uiWidth, unsigned int uiHeig
 
 void* _NiMalloc(unsigned int);
 void _NiFree(void*);
-extern int DAT_00ff0000;
 
 struct FUN_00a78f70_Fmt
 {
@@ -731,7 +730,7 @@ void Convert4BitPalettedTo24Bit(unsigned int width, unsigned int height, unsigne
             }
         }
     }
-    else if (fmt->mask0 == (unsigned int)&DAT_00ff0000)
+    else if (fmt->mask0 == 0xff0000u)
     {
         for (unsigned int y = 0; y < height; y++)
         {
@@ -2015,7 +2014,6 @@ void __cdecl ConvertPaletteTo16Bit(unsigned int uiWidth, unsigned int uiHeight, 
     }
 }
 
-extern int DAT_00ff0000;
 
 // Swaps BGR to RGB pixel order when the source has a 0xFF00 green mask and 0xFF red mask, or copies raw bytes when the red mask is 0xFF.
 // @fnv 0x00a7a160
@@ -2026,7 +2024,7 @@ void __cdecl Object_ConvertBGRPixels(unsigned int uiWidth, unsigned int uiHeight
 {
     if (kSrcBits.m_uiGreenMask == 0xFF00u)
     {
-        if (kSrcBits.m_uiRedMask == (unsigned int)&DAT_00ff0000)
+        if (kSrcBits.m_uiRedMask == 0xff0000u)
         {
             if (uiHeight <= 0)
                 return;
@@ -2072,7 +2070,7 @@ void __cdecl NiDevImageConverter_ProcessEntries_00a7a1f0(unsigned int width, uns
     if (format->unk04 != 0xff00)
         return;
 
-    if (format->unk00 == reinterpret_cast<unsigned int>(&DAT_00ff0000))
+    if (format->unk00 == 0xff0000u)
     {
         for (unsigned int row = 0; row < height; ++row)
         {
