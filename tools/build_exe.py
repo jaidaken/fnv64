@@ -37,6 +37,7 @@ from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
+import pickle
 import re
 import struct
 import subprocess
@@ -85,6 +86,7 @@ class Layout:
         self.names = dict(symbols or {})
         self.cuts, self.size = {}, {}
         self.placed, self.failed, self.bound = {}, {}, {}
+        self.links = {}             # name, alignment and references (offset, kind, symbol's address, addend) of a piece: for link_exe.py
         self.renamed = set()        # sections holding a class name of build/class_names.json
         self.relocs = {i: sorted(s['relocs']) for i, s in enumerate(coff.sections) if s}
         self.strings = {(s['section'], s['value']) for s in coff.symbols.values() if s['name'].startswith('$SG') or s['name'].endswith(('@@3QBDB', '@@3PADA'))}
@@ -147,6 +149,7 @@ class Layout:
                 self.failed[(piece, at)] = (verdict, end - start)
                 continue
             self.placed[(piece, at)] = verdict[0], verdict[1]
+            self.links[(piece, at)] = self.label(piece), 1 << (max((sec['flags'] >> 20 & 15) - 1, 0) if not start else 0), verdict[4]
             self.bound.update(verdict[2])
             queue += verdict[3]
 
@@ -156,7 +159,7 @@ class Layout:
             original = self.pe.read(at, end - start)
         except ValueError:
             return 'outside the file'
-        built, fixups, bound, reached = bytearray(sec['data'][start:end]), [], {}, []
+        built, fixups, bound, reached, links = bytearray(sec['data'][start:end]), [], {}, [], []
         for offset, index, kind in relocs[bisect_left(relocs, (start,)):bisect_left(relocs, (end,))]:
             rel = offset - start
             if rel + 4 > len(built):
@@ -177,6 +180,7 @@ class Layout:
                 return 'relocation kind %d' % kind
             target = self.coff.symbols[index]
             address = (value - addend) & 0xffffffff     # of the target symbol
+            links.append((rel, kind, address, addend))
             name = target['name']
             known = self.names.get(name)
             if known is not None and known != address:
@@ -199,7 +203,7 @@ class Layout:
         there = self.pe.fixups
         if fixups != there[bisect_left(there, at):bisect_left(there, at + len(built))]:
             return 'address fields differ'      # equal bytes by chance: another object belongs here
-        return bytes(built), fixups, bound, reached
+        return bytes(built), fixups, bound, reached, links
 
     def start_entries(self, known):
         """A library's start-up entries (.CRT$): nothing refers to one, the function it points to finds it."""
@@ -230,7 +234,7 @@ class Layout:
         return self._starts
 
     def result(self, source):
-        return dict(source=source, names=self.exports(),
+        return dict(source=source, names=self.exports(), links=[self.links[k] for k in self.placed],
                     pieces=[(at, data, fix, p[0] in self.renamed)
                             for (p, at), (data, fix) in self.placed.items()],
                     failed=[(at, size, why, self.label(p)) for (p, at), (why, size) in self.failed.items()
@@ -668,7 +672,7 @@ def main():
     libraries = [(('%s/%s(%s)' % (c, lib, n)), body) for c in ROOTS if os.environ.get(ROOTS[c])
                  for lib in ('libcmt.lib', 'libcpmt.lib') for n, body in members(Path(os.environ[ROOTS[c]]) / 'VC/lib' / lib)]
     with ProcessPoolExecutor(a.jobs, initializer=load, initargs=(a.image,)) as pool:
-        known, sure, results, found = {}, {}, [], []
+        known, sure, results, found, laid = {}, {}, [], [], []
         for turn in range(1, 6):
             results = list(pool.map(lay_unit, [(u, o, known) for u, o in zip(units, objects)], chunksize=8))
             for r in results:
@@ -681,6 +685,7 @@ def main():
             for r in found:
                 for at, data, fix, _ in r['pieces']:
                     exe.put(at, data, LIBRARY); exe.fixups.update(fix)
+            laid = results + found + laid       # a later turn knows more names, and leaves out what an earlier one placed
             names, sure = agreed(results + found), agreed(found)
             count = Counter(exe.origin)
             print('turn %d: source %d, library %d' % (turn, count[UNIT], count[LIBRARY]), flush=True)
@@ -710,6 +715,7 @@ def main():
         for r in pool.map(lay_member, [(n, b, known, sure, exe.unclaimed(), False) for n, b in libraries], chunksize=16):    # data the last functions name
             for at, data, fix, _ in r['pieces'] if r else ():
                 exe.put(at, data, LIBRARY); exe.fixups.update(fix)
+            found += [r] if r else []
     if a.learn_class_names:
         added, twice = learn_class_names(pe, results)
         print('class names added: %d; stand-ins used for more than one class: %d' % (added, len(twice)))
@@ -788,6 +794,7 @@ def main():
     (out / 'report.json').write_text(json.dumps(report))
     (out / 'names.json').write_text(json.dumps({'known': known, 'library': sure}))
     (out / 'origin.bin').write_bytes(exe.origin)
+    (out / 'pieces.pickle').write_bytes(pickle.dumps([(r['source'], [p[:2] + link for p, link in zip(r['pieces'], r['links'])]) for r in found + laid]))
     wrong = [k for k, o in enumerate(exe.origin) if o and exe.data[k] != pe.data[k]]
     for name in ('FalloutNV.exe', 'FalloutNV.incomplete.exe'):
         (out / name).unlink(missing_ok=True)
