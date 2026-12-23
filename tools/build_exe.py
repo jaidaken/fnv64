@@ -598,6 +598,13 @@ def main():
         for m in re.finditer(rb'\xcc+', body):     # the linker fills between functions with INT3
             exe.put(base + m.start(), m.group(), LINKER)
 
+    # The start-up table has empty slots: for each template variable with a start-up function, the compiler repeats the
+    # object's own table empty (checked with cl 14 and 15). They are data the compiler adds, not source.
+    first, after = (struct.unpack_from('<II', pe.data, struct.unpack_from('<I', pe.data, 0x3c)[0] + 120 + 8 * i) for i in (12, 6))
+    rva, _, _, offset = pe.sections[1]
+    for at in range(offset + first[0] + first[1] - rva, offset + after[0] - rva, 4):
+        if not any(pe.data[at:at + 4]) and not any(exe.origin[at:at + 4]):
+            exe.fill(at, bytes(4), LINKER)
     for _, size, raw, offset in pe.sections[1:3]:       # each piece of data starts on its alignment: zeros before it
         end = offset + min(size, raw)
         for m in re.finditer(b'\0{1,15}', bytes(exe.origin[offset:end])):
@@ -608,6 +615,10 @@ def main():
         if address in exe.fixups:
             struct.pack_into('<H', exe.data, entry, 3 << 12 | (address - pe.base) & 0xfff)
             exe.origin[entry:entry + 2] = bytes([UNIT]) * 2
+    rva, _, raw, offset = pe.sections[-1]       # link.exe leaves the end of the section empty after the table
+    size, = struct.unpack_from('<I', pe.data, struct.unpack_from('<I', pe.data, 0x3c)[0] + 120 + 5 * 8 + 4)
+    if not any(pe.data[offset + size:offset + raw]):
+        exe.fill(offset + size, bytes(raw - size), LINKER)
     pages = defaultdict(list)
     for address, entry in relocation_table(pe):
         pages[address & ~0xfff].append((address, entry))
