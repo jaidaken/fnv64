@@ -10725,7 +10725,7 @@ struct FUN_00537bf0
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         g_memoryManager.Deallocate(p);
     }

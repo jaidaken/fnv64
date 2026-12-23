@@ -812,7 +812,7 @@ struct BoltExtraData
     {
         return Object_DispatchCommandFour(uiSize);
     }
-    static void operator delete(void* pvMem)
+    static void operator delete(void* pvMem, unsigned int size)
     {
         BoltFree(pvMem);
     }

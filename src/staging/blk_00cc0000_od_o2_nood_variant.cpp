@@ -1779,6 +1779,7 @@ void ShapeOwner::bhkMotorAction_Init(IntegerBlock18* arInfo)
 
 struct S00cc4610_Out
 {
+    static void operator delete(void* memory);
     int unk00;
     unsigned short m_iElementCount;
     unsigned short unk06;

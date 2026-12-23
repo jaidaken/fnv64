@@ -1743,7 +1743,7 @@ struct FUN_00c88380
         return Object_DispatchCommandFour(n);
     }
 
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         FUN_00aa1450(p);
     }

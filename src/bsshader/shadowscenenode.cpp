@@ -4621,7 +4621,7 @@ class S00b5cd00_Light
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         FUN_00aa1460(p);
     }

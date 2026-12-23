@@ -21585,7 +21585,7 @@ public:
     char pad[0x14];
     FUN_00cd7e80(FUN_00cce290* data);
     static void* operator new(unsigned int size) { return Object_DispatchCommandFour(size); }
-    static void operator delete(void* p) { FUN_00aa1460(p); }
+    static void operator delete(void* p, unsigned int size) { FUN_00aa1460(p); }
 };
 // Builds a FUN_00cd7e80 from a temporary data struct filled from src when src->m_iWordAt04 is nonzero, otherwise returns null.
 // @fnv 0x00cd7f50

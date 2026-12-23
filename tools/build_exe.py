@@ -163,7 +163,7 @@ class Layout:
             field, = struct.unpack_from('<I', original, rel)
             if kind == DIR32:
                 value = field
-                if self.pe.holds(value):        # an absolute symbol (fs:[2Ch], the TLS array) needs no relocation
+                if self.pe.holds(value) or value == self.pe.base:        # an absolute symbol (fs:[2Ch], the TLS array) needs no relocation
                     fixups.append(at + rel)
             elif kind == REL32:
                 value = field + at + rel + 4
@@ -337,7 +337,7 @@ def lay_unit(job):
 
 def lay_member(job):
     """A library object: seeded by known names, then by searching the unclaimed code for its functions."""
-    label, data, known, (code, where), hunt = job
+    label, data, known, sure, (code, where), hunt = job
     try:
         coff = Member(data)
     except (ValueError, struct.error, UnicodeDecodeError):
@@ -347,6 +347,13 @@ def lay_member(job):
     for pieces in layout.starts().items():
         piece, symbols = pieces
         seeds += [(piece, known[s['name']] - s['value'] + piece[1]) for s in symbols if s['name'] in known]
+    for i, relocs in layout.relocs.items():
+        if coff.sections[i]['name'].startswith('.CRT$'):
+            layout.cuts[i] = sorted({0} | {offset for offset, _, _ in relocs})
+            for offset, index, _ in relocs:
+                places = PE.pointers[known.get(coff.symbols[index]['name'])]
+                if len(places) == 1:
+                    seeds.append(((i, offset), places[0]))
     layout.run(seeds)
     done = {p for p, _ in layout.placed}
     names = {**known, **layout.exports()}
@@ -368,7 +375,7 @@ def lay_member(job):
                 k = bisect_right(where, (spot, 1 << 32)) - 1
                 address = where[k][1] + spot - where[k][0] - (at - start)
                 verdict = layout.check(i, start, end, address)
-                if not isinstance(verdict, str):
+                if not isinstance(verdict, str) and all(sure.get(n, a) == a for n, a in verdict[2].items()):
                     hits.append((address, sum(known.get(n) == a for n, a in verdict[2].items())))
                 spot = code.find(sec['data'][at:at + size], spot + 1)
             hits = [a for a, tie in hits if tie == max(t for _, t in hits) and (tie or len(hits) == 1)]    # the one its names agree with
@@ -380,7 +387,7 @@ def lay_member(job):
 
 def lay_at(job):
     """For each address where unclaimed code starts: the function of this library object that fits best there."""
-    label, data, known, starts = job
+    label, data, known, sure, starts = job
     try:
         coff = Member(data)
     except (ValueError, struct.error, UnicodeDecodeError):
@@ -397,13 +404,13 @@ def lay_at(job):
                 if end - start < 5 or not PE.data.startswith(bytes(head), PE.offset(at)):
                     continue
                 verdict = probe.check(i, start, end, at)
-                if isinstance(verdict, str) or any(known.get(n, a) != a for n, a in verdict[2].items()):
+                if isinstance(verdict, str) or any(sure.get(n, a) != a for n, a in verdict[2].items()):
                     continue
                 layout = Layout(coff, PE)
                 layout.run([((i, start), at)])
-                ties = sum(n in known for n in verdict[2]) + len(layout.placed) - 1 - 2 * len(layout.failed)
+                ties = sum(known.get(n) == a for n, a in verdict[2].items()) + 2 * sum(n in sure for n in verdict[2]) + len(layout.placed) - 1 - 2 * len(layout.failed)
                 score = ties, end - start
-                if (ties > 0 or end - start >= 12) and score > best.get(at, ((-1, 0),))[0]:
+                if (ties > 0 or end - start >= 12 or end - start == starts[at]) and score > best.get(at, ((-1, 0),))[0]:
                     best[at] = score, layout.result(label)
     return [(at, score, r) for at, (score, r) in best.items()]
 
@@ -470,6 +477,7 @@ class Exe:
 UNIT, LIBRARY, LINKER, GAME, RESOURCE, NAME = 1, 2, 3, 4, 5, 6
 ORIGINS = {UNIT: 'source', NAME: 'class name', LIBRARY: 'library', LINKER: 'linker', GAME: 'game file', RESOURCE: 'resource', 0: 'NOT BUILT'}
 FILL = b'PADDINGXXPADDING'      # what UpdateResource writes between and after resources
+STAMP = 0x4e0d50ed         # 2011-07-01 04:45:33 UTC, the build of 1.4.0.525
 RT_ICON, RT_GROUP_ICON, ICON_GROUP, LANGUAGE, CODEPAGE = 3, 14, 101, 1033, 1252
 
 
@@ -557,6 +565,31 @@ def assemble_resources(items, rva):
     return bytes(out), bytes([LINKER]) * at + bytes(origin)
 
 
+def import_tables(at, address_table):
+    """The import address table, and the import directory with its lookup tables and names, as link.exe 9.0 lays them out."""
+    listed = json.loads((ROOT / 'build/imports.json').read_text())
+    imports = listed['imports']
+    ordered = sorted(imports, key=lambda d: d['dll'])
+    lookup, place = {}, at + 20 * (len(imports) + 1)
+    for d in ordered:
+        lookup[d['dll']] = place
+        place += 4 * (len(d['functions']) + 1)
+    hints = {f[0]: f[1] for d in imports for f in d['functions'] if isinstance(f, list)}
+    where, names, start = {}, bytearray(), place
+    for n in listed['names']:
+        where[n] = start + len(names)
+        names += (struct.pack('<H', hints[n]) if n in hints else b'') + n.encode() + b'\0'
+        names += bytes(len(names) % 2)
+    table = b''
+    for d in ordered:
+        for f in d['functions']:
+            table += struct.pack('<I', where[f[0]] if isinstance(f, list) else 1 << 31 | f)
+        table += bytes(4)
+    first = at + 20 * (len(imports) + 1)
+    directory = b''.join(struct.pack('<5I', lookup[d['dll']], 0, 0, where[d['dll']], address_table + lookup[d['dll']] - first) for d in imports)
+    return table, directory + bytes(20) + table + bytes(names)
+
+
 def headers(pe):
     """The file's headers. The section table and the directories are the layout this tool builds to (the linker map); the
     rest is what link.exe 9.0 writes for the game's options. The checksum is not set and the DOS stub is empty, as
@@ -565,8 +598,7 @@ def headers(pe):
     lfanew, = struct.unpack_from('<I', pe.data, 0x3c)
     struct.pack_into('<14H', out, 0, 0x5a4d, 0x90, 3, 0, 4, 0, 0xffff, 0, 0xb8, 0, 0, 0, 0x40, 0)
     struct.pack_into('<I', out, 0x3c, lfanew)
-    stamp = 0x4e0d50ed                                       # 2011-07-01 04:45:33 UTC, the build of 1.4.0.525
-    struct.pack_into('<4sHHIIIHH', out, lfanew, b'PE\0\0', 0x14c, len(pe.sections), stamp, 0, 0, 224, 0x102)
+    struct.pack_into('<4sHHIIIHH', out, lfanew, b'PE\0\0', 0x14c, len(pe.sections), STAMP, 0, 0, 224, 0x102)
     entry, = struct.unpack_from('<I', pe.data, lfanew + 40)
     code, last = pe.sections[0], pe.sections[-1]
     initialised = sum(s[2] for s in pe.sections[1:])
@@ -614,7 +646,7 @@ def main():
     libraries = [(('%s/%s(%s)' % (c, lib, n)), body) for c in ROOTS if os.environ.get(ROOTS[c])
                  for lib in ('libcmt.lib', 'libcpmt.lib') for n, body in members(Path(os.environ[ROOTS[c]]) / 'VC/lib' / lib)]
     with ProcessPoolExecutor(a.jobs, initializer=load, initargs=(a.image,)) as pool:
-        known, results, found = {}, [], []
+        known, sure, results, found = {}, {}, [], []
         for turn in range(1, 6):
             results = list(pool.map(lay_unit, [(u, o, known) for u, o in zip(units, objects)], chunksize=8))
             for r in results:
@@ -623,11 +655,11 @@ def main():
             print('turn %d: units placed' % turn, flush=True)
             names = agreed(results)
             holes = exe.unclaimed()
-            found = [r for r in pool.map(lay_member, [(n, b, names, holes, turn == 1) for n, b in libraries], chunksize=16) if r]
+            found = [r for r in pool.map(lay_member, [(n, b, names, sure, holes, turn == 1) for n, b in libraries], chunksize=16) if r]
             for r in found:
                 for at, data, fix, _ in r['pieces']:
                     exe.put(at, data, LIBRARY); exe.fixups.update(fix)
-            names = agreed(results + found)
+            names, sure = agreed(results + found), agreed(found)
             count = Counter(exe.origin)
             print('turn %d: source %d, library %d' % (turn, count[UNIT], count[LIBRARY]), flush=True)
             if names == known:
@@ -635,9 +667,9 @@ def main():
             known = names
         # Library functions that differ only in what they call: the address decides, and the names they use.
         while True:
-            starts = [base + k for base, body in exe.holes() if body.strip(b'\xcc') and len(body) > 4 for k in range(3)]
+            starts = {base + k: len(body) - k for base, body in exe.holes() if body.strip(b'\xcc') and len(body) > 4 for k in range(3)}
             fits = {}
-            for found_at in pool.map(lay_at, [(n, b, known, starts) for n, b in libraries], chunksize=16):
+            for found_at in pool.map(lay_at, [(n, b, known, sure, starts) for n, b in libraries], chunksize=16):
                 for at, score, r in found_at:
                     if score > fits.get(at, ((-1, 0),))[0]:
                         fits[at] = score, r
@@ -650,14 +682,14 @@ def main():
             print('library functions placed by address: %d' % taken, flush=True)
             if not taken:
                 break
-            known = agreed(results + found)
+            known, sure = agreed(results + found), agreed(found)
     if a.learn_class_names:
         added, twice = learn_class_names(pe, results)
         print('class names added: %d; stand-ins used for more than one class: %d' % (added, len(twice)))
         for (source, name), reals in sorted(twice.items())[:10]:
             print('  %s %s is %s' % (source, name, ', '.join(reals)))
     for base, body in exe.holes():
-        for m in re.finditer(rb'\xcc+', body):     # the linker fills between functions with INT3
+        for m in re.finditer(rb'^\x90+$|\xcc+', body):     # the linker fills between functions with INT3, the assembler with NOP
             exe.put(base + m.start(), m.group(), LINKER)
 
     # The start-up table has empty slots: for each template variable with a start-up function, the compiler repeats the
@@ -673,6 +705,15 @@ def main():
             first, after = offset + m.start(), offset + m.end()
             if exe.origin[first - 1] and after < end and exe.origin[after] and not after % 4 and not any(pe.data[first:after]):
                 exe.fill(first, bytes(after - first), LINKER)
+    rva, size, raw, offset = pe.sections[1]
+    directories = struct.unpack_from('<32I', pe.data, struct.unpack_from('<I', pe.data, 0x3c)[0] + 120)
+    addresses, tables = import_tables(directories[2], directories[24])
+    exe.fill(offset + directories[24] - rva, addresses, LINKER)
+    exe.fill(offset + directories[2] - rva, tables, LINKER)
+    record = exe.data.find(b'RSDS', offset, offset + raw)      # the debug directory points at the program database record
+    if record >= 0 and all(exe.origin[record:record + 24]):
+        end = exe.data.index(b'\0', record + 24) + 1
+        exe.fill(offset + directories[12] - rva, struct.pack('<IIHHIIII', 0, STAMP, 0, 0, 2, end - record, record - offset + rva, record), LINKER)
     for address, entry in relocation_table(pe):
         if address in exe.fixups:
             struct.pack_into('<H', exe.data, entry, 3 << 12 | (address - pe.base) & 0xfff)

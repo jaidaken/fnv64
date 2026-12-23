@@ -10398,7 +10398,7 @@ struct S00ca5da0_Mesh
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _NiFree_00aa10f0(p);
     }
@@ -10435,7 +10435,7 @@ struct S00ca5da0_Prop
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _NiFree_00aa10f0(p);
     }
@@ -10469,7 +10469,7 @@ struct S00ca5da0_Shape
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _NiFree_00aa10f0(p);
     }
@@ -12010,7 +12010,7 @@ struct FUN_00cb9b30 : ShapeRef
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _delete(p, 0x10);
     }
@@ -12022,7 +12022,7 @@ struct FUN_009ba410 : ShapeRef
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _delete(p, 0x10);
     }
@@ -12034,7 +12034,7 @@ struct FUN_00c88380 : ShapeRef
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p)
+    static void operator delete(void* p, unsigned int size)
     {
         _delete(p, 0x10);
     }

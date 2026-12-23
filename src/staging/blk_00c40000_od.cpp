@@ -8419,7 +8419,7 @@ class BC45120CloningProcess;
 class BC45120Object {
 public:
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* pvMem);
+    static void operator delete(void* pvMem, unsigned int size);
 
     BC45120Object();
     virtual ~BC45120Object();
