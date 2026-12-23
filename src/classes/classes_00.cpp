@@ -4,8 +4,6 @@
 BGSDehydrationStage::BGSDehydrationStage() {} // 0x0101144c
 BGSHungerStage::BGSHungerStage() {} // 0x010115b4
 BGSSleepDeprevationStage::BGSSleepDeprevationStage() {} // 0x010116fc
-AlchemyItem::AlchemyItem() {} // 0x01011844
-MagicItemObject::MagicItemObject() {} // 0x01011aec
 TESIcon::TESIcon() {} // 0x01011cd4
 MagicItem::MagicItem() {} // 0x01011cf4
 TESFullName::TESFullName() {} // 0x01011d54
@@ -22,11 +20,6 @@ NiTMapBase<class DFALL<class NiTMapItem<char const *, class Setting *> >, char c
 NiTStringMap<class Setting *>::NiTStringMap() {} // 0x01012298
 EffectItemList::EffectItemList() {} // 0x01012508
 StatsMenu::StatusDataList::StatusDataList() {} // 0x01012650
-EffectSetting::EffectSetting() {} // 0x010127c0
-EnchantmentItem::EnchantmentItem() {} // 0x01012e44
-MagicItemForm::MagicItemForm() {} // 0x01012fe4
-IngredientItem::IngredientItem() {} // 0x01013190
-SpellItem::SpellItem() {} // 0x01013f28
 ExtraCell3D::ExtraCell3D() {} // 0x01014204
 BSExtraData::BSExtraData() {} // 0x01014210
 ExtraHavok::ExtraHavok() {} // 0x0101421c

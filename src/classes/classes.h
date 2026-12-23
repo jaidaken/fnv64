@@ -562,6 +562,7 @@ class ExtraWeaponModFlags;
 class ExtraWorn;
 class ExtraWornLeft;
 class ExtraXTarget;
+class FAMThread;
 class FOCollisionListener;
 class FOIslandActivationListener;
 class FOPipboyManager;
@@ -578,6 +579,7 @@ class FlameProjectile;
 class FleePackage;
 struct FollowerDist;
 struct FormAndFlags;
+class ForwardingPackfileListerer;
 class FrenzyEffect;
 class FurnitureMark;
 class FutBinaryFileC;
@@ -635,6 +637,7 @@ struct IntArrayImplementation;
 class IntSeenData;
 class InterfacedClass;
 class InteriorCellNewReferencesMap;
+class InternedStringRefCounted;
 class InventoryMenu;
 class InvisibilityEffect;
 class ItemChange;
@@ -718,6 +721,7 @@ struct NavMeshTriangle;
 struct NavMeshTriangleDoorPortal;
 struct NavMeshVertex;
 struct NavmeshTriFan;
+struct NearestHitCollector;
 class Ni2DBuffer;
 class NiAVObject;
 class NiAVObjectPalette;
@@ -1072,6 +1076,7 @@ class OpenEffect;
 class PArrayPoint;
 struct POVVertexData;
 class PackageUpdateTaskData;
+class PackfileObjectCopier;
 class ParalysisEffect;
 struct ParentSpaceNode;
 class ParticleShaderProperty;
@@ -1154,6 +1159,7 @@ class RepairMenu;
 class RepairServicesMenu;
 class ReservedCoverLocation;
 class Reset3DMobIterator;
+struct RotateNormalHitCollector;
 class RouletteMenu;
 struct SCENE_INFO_DATA_STRUCT;
 class SPECIALBookMenu;
@@ -1514,6 +1520,9 @@ struct hkConstraintCinfo;
 struct hkContainerHeapAllocator;
 class hkContainerResourceMap;
 class hkCpuJobThreadPool;
+class hkCpuWorldGetClosestPointsCollector;
+class hkCpuWorldLinearCastCollector;
+class hkCpuWorldRayCastCollector;
 class hkCrc32StreamWriter;
 class hkDataArrayImpl;
 class hkDataArrayNative;
@@ -1547,6 +1556,8 @@ class hkDisplaySerializeOStream;
 class hkDisplaySphere;
 class hkDummySingleton;
 class hkDynamicClassNameRegistry;
+class hkEntitySelectorAll;
+class hkEntitySelectorListed;
 class hkErrStream;
 class hkError;
 class hkFileSystem;
@@ -1587,6 +1598,7 @@ class hkMeshShape;
 struct hkMonitorStreamColorTable;
 class hkMoppBvTreeShapeBase;
 class hkNativeFileSystem;
+struct hkNativeResource;
 class hkNiTriStripsData;
 class hkNiTriStripsShape;
 class hkNormalTriangleShape;
@@ -1644,6 +1656,7 @@ class hkTagfileWriter;
 class hkThreadMemory;
 class hkTraceStream;
 class hkTypeInfoRegistry;
+class hkVector4;
 class hkVersionPatchManager;
 class hkVisualDebugger;
 class hkVtableClassRegistry;
@@ -1676,6 +1689,7 @@ class hkgpMesh;
 class hkgpTriangulatorBase;
 class hkp3AxisSweep;
 class hkpAabbPhantom;
+class hkpAabbTreeCollidableRaycaster;
 class hkpAabbTreeWorldManager;
 class hkpAction;
 class hkpActionListener;
@@ -2033,6 +2047,7 @@ template <class T0> class BSTMessageQueue;
 template <class T0, int T1> class BSTStaticFreeList;
 template <class T0> class BSTask;
 template <class T0> class BSTaskManager;
+template <class T0> class BSTaskManagerIterator;
 template <class T0> class BSTaskManagerThread;
 template <class T0, int T1> struct BasicArrayImplementation;
 template <class T0, class T1, int T2> class CCallback;
@@ -2071,8 +2086,11 @@ template <class T0> class SettingT;
 template <int T0> class TESImageSpaceModifiableCountForm;
 template <class T0> class bhkTTNode;
 template <class T0, class T1> class hkAabbTree;
+template <class T0, class T1> struct hkAabbTreeQueryUtils;
 template <class T0> class hkSingleton;
 template <class T0, class T1, class T2, class T3> class hkgpAbstractMesh;
+template <class T0, class T1, class T2, class T3, int T4> class hkgpTriangulatorType;
+template <class T0> class hkpAabbTreeWorldLinearCaster;
 template <class T0> class hkpSymmetricAgent;
 template <class T0> class hkpSymmetricAgentLinearCast;
 struct ActorValue
@@ -2185,6 +2203,15 @@ struct hkAabbTreeData
     struct hkAabbTreeAabb;
     struct hkAabbTreeAabb16;
 };
+struct hkGeometryProcessing
+{
+    template <class T0> struct ConstFunction;
+    template <class T0, class T1> struct IFunction;
+};
+struct hkGeometryProcessingInternals
+{
+    struct NearestFeaturePolicy;
+};
 struct hkKdTreeBuildInput
 {
     class Mediator;
@@ -2201,6 +2228,12 @@ struct hkgpMeshBase
     struct Triangle;
     struct Vertex;
 };
+struct hkgpMeshInternals
+{
+    struct RayCaster;
+    struct SimpleCollector;
+    struct TriangleOverlap;
+};
 struct hkpHavokSnapshot
 {
     class ConvertListener;
@@ -2208,6 +2241,21 @@ struct hkpHavokSnapshot
 struct hkpSaveContactPointsUtil
 {
     class EntitySelector;
+};
+template <> struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>
+{
+    struct ClosestPointCollector;
+    struct Collector;
+    struct TreeTreeCollector;
+    struct TreeTreeNodePairCollector;
+};
+template <> struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>
+{
+    struct Collector;
+};
+template <> struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>
+{
+    struct Collector;
 };
 
 class hkDataRefCounted
@@ -2286,6 +2334,21 @@ template <> struct BasicArrayImplementation<__int64, 2> : public hkDataArrayImpl
 {
   public:
     BasicArrayImplementation();
+};
+
+template <> struct hkGeometryProcessing::IFunction<class hkVector4, float>
+{
+  public:
+    IFunction();
+    virtual void hkGeometryProcessing_IFunction_hkVector4_float_v0(); // 0x00dee620
+    virtual void hkGeometryProcessing_IFunction_hkVector4_float_v1() = 0;
+};
+
+template <> struct hkGeometryProcessing::ConstFunction<struct hkGeometryProcessing::IFunction<class hkVector4, float> > : public hkGeometryProcessing::IFunction<class hkVector4, float>
+{
+  public:
+    ConstFunction();
+    virtual void hkGeometryProcessing_IFunction_hkVector4_float_v1(); // 0x00dee6b0 GetUnk04
 };
 
 class Tile
@@ -2419,6 +2482,85 @@ struct CheckLineOfSightFilterWater : public Pathing::CheckLineOfSightFilter
     virtual void Pathing_CheckLineOfSightFilter_v0(); // 0x006cd5c0 IsLineOfSightClear
 };
 
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    Collector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00d1bab0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1() = 0;
+};
+
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::ClosestPointCollector : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    ClosestPointCollector();
+};
+
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector
+{
+  public:
+    Collector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00d0a150
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1() = 0;
+};
+
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>::Collector
+{
+  public:
+    Collector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v0(); // 0x00d0a130 Set
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v1() = 0;
+};
+
+class hkBaseObject
+{
+  public:
+    hkBaseObject();
+    virtual void hkBaseObject_v0(); // 0x00538e50 FUN_00538e50
+};
+
+class hkReferencedObject : public hkBaseObject
+{
+  public:
+    hkReferencedObject();
+    virtual void hkBaseObject_v0(); // 0x00538e80 FUN_00538e80
+    virtual void hkReferencedObject_v1(); // 0x00c90350 retn_0_
+    virtual void hkReferencedObject_v2(); // 0x00c90360 hkReferencedObject_calcContentStatistics
+    char data[4];
+};
+
+template <> class hkgpAbstractMesh<struct hkgpMeshBase::Edge, struct hkgpMeshBase::Vertex, struct hkgpMeshBase::Triangle, struct hkContainerHeapAllocator> : public hkReferencedObject
+{
+  public:
+    hkgpAbstractMesh();
+    virtual void hkBaseObject_v0(); // 0x00e23b50 DestroySpawnedObject
+    virtual void hkgpAbstractMesh_hkgpMeshBase_Edge_hkgpMeshBase_Vertex_hkgpMeshBase_Triangle_hkContainerHeapAllocator_v3(); // 0x00e238e0 ProcessState_00e238e0
+};
+
+class hkgpMesh : public hkgpAbstractMesh<struct hkgpMeshBase::Edge, struct hkgpMeshBase::Vertex, struct hkgpMeshBase::Triangle, struct hkContainerHeapAllocator>
+{
+  public:
+    hkgpMesh();
+    struct CollideShapeTriangle;
+    class IConvexOverlap;
+    class LineShape;
+    struct NearestFeaturePolicy;
+    struct PrismPolicy;
+    template <int T0> class PrismShape;
+    struct TriangleShape;
+    struct WeldingPolicy;
+    virtual void hkBaseObject_v0(); // 0x00e24f70 FUN_00e24f70
+    virtual void hkgpAbstractMesh_hkgpMeshBase_Edge_hkgpMeshBase_Vertex_hkgpMeshBase_Triangle_hkContainerHeapAllocator_v3(); // 0x00e157f0 ResetState
+};
+
+struct hkgpMesh::CollideShapeTriangle : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    CollideShapeTriangle();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00e22d80 FUN_00e22d80
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e22050 hkgpMesh_CollideShapeTriangle_addLeaf
+};
+
 struct CstringArrayImplementation : public BasicArrayImplementation<char *, 10>
 {
   public:
@@ -2494,30 +2636,50 @@ struct IUnknown
 {
   public:
     IUnknown();
+    virtual void __stdcall IUnknown_v0() = 0;
+    virtual void __stdcall IUnknown_v1() = 0;
+    virtual void __stdcall IUnknown_v2() = 0;
 };
 
 struct IAMovieSetup : public IUnknown
 {
   public:
     IAMovieSetup();
-    virtual void IAMovieSetup_v0() = 0;
-    virtual void IAMovieSetup_v1() = 0;
-    virtual void IAMovieSetup_v2() = 0;
-    virtual void IAMovieSetup_v3() = 0;
-    virtual void IAMovieSetup_v4() = 0;
+    virtual void __stdcall IAMovieSetup_v3() = 0;
+    virtual void __stdcall IAMovieSetup_v4() = 0;
 };
 
 struct IAsyncReader : public IUnknown
 {
   public:
     IAsyncReader();
-    char data[8];
+    virtual void __stdcall IAsyncReader_v3() = 0;
+    virtual void __stdcall IAsyncReader_v4() = 0;
+    virtual void __stdcall IAsyncReader_v5() = 0;
+    virtual void __stdcall IAsyncReader_v6() = 0;
+    virtual void __stdcall IAsyncReader_v7() = 0;
+    virtual void __stdcall IAsyncReader_v8() = 0;
+    virtual void __stdcall BeginFlush() = 0;
+    virtual void __stdcall EndFlush() = 0;
+    char data[4];
 };
 
 struct IPersist : public IUnknown
 {
   public:
     IPersist();
+    virtual void __stdcall IPersist_v3() = 0;
+    virtual void __stdcall IPersist_v4() = 0;
+    virtual void __stdcall IPersist_v5() = 0;
+    virtual void __stdcall IPersist_v6() = 0;
+    virtual void __stdcall IPersist_v7() = 0;
+    virtual void __stdcall IPersist_v8() = 0;
+    virtual void __stdcall IPersist_v9() = 0;
+    virtual void __stdcall IPersist_v10() = 0;
+    virtual void __stdcall IPersist_v11() = 0;
+    virtual void __stdcall IPersist_v12() = 0;
+    virtual void __stdcall IPersist_v13() = 0;
+    virtual void __stdcall IPersist_v14() = 0;
 };
 
 struct IMediaFilter : public IPersist
@@ -2530,57 +2692,6 @@ struct IBaseFilter : public IMediaFilter
 {
   public:
     IBaseFilter();
-    virtual void IBaseFilter_v0() = 0;
-    virtual void IBaseFilter_v1() = 0;
-    virtual void IBaseFilter_v2() = 0;
-    virtual void IBaseFilter_v3() = 0;
-    virtual void IBaseFilter_v4() = 0;
-    virtual void IBaseFilter_v5() = 0;
-    virtual void IBaseFilter_v6() = 0;
-    virtual void IBaseFilter_v7() = 0;
-    virtual void IBaseFilter_v8() = 0;
-    virtual void IBaseFilter_v9() = 0;
-    virtual void IBaseFilter_v10() = 0;
-    virtual void IBaseFilter_v11() = 0;
-    virtual void IBaseFilter_v12() = 0;
-    virtual void IBaseFilter_v13() = 0;
-    virtual void IBaseFilter_v14() = 0;
-};
-
-class hkBaseObject
-{
-  public:
-    hkBaseObject();
-    virtual void hkBaseObject_v0(); // 0x00538e50 FUN_00538e50
-};
-
-class hkReferencedObject : public hkBaseObject
-{
-  public:
-    hkReferencedObject();
-    virtual void hkBaseObject_v0(); // 0x00538e80 FUN_00538e80
-    virtual void hkReferencedObject_v1(); // 0x00c90350 retn_0_
-    virtual void hkReferencedObject_v2(); // 0x00c90360 hkReferencedObject_calcContentStatistics
-    char data[4];
-};
-
-template <> class hkgpAbstractMesh<struct hkgpMeshBase::Edge, struct hkgpMeshBase::Vertex, struct hkgpMeshBase::Triangle, struct hkContainerHeapAllocator> : public hkReferencedObject
-{
-  public:
-    hkgpAbstractMesh();
-    virtual void hkBaseObject_v0(); // 0x00e23b50 DestroySpawnedObject
-    virtual void hkgpAbstractMesh_hkgpMeshBase_Edge_hkgpMeshBase_Vertex_hkgpMeshBase_Triangle_hkContainerHeapAllocator_v3(); // 0x00e238e0 ProcessState_00e238e0
-};
-
-class hkgpMesh : public hkgpAbstractMesh<struct hkgpMeshBase::Edge, struct hkgpMeshBase::Vertex, struct hkgpMeshBase::Triangle, struct hkContainerHeapAllocator>
-{
-  public:
-    hkgpMesh();
-    class IConvexOverlap;
-    class LineShape;
-    struct TriangleShape;
-    virtual void hkBaseObject_v0(); // 0x00e24f70 FUN_00e24f70
-    virtual void hkgpAbstractMesh_hkgpMeshBase_Edge_hkgpMeshBase_Vertex_hkgpMeshBase_Triangle_hkContainerHeapAllocator_v3(); // 0x00e157f0 ResetState
 };
 
 class hkgpMesh::IConvexOverlap
@@ -2606,18 +2717,47 @@ struct IEnumMediaTypes : public IUnknown
 {
   public:
     IEnumMediaTypes();
+    virtual void __stdcall IEnumMediaTypes_v3() = 0;
+    virtual void __stdcall IEnumMediaTypes_v4() = 0;
+    virtual void __stdcall IEnumMediaTypes_v5() = 0;
+    virtual void __stdcall IEnumMediaTypes_v6() = 0;
+    virtual void __stdcall IEnumMediaTypes_v7() = 0;
 };
 
 struct IEnumPins : public IUnknown
 {
   public:
     IEnumPins();
+    virtual void __stdcall IEnumPins_v3() = 0;
+    virtual void __stdcall IEnumPins_v4() = 0;
+    virtual void __stdcall IEnumPins_v5() = 0;
+    virtual void __stdcall IEnumPins_v6() = 0;
+    virtual void __stdcall IEnumPins_v7() = 0;
 };
 
 struct IMediaSample : public IUnknown
 {
   public:
     IMediaSample();
+    virtual void __stdcall IMediaSample_v3() = 0;
+    virtual void __stdcall IMediaSample_v4() = 0;
+    virtual void __stdcall IMediaSample_v5() = 0;
+    virtual void __stdcall IMediaSample_v6() = 0;
+    virtual void __stdcall IMediaSample_v7() = 0;
+    virtual void __stdcall IMediaSample_v8() = 0;
+    virtual void __stdcall IMediaSample_v9() = 0;
+    virtual void __stdcall IMediaSample_v10() = 0;
+    virtual void __stdcall IMediaSample_v11() = 0;
+    virtual void __stdcall IMediaSample_v12() = 0;
+    virtual void __stdcall IMediaSample_v13() = 0;
+    virtual void __stdcall IMediaSample_v14() = 0;
+    virtual void __stdcall IMediaSample_v15() = 0;
+    virtual void __stdcall IMediaSample_v16() = 0;
+    virtual void __stdcall IMediaSample_v17() = 0;
+    virtual void __stdcall IMediaSample_v18() = 0;
+    virtual void __stdcall IMediaSample_v19() = 0;
+    virtual void __stdcall IMediaSample_v20() = 0;
+    virtual void __stdcall IMediaSample_v21() = 0;
 };
 
 struct IMediaSample2 : public IMediaSample
@@ -2630,65 +2770,58 @@ struct IMemAllocator : public IUnknown
 {
   public:
     IMemAllocator();
+    virtual void __stdcall IMemAllocator_v3() = 0;
+    virtual void __stdcall IMemAllocator_v4() = 0;
+    virtual void __stdcall IMemAllocator_v5() = 0;
+    virtual void __stdcall IMemAllocator_v6() = 0;
+    virtual void __stdcall IMemAllocator_v7() = 0;
+    virtual void __stdcall IMemAllocator_v8() = 0;
+    virtual void __stdcall IMemAllocator_v9() = 0;
+    virtual void __stdcall IMemAllocator_v10() = 0;
 };
 
 struct IMemAllocatorCallbackTemp : public IMemAllocator
 {
   public:
     IMemAllocatorCallbackTemp();
-    virtual void IMemAllocatorCallbackTemp_v0() = 0;
-    virtual void IMemAllocatorCallbackTemp_v1() = 0;
-    virtual void IMemAllocatorCallbackTemp_v2() = 0;
-    virtual void IMemAllocatorCallbackTemp_v3() = 0;
-    virtual void IMemAllocatorCallbackTemp_v4() = 0;
-    virtual void IMemAllocatorCallbackTemp_v5() = 0;
-    virtual void IMemAllocatorCallbackTemp_v6() = 0;
-    virtual void IMemAllocatorCallbackTemp_v7() = 0;
-    virtual void IMemAllocatorCallbackTemp_v8() = 0;
-    virtual void IMemAllocatorCallbackTemp_v9() = 0;
-    virtual void IMemAllocatorCallbackTemp_v10() = 0;
 };
 
 struct INonDelegatingUnknown
 {
   public:
     INonDelegatingUnknown();
-    char data[4];
+    virtual void __stdcall INonDelegatingUnknown_v0() = 0;
+    virtual void __stdcall INonDelegatingUnknown_v1() = 0;
+    virtual void __stdcall INonDelegatingUnknown_v2() = 0;
 };
 
 struct IPin : public IUnknown
 {
   public:
     IPin();
-    virtual void IPin_v0() = 0;
-    virtual void IPin_v1() = 0;
-    virtual void IPin_v2() = 0;
-    virtual void IPin_v3() = 0;
-    virtual void IPin_v4() = 0;
-    virtual void IPin_v5() = 0;
-    virtual void IPin_v6() = 0;
-    virtual void IPin_v7() = 0;
-    virtual void IPin_v8() = 0;
-    virtual void IPin_v9() = 0;
-    virtual void IPin_v10() = 0;
-    virtual void IPin_v11() = 0;
-    virtual void IPin_v12() = 0;
-    virtual void IPin_v13() = 0;
-    virtual void IPin_v14() = 0;
-    virtual void IPin_v15() = 0;
-    virtual void IPin_v16() = 0;
-    virtual void IPin_v17() = 0;
+    virtual void __stdcall IPin_v3() = 0;
+    virtual void __stdcall IPin_v4() = 0;
+    virtual void __stdcall IPin_v5() = 0;
+    virtual void __stdcall IPin_v6() = 0;
+    virtual void __stdcall IPin_v7() = 0;
+    virtual void __stdcall IPin_v8() = 0;
+    virtual void __stdcall IPin_v9() = 0;
+    virtual void __stdcall IPin_v10() = 0;
+    virtual void __stdcall IPin_v11() = 0;
+    virtual void __stdcall IPin_v12() = 0;
+    virtual void __stdcall IPin_v13() = 0;
+    virtual void __stdcall IPin_v14() = 0;
+    virtual void __stdcall BeginFlush() = 0;
+    virtual void __stdcall EndFlush() = 0;
+    virtual void __stdcall IPin_v17() = 0;
 };
 
 struct IQualityControl : public IUnknown
 {
   public:
     IQualityControl();
-    virtual void IQualityControl_v0() = 0;
-    virtual void IQualityControl_v1() = 0;
-    virtual void IQualityControl_v2() = 0;
-    virtual void IQualityControl_v3() = 0;
-    virtual void IQualityControl_v4() = 0;
+    virtual void __stdcall IQualityControl_v3() = 0;
+    virtual void __stdcall IQualityControl_v4() = 0;
 };
 
 struct IntArrayImplementation : public BasicArrayImplementation<__int64, 2>
@@ -2783,6 +2916,9 @@ class hkpExtendedMeshShape : public hkpShapeCollection
 {
   public:
     hkpExtendedMeshShape();
+    struct ShapesSubpart;
+    struct Subpart;
+    struct TrianglesSubpart;
     virtual void hkBaseObject_v0(); // 0x00d57120 hkpExtendedMeshShape_Destroy
     virtual void hkpShape_v6(); // 0x00d55a90 hkpExtendedMeshShape_calcSizeForSpu
     virtual void hkpShape_v7(); // 0x00d56040 hkpExtendedMeshShape_getAabbImpl
@@ -2802,6 +2938,7 @@ class hkpStorageExtendedMeshShape : public hkpExtendedMeshShape
 {
   public:
     hkpStorageExtendedMeshShape();
+    struct Material;
     struct MeshSubpartStorage;
     struct ShapeSubpartStorage;
     virtual void hkBaseObject_v0(); // 0x00d4aec0 FUN_00d4aec0
@@ -2815,6 +2952,38 @@ struct hkpStorageExtendedMeshShape::MeshSubpartStorage : public hkReferencedObje
   public:
     MeshSubpartStorage();
     virtual void hkBaseObject_v0(); // 0x00d4b120 DestroyStorage
+};
+
+struct hkGeometryProcessingInternals::NearestFeaturePolicy : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::ClosestPointCollector
+{
+  public:
+    NearestFeaturePolicy();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00dee6c0 FUN_00dee6c0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00dee640 UpdateNearestDistance
+};
+
+struct hkgpMesh::NearestFeaturePolicy : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::ClosestPointCollector
+{
+  public:
+    NearestFeaturePolicy();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00e22db0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e221e0 UpdateClosestPoint
+};
+
+class hkpRayHitCollector
+{
+  public:
+    hkpRayHitCollector();
+    virtual void hkpRayHitCollector_v0() = 0;
+    virtual void hkpRayHitCollector_v1(); // 0x004a3b00 DestroyAndFree
+};
+
+struct NearestHitCollector : public hkpRayHitCollector
+{
+  public:
+    NearestHitCollector();
+    virtual void hkpRayHitCollector_v0(); // 0x00d261b0 UpdateMinValue
+    virtual void hkpRayHitCollector_v1(); // 0x00d26210
 };
 
 struct NiMemObject
@@ -2988,6 +3157,28 @@ struct PointerArrayImplementation : public BasicArrayImplementation<class hkData
     virtual void hkDataArrayImpl_v35(); // 0x00d070a0 ThisCall_Nullsub_2Ints
 };
 
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::TreeTreeCollector
+{
+  public:
+    TreeTreeCollector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_TreeTreeCollector_v0(); // 0x00d1ba90
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_TreeTreeCollector_v1() = 0;
+};
+
+struct hkgpMesh::PrismPolicy : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::TreeTreeCollector
+{
+  public:
+    PrismPolicy();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_TreeTreeCollector_v1(); // 0x00e22580 TrianglesShareItem
+};
+
+struct hkgpMeshInternals::RayCaster : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    RayCaster();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e22320 RayCastBody
+};
+
 struct RealArrayImplementation : public BasicArrayImplementation<float, 3>
 {
   public:
@@ -3045,6 +3236,14 @@ struct hkpDisplayBindingData::RigidBody : public hkReferencedObject
     virtual void hkBaseObject_v0(); // 0x00dff640 FUN_00dff640
 };
 
+struct RotateNormalHitCollector : public hkpRayHitCollector
+{
+  public:
+    RotateNormalHitCollector();
+    virtual void hkpRayHitCollector_v0(); // 0x00d26310 ComputeValues_00d26310
+    virtual void hkpRayHitCollector_v1(); // 0x00d26210
+};
+
 struct hkGskShape
 {
   public:
@@ -3069,10 +3268,19 @@ struct hkpStorageExtendedMeshShape::ShapeSubpartStorage : public hkReferencedObj
     virtual void hkBaseObject_v0(); // 0x00d4ad20 FUN_00d4ad20
 };
 
+struct hkgpMeshInternals::SimpleCollector : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    SimpleCollector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00e23800 FUN_00e23800
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e237b0 hkgpMeshInternals_SimpleCollector_addLeaf
+};
+
 class hkpMeshShape : public hkpShapeCollection
 {
   public:
     hkpMeshShape();
+    struct Subpart;
     virtual void hkBaseObject_v0(); // 0x00dcd480 hkpMeshShape_Destroy
     virtual void hkReferencedObject_v2(); // 0x00dcd140 CollectSubPartsStats
     virtual void hkpShape_v7(); // 0x00dccdd0 hkpMeshShape_getAabb
@@ -3101,6 +3309,20 @@ struct hkpStorageMeshShape::SubpartStorage : public hkReferencedObject
   public:
     SubpartStorage();
     virtual void hkBaseObject_v0(); // 0x00d4bd30 DestroyAndFree
+};
+
+struct hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::TreeTreeNodePairCollector : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::TreeTreeCollector
+{
+  public:
+    TreeTreeNodePairCollector();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_TreeTreeCollector_v1(); // 0x00d1bcb0 AppendPointPairAndReturnFalse
+};
+
+struct hkgpMeshInternals::TriangleOverlap : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    TriangleOverlap();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e22270 hkgpMeshInternals_TriangleOverlap_addLeaf
 };
 
 class hkgpMesh::IConvexOverlap::IConvexShape
@@ -3203,6 +3425,14 @@ struct ArrayOfTuplesImplementation::View : public hkDataArrayImpl
     virtual void hkDataArrayImpl_v33(); // 0x00d070a0 ThisCall_Nullsub_2Ints
     virtual void hkDataArrayImpl_v34(); // 0x00d070a0 ThisCall_Nullsub_2Ints
     virtual void hkDataArrayImpl_v35(); // 0x00d070a0 ThisCall_Nullsub_2Ints
+};
+
+struct hkgpMesh::WeldingPolicy : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned int>::Collector
+{
+  public:
+    WeldingPolicy();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v0(); // 0x00e22d50
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_int_Collector_v1(); // 0x00e21e60 hkgpMesh_WeldingPolicy_addLeaf
 };
 
 class hkSerializableCinfo
@@ -3354,7 +3584,31 @@ struct hkMonitorStreamColorTable : public hkReferencedObject
 {
   public:
     hkMonitorStreamColorTable();
+    struct ColorPair;
     virtual void hkBaseObject_v0(); // 0x00dfe050 FUN_00dfe050
+};
+
+class hkResource : public hkReferencedObject
+{
+  public:
+    hkResource();
+    virtual void hkResource_v3() = 0;
+    virtual void hkResource_v4() = 0;
+    virtual void hkResource_v5() = 0;
+    virtual void hkResource_v6() = 0;
+    virtual void hkResource_v7() = 0;
+};
+
+struct hkNativeResource : public hkResource
+{
+  public:
+    hkNativeResource();
+    virtual void hkBaseObject_v0(); // 0x00dc0f80
+    virtual void hkResource_v3(); // 0x00dc0eb0 Hknativepackfileutils_GetDAT010d6ab4
+    virtual void hkResource_v4(); // 0x00dc0ef0 UpdateState_00dc0ef0
+    virtual void hkResource_v5(); // 0x00dc0ed0 ProcessElements_Thunk
+    virtual void hkResource_v6(); // 0x00dc0ec0 GetUnk14_00dc0ec0
+    virtual void hkResource_v7(); // 0x00be0aa0 GetCode
 };
 
 struct hkPointToPathConstraintCinfo : public hkConstraintCinfo
@@ -6675,6 +6929,7 @@ template <> class LockFreeMap<__int64, class NiPointer<class BSTask<__int64> > >
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x00c40930 FUN_00c40930
     virtual void InterfacedClass_v1(); // 0x00c3f530 LockFreeMap_int64_NiPointer_BSTask_int64_AllocateInterface
     virtual void LockFreeMap___int64_NiPointer_BSTask___int64_v2(); // 0x00c3f160 LockFreeMap_int64_NiPointer_BSTask_int64_GetAt
@@ -6705,6 +6960,20 @@ template <> class BSTaskManager<__int64> : public LockFreeMap<__int64, class NiP
     virtual void BSTaskManager___int64_v20(); // 0x00c3fca0 ProcessStateTransitionFourToFive_00c3fca0
     virtual void BSTaskManager___int64_v21(); // 0x00c3fce0 ProcessEntries_00c3fce0
     virtual void BSTaskManager___int64_v22(); // 0x008d0560 ThisCall_Ret0_OneArg
+};
+
+class LockFreeMap<__int64, class NiPointer<class BSTask<__int64> > >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap___int64_NiPointer_BSTask___int64_LockFreeMapIterator_v0(); // 0x00c40b40 FUN_00c40b40
+    virtual void LockFreeMap___int64_NiPointer_BSTask___int64_LockFreeMapIterator_v1(); // 0x00c40b20 LockFreeMap_int64_NiPointer_BSTask_int64_LockFreeMapIterator_ClearKey
+};
+
+template <> class BSTaskManagerIterator<__int64> : public LockFreeMap<__int64, class NiPointer<class BSTask<__int64> > >::LockFreeMapIterator
+{
+  public:
+    BSTaskManagerIterator();
 };
 
 class BSTaskThread
@@ -7074,6 +7343,7 @@ template <> class LockFreeMap<char const *, class KFModel *> : public Interfaced
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x0044dbf0 FUN_0044dbf0
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_char_const_KFModel_v2(); // 0x00449530 LockFreeMap_char_const_T_Data_Lookup
@@ -7098,6 +7368,7 @@ template <> class LockFreeStringMap<class KFModel *> : public LockFreeMap<char c
 {
   public:
     LockFreeStringMap();
+    class LockFreeStringMapIterator;
     virtual void InterfacedClass_v0(); // 0x00449e70 FUN_00449e70
     virtual void LockFreeMap_char_const_KFModel_v9(); // 0x00449cb0 ComputeNameHash
     virtual void LockFreeMap_char_const_KFModel_v10(); // 0x006b8310 FreeMemory
@@ -7172,6 +7443,7 @@ template <> class LockFreeMap<char const *, class Model *> : public InterfacedCl
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x0044dbc0 FUN_0044dbc0
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_char_const_Model_v2(); // 0x00449530 LockFreeMap_char_const_T_Data_Lookup
@@ -7196,6 +7468,7 @@ template <> class LockFreeStringMap<class Model *> : public LockFreeMap<char con
 {
   public:
     LockFreeStringMap();
+    class LockFreeStringMapIterator;
     virtual void InterfacedClass_v0(); // 0x00449d10 FUN_00449d10
     virtual void LockFreeMap_char_const_Model_v9(); // 0x00449cb0 ComputeNameHash
     virtual void LockFreeMap_char_const_Model_v10(); // 0x006b8310 FreeMemory
@@ -7221,6 +7494,7 @@ template <> class LockFreeMap<unsigned int, class NiPointer<class ExteriorCellLo
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x00528e10 FUN_00528e10
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_unsigned_int_NiPointer_ExteriorCellLoaderTask_v2(); // 0x0044bd60 LockFreeMap_T_Key_NiPointer_IOTask_GetAt_0044bd60
@@ -7245,6 +7519,7 @@ template <> class LockFreeMap<class AnimIdle *, class NiPointer<class QueuedAnim
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x0044d980 FUN_0044d980
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_AnimIdle_NiPointer_QueuedAnimIdle_v2(); // 0x0044bd60 LockFreeMap_T_Key_NiPointer_IOTask_GetAt_0044bd60
@@ -7317,6 +7592,7 @@ template <> class LockFreeMap<class MobileObject *, class NiPointer<class LipTas
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x009067f0 FUN_009067f0
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_MobileObject_NiPointer_LipTask_v2(); // 0x0044bd60 LockFreeMap_T_Key_NiPointer_IOTask_GetAt_0044bd60
@@ -7341,6 +7617,7 @@ template <> class LockFreeMap<class PathingRequest *, class PathingTaskData *> :
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x006ecae0 FUN_006ecae0
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_PathingRequest_PathingTaskData_v2(); // 0x00449530 LockFreeMap_char_const_T_Data_Lookup
@@ -7389,6 +7666,7 @@ template <> class LockFreeMap<class TESObjectREFR *, class NiPointer<class Queue
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x0044db00 FUN_0044db00
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedHelmet_v2(); // 0x0044bd60 LockFreeMap_T_Key_NiPointer_IOTask_GetAt_0044bd60
@@ -7413,6 +7691,7 @@ template <> class LockFreeMap<class TESObjectREFR *, class NiPointer<class Queue
 {
   public:
     LockFreeMap();
+    class LockFreeMapIterator;
     virtual void InterfacedClass_v0(); // 0x0044d8c0 FUN_0044d8c0
     virtual void InterfacedClass_v1(); // 0x00906400 LockFreeMap_AllocateInterface
     virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedReference_v2(); // 0x0044bd60 LockFreeMap_T_Key_NiPointer_IOTask_GetAt_0044bd60
@@ -7501,6 +7780,88 @@ template <> class NiTArray<unsigned int, class NiTMallocInterface<unsigned int> 
     virtual void NiTArray_unsigned_int_NiTMallocInterface_unsigned_int_v0(); // 0x00474820 FUN_00474820
 };
 
+class NiObject : public NiRefObject
+{
+  public:
+    NiObject();
+    virtual void NiRefObject_v0(); // 0x00a5d4e0 DeleteNiRefObject
+    virtual void NiObject_v2(); // 0x00529530 GetInstanceArg1Ptr
+    virtual void NiObject_v3(); // 0x00acbb70 Return_0
+    virtual void NiObject_v4(); // 0x00acbb70 Return_0
+    virtual void NiObject_v5(); // 0x00acbb70 Return_0
+    virtual void NiObject_v6(); // 0x00acbb70 Return_0
+    virtual void NiObject_v7(); // 0x00acbb70 Return_0
+    virtual void NiObject_v8(); // 0x00acbb70 Return_0
+    virtual void NiObject_v9(); // 0x00acbb70 Return_0
+    virtual void NiObject_v10(); // 0x00acbb70 Return_0
+    virtual void NiObject_v11(); // 0x00acbb70 Return_0
+    virtual void NiObject_v12(); // 0x00acbb70 Return_0
+    virtual void NiObject_v13(); // 0x00acbb70 Return_0
+    virtual void NiObject_v14(); // 0x00acbb70 Return_0
+    virtual void NiObject_v15(); // 0x00acbb70 Return_0
+    virtual void NiObject_v16(); // 0x00acbb70 Return_0
+    virtual void NiObject_v17(); // 0x00acbb70 Return_0
+    virtual void NiObject_v18(); // 0x00a44840 NiObject_CreateClone
+    virtual void NiObject_v19(); // 0x00a5d610 LoadBinary
+    virtual void NiObject_v20(); // 0x00a89af0 nullsub_3
+    virtual void NiObject_v21(); // 0x00a5d2f0 RegisterStreamables
+    virtual void NiObject_v22(); // 0x00a89af0 nullsub_3
+    virtual void NiObject_v23(); // 0x00a5d470 IsSameAs
+    virtual void NiObject_v24(); // 0x00a5d6e0 AppendCameraPathEntries
+    virtual void NiObject_v25(); // 0x004534f0 Revert
+    virtual void NiObject_v26(); // 0x00a5d430 ProcessClone
+    virtual void NiObject_v27(); // 0x00a89af0 nullsub_3
+    virtual void NiObject_v28(); // 0x00ee8990 NiObject_StreamCanSkip
+    virtual void NiObject_v29(); // 0x00a5d310 QueryRTTI
+    virtual void NiObject_v30(); // 0x004534f0 Revert
+    virtual void NiObject_v31(); // 0x00e7cd40 Ret0
+    virtual void NiObject_v32(); // 0x00e7cd40 Ret0
+    virtual void NiObject_v33(); // 0x00a89af0 nullsub_3
+    virtual void NiObject_v34(); // 0x00acbb70 Return_0
+};
+
+class NiShaderDeclaration : public NiObject
+{
+  public:
+    NiShaderDeclaration();
+    virtual void NiRefObject_v0(); // 0x00ee88e0 FUN_00ee88e0
+    virtual void NiObject_v2(); // 0x00e766f0 NiShaderDeclaration_GetRTTI
+    virtual void NiShaderDeclaration_v35() = 0;
+    virtual void NiShaderDeclaration_v36() = 0;
+};
+
+class NiD3DShaderDeclaration : public NiShaderDeclaration
+{
+  public:
+    NiD3DShaderDeclaration();
+    class NiPackerEntry;
+    class PackingParameters;
+    virtual void NiRefObject_v0(); // 0x00e7a1e0 DestroyIfFlagged
+    virtual void NiD3DShaderDeclaration_v37() = 0;
+    virtual void NiD3DShaderDeclaration_v38(); // 0x00e78870 IsAlwaysTrue
+    virtual void NiD3DShaderDeclaration_v39() = 0;
+    virtual void NiD3DShaderDeclaration_v40() = 0;
+    virtual void NiD3DShaderDeclaration_v41(); // 0x00a89af0 nullsub_3
+    virtual void NiD3DShaderDeclaration_v42(); // 0x00ee8990 NiObject_StreamCanSkip
+    virtual void NiD3DShaderDeclaration_v43() = 0;
+    virtual void NiD3DShaderDeclaration_v44() = 0;
+    virtual void NiD3DShaderDeclaration_v45(); // 0x00e7cd40 Ret0
+};
+
+template <> class NiTArray<unsigned int (__cdecl *)(class NiD3DShaderDeclaration::PackingParameters &), class NiTMallocInterface<unsigned int (__cdecl *)(class NiD3DShaderDeclaration::PackingParameters &)> >
+{
+  public:
+    NiTArray();
+    virtual void NiTArray_unsigned_int___cdecl_NiD3DShaderDeclaration_PackingParameters_NiTMallocInterface_unsigned_int___cdecl_NiD3DShaderDeclaration_PackingParameters_v0(); // 0x00e7a610
+};
+
+template <> class NiTArray<void (__cdecl *)(class NiStream &, class NiObject *), class NiTMallocInterface<void (__cdecl *)(class NiStream &, class NiObject *)> >
+{
+  public:
+    NiTArray();
+    virtual void NiTArray_void___cdecl_NiStream_NiObject_NiTMallocInterface_void___cdecl_NiStream_NiObject_v0(); // 0x00a64470
+};
+
 template <> class NiTArray<bool (__cdecl *)(void *), class NiTMallocInterface<bool (__cdecl *)(void *)> >
 {
   public:
@@ -7579,46 +7940,6 @@ template <> class NiTArray<class NiTPrimitiveSet<class NiNode *> *, class NiTMal
   public:
     NiTArray();
     virtual void NiTArray_NiTPrimitiveSet_NiNode_NiTMallocInterface_NiTPrimitiveSet_NiNode_v0(); // 0x00a54160 FUN_00a54160
-};
-
-class NiObject : public NiRefObject
-{
-  public:
-    NiObject();
-    virtual void NiRefObject_v0(); // 0x00a5d4e0 DeleteNiRefObject
-    virtual void NiObject_v2(); // 0x00529530 GetInstanceArg1Ptr
-    virtual void NiObject_v3(); // 0x00acbb70 Return_0
-    virtual void NiObject_v4(); // 0x00acbb70 Return_0
-    virtual void NiObject_v5(); // 0x00acbb70 Return_0
-    virtual void NiObject_v6(); // 0x00acbb70 Return_0
-    virtual void NiObject_v7(); // 0x00acbb70 Return_0
-    virtual void NiObject_v8(); // 0x00acbb70 Return_0
-    virtual void NiObject_v9(); // 0x00acbb70 Return_0
-    virtual void NiObject_v10(); // 0x00acbb70 Return_0
-    virtual void NiObject_v11(); // 0x00acbb70 Return_0
-    virtual void NiObject_v12(); // 0x00acbb70 Return_0
-    virtual void NiObject_v13(); // 0x00acbb70 Return_0
-    virtual void NiObject_v14(); // 0x00acbb70 Return_0
-    virtual void NiObject_v15(); // 0x00acbb70 Return_0
-    virtual void NiObject_v16(); // 0x00acbb70 Return_0
-    virtual void NiObject_v17(); // 0x00acbb70 Return_0
-    virtual void NiObject_v18(); // 0x00a44840 NiObject_CreateClone
-    virtual void NiObject_v19(); // 0x00a5d610 LoadBinary
-    virtual void NiObject_v20(); // 0x00a89af0 nullsub_3
-    virtual void NiObject_v21(); // 0x00a5d2f0 RegisterStreamables
-    virtual void NiObject_v22(); // 0x00a89af0 nullsub_3
-    virtual void NiObject_v23(); // 0x00a5d470 IsSameAs
-    virtual void NiObject_v24(); // 0x00a5d6e0 AppendCameraPathEntries
-    virtual void NiObject_v25(); // 0x004534f0 Revert
-    virtual void NiObject_v26(); // 0x00a5d430 ProcessClone
-    virtual void NiObject_v27(); // 0x00a89af0 nullsub_3
-    virtual void NiObject_v28(); // 0x00ee8990 NiObject_StreamCanSkip
-    virtual void NiObject_v29(); // 0x00a5d310 QueryRTTI
-    virtual void NiObject_v30(); // 0x004534f0 Revert
-    virtual void NiObject_v31(); // 0x00e7cd40 Ret0
-    virtual void NiObject_v32(); // 0x00e7cd40 Ret0
-    virtual void NiObject_v33(); // 0x00a89af0 nullsub_3
-    virtual void NiObject_v34(); // 0x00acbb70 Return_0
 };
 
 class NiTimeController : public NiObject
@@ -7846,33 +8167,6 @@ template <> class NiTArray<class NiObjectGroup *, class NiTMallocInterface<class
   public:
     NiTArray();
     virtual void NiTArray_NiObjectGroup_NiTMallocInterface_NiObjectGroup_v0(); // 0x00a63b30 FUN_00a63b30
-};
-
-class NiShaderDeclaration : public NiObject
-{
-  public:
-    NiShaderDeclaration();
-    virtual void NiRefObject_v0(); // 0x00ee88e0 FUN_00ee88e0
-    virtual void NiObject_v2(); // 0x00e766f0 NiShaderDeclaration_GetRTTI
-    virtual void NiShaderDeclaration_v35() = 0;
-    virtual void NiShaderDeclaration_v36() = 0;
-};
-
-class NiD3DShaderDeclaration : public NiShaderDeclaration
-{
-  public:
-    NiD3DShaderDeclaration();
-    class NiPackerEntry;
-    virtual void NiRefObject_v0(); // 0x00e7a1e0 DestroyIfFlagged
-    virtual void NiD3DShaderDeclaration_v37() = 0;
-    virtual void NiD3DShaderDeclaration_v38(); // 0x00e78870 IsAlwaysTrue
-    virtual void NiD3DShaderDeclaration_v39() = 0;
-    virtual void NiD3DShaderDeclaration_v40() = 0;
-    virtual void NiD3DShaderDeclaration_v41(); // 0x00a89af0 nullsub_3
-    virtual void NiD3DShaderDeclaration_v42(); // 0x00ee8990 NiObject_StreamCanSkip
-    virtual void NiD3DShaderDeclaration_v43() = 0;
-    virtual void NiD3DShaderDeclaration_v44() = 0;
-    virtual void NiD3DShaderDeclaration_v45(); // 0x00e7cd40 Ret0
 };
 
 template <> class NiTArray<class NiD3DShaderDeclaration::NiPackerEntry *, class NiTMallocInterface<class NiD3DShaderDeclaration::NiPackerEntry *> >
@@ -11555,6 +11849,18 @@ template <> class NiTPrimitiveArray<unsigned int> : public NiTArray<unsigned int
     virtual void NiTArray_unsigned_int_NiTMallocInterface_unsigned_int_v0(); // 0x00474850 FUN_00474850
 };
 
+template <> class NiTPrimitiveArray<unsigned int (__cdecl *)(class NiD3DShaderDeclaration::PackingParameters &)> : public NiTArray<unsigned int (__cdecl *)(class NiD3DShaderDeclaration::PackingParameters &), class NiTMallocInterface<unsigned int (__cdecl *)(class NiD3DShaderDeclaration::PackingParameters &)> >
+{
+  public:
+    NiTPrimitiveArray();
+};
+
+template <> class NiTPrimitiveArray<void (__cdecl *)(class NiStream &, class NiObject *)> : public NiTArray<void (__cdecl *)(class NiStream &, class NiObject *), class NiTMallocInterface<void (__cdecl *)(class NiStream &, class NiObject *)> >
+{
+  public:
+    NiTPrimitiveArray();
+};
+
 template <> class NiTPrimitiveArray<bool (__cdecl *)(void *)> : public NiTArray<bool (__cdecl *)(void *), class NiTMallocInterface<bool (__cdecl *)(void *)> >
 {
   public:
@@ -12043,6 +12349,15 @@ template <> class NiTStringPointerMap<class NiPointer<class NiShaderLibrary> > :
     NiTStringPointerMap();
 };
 
+template <> class hkgpMesh::PrismShape<1> : public hkgpMesh::IConvexOverlap::IConvexShape
+{
+  public:
+    PrismShape();
+    virtual void hkgpMesh_IConvexOverlap_IConvexShape_v0(); // 0x00e21e30
+    virtual void hkgpMesh_IConvexOverlap_IConvexShape_v2(); // 0x00e226b0 FindSupportingBoneCandidate
+    virtual void hkgpMesh_IConvexOverlap_IConvexShape_v3(); // 0x00e227f0 ComputeValues_00e227f0
+};
+
 template <> class SettingCollection<class Setting>
 {
   public:
@@ -12143,7 +12458,7 @@ template <> class TESImageSpaceModifiableCountForm<6> : public BaseFormComponent
     virtual void BaseFormComponent_v3(); // 0x00582220 IsNotEqual
 };
 
-template <> class bhkTTNode<class TESObjectREFR>
+template <> class __declspec(align(16)) bhkTTNode<class TESObjectREFR>
 {
   public:
     bhkTTNode();
@@ -12271,12 +12586,49 @@ template <> class hkSingleton<class hkpUserShapePhantomTypeIdentifier>
     hkSingleton();
 };
 
+class hkgpTriangulatorBase : public hkReferencedObject
+{
+  public:
+    hkgpTriangulatorBase();
+    template <class T0> struct DefaultEdgeData;
+    struct TriangleBase;
+    struct VertexBase;
+};
+
+template <> class hkgpTriangulatorType<struct hkgpTriangulatorBase::VertexBase, struct hkgpTriangulatorBase::TriangleBase, struct hkgpTriangulatorBase::DefaultEdgeData<struct hkContainerHeapAllocator>, struct hkContainerHeapAllocator, -1> : public hkgpTriangulatorBase
+{
+  public:
+    hkgpTriangulatorType();
+    struct Edge;
+    struct Triangle;
+    struct Vertex;
+    virtual void hkBaseObject_v0(); // 0x00e27df0 FUN_00e27df0
+};
+
+template <> class hkgpAbstractMesh<struct hkgpTriangulatorType<struct hkgpTriangulatorBase::VertexBase, struct hkgpTriangulatorBase::TriangleBase, struct hkgpTriangulatorBase::DefaultEdgeData<struct hkContainerHeapAllocator>, struct hkContainerHeapAllocator, -1>::Edge, struct hkgpTriangulatorType<struct hkgpTriangulatorBase::VertexBase, struct hkgpTriangulatorBase::TriangleBase, struct hkgpTriangulatorBase::DefaultEdgeData<struct hkContainerHeapAllocator>, struct hkContainerHeapAllocator, -1>::Vertex, struct hkgpTriangulatorType<struct hkgpTriangulatorBase::VertexBase, struct hkgpTriangulatorBase::TriangleBase, struct hkgpTriangulatorBase::DefaultEdgeData<struct hkContainerHeapAllocator>, struct hkContainerHeapAllocator, -1>::Triangle, struct hkContainerHeapAllocator> : public hkReferencedObject
+{
+  public:
+    hkgpAbstractMesh();
+    virtual void hkBaseObject_v0(); // 0x00e24de0 hkgpAbstractMesh_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Edge_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Vertex_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Triangle_hkContainerHeapAllocator_Destroy
+    virtual void hkgpAbstractMesh_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Edge_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Vertex_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Triangle_hkContainerHeapAllocator_v3(); // 0x00e24a80 hkgpAbstractMesh_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Edge_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_DefaultEdgeData_hkContainerHeapAllocator_hkContainerHeapAllocator_1_Vertex_hkgpTriangulatorType_hkgpTriangulatorBase_VertexBase_hkgpTriangulatorBase_TriangleBase_hkgpTriangulatorBase_
+};
+
 template <> class hkgpAbstractMesh<struct hkgpConvexHullImpl::Edge, struct hkgpConvexHullImpl::Vertex, struct hkgpConvexHullImpl::Triangle, struct hkContainerHeapAllocator> : public hkReferencedObject
 {
   public:
     hkgpAbstractMesh();
     virtual void hkBaseObject_v0(); // 0x00d7d1c0 hkgpAbstractMesh_hkgpConvexHullImpl_Edge_hkgpConvexHullImpl_Vertex_hkgpConvexHullImpl_Triangle_hkContainerHeapAllocator_Destroy
     virtual void hkgpAbstractMesh_hkgpConvexHullImpl_Edge_hkgpConvexHullImpl_Vertex_hkgpConvexHullImpl_Triangle_hkContainerHeapAllocator_v3(); // 0x00d7c950 ProcessState_00d7c950
+};
+
+template <> class hkpAabbTreeWorldLinearCaster<struct hkAabbTreeData::hkAabbTreeAabb16> : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>::Collector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector
+{
+  public:
+    hkpAabbTreeWorldLinearCaster();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v0(); // 0x00d0a1a0 Init
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v1(); // 0x00d9a4a0 Object_ProcessAndReturnValue_00d9a4a0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00d0a1d0 FUN_00d0a1d0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1(); // 0x00d9a480 ProcessAndReturnValue_00d9a480
 };
 
 class hkpCollisionAgent : public hkReferencedObject
@@ -13642,6 +13994,7 @@ class hkTagfileWriter::AddDataObjectListener : public hkReferencedObject
 {
   public:
     AddDataObjectListener();
+    virtual void hkTagfileWriter_AddDataObjectListener_v3() = 0;
 };
 
 class hkPackfileWriter : public hkReferencedObject
@@ -13984,6 +14337,7 @@ class BSArchiveHeader
 {
   public:
     BSArchiveHeader();
+    char data[4];
 };
 
 class BSArchive : public BSArchiveHeader
@@ -18423,6 +18777,9 @@ class CUnknown : public INonDelegatingUnknown, public CBaseObject
 {
   public:
     CUnknown();
+    virtual void CUnknown_v3() = 0;
+    virtual void CUnknown_v4() = 0;
+    virtual void CUnknown_v5() = 0;
     char data[8];
 };
 
@@ -18430,12 +18787,6 @@ class CBasePin : public CUnknown, public IPin, public IQualityControl
 {
   public:
     CBasePin();
-    virtual void CBasePin_v0() = 0;
-    virtual void CBasePin_v1() = 0;
-    virtual void CBasePin_v2() = 0;
-    virtual void CBasePin_v3() = 0;
-    virtual void CBasePin_v4() = 0;
-    virtual void CBasePin_v5() = 0;
     virtual void CBasePin_v6() = 0;
     virtual void CBasePin_v7() = 0;
     virtual void CBasePin_v8() = 0;
@@ -18450,23 +18801,23 @@ class CAsyncOutputPin : public IAsyncReader, public CBasePin
 {
   public:
     CAsyncOutputPin();
-    virtual void CAsyncOutputPin_v0(); // 0x009fd3f0 InvokeVirtualMethod
-    virtual void CAsyncOutputPin_v1(); // 0x009fd410 InvokeHandlerSecond
-    virtual void CAsyncOutputPin_v2(); // 0x009fd430 Object_Release_Thunk
-    virtual void CAsyncOutputPin_v3(); // 0x009fd6d0 ChooseAndConfigureAlignedAllocator
-    virtual void CAsyncOutputPin_v4(); // 0x009fd7f0 Runtime_RequestAlignedSampleRead
-    virtual void CAsyncOutputPin_v5(); // 0x009fdaf0 Runtime_UpdateState_009fdaf0
-    virtual void CAsyncOutputPin_v6(); // 0x009fd970 FillAlignedSampleBuffer
-    virtual void CAsyncOutputPin_v7(); // 0x009fdb60 Object_ForwardCall_009fdb60
-    virtual void CAsyncOutputPin_v8(); // 0x009fdb90 Runtime_GetHelperValue_Thunk
-    virtual void CAsyncOutputPin_v9(); // 0x009fdbb0 Runtime_ForwardCall_009fdbb0
-    virtual void CAsyncOutputPin_v10(); // 0x009fdbd0 Runtime_ForwardCall_009fdbd0
-    virtual void CBasePin_v0(); // 0x009fd490 Object_UpdateState_009fd490
-    virtual void CBasePin_v1(); // 0x009fa2f0 Runtime_UpdateState_009fa2f0
-    virtual void CBasePin_v2(); // 0x009fa310 ReleaseOwnerFilter
-    virtual void CBasePin_v3(); // 0x009fdd50 FUN_009fdd50
-    virtual void CBasePin_v4(); // 0x00be0b90 vf41
-    virtual void CBasePin_v5(); // 0x00e7cd40 Ret0
+    virtual void __stdcall IUnknown_v0(); // 0x009fd3f0 InvokeVirtualMethod
+    virtual void __stdcall IUnknown_v1(); // 0x009fd410 InvokeHandlerSecond
+    virtual void __stdcall IUnknown_v2(); // 0x009fd430 Object_Release_Thunk
+    virtual void __stdcall IAsyncReader_v3(); // 0x009fd6d0 ChooseAndConfigureAlignedAllocator
+    virtual void __stdcall IAsyncReader_v4(); // 0x009fd7f0 Runtime_RequestAlignedSampleRead
+    virtual void __stdcall IAsyncReader_v5(); // 0x009fdaf0 Runtime_UpdateState_009fdaf0
+    virtual void __stdcall IAsyncReader_v6(); // 0x009fd970 FillAlignedSampleBuffer
+    virtual void __stdcall IAsyncReader_v7(); // 0x009fdb60 Object_ForwardCall_009fdb60
+    virtual void __stdcall IAsyncReader_v8(); // 0x009fdb90 Runtime_GetHelperValue_Thunk
+    virtual void __stdcall BeginFlush(); // 0x009fdbb0 Runtime_ForwardCall_009fdbb0
+    virtual void __stdcall EndFlush(); // 0x009fdbd0 Runtime_ForwardCall_009fdbd0
+    virtual void __stdcall INonDelegatingUnknown_v0(); // 0x009fd490 Object_UpdateState_009fd490
+    virtual void __stdcall INonDelegatingUnknown_v1(); // 0x009fa2f0 Runtime_UpdateState_009fa2f0
+    virtual void __stdcall INonDelegatingUnknown_v2(); // 0x009fa310 ReleaseOwnerFilter
+    virtual void CUnknown_v3(); // 0x009fdd50 FUN_009fdd50
+    virtual void CUnknown_v4(); // 0x00be0b90 vf41
+    virtual void CUnknown_v5(); // 0x00e7cd40 Ret0
     virtual void CBasePin_v6(); // 0x009fa4d0 UpdateState_009fa4d0
     virtual void CBasePin_v7(); // 0x00a8f410 ThisCall_Ret0_2Args
     virtual void CBasePin_v8(); // 0x009fd530 UpdateState_009fd530
@@ -18475,41 +18826,27 @@ class CAsyncOutputPin : public IAsyncReader, public CBasePin
     virtual void CBasePin_v11(); // 0x009fd480 Object_UpdateFields_009fd480
     virtual void CBasePin_v12(); // 0x009fd460 ForwardIfConnected
     virtual void CBasePin_v13(); // 0x009fd4e0 GetFirstMediaType
-    virtual void IPin_v0(); // 0x009fdce0 InvokeVirtualMethod_Thunk
-    virtual void IPin_v1(); // 0x009fdd40
-    virtual void IPin_v2(); // 0x009fdd10 FUN_009fdd10
-    virtual void IPin_v3(); // 0x009fdbf0 CallVirtualMethod9
-    virtual void IPin_v4(); // 0x009fc190 ConnectPinWithMediaType
-    virtual void IPin_v5(); // 0x009fc300 Object_ProcessAndReturnValue_009fc300
-    virtual void IPin_v6(); // 0x009fa3c0 GetConnected
-    virtual void IPin_v7(); // 0x009fc390 Runtime_EvaluateValue_009fc390
-    virtual void IPin_v8(); // 0x009fa400 Object_ProcessAndReturnValue_009fa400
-    virtual void IPin_v9(); // 0x009fa480 Object_ComputeValue_009fa480
-    virtual void IPin_v10(); // 0x009fc450 Runtime_UpdateState_009fc450
-    virtual void IPin_v11(); // 0x009fa4a0 Object_ProcessAndReturnValue_009fa4a0
-    virtual void IPin_v12(); // 0x009fcab0 Runtime_AllocateStorage_009fcab0
-    virtual void IPin_v13(); // 0x009faba0 Object_Return0x80004001
-    virtual void IPin_v14(); // 0x00a38de0 _return0
-    virtual void IPin_v15(); // 0x009fdd30 FUN_009fdd30
-    virtual void IPin_v16(); // 0x009fdd00 AdjustThisAndForward_009fdd00
-    virtual void IPin_v17(); // 0x009fa520 Object_ComputeValue_009fa520
-    virtual void IQualityControl_v0(); // 0x009fdcf0 FUN_009fdcf0
-    virtual void IQualityControl_v1(); // 0x009fdd60 AdjustThisAndForward_009fdd60
-    virtual void IQualityControl_v2(); // 0x009fdd20 AdjustThisAndForward_009fdd20
-    virtual void IQualityControl_v3(); // 0x009fa510 Runtime_ReturnNotImplemented
-    virtual void IQualityControl_v4(); // 0x009fa4e0 ProcessAndReturnValue_009fa4e0
+    virtual void __stdcall IPin_v3(); // 0x009fdbf0 CallVirtualMethod9
+    virtual void __stdcall IPin_v4(); // 0x009fc190 ConnectPinWithMediaType
+    virtual void __stdcall IPin_v5(); // 0x009fc300 Object_ProcessAndReturnValue_009fc300
+    virtual void __stdcall IPin_v6(); // 0x009fa3c0 GetConnected
+    virtual void __stdcall IPin_v7(); // 0x009fc390 Runtime_EvaluateValue_009fc390
+    virtual void __stdcall IPin_v8(); // 0x009fa400 Object_ProcessAndReturnValue_009fa400
+    virtual void __stdcall IPin_v9(); // 0x009fa480 Object_ComputeValue_009fa480
+    virtual void __stdcall IPin_v10(); // 0x009fc450 Runtime_UpdateState_009fc450
+    virtual void __stdcall IPin_v11(); // 0x009fa4a0 Object_ProcessAndReturnValue_009fa4a0
+    virtual void __stdcall IPin_v12(); // 0x009fcab0 Runtime_AllocateStorage_009fcab0
+    virtual void __stdcall IPin_v13(); // 0x009faba0 Object_Return0x80004001
+    virtual void __stdcall IPin_v14(); // 0x00a38de0 _return0
+    virtual void __stdcall IPin_v17(); // 0x009fa520 Object_ComputeValue_009fa520
+    virtual void __stdcall IQualityControl_v3(); // 0x009fa510 Runtime_ReturnNotImplemented
+    virtual void __stdcall IQualityControl_v4(); // 0x009fa4e0 ProcessAndReturnValue_009fa4e0
 };
 
 class CBaseFilter : public CUnknown, public IBaseFilter, public IAMovieSetup
 {
   public:
     CBaseFilter();
-    virtual void CBaseFilter_v0() = 0;
-    virtual void CBaseFilter_v1() = 0;
-    virtual void CBaseFilter_v2() = 0;
-    virtual void CBaseFilter_v3() = 0;
-    virtual void CBaseFilter_v4() = 0;
-    virtual void CBaseFilter_v5() = 0;
     virtual void CBaseFilter_v6() = 0;
     virtual void CBaseFilter_v7() = 0;
     virtual void CBaseFilter_v8() = 0;
@@ -18520,36 +18857,33 @@ class CAsyncReader : public CBaseFilter
 {
   public:
     CAsyncReader();
-    virtual void CBaseFilter_v0(); // 0x009fb480 Object_ProcessAndReturnValue_009fb480
-    virtual void CBaseFilter_v1(); // 0x009fcf60 Object_ProcessAndReturnValue_009fcf60
-    virtual void CBaseFilter_v2(); // 0x009fcf80 Object_ReleaseReferenceAndClampCount
-    virtual void CBaseFilter_v3(); // 0x009fdeb0 FUN_009fdeb0
-    virtual void CBaseFilter_v4(); // 0x009f9db0 UpdateState_009f9db0
-    virtual void CBaseFilter_v5(); // 0x00a7b850 GetTriangleList
+    virtual void __stdcall INonDelegatingUnknown_v0(); // 0x009fb480 Object_ProcessAndReturnValue_009fb480
+    virtual void __stdcall INonDelegatingUnknown_v1(); // 0x009fcf60 Object_ProcessAndReturnValue_009fcf60
+    virtual void __stdcall INonDelegatingUnknown_v2(); // 0x009fcf80 Object_ReleaseReferenceAndClampCount
+    virtual void CUnknown_v3(); // 0x009fdeb0 FUN_009fdeb0
+    virtual void CUnknown_v4(); // 0x009f9db0 UpdateState_009f9db0
+    virtual void CUnknown_v5(); // 0x00a7b850 GetTriangleList
     virtual void CBaseFilter_v6(); // 0x00b6f470 _return1
     virtual void CBaseFilter_v7(); // 0x009fdcb0 GetConditionalSlotF8
     virtual void CBaseFilter_v8(); // 0x00acbb70 Return_0
     virtual void CBaseFilter_v9(); // 0x00831f40 ReceiveConnection_Thunk
-    virtual void IBaseFilter_v0(); // 0x00831eb0 BSSimpleList_UpdateState_00831eb0
-    virtual void IBaseFilter_v1(); // 0x00831ee0 Object_UpdateFields_00831ee0
-    virtual void IBaseFilter_v2(); // 0x00831f10 CallVirtualOnContainedNode
-    virtual void IBaseFilter_v3(); // 0x009f9d60 Object_CopyMediaTypeFields
-    virtual void IBaseFilter_v4(); // 0x009fb6f0 FinishPendingTasks
-    virtual void IBaseFilter_v5(); // 0x009fb7a0 Activate
-    virtual void IBaseFilter_v6(); // 0x009fb860 ProcessEntries_009fb860
-    virtual void IBaseFilter_v7(); // 0x009f9d90 GetValueFromOffset8
-    virtual void IBaseFilter_v8(); // 0x009fb5d0 SetLockedPointer
-    virtual void IBaseFilter_v9(); // 0x009fb650 Object_UpdateState_009fb650
-    virtual void IBaseFilter_v10(); // 0x009fcdc0 Object_ProcessAndReturnValue_009fcdc0
-    virtual void IBaseFilter_v11(); // 0x009fb960 FindPin
-    virtual void IBaseFilter_v12(); // 0x009f9df0 Runtime_CopyNameAndRetainInterface
-    virtual void IBaseFilter_v13(); // 0x009f9e50 SetGraphAndName
-    virtual void IBaseFilter_v14(); // 0x009f9f40 Object_ComputeValue_009f9f40
-    virtual void IAMovieSetup_v0(); // 0x00831fe0 AdjustThisAndForward_00831fe0
-    virtual void IAMovieSetup_v1(); // 0x00832000 AdjustThisAndForward_00832000
-    virtual void IAMovieSetup_v2(); // 0x00831ff0 FUN_00831ff0
-    virtual void IAMovieSetup_v3(); // 0x009fba40 Object_ProcessAndReturnValue_009fba40
-    virtual void IAMovieSetup_v4(); // 0x009fbab0 Object_UpdateState_009fbab0
+    virtual void __stdcall IUnknown_v0(); // 0x00831eb0 BSSimpleList_UpdateState_00831eb0
+    virtual void __stdcall IUnknown_v1(); // 0x00831ee0 Object_UpdateFields_00831ee0
+    virtual void __stdcall IUnknown_v2(); // 0x00831f10 CallVirtualOnContainedNode
+    virtual void __stdcall IPersist_v3(); // 0x009f9d60 Object_CopyMediaTypeFields
+    virtual void __stdcall IPersist_v4(); // 0x009fb6f0 FinishPendingTasks
+    virtual void __stdcall IPersist_v5(); // 0x009fb7a0 Activate
+    virtual void __stdcall IPersist_v6(); // 0x009fb860 ProcessEntries_009fb860
+    virtual void __stdcall IPersist_v7(); // 0x009f9d90 GetValueFromOffset8
+    virtual void __stdcall IPersist_v8(); // 0x009fb5d0 SetLockedPointer
+    virtual void __stdcall IPersist_v9(); // 0x009fb650 Object_UpdateState_009fb650
+    virtual void __stdcall IPersist_v10(); // 0x009fcdc0 Object_ProcessAndReturnValue_009fcdc0
+    virtual void __stdcall IPersist_v11(); // 0x009fb960 FindPin
+    virtual void __stdcall IPersist_v12(); // 0x009f9df0 Runtime_CopyNameAndRetainInterface
+    virtual void __stdcall IPersist_v13(); // 0x009f9e50 SetGraphAndName
+    virtual void __stdcall IPersist_v14(); // 0x009f9f40 Object_ComputeValue_009f9f40
+    virtual void __stdcall IAMovieSetup_v3(); // 0x009fba40 Object_ProcessAndReturnValue_009fba40
+    virtual void __stdcall IAMovieSetup_v4(); // 0x009fbab0 Object_UpdateState_009fbab0
 };
 
 class CAsyncStream
@@ -18569,9 +18903,9 @@ class CBSAReader : public CAsyncReader
 {
   public:
     CBSAReader();
-    virtual void CBaseFilter_v3(); // 0x00831f80 FUN_00831f80
-    virtual void IAMovieSetup_v3(); // 0x00831f70 Runtime_ReturnZero
-    virtual void IAMovieSetup_v4(); // 0x00831f70 Runtime_ReturnZero
+    virtual void CUnknown_v3(); // 0x00831f80 FUN_00831f80
+    virtual void __stdcall IAMovieSetup_v3(); // 0x00831f70 Runtime_ReturnZero
+    virtual void __stdcall IAMovieSetup_v4(); // 0x00831f70 Runtime_ReturnZero
 };
 
 class CBSAStream : public CAsyncStream
@@ -18597,12 +18931,6 @@ class CBaseAllocator : public CUnknown, public IMemAllocatorCallbackTemp, public
 {
   public:
     CBaseAllocator();
-    virtual void CBaseAllocator_v0() = 0;
-    virtual void CBaseAllocator_v1() = 0;
-    virtual void CBaseAllocator_v2() = 0;
-    virtual void CBaseAllocator_v3() = 0;
-    virtual void CBaseAllocator_v4() = 0;
-    virtual void CBaseAllocator_v5() = 0;
 };
 
 class CIdvCamera
@@ -18623,79 +18951,79 @@ class CEnumMediaTypes : public IEnumMediaTypes
 {
   public:
     CEnumMediaTypes();
-    virtual void CEnumMediaTypes_v0(); // 0x009fa120 Object_ProcessAndReturnValue_009fa120
-    virtual void CEnumMediaTypes_v1(); // 0x009fa180 Object_ForwardCall_009fa180
-    virtual void CEnumMediaTypes_v2(); // 0x009fa1a0 Object_DecrementReferenceAndDelete_009fa1a0
-    virtual void CEnumMediaTypes_v3(); // 0x009fbcc0 GetMediaTypes
-    virtual void CEnumMediaTypes_v4(); // 0x009fbe40 Object_ProcessAndReturnValue_009fbe40
-    virtual void CEnumMediaTypes_v5(); // 0x009fa1d0 ResetAndQueryVtbl
-    virtual void CEnumMediaTypes_v6(); // 0x009fc7e0 CreatePinEnumeratorIfVersionMatches
-    virtual void CEnumMediaTypes_v7(); // 0x009fbca0 Method
+    virtual void __stdcall IUnknown_v0(); // 0x009fa120 Object_ProcessAndReturnValue_009fa120
+    virtual void __stdcall IUnknown_v1(); // 0x009fa180 Object_ForwardCall_009fa180
+    virtual void __stdcall IUnknown_v2(); // 0x009fa1a0 Object_DecrementReferenceAndDelete_009fa1a0
+    virtual void __stdcall IEnumMediaTypes_v3(); // 0x009fbcc0 GetMediaTypes
+    virtual void __stdcall IEnumMediaTypes_v4(); // 0x009fbe40 Object_ProcessAndReturnValue_009fbe40
+    virtual void __stdcall IEnumMediaTypes_v5(); // 0x009fa1d0 ResetAndQueryVtbl
+    virtual void __stdcall IEnumMediaTypes_v6(); // 0x009fc7e0 CreatePinEnumeratorIfVersionMatches
+    virtual void __stdcall IEnumMediaTypes_v7(); // 0x009fbca0 Method
 };
 
 class CEnumPins : public IEnumPins
 {
   public:
     CEnumPins();
-    virtual void CEnumPins_v0(); // 0x009f9fe0 GetInterfaceForObject
-    virtual void CEnumPins_v1(); // 0x009fa040 Object_UpdateFields_009fa040
-    virtual void CEnumPins_v2(); // 0x009fa060 Object_DecrementReferenceAndDelete
-    virtual void CEnumPins_v3(); // 0x009fbb50 Object_EnumerateFilterPins
-    virtual void CEnumPins_v4(); // 0x009fbc50 SkipFilterPinsWithVersionCheck
-    virtual void CEnumPins_v5(); // 0x009fa090 Runtime_UpdateState_009fa090
-    virtual void CEnumPins_v6(); // 0x009fc6d0 Runtime_AllocateStorage_009fc6d0
-    virtual void CEnumPins_v7(); // 0x009fbb30 FUN_009fbb30
+    virtual void __stdcall IUnknown_v0(); // 0x009f9fe0 GetInterfaceForObject
+    virtual void __stdcall IUnknown_v1(); // 0x009fa040 Object_UpdateFields_009fa040
+    virtual void __stdcall IUnknown_v2(); // 0x009fa060 Object_DecrementReferenceAndDelete
+    virtual void __stdcall IEnumPins_v3(); // 0x009fbb50 Object_EnumerateFilterPins
+    virtual void __stdcall IEnumPins_v4(); // 0x009fbc50 SkipFilterPinsWithVersionCheck
+    virtual void __stdcall IEnumPins_v5(); // 0x009fa090 Runtime_UpdateState_009fa090
+    virtual void __stdcall IEnumPins_v6(); // 0x009fc6d0 Runtime_AllocateStorage_009fc6d0
+    virtual void __stdcall IEnumPins_v7(); // 0x009fbb30 FUN_009fbb30
 };
 
 class CMediaSample : public IMediaSample2
 {
   public:
     CMediaSample();
-    virtual void CMediaSample_v0(); // 0x009fa580 Object_ProcessAndReturnValue_009fa580
-    virtual void CMediaSample_v1(); // 0x009fa5d0 Runtime_UpdateState_009fa5d0
-    virtual void CMediaSample_v2(); // 0x009fa5f0 Object_UpdateState_009fa5f0
-    virtual void CMediaSample_v3(); // 0x009fa650 GetFieldAt0C
-    virtual void CMediaSample_v4(); // 0x009fa670 Runtime_EvaluateValue_009fa670
-    virtual void CMediaSample_v5(); // 0x009fa680 GetRecordValues
-    virtual void CMediaSample_v6(); // 0x009fa6f0 Runtime_SetTimeDurationAndFlags
-    virtual void CMediaSample_v7(); // 0x009fa7e0 IsFlagBit0Clear
-    virtual void CMediaSample_v8(); // 0x009fa800 Object_ComputeValue_009fa800
-    virtual void CMediaSample_v9(); // 0x009fa860 GetTwoBits
-    virtual void CMediaSample_v10(); // 0x009fa880 Object_ComputeValue_009fa880
-    virtual void CMediaSample_v11(); // 0x009fa8a0 Object_GetField10_009fa8a0
-    virtual void CMediaSample_v12(); // 0x009fa8b0 Runtime_UpdateState_009fa8b0
-    virtual void CMediaSample_v13(); // 0x009fa8d0 Runtime_UpdateState_009fa8d0
-    virtual void CMediaSample_v14(); // 0x009fa910 Runtime_UpdateState_009fa910
-    virtual void CMediaSample_v15(); // 0x009fa820 Object_ComputeValue_009fa820
-    virtual void CMediaSample_v16(); // 0x009fa840 Object_ComputeValue_009fa840
-    virtual void CMediaSample_v17(); // 0x009fa760 Object_ComputeValue_009fa760
-    virtual void CMediaSample_v18(); // 0x009fa7a0 Object_SetSamplePointerRange
-    virtual void CMediaSample_v19(); // 0x009fa960 CopySampleProperties
-    virtual void CMediaSample_v20(); // 0x009faa20 SetSampleProperties
-    virtual void CMediaSample_v21(); // 0x009fc460 FUN_009fc460
+    virtual void __stdcall IUnknown_v0(); // 0x009fa580 Object_ProcessAndReturnValue_009fa580
+    virtual void __stdcall IUnknown_v1(); // 0x009fa5d0 Runtime_UpdateState_009fa5d0
+    virtual void __stdcall IUnknown_v2(); // 0x009fa5f0 Object_UpdateState_009fa5f0
+    virtual void __stdcall IMediaSample_v3(); // 0x009fa650 GetFieldAt0C
+    virtual void __stdcall IMediaSample_v4(); // 0x009fa670 Runtime_EvaluateValue_009fa670
+    virtual void __stdcall IMediaSample_v5(); // 0x009fa680 GetRecordValues
+    virtual void __stdcall IMediaSample_v6(); // 0x009fa6f0 Runtime_SetTimeDurationAndFlags
+    virtual void __stdcall IMediaSample_v7(); // 0x009fa7e0 IsFlagBit0Clear
+    virtual void __stdcall IMediaSample_v8(); // 0x009fa800 Object_ComputeValue_009fa800
+    virtual void __stdcall IMediaSample_v9(); // 0x009fa860 GetTwoBits
+    virtual void __stdcall IMediaSample_v10(); // 0x009fa880 Object_ComputeValue_009fa880
+    virtual void __stdcall IMediaSample_v11(); // 0x009fa8a0 Object_GetField10_009fa8a0
+    virtual void __stdcall IMediaSample_v12(); // 0x009fa8b0 Runtime_UpdateState_009fa8b0
+    virtual void __stdcall IMediaSample_v13(); // 0x009fa8d0 Runtime_UpdateState_009fa8d0
+    virtual void __stdcall IMediaSample_v14(); // 0x009fa910 Runtime_UpdateState_009fa910
+    virtual void __stdcall IMediaSample_v15(); // 0x009fa820 Object_ComputeValue_009fa820
+    virtual void __stdcall IMediaSample_v16(); // 0x009fa840 Object_ComputeValue_009fa840
+    virtual void __stdcall IMediaSample_v17(); // 0x009fa760 Object_ComputeValue_009fa760
+    virtual void __stdcall IMediaSample_v18(); // 0x009fa7a0 Object_SetSamplePointerRange
+    virtual void __stdcall IMediaSample_v19(); // 0x009fa960 CopySampleProperties
+    virtual void __stdcall IMediaSample_v20(); // 0x009faa20 SetSampleProperties
+    virtual void __stdcall IMediaSample_v21(); // 0x009fc460 FUN_009fc460
 };
 
 class CMemAllocator : public CBaseAllocator
 {
   public:
     CMemAllocator();
-    virtual void CBaseAllocator_v0(); // 0x009fac30 Runtime_UpdateState_009fac30
-    virtual void CBaseAllocator_v1(); // 0x009fcf60 Object_ProcessAndReturnValue_009fcf60
-    virtual void CBaseAllocator_v2(); // 0x009fcf80 Object_ReleaseReferenceAndClampCount
-    virtual void CBaseAllocator_v3(); // 0x009fc580 Destroy
-    virtual void CBaseAllocator_v4(); // 0x00a29680 Object_DoNothing
-    virtual void CBaseAllocator_v5(); // 0x009fcc60 AllocateSampleBlocks
-    virtual void IMemAllocatorCallbackTemp_v0(); // 0x009fb230 Runtime_UpdateState_009fb230
-    virtual void IMemAllocatorCallbackTemp_v1(); // 0x009fb250 AddRef
-    virtual void IMemAllocatorCallbackTemp_v2(); // 0x009fb270 Runtime_UpdateState_009fb270
-    virtual void IMemAllocatorCallbackTemp_v3(); // 0x009fb050 SetAllocProperties
-    virtual void IMemAllocatorCallbackTemp_v4(); // 0x009faca0 Object_ProcessAndReturnValue_009faca0
-    virtual void IMemAllocatorCallbackTemp_v5(); // 0x009fae90 Runtime_ActivatePacketUnderLock
-    virtual void IMemAllocatorCallbackTemp_v6(); // 0x009faf50 Object_UpdateState_009faf50
-    virtual void IMemAllocatorCallbackTemp_v7(); // 0x009fad00 GetFreeSampleOrWait
-    virtual void IMemAllocatorCallbackTemp_v8(); // 0x009fc480 Object_LinkFreeListHeadAndNotify
-    virtual void IMemAllocatorCallbackTemp_v9(); // 0x009fada0 SetRetainedClock
-    virtual void IMemAllocatorCallbackTemp_v10(); // 0x009fae30 Runtime_GetLockedOffsetValue
+    virtual void __stdcall INonDelegatingUnknown_v0(); // 0x009fac30 Runtime_UpdateState_009fac30
+    virtual void __stdcall INonDelegatingUnknown_v1(); // 0x009fcf60 Object_ProcessAndReturnValue_009fcf60
+    virtual void __stdcall INonDelegatingUnknown_v2(); // 0x009fcf80 Object_ReleaseReferenceAndClampCount
+    virtual void CUnknown_v3(); // 0x009fc580 Destroy
+    virtual void CUnknown_v4(); // 0x00a29680 Object_DoNothing
+    virtual void CUnknown_v5(); // 0x009fcc60 AllocateSampleBlocks
+    virtual void __stdcall IUnknown_v0(); // 0x009fb230 Runtime_UpdateState_009fb230
+    virtual void __stdcall IUnknown_v1(); // 0x009fb250 AddRef
+    virtual void __stdcall IUnknown_v2(); // 0x009fb270 Runtime_UpdateState_009fb270
+    virtual void __stdcall IMemAllocator_v3(); // 0x009fb050 SetAllocProperties
+    virtual void __stdcall IMemAllocator_v4(); // 0x009faca0 Object_ProcessAndReturnValue_009faca0
+    virtual void __stdcall IMemAllocator_v5(); // 0x009fae90 Runtime_ActivatePacketUnderLock
+    virtual void __stdcall IMemAllocator_v6(); // 0x009faf50 Object_UpdateState_009faf50
+    virtual void __stdcall IMemAllocator_v7(); // 0x009fad00 GetFreeSampleOrWait
+    virtual void __stdcall IMemAllocator_v8(); // 0x009fc480 Object_LinkFreeListHeadAndNotify
+    virtual void __stdcall IMemAllocator_v9(); // 0x009fada0 SetRetainedClock
+    virtual void __stdcall IMemAllocator_v10(); // 0x009fae30 Runtime_GetLockedOffsetValue
 };
 
 class CTreeEngine : public CIdvCamera
@@ -20895,6 +21223,14 @@ class ExtraXTarget : public BSExtraData
     virtual void BSExtraData_v1(); // 0x004353f0 Compare
 };
 
+class FAMThread : public BSThread
+{
+  public:
+    FAMThread();
+    virtual void BSThread_v0(); // 0x0082f950 ScalarDeletingDestructor
+    virtual void BSThread_v1(); // 0x0082f7b0 Falloutaudiomedia_ProcessEntries_0082f7b0
+};
+
 class hkpContactListener
 {
   public:
@@ -21154,6 +21490,14 @@ class FleePackage : public TESPackage
     virtual void TESPackage_v84(); // 0x009f1b70 SaveFleePackage
     virtual void TESPackage_v85(); // 0x009f1e80 LoadGame_009f1e80
     virtual void TESPackage_v86(); // 0x009f2220 ResolveReferences
+};
+
+class ForwardingPackfileListerer : public hkTagfileWriter::AddDataObjectListener
+{
+  public:
+    ForwardingPackfileListerer();
+    virtual void hkBaseObject_v0(); // 0x00de10b0
+    virtual void hkTagfileWriter_AddDataObjectListener_v3(); // 0x00d49420 ProcessPair
 };
 
 class FrenzyEffect : public ValueModifierEffect
@@ -22202,6 +22546,13 @@ class InteriorCellNewReferencesMap : public NiTPointerMap<unsigned int, class BS
     virtual void NiTMapBase_NiTPointerAllocator_unsigned_int_unsigned_int_BSSimpleList_unsigned_int_v0(); // 0x008552e0 FUN_008552e0
 };
 
+class InternedStringRefCounted : public hkReferencedObject
+{
+  public:
+    InternedStringRefCounted();
+    virtual void hkBaseObject_v0(); // 0x00de10b0
+};
+
 class InventoryMenu : public Menu
 {
   public:
@@ -22351,6 +22702,86 @@ class LockEffect : public ActiveEffect
     virtual void ActiveEffect_v1(); // 0x0080f3c0 Copy
     virtual void ActiveEffect_v19(); // 0x0080f580 LockEffect_CheckTarget
     virtual void ActiveEffect_v20(); // 0x0080f470 ApplyLockEffect
+};
+
+class LockFreeMap<unsigned int, class NiPointer<class ExteriorCellLoaderTask> >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_unsigned_int_NiPointer_ExteriorCellLoaderTask_LockFreeMapIterator_v0(); // 0x00528840 FUN_00528840
+    virtual void LockFreeMap_unsigned_int_NiPointer_ExteriorCellLoaderTask_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<class AnimIdle *, class NiPointer<class QueuedAnimIdle> >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_AnimIdle_NiPointer_QueuedAnimIdle_LockFreeMapIterator_v0(); // 0x00449bd0 FUN_00449bd0
+    virtual void LockFreeMap_AnimIdle_NiPointer_QueuedAnimIdle_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<class MobileObject *, class NiPointer<class LipTask> >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_MobileObject_NiPointer_LipTask_LockFreeMapIterator_v0(); // 0x00906130 FUN_00906130
+    virtual void LockFreeMap_MobileObject_NiPointer_LipTask_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<class PathingRequest *, class PathingTaskData *>::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_PathingRequest_PathingTaskData_LockFreeMapIterator_v0(); // 0x006ebe60 FUN_006ebe60
+    virtual void LockFreeMap_PathingRequest_PathingTaskData_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<class TESObjectREFR *, class NiPointer<class QueuedHelmet> >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedHelmet_LockFreeMapIterator_v0(); // 0x00449c00 FUN_00449c00
+    virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedHelmet_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<class TESObjectREFR *, class NiPointer<class QueuedReference> >::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedReference_LockFreeMapIterator_v0(); // 0x00449ba0 FUN_00449ba0
+    virtual void LockFreeMap_TESObjectREFR_NiPointer_QueuedReference_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<char const *, class KFModel *>::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_char_const_KFModel_LockFreeMapIterator_v0(); // 0x00449b70 FUN_00449b70
+    virtual void LockFreeMap_char_const_KFModel_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeMap<char const *, class Model *>::LockFreeMapIterator
+{
+  public:
+    LockFreeMapIterator();
+    virtual void LockFreeMap_char_const_Model_LockFreeMapIterator_v0(); // 0x00449b10 FUN_00449b10
+    virtual void LockFreeMap_char_const_Model_LockFreeMapIterator_v1(); // 0x00528820 ClearField
+};
+
+class LockFreeStringMap<class KFModel *>::LockFreeStringMapIterator : public LockFreeMap<char const *, class KFModel *>::LockFreeMapIterator
+{
+  public:
+    LockFreeStringMapIterator();
+    virtual void LockFreeMap_char_const_KFModel_LockFreeMapIterator_v0(); // 0x00449b40 FUN_00449b40
+    virtual void LockFreeMap_char_const_KFModel_LockFreeMapIterator_v1(); // 0x00449920 UpdateFields_00449920
+};
+
+class LockFreeStringMap<class Model *>::LockFreeStringMapIterator : public LockFreeMap<char const *, class Model *>::LockFreeMapIterator
+{
+  public:
+    LockFreeStringMapIterator();
+    virtual void LockFreeMap_char_const_Model_LockFreeMapIterator_v0(); // 0x00449ae0 DestroyModelLoader
+    virtual void LockFreeMap_char_const_Model_LockFreeMapIterator_v1(); // 0x00449920 UpdateFields_00449920
 };
 
 class LockPickMenu : public Menu
@@ -27755,6 +28186,23 @@ class PackageUpdateTaskData : public MobileObjectTaskletData
     virtual void MobileObjectTaskletData_v6(); // 0x008c8ff0 RunPackageUpdateTask
 };
 
+class hkObjectCopier : public hkReferencedObject
+{
+  public:
+    hkObjectCopier();
+    virtual void hkBaseObject_v0(); // 0x00e049d0 FUN_00e049d0
+    virtual void hkObjectCopier_v3(); // 0x00e04920 hkObjectCopier_copyObject
+    virtual void hkObjectCopier_v4(); // 0x00e032d0 hkObjectCopier_areMembersCompatible
+    virtual void hkObjectCopier_v5(); // 0x00dc1660 Object_ReturnArgument_00dc1660
+};
+
+class PackfileObjectCopier : public hkObjectCopier
+{
+  public:
+    PackfileObjectCopier();
+    virtual void hkObjectCopier_v4(); // 0x00dc1100 IsMemberCompatible
+};
+
 class NiTexturingProperty::ParallaxMap : public NiTexturingProperty::Map
 {
   public:
@@ -28791,14 +29239,6 @@ class SystemColorManager::SoftSystemColor : public SystemColorManager::SystemCol
     virtual void SystemColorManager_SystemColor_v1(); // 0x00719320 GetColor
     virtual void SystemColorManager_SystemColor_v2(); // 0x00719340 SetValue
     virtual void SystemColorManager_SystemColor_v4(); // 0x008d0360 GetBooleanValue
-};
-
-class hkpRayHitCollector
-{
-  public:
-    hkpRayHitCollector();
-    virtual void hkpRayHitCollector_v0() = 0;
-    virtual void hkpRayHitCollector_v1(); // 0x004a3b00 DestroyAndFree
 };
 
 class hkpClosestRayHitCollector : public hkpRayHitCollector
@@ -33028,6 +33468,7 @@ class hkpConvexVerticesShape : public hkpConvexShape
 {
   public:
     hkpConvexVerticesShape();
+    struct FourVectors;
     virtual void hkBaseObject_v0(); // 0x00d5a4e0 FUN_00d5a4e0
     virtual void hkpShape_v3(); // 0x00c9e1f0 ConvexMaximumProjection
     virtual void hkpShape_v5(); // 0x00b606e0 ThisCall_Ret1
@@ -33108,6 +33549,70 @@ class hkCpuJobThreadPool : public hkJobThreadPool
     virtual void hkJobThreadPool_v7(); // 0x00d2d330 hkCpuJobThreadPool_setNumThreads
     virtual void hkJobThreadPool_v8(); // 0x00d2d2c0 hkCpuJobThreadPool_appendTimerData
     virtual void hkJobThreadPool_v9(); // 0x00d2ced0 PerformVoidOperation
+};
+
+class hkpBroadPhaseCastCollector
+{
+  public:
+    hkpBroadPhaseCastCollector();
+    virtual void hkpBroadPhaseCastCollector_v0(); // 0x00c664e0
+    virtual void hkpBroadPhaseCastCollector_v1() = 0;
+};
+
+class hkKdTreeCastCollector
+{
+  public:
+    hkKdTreeCastCollector();
+    virtual void hkKdTreeCastCollector_v0(); // 0x00d08350
+    virtual void hkKdTreeCastCollector_v1() = 0;
+    virtual void hkKdTreeCastCollector_v2() = 0;
+    virtual void hkKdTreeCastCollector_v3() = 0;
+};
+
+class hkCpuWorldGetClosestPointsCollector : public hkpBroadPhaseCastCollector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector, public hkKdTreeCastCollector
+{
+  public:
+    hkCpuWorldGetClosestPointsCollector();
+    virtual void hkpBroadPhaseCastCollector_v0(); // 0x00df6dd0
+    virtual void hkpBroadPhaseCastCollector_v1(); // 0x00df6af0 GetHelperResultForOffset
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00df6db0 FUN_00df6db0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1(); // 0x00df6b10 HandleEvent
+    virtual void hkKdTreeCastCollector_v0(); // 0x00df6dc0 AdjustThisAndForward_00df6dc0
+    virtual void hkKdTreeCastCollector_v1(); // 0x00df6b30 hkCpuWorldGetClosestPointsCollector_addMidPhaseHit
+    virtual void hkKdTreeCastCollector_v2(); // 0x00df6a40 hkCpuWorldGetClosestPointsCollector_hasHit
+    virtual void hkKdTreeCastCollector_v3(); // 0x00df6a30 EvaluateValue_00df6a30
+};
+
+class hkCpuWorldLinearCastCollector : public hkpBroadPhaseCastCollector, public hkKdTreeCastCollector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>::Collector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector
+{
+  public:
+    hkCpuWorldLinearCastCollector();
+    virtual void hkpBroadPhaseCastCollector_v0(); // 0x00df71d0
+    virtual void hkpBroadPhaseCastCollector_v1(); // 0x00df7320 ProcessAndReturnValue_00df7320
+    virtual void hkKdTreeCastCollector_v0(); // 0x00df7190 FUN_00df7190
+    virtual void hkKdTreeCastCollector_v1(); // 0x00df7300 SetResultTrue
+    virtual void hkKdTreeCastCollector_v2(); // 0x00df7210 hkCpuWorldLinearCastCollector_hasHit
+    virtual void hkKdTreeCastCollector_v3(); // 0x00df71c0 GetValue_00df71c0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v0(); // 0x00df71a0 AdjustThisAndForward_00df71a0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v1(); // 0x00df72c0 ForwardToBase
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00df71b0 FUN_00df71b0
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1(); // 0x00df72e0 hkCpuWorldLinearCastCollector_addLeaf
+};
+
+class hkCpuWorldRayCastCollector : public hkpBroadPhaseCastCollector, public hkKdTreeCastCollector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>::Collector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector
+{
+  public:
+    hkCpuWorldRayCastCollector();
+    virtual void hkpBroadPhaseCastCollector_v0(); // 0x00df9470 FUN_00df9470
+    virtual void hkpBroadPhaseCastCollector_v1(); // 0x00df8d60 hkCpuWorldRayCastCollector_addBroadPhaseHandle
+    virtual void hkKdTreeCastCollector_v0(); // 0x00df8940
+    virtual void hkKdTreeCastCollector_v1(); // 0x00df8d90 hkCpuWorldRayCastCollector_addMidPhaseHit
+    virtual void hkKdTreeCastCollector_v2(); // 0x00df8910 CopyValue
+    virtual void hkKdTreeCastCollector_v3(); // 0x00df8920 GetValue_00df8920
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v0(); // 0x00df8950 FUN_00df8950
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v1(); // 0x00df8db0 GetResult
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00df8930 FUN_00df8930
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1(); // 0x00df8dd0 hkCpuWorldRayCastCollector_addLeaf
 };
 
 class hkCrc32StreamWriter : public hkStreamWriter
@@ -33414,7 +33919,8 @@ class hkDynamicClassNameRegistry : public hkClassNameRegistry
     virtual void hkDynamicClassNameRegistry_v8(); // 0x00d47a50 AddNames
     virtual void hkDynamicClassNameRegistry_v9(); // 0x00d47eb0 AddEntitiesFromSource
     virtual void hkDynamicClassNameRegistry_v10(); // 0x00d47ad0 ProcessRegistryEntries
-    char data[21];
+    char data[19];
+    struct Empty {} last;     // a parent without members starts one byte after a class that ends in an empty one
 };
 
 class hkDefaultClassNameRegistry : public hkDynamicClassNameRegistry, public hkSingleton<class hkDefaultClassNameRegistry>
@@ -33551,6 +34057,21 @@ class hkDummySingleton : public hkReferencedObject, public hkSingleton<class hkD
     virtual void hkDummySingleton_v3(); // 0x00a29680 Object_DoNothing
 };
 
+class hkEntitySelectorAll : public hkpSaveContactPointsUtil::EntitySelector
+{
+  public:
+    hkEntitySelectorAll();
+    virtual void hkpSaveContactPointsUtil_EntitySelector_v1(); // 0x00d46c90 NiPoint3Interpolator_ReturnOne
+};
+
+class hkEntitySelectorListed : public hkpSaveContactPointsUtil::EntitySelector
+{
+  public:
+    hkEntitySelectorListed();
+    virtual void hkpSaveContactPointsUtil_EntitySelector_v0(); // 0x00dce8f0
+    virtual void hkpSaveContactPointsUtil_EntitySelector_v1(); // 0x00dce8d0 GetValueOrDefault
+};
+
 class hkOstream : public hkReferencedObject
 {
   public:
@@ -33680,16 +34201,6 @@ class hkKdTreeBundleCastCollector
     virtual void hkKdTreeBundleCastCollector_v0(); // 0x00d979a0
     virtual void hkKdTreeBundleCastCollector_v1() = 0;
     virtual void hkKdTreeBundleCastCollector_v2() = 0;
-};
-
-class hkKdTreeCastCollector
-{
-  public:
-    hkKdTreeCastCollector();
-    virtual void hkKdTreeCastCollector_v0(); // 0x00d08350
-    virtual void hkKdTreeCastCollector_v1() = 0;
-    virtual void hkKdTreeCastCollector_v2() = 0;
-    virtual void hkKdTreeCastCollector_v3() = 0;
 };
 
 class hkKdTreeCollidableRayBundleCaster : public hkKdTreeBundleCastCollector
@@ -33889,6 +34400,7 @@ class hkMemoryResourceHandle : public hkResourceHandle
 {
   public:
     hkMemoryResourceHandle();
+    struct ExternalLink;
     virtual void hkBaseObject_v0(); // 0x00e2f210 FUN_00e2f210
     virtual void hkResourceBase_v3(); // 0x00e7cd40 Ret0
     virtual void hkResourceBase_v4(); // 0x00e2df40 hkMemoryResourceHandle_getName
@@ -34021,27 +34533,6 @@ class hkNormalTriangleShape : public hkpTriangleShape
   public:
     hkNormalTriangleShape();
     virtual void hkNormalTriangleShape_v18(); // 0x00d212d0 hkNormalTriangleShape_castRay
-};
-
-class hkObjectCopier : public hkReferencedObject
-{
-  public:
-    hkObjectCopier();
-    virtual void hkBaseObject_v0(); // 0x00e049d0 FUN_00e049d0
-    virtual void hkObjectCopier_v3(); // 0x00e04920 hkObjectCopier_copyObject
-    virtual void hkObjectCopier_v4(); // 0x00e032d0 hkObjectCopier_areMembersCompatible
-    virtual void hkObjectCopier_v5(); // 0x00dc1660 Object_ReturnArgument_00dc1660
-};
-
-class hkResource : public hkReferencedObject
-{
-  public:
-    hkResource();
-    virtual void hkResource_v3() = 0;
-    virtual void hkResource_v4() = 0;
-    virtual void hkResource_v5() = 0;
-    virtual void hkResource_v6() = 0;
-    virtual void hkResource_v7() = 0;
 };
 
 class hkObjectResource : public hkResource
@@ -34424,6 +34915,7 @@ class hkTraceStream : public hkReferencedObject, public hkSingleton<class hkTrac
 {
   public:
     hkTraceStream();
+    struct Title;
     virtual void hkBaseObject_v0(); // 0x00dfd130 FUN_00dfd130
 };
 
@@ -34554,6 +35046,7 @@ class hkaDeltaCompressedAnimation : public hkaAnimation
 {
   public:
     hkaDeltaCompressedAnimation();
+    struct QuantizationFormat;
     virtual void hkBaseObject_v0(); // 0x00dfbb80 ReleaseBuffer
     virtual void hkaAnimation_v3(); // 0x00e34a60 DispatchToSections
     virtual void hkaAnimation_v4(); // 0x00e359f0 hkaDeltaCompressedAnimation_samplePartialTracks
@@ -34614,6 +35107,7 @@ class hkaMeshBinding : public hkReferencedObject
 {
   public:
     hkaMeshBinding();
+    struct Mapping;
     virtual void hkBaseObject_v0(); // 0x00e34920 FUN_00e34920
 };
 
@@ -34629,6 +35123,7 @@ class hkaSkeleton : public hkReferencedObject
 {
   public:
     hkaSkeleton();
+    struct LocalFrameOnBone;
     virtual void hkBaseObject_v0(); // 0x00c7e970 FUN_00c7e970
 };
 
@@ -34643,6 +35138,8 @@ class hkaSplineCompressedAnimation : public hkaAnimation
 {
   public:
     hkaSplineCompressedAnimation();
+    struct AnimationCompressionParams;
+    struct TrackCompressionParams;
     virtual void hkBaseObject_v0(); // 0x00dfb8e0 FUN_00dfb8e0
     virtual void hkaAnimation_v3(); // 0x00e32ee0 hkaSplineCompressedAnimation_sampleTracks
     virtual void hkaAnimation_v4(); // 0x00e340e0 hkaSplineCompressedAnimation_samplePartialTracks
@@ -34658,6 +35155,8 @@ class hkaWaveletCompressedAnimation : public hkaAnimation
 {
   public:
     hkaWaveletCompressedAnimation();
+    struct CompressionParams;
+    struct QuantizationFormat;
     virtual void hkBaseObject_v0(); // 0x00dfb7e0 ClearAndNotify
     virtual void hkaAnimation_v3(); // 0x00e2f8e0 hkaWaveletCompressedAnimation_sampleTracks
     virtual void hkaAnimation_v4(); // 0x00e30980 hkaWaveletCompressedAnimation_samplePartialTracks
@@ -34676,12 +35175,6 @@ class hkgpConvexHull : public hkReferencedObject
   public:
     hkgpConvexHull();
     virtual void hkBaseObject_v0(); // 0x00d7f060 FUN_00d7f060
-};
-
-class hkgpTriangulatorBase : public hkReferencedObject
-{
-  public:
-    hkgpTriangulatorBase();
 };
 
 class hkpBroadPhase : public hkReferencedObject
@@ -34794,6 +35287,16 @@ class hkpAabbPhantom : public hkpPhantom
     virtual void hkpPhantom_v10(); // 0x00cf2bb0 SortIfDirty
     virtual void hkpPhantom_v11(); // 0x00cf2d50 Clone
     virtual void hkpPhantom_v13(); // 0x00cf2c50 ClearOverlapsIfEmpty
+};
+
+class hkpAabbTreeCollidableRaycaster : public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb, unsigned short>::Collector, public hkAabbTreeQueryUtils<struct hkAabbTreeData::hkAabbTreeAabb16, unsigned short>::Collector
+{
+  public:
+    hkpAabbTreeCollidableRaycaster();
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v0(); // 0x00d9a270
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb_unsigned_short_Collector_v1(); // 0x00d9a220 addLeaf
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v0(); // 0x00d9a260 AdjustThisAndForward_00d9a260
+    virtual void hkAabbTreeQueryUtils_hkAabbTreeData_hkAabbTreeAabb16_unsigned_short_Collector_v1(); // 0x00d9a240 addLeaf_00d9a240
 };
 
 class hkpTreeWorldManager : public hkReferencedObject
@@ -34932,6 +35435,7 @@ class hkpBallAndSocketConstraintData : public hkpConstraintData
 {
   public:
     hkpBallAndSocketConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00d541d0 hkpBallAndSocketConstraintData_setMaxLinearImpulse
     virtual void hkpConstraintData_v4(); // 0x00d541e0 hkpBallAndSocketConstraintData_getMaxLinearImpulse
@@ -34981,6 +35485,7 @@ class hkpBallSocketChainData : public hkpConstraintChainData
 {
   public:
     hkpBallSocketChainData();
+    struct ConstraintInfo;
     virtual void hkBaseObject_v0(); // 0x00d54150 DestroyAndFree
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -35128,14 +35633,6 @@ class hkpBroadPhaseBorderListener : public hkReferencedObject, public hkpBroadPh
     virtual void hkpBroadPhaseListener_v0(); // 0x00c98240 AdjustThisAndForward_00c98240
     virtual void hkpBroadPhaseListener_v1(); // 0x00cf6ea0 DispatchPairByType
     virtual void hkpBroadPhaseListener_v2(); // 0x00cf6f10 Hkpbroadphaseborderlistener_UpdateState_00cf6f10
-};
-
-class hkpBroadPhaseCastCollector
-{
-  public:
-    hkpBroadPhaseCastCollector();
-    virtual void hkpBroadPhaseCastCollector_v0(); // 0x00c664e0
-    virtual void hkpBroadPhaseCastCollector_v1() = 0;
 };
 
 class hkpBroadphaseViewer : public hkpWorldViewerBase, private hkpWorldPostSimulationListener
@@ -35341,6 +35838,9 @@ class hkpCompressedMeshShape : public hkpShapeCollection
 {
   public:
     hkpCompressedMeshShape();
+    struct BigTriangle;
+    class Chunk;
+    struct ConvexPiece;
     virtual void hkBaseObject_v0(); // 0x00e3deb0 FUN_00e3deb0
     virtual void hkReferencedObject_v2(); // 0x00e3c9c0 hkpCompressedMeshShape_calcContentStatistics
     virtual void hkpShape_v6(); // 0x00e3c9d0 hkpCompressedMeshShape_ReturnConstant_0xF0
@@ -35389,6 +35889,7 @@ class hkpConstraintInstance : public hkReferencedObject
 {
   public:
     hkpConstraintInstance();
+    class SmallArraySerializeOverrideType;
     virtual void hkBaseObject_v0(); // 0x00cf4160 FUN_00cf4160
     virtual void hkpConstraintInstance_v3(); // 0x00cf2f90 nullsub_55
     virtual void hkpConstraintInstance_v4(); // 0x00cf3090 vf04
@@ -35771,6 +36272,9 @@ class hkpEntity : public hkpWorldObject
 {
   public:
     hkpEntity();
+    struct ExtendedListeners;
+    class SmallArraySerializeOverrideType;
+    struct SpuCollisionCallback;
     virtual void hkBaseObject_v0(); // 0x00c9d490 deleteEntity
     virtual void hkReferencedObject_v2(); // 0x00c9c400 CollectStats
     virtual void hkpWorldObject_v4(); // 0x00e7cd40 Ret0
@@ -35925,6 +36429,7 @@ class hkpHingeConstraintData : public hkpConstraintData
 {
   public:
     hkpHingeConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00cbe190 setMaxLinearImpulse
     virtual void hkpConstraintData_v4(); // 0x00cbe1a0 getMaxLinearImpulse
@@ -35945,6 +36450,7 @@ class hkpHingeLimitsData : public hkpConstraintData
 {
   public:
     hkpHingeLimitsData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36014,6 +36520,7 @@ class hkpLimitedHingeConstraintData : public hkpConstraintData
 {
   public:
     hkpLimitedHingeConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00cb9220 DeleteLimitedHinge
     virtual void hkpConstraintData_v3(); // 0x00cb8a70 vf03
     virtual void hkpConstraintData_v4(); // 0x00cb8a80 vf04
@@ -36069,6 +36576,7 @@ class hkpListShape : public hkpShapeCollection
 {
   public:
     hkpListShape();
+    struct ChildInfo;
     virtual void hkBaseObject_v0(); // 0x00cf5890 Destroy
     virtual void hkReferencedObject_v2(); // 0x00cf5440 AddChildObjectsToCollector
     virtual void hkpShape_v6(); // 0x00cf50c0 hkpListShape_calcSizeForSpu
@@ -36158,6 +36666,7 @@ class hkpMoppCode : public hkReferencedObject
 {
   public:
     hkpMoppCode();
+    struct CodeInfo;
     virtual void hkBaseObject_v0(); // 0x00538f80 DeleteThis
 };
 
@@ -36276,6 +36785,7 @@ class hkpMultiRayShape : public hkpShape
 {
   public:
     hkpMultiRayShape();
+    struct Ray;
     virtual void hkBaseObject_v0(); // 0x00dfd130 FUN_00dfd130
     virtual void hkReferencedObject_v2(); // 0x00e3c620 calcContentStatistics
     virtual void hkpShape_v7(); // 0x00e3c800 CalculateAabb
@@ -36495,6 +37005,7 @@ class hkpPointToPlaneConstraintData : public hkpConstraintData
 {
   public:
     hkpPointToPlaneConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36515,6 +37026,7 @@ class hkpPoweredChainData : public hkpConstraintChainData
 {
   public:
     hkpPoweredChainData();
+    struct ConstraintInfo;
     virtual void hkBaseObject_v0(); // 0x00e3c210
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36536,6 +37048,8 @@ class hkpPoweredChainMapper : public hkReferencedObject
 {
   public:
     hkpPoweredChainMapper();
+    struct LinkInfo;
+    struct Target;
     virtual void hkBaseObject_v0(); // 0x00dfc540 FUN_00dfc540
 };
 
@@ -36543,6 +37057,7 @@ class hkpPrismaticConstraintData : public hkpConstraintData
 {
   public:
     hkpPrismaticConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00d4ffd0 DestroyObject
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36575,6 +37090,7 @@ class hkpPulleyConstraintData : public hkpConstraintData
 {
   public:
     hkpPulleyConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36595,6 +37111,7 @@ class hkpRagdollConstraintData : public hkpConstraintData
 {
   public:
     hkpRagdollConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00cdf530
     virtual void hkpConstraintData_v3(); // 0x00cde960 vf03
     virtual void hkpConstraintData_v4(); // 0x00cde970 vf04
@@ -36615,6 +37132,7 @@ class hkpRagdollLimitsData : public hkpConstraintData
 {
   public:
     hkpRagdollLimitsData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36716,6 +37234,7 @@ class hkpRotationalConstraintData : public hkpConstraintData
 {
   public:
     hkpRotationalConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36750,6 +37269,7 @@ class hkpSerializedDisplayRbTransforms : public hkReferencedObject
 {
   public:
     hkpSerializedDisplayRbTransforms();
+    struct DisplayTransformPair;
     virtual void hkBaseObject_v0(); // 0x00dfc490 FUN_00dfc490
 };
 
@@ -36823,6 +37343,7 @@ class hkpSimpleMeshShape : public hkpShapeCollection
 {
   public:
     hkpSimpleMeshShape();
+    struct Triangle;
     virtual void hkBaseObject_v0(); // 0x00dfd080
     virtual void hkReferencedObject_v2(); // 0x00e3c4e0 calcContentStatistics
     virtual void hkpShape_v7(); // 0x00e3c270 hkpSimpleMeshShape_getAabb
@@ -36838,6 +37359,7 @@ class hkpSimpleShapePhantom : public hkpShapePhantom
 {
   public:
     hkpSimpleShapePhantom();
+    struct CollisionDetail;
     virtual void hkBaseObject_v0(); // 0x00d1f9c0 FUN_00d1f9c0
     virtual void hkReferencedObject_v2(); // 0x00d1f620 CollectStatistics
     virtual void hkpPhantom_v5(); // 0x00d1f220 Object_ReturnOne_00d1f220
@@ -36968,6 +37490,7 @@ class hkpStiffSpringChainData : public hkpConstraintChainData
 {
   public:
     hkpStiffSpringChainData();
+    struct ConstraintInfo;
     virtual void hkBaseObject_v0(); // 0x00e3b4a0 DestroyAndFree
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -36989,6 +37512,7 @@ class hkpStiffSpringConstraintData : public hkpConstraintData
 {
   public:
     hkpStiffSpringConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -37224,6 +37748,7 @@ class hkpVehicleData : public hkReferencedObject
 {
   public:
     hkpVehicleData();
+    struct WheelComponentParams;
     virtual void hkBaseObject_v0(); // 0x00dfc1e0
     virtual void hkpVehicleData_v3(); // 0x00e39ab0 hkpVehicleData_init
 };
@@ -37265,6 +37790,7 @@ class hkpVehicleDefaultBrake : public hkpVehicleBrake
 {
   public:
     hkpVehicleDefaultBrake();
+    struct WheelBrakingProperties;
     virtual void hkBaseObject_v0(); // 0x00dfc080 DestroyAndFree
     virtual void hkpVehicleBrake_v3(); // 0x00e398c0 UpdateBraking
 };
@@ -37305,6 +37831,7 @@ class hkpVehicleSuspension : public hkReferencedObject
 {
   public:
     hkpVehicleSuspension();
+    struct SuspensionWheelParameters;
     virtual void hkpVehicleSuspension_v3() = 0;
 };
 
@@ -37312,6 +37839,7 @@ class hkpVehicleDefaultSuspension : public hkpVehicleSuspension
 {
   public:
     hkpVehicleDefaultSuspension();
+    struct WheelSpringSuspensionParameters;
     virtual void hkBaseObject_v0(); // 0x00dfbff0
     virtual void hkpVehicleSuspension_v3(); // 0x00e397f0 CalculateSuspensionForces
 };
@@ -37375,6 +37903,7 @@ class hkpVehicleInstance : public hkpUnaryAction
 {
   public:
     hkpVehicleInstance();
+    struct WheelInfo;
     virtual void hkBaseObject_v0(); // 0x00dfbe50 DeleteVehicleInstance
     virtual void hkpAction_v3(); // 0x00e392f0 hkpVehicleInstance_applyAction
     virtual void hkpAction_v5(); // 0x00e36f50 hkpVehicleInstance_getPhantoms
@@ -37422,6 +37951,7 @@ class hkpVehicleLinearCastWheelCollide : public hkpVehicleWheelCollide
 {
   public:
     hkpVehicleLinearCastWheelCollide();
+    struct WheelState;
     virtual void hkBaseObject_v0(); // 0x00dfbd80 FUN_00dfbd80
     virtual void hkpVehicleWheelCollide_v3(); // 0x00e36cc0 InitializeWheelCollisions
     virtual void hkpVehicleWheelCollide_v4(); // 0x00e361b0 UpdateAllWheels
@@ -37510,6 +38040,7 @@ class hkpWheelConstraintData : public hkpConstraintData
 {
   public:
     hkpWheelConstraintData();
+    struct Atoms;
     virtual void hkBaseObject_v0(); // 0x00de10b0
     virtual void hkpConstraintData_v3(); // 0x00a89af0 nullsub_3
     virtual void hkpConstraintData_v4(); // 0x00ca98e0 hkpConstraintData_getMaxLinearImpulse
@@ -37611,6 +38142,7 @@ class hkxEnum : public hkReferencedObject
 {
   public:
     hkxEnum();
+    struct Item;
     virtual void hkBaseObject_v0(); // 0x00dfdcf0 FUN_00dfdcf0
 };
 
@@ -37618,6 +38150,7 @@ class hkxEnvironment : public hkReferencedObject
 {
   public:
     hkxEnvironment();
+    struct Variable;
     virtual void hkBaseObject_v0(); // 0x00e3f8a0 FUN_00e3f8a0
 };
 
@@ -37639,6 +38172,7 @@ class hkxMaterial : public hkxAttributeHolder
 {
   public:
     hkxMaterial();
+    struct TextureStage;
     virtual void hkBaseObject_v0(); // 0x00dfd9e0 FUN_00dfd9e0
 };
 
@@ -37674,6 +38208,7 @@ class hkxNode : public hkxAttributeHolder
 {
   public:
     hkxNode();
+    struct AnnotationData;
     virtual void hkBaseObject_v0(); // 0x00dfd900 FUN_00dfd900
 };
 
@@ -37751,6 +38286,7 @@ class hkxVertexBuffer : public hkReferencedObject
 {
   public:
     hkxVertexBuffer();
+    struct VertexData;
     virtual void hkBaseObject_v0(); // 0x00e3e7b0 DeleteThis
 };
 

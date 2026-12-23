@@ -2,12 +2,7 @@
 #include "classes.h"
 
 BSSimpleArray<class BGSHeadPart *, 1024>::BSSimpleArray() {} // 0x0104ab04
-TESQuest::TESQuest() {} // 0x0104abf8
-TESRace::TESRace() {} // 0x0104b458
 BGSTextureModel::BGSTextureModel() {} // 0x0104b5f8
-TESReputation::TESReputation() {} // 0x0104b9d8
-TESSkill::TESSkill() {} // 0x0104cbd4
-TESTopic::TESTopic() {} // 0x0104d188
 TopicInfoArray::TopicInfoArray() {} // 0x0104d338
 NiTLargeArray<class TESTopicInfo *, class NiTMallocInterface<class TESTopicInfo *> >::NiTLargeArray() {} // 0x0104d448
 NiTLargePrimitiveArray<class TESTopicInfo *>::NiTLargePrimitiveArray() {} // 0x0104d450
@@ -106,7 +101,6 @@ bhkPCollisionObject::bhkPCollisionObject() {} // 0x01066b94
 bhkMultiSphereShape::bhkMultiSphereShape() {} // 0x01066c5c
 bhkTransformShape::bhkTransformShape() {} // 0x01066d44
 bhkCapsuleShape::bhkCapsuleShape() {} // 0x01066e2c
-ActorValueInfo::ActorValueInfo() {} // 0x010679dc
 TESPackage::TESPackage() {} // 0x0106847c
 TESAmbushPackageData::TESAmbushPackageData() {} // 0x01068860
 TESPackageData::TESPackageData() {} // 0x01068884

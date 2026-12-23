@@ -24,8 +24,6 @@ CEnumPins::CEnumPins() {} // 0x01093c50
 CEnumMediaTypes::CEnumMediaTypes() {} // 0x01093c74
 CMediaSample::CMediaSample() {} // 0x01093c9c
 CMemAllocator::CMemAllocator() {} // 0x01093cf8
-CAsyncOutputPin::CAsyncOutputPin() {} // 0x01093d84
-CAsyncReader::CAsyncReader() {} // 0x01093e54
 TileText::TileText() {} // 0x01094878
 Tile3D::Tile3D() {} // 0x010948ac
 Tile::FloatAction::FloatAction() {} // 0x01094c2c

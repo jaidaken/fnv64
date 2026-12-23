@@ -34,7 +34,6 @@ NiTPointerMap<unsigned int, class BSSoundHandle *>::NiTPointerMap() {} // 0x0107
 NiTMapBase<class NiTPointerAllocator<unsigned int>, unsigned int, class BSSoundHandle *>::NiTMapBase() {} // 0x0107ca64
 CBSAStream::CBSAStream() {} // 0x0107cb4c
 CAsyncStream::CAsyncStream() {} // 0x0107cb6c
-CBSAReader::CBSAReader() {} // 0x0107cd54
 RadioConvTask::RadioConvTask() {} // 0x0107cf18
 NiTPointerMap<int, unsigned int>::NiTPointerMap() {} // 0x0107d9c4
 NiTMapBase<class NiTPointerAllocator<unsigned int>, int, unsigned int>::NiTMapBase() {} // 0x0107d9e4

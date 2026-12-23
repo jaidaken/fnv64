@@ -6,7 +6,6 @@ NiTArray<class NiAdditionalGeometryData::NiAGDDataBlock *, class NiTMallocInterf
 NiTPrimitiveArray<class NiAdditionalGeometryData::NiAGDDataBlock *>::NiTPrimitiveArray() {} // 0x0102e474
 NiTMapBase<class NiTPointerAllocator<unsigned int>, unsigned int, class TESGrassAreaParam **>::NiTMapBase() {} // 0x0102e47c
 TESLandTexture::TESLandTexture() {} // 0x0102e6c4
-TESObjectCELL::TESObjectCELL() {} // 0x0102e9a0
 CheckWithinMultiBoundTask::CheckWithinMultiBoundTask() {} // 0x0102ee48
 hkpWorldCinfo::hkpWorldCinfo() {} // 0x0102f0ec
 TESWindListener::TESWindListener() {} // 0x0102f10c
@@ -50,10 +49,7 @@ NiTPointerMap<unsigned int, bool>::NiTPointerMap() {} // 0x01030f8c
 NiTPrimitiveArray<struct BSAnimNoteReceiver::BSAnimNoteReceiverType *>::NiTPrimitiveArray() {} // 0x01030fac
 NiTMapBase<class NiTPointerAllocator<unsigned int>, class TESObjectREFR *, bool>::NiTMapBase() {} // 0x01030fb4
 NiTMapBase<class NiTPointerAllocator<unsigned int>, unsigned int, bool>::NiTMapBase() {} // 0x01030fd4
-TESWaterForm::TESWaterForm() {} // 0x010313dc
-TESWeather::TESWeather() {} // 0x01031674
 TESImageSpaceModifiableCountForm<6>::TESImageSpaceModifiableCountForm() {} // 0x01031838
-TESWorldSpace::TESWorldSpace() {} // 0x01031928
 NiTPointerMap<unsigned int, class BSSimpleList<class TESObjectREFR *> *>::NiTPointerMap() {} // 0x01031fac
 NiTMap<class TESFile *, struct TESWorldSpace::OFFSET_DATA *>::NiTMap() {} // 0x01031fcc
 NiTPointerMap<int, class TESObjectCELL *>::NiTPointerMap() {} // 0x01031fec
@@ -65,31 +61,16 @@ BGSCameraPath::BGSCameraPath() {} // 0x0103245c
 NiFormArray::NiFormArray() {} // 0x010326fc
 NiTArray<class BGSCameraPath *, class NiTMallocInterface<class BGSCameraPath *> >::NiTArray() {} // 0x01032748
 NiTPrimitiveArray<class BGSCameraPath *>::NiTPrimitiveArray() {} // 0x01032750
-BGSCameraShot::BGSCameraShot() {} // 0x010327b8
 BGSDefaultObjectManager::BGSDefaultObjectManager() {} // 0x01032dc4
-BGSImpactData::BGSImpactData() {} // 0x01032f44
-BGSImpactDataSet::BGSImpactDataSet() {} // 0x01033224
 BSMap<class BGSImpactData *, class BGSImpactData *>::BSMap() {} // 0x01033470
 BSMapBase<class BGSImpactData *, class BGSImpactData *>::BSMapBase() {} // 0x01033490
 BGSListForm::BGSListForm() {} // 0x010334b4
-BGSMenuIcon::BGSMenuIcon() {} // 0x01033634
-BGSMessage::BGSMessage() {} // 0x01033794
-BGSMusicType::BGSMusicType() {} // 0x01033964
 TESSoundFile::TESSoundFile() {} // 0x01033ab8
 BGSRadiationStage::BGSRadiationStage() {} // 0x01033b34
 BGSTextureSet::BGSTextureSet() {} // 0x01033c7c
-MediaLocationController::MediaLocationController() {} // 0x010340ac
-MediaSet::MediaSet() {} // 0x010342d8
-TESAmmoEffect::TESAmmoEffect() {} // 0x01034484
-TESCaravanCard::TESCaravanCard() {} // 0x010346d4
-TESCaravanMoney::TESCaravanMoney() {} // 0x01034910
-TESCaravanDeck::TESCaravanDeck() {} // 0x01034b38
 hkpClosestRayHitCollector::hkpClosestRayHitCollector() {} // 0x01034ec4
 TESGlobal::TESGlobal() {} // 0x01036524
-TESLoadScreen::TESLoadScreen() {} // 0x01036694
 TESLoadScreenType::TESLoadScreenType() {} // 0x01036854
-TESRecipeCategory::TESRecipeCategory() {} // 0x010369c8
-TESRecipe::TESRecipe() {} // 0x01036b18
 Script::Script() {} // 0x01037094
 MobIterOperator::MobIterOperator() {} // 0x0103cf5c
 NiTArray<class NiPointer<class NiTexture>, class NiTNewInterface<class NiPointer<class NiTexture> > >::NiTArray() {} // 0x0103d3e8
@@ -103,25 +84,18 @@ NiTPrimitiveArray<char const *>::NiTPrimitiveArray() {} // 0x0103d420
 BSSimpleArray<class TESObjectREFR *, 1024>::BSSimpleArray() {} // 0x0103d428
 BSSimpleArray<class NavMeshInfo const *, 1024>::BSSimpleArray() {} // 0x0103d43c
 BSSimpleArray<class TESNPC *, 1024>::BSSimpleArray() {} // 0x0103d450
-TESSound::TESSound() {} // 0x01044fe4
 BGSBodyPart::BGSBodyPart() {} // 0x01045404
 TESModelPSA::TESModelPSA() {} // 0x0104540c
-BGSBodyPartData::BGSBodyPartData() {} // 0x010454c4
 BGSEntryPointFunctionDataOneValue::BGSEntryPointFunctionDataOneValue() {} // 0x010462c0
 BGSEntryPointFunctionData::BGSEntryPointFunctionData() {} // 0x010462e0
 BGSEntryPointFunctionDataTwoValue::BGSEntryPointFunctionDataTwoValue() {} // 0x01046300
 BGSEntryPointFunctionDataLeveledList::BGSEntryPointFunctionDataLeveledList() {} // 0x01046320
 BGSEntryPointFunctionDataActivateChoice::BGSEntryPointFunctionDataActivateChoice() {} // 0x01046340
-BGSHeadPart::BGSHeadPart() {} // 0x0104647c
-BGSIdleMarker::BGSIdleMarker() {} // 0x01046638
-BGSNote::BGSNote() {} // 0x01046808
 BGSPerkEntry::BGSPerkEntry() {} // 0x01046b48
 BGSQuestPerkEntry::BGSQuestPerkEntry() {} // 0x01046b84
 BGSAbilityPerkEntry::BGSAbilityPerkEntry() {} // 0x01046c44
 BGSEntryPointPerkEntry::BGSEntryPointPerkEntry() {} // 0x01046d0c
-BGSPerk::BGSPerk() {} // 0x01046e74
 BGSQuestObjective::BGSQuestObjective() {} // 0x01047088
-BGSRagdoll::BGSRagdoll() {} // 0x010470c4
 BSSimpleArray<char const *, 1024>::BSSimpleArray() {} // 0x010472d0
 BSSimpleArray<short, 1024>::BSSimpleArray() {} // 0x010472e4
 BSSimpleArray<struct FootIK_DATA::FootIK_Leg_DATA, 1024>::BSSimpleArray() {} // 0x010472f8
@@ -130,15 +104,7 @@ BSSimpleArray<struct GrabIK_DATA::GrabIK_Arm_DATA, 1024>::BSSimpleArray() {} // 
 BGSVoiceType::BGSVoiceType() {} // 0x0104733c
 Reset3DMobIterator::Reset3DMobIterator() {} // 0x01047670
 TESAnimGroup::TESAnimGroup() {} // 0x010484e8
-TESChallenge::TESChallenge() {} // 0x010488a8
-TESClass::TESClass() {} // 0x01048b54
-TESCreature::TESCreature() {} // 0x01048d88
-TESActorBase::TESActorBase() {} // 0x01049100
 ActorValueOwner::ActorValueOwner() {} // 0x01049450
-TESEyes::TESEyes() {} // 0x01049704
-TESFaction::TESFaction() {} // 0x010498b4
-TESHair::TESHair() {} // 0x01049b44
-TESIdleForm::TESIdleForm() {} // 0x01049ce8
 TESModelAnim::TESModelAnim() {} // 0x01049e48
 BSTCaseInsensitiveStringMap<class IDLE_ANIM_ROOT *>::BSTCaseInsensitiveStringMap() {} // 0x0104a040
 NiTArray<class TESIdleForm *, class NiTMallocInterface<class TESIdleForm *> >::NiTArray() {} // 0x0104a060
@@ -147,7 +113,6 @@ NiTStringTemplateMap<class NiTMap<char const *, class IDLE_ANIM_ROOT *>, class I
 NiTMap<char const *, class IDLE_ANIM_ROOT *>::NiTMap() {} // 0x0104a090
 NiTMapBase<class DFALL<class NiTMapItem<char const *, class IDLE_ANIM_ROOT *> >, char const *, class IDLE_ANIM_ROOT *>::NiTMapBase() {} // 0x0104a0b0
 NiTStringMap<class IDLE_ANIM_ROOT *>::NiTStringMap() {} // 0x0104a0d0
-TESNPC::TESNPC() {} // 0x0104a138
 NiTArray<struct FaceGenUndo *, class NiTMallocInterface<struct FaceGenUndo *> >::NiTArray() {} // 0x0104aae0
 NiTPrimitiveArray<struct FaceGenUndo *>::NiTPrimitiveArray() {} // 0x0104aae8
 BSScrapArray<class BGSHeadPart *, 1024>::BSScrapArray() {} // 0x0104aaf0

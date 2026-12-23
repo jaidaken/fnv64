@@ -2311,6 +2311,19 @@
   "src/bsshader/speedtreebillboardshaderproperty.cpp": {
    ".?AUSpawnedBase@@": ".?AV?$NiTFixedStringMapBase@V?$DFALL@V?$NiTMapItem@VNiFixedString@@V?$NiPointer@VNiGPUProgramDesc@NiGPUProgramCache@@@@@@@@V?$NiPointer@VNiGPUProgramDesc@NiGPUProgramCache@@@@@@"
   },
+  "src/classes/classes_04.cpp": {
+   ".?AVBGSTextureModel@@": ".?AVBGSTextureModel@@"
+  },
+  "src/classes/classes_18.cpp": {
+   ".?AUNearestHitCollector@@": ".?AUNearestHitCollector@?A0x41f1e466@@",
+   ".?AURotateNormalHitCollector@@": ".?AURotateNormalHitCollector@?A0x41f1e466@@",
+   ".?AUhkNativeResource@@": ".?AUhkNativeResource@?A0x03452e53@@",
+   ".?AVForwardingPackfileListerer@@": ".?AVForwardingPackfileListerer@?A0xf367e9e7@@",
+   ".?AVInternedStringRefCounted@@": ".?AVInternedStringRefCounted@?A0x7e5f2205@@",
+   ".?AVPackfileObjectCopier@@": ".?AVPackfileObjectCopier@?A0xbfa196c0@@",
+   ".?AVhkEntitySelectorAll@@": ".?AVhkEntitySelectorAll@?A0xad110300@@",
+   ".?AVhkEntitySelectorListed@@": ".?AVhkEntitySelectorListed@?A0xad110300@@"
+  },
   "src/fallout/ai/actor_o2_variant.cpp": {
    ".?AUBase@@": ".?AVhkBaseObject@@"
   },
