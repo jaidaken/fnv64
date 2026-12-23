@@ -83,9 +83,15 @@ class Pe:
             self.names.append(name.rstrip(b'\0').decode(errors='replace'))
 
     def tls_start(self):
-        """Virtual address of the .tls section (the TLS template), or None."""
-        for (rva, _, _, _), name in zip(self.sections, self.names):
-            if name == '.tls':
+        """Virtual address of the section holding the TLS template, or None. The TLS directory gives it: tools that
+        unwrap an executable can leave stray characters in its section names."""
+        pe, = struct.unpack_from('<I', self.data, 0x3c)
+        directory, = struct.unpack_from('<I', self.data, pe + 24 + 96 + 9 * 8)
+        if not directory:
+            return None
+        template, = struct.unpack('<I', self.read(self.base + directory, 4))
+        for rva, virtual_size, _, _ in self.sections:
+            if self.base + rva <= template < self.base + rva + max(virtual_size, 1):
                 return self.base + rva
         return None
 
@@ -95,7 +101,7 @@ class Pe:
         start = self.tls_start()
         for (rva, virtual_size, _, _), name in zip(self.sections, self.names):
             if self.base + rva <= address < self.base + rva + max(virtual_size, 1):
-                if name != '.tls':
+                if self.base + rva != start:
                     raise ValueError('SECREL target is not thread-local (section %s)' % name)
                 return address - start
         raise ValueError('SECREL target outside the image')
