@@ -5094,3 +5094,41 @@ bool RenderTile::Tile_UpdateTile(bool abClearUpdateFlags) {
     LeaveCriticalSection(&DAT_011f3330);
     return changed;
 }
+
+namespace fnv_00a07dc0 {
+struct FUN_00a07dc0_shell : public Tile {
+    void RemoveFadeItemsForTile(int);
+};
+
+extern MemoryManager g_memoryManager;
+struct P03FadeItem { char pad[0x10]; int m_iValueId; Tile* pTile; };
+struct P03FadeNode { P03FadeItem* item; P03FadeNode* next; };
+struct P03FadeList { P03FadeItem* item; P03FadeNode* next; void ProcessEntries_00a0cbe0(P03FadeItem**); };
+extern P03FadeList DAT_011f3348;
+struct FUN_00a0c7c0_Helper { void AddToHead(Tile__TileTemplate**); };
+struct FUN_00ae83e0 { P03FadeItem* item; P03FadeNode* next; ~FUN_00ae83e0() { FUN_00ae83e0_Clear(); } void FUN_00ae83e0_Clear(); };
+// @fnv 0x00a07dc0
+// pdb: Tile::RemoveFadeControl | Tile.obj | retail, call graph, high
+// pdb params: aiTrait
+// pdb locals: removeList, pfade, premove, ptoBeDeleted
+void FUN_00a07dc0_shell::RemoveFadeItemsForTile(int aiTrait)
+{
+    FUN_00ae83e0 ptoBeDeleted = { 0, 0 };
+    P03FadeNode* removeList;
+    P03FadeNode* pDel;
+    P03FadeItem* pfade;
+    void* premove;
+    for (removeList = (P03FadeNode*)&DAT_011f3348; removeList && removeList->item; removeList = removeList->next) {
+        if ((removeList->item->m_iValueId == aiTrait || aiTrait == (int)0x80000000) && removeList->item->pTile == this)
+            ((FUN_00a0c7c0_Helper*)&ptoBeDeleted)->AddToHead((Tile__TileTemplate**)removeList);
+    }
+    for (pDel = (P03FadeNode*)&ptoBeDeleted; pDel && pDel->item; pDel = pDel->next) {
+        pfade = pDel->item;
+        DAT_011f3348.ProcessEntries_00a0cbe0(&pfade);
+        premove = pfade;
+        g_memoryManager.Deallocate(premove);
+    }
+    { struct P03Pad { int a[18]; } aiPad; }
+    ((BSSimpleList<unsigned char*>*)&ptoBeDeleted)->RemoveAll();
+}
+}  // namespace fnv_00a07dc0
