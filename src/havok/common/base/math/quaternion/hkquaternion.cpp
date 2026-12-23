@@ -191,7 +191,14 @@ static __declspec(noinline) void quaternionFromRotatation(S00cb2550_Quat* quatOu
     }
 }
 
-void S00cb2550_caller(S00cb2550_Quat* q, const S00cb2550_Rot& r)
+class hkRotation;
+class hkQuaternion
 {
-    quaternionFromRotatation(q, r);
+  public:
+    void FUN_00cb26e0(const hkRotation& rotation);
+};
+// @fnv 0x00cb26e0
+void hkQuaternion::FUN_00cb26e0(const hkRotation& rotation)
+{
+    quaternionFromRotatation((S00cb2550_Quat*)this, (const S00cb2550_Rot&)rotation);
 }

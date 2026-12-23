@@ -1,10 +1,10 @@
 // Functions of the engine that no other file has. The comment after each one is its address, then its symbol.
 #include <string.h>
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(volatile long*);
-struct A0 { virtual void a(); char pad[72]; }; struct B0 { virtual void FUN_00409b10(); }; struct D0 : A0, B0 { virtual void FUN_00409b10(); };
-void D0::FUN_00409b10() {} // 0x40a130 ?FUN_00409b10@D0@@W
-struct A1 { virtual void a(); char pad[120]; }; struct B1 { virtual void FUN_00608e80(); }; struct D1 : A1, B1 { virtual void FUN_00608e80(); };
-void D1::FUN_00608e80() {} // 0x60c480 ?FUN_00608e80@D1@@W
+struct A0 { virtual void a(); char pad[72]; }; struct B0 { virtual ~B0(); }; struct D0 : A0, B0 { D0(); virtual ~D0(); };
+D0::D0() {} // 0x40a130 ??_ED0@@W
+struct A1 { virtual void a(); char pad[120]; }; struct B1 { virtual ~B1(); }; struct D1 : A1, B1 { D1(); virtual ~D1(); };
+D1::D1() {} // 0x60c480 ??_ED1@@W
 struct A2 { virtual void a(); char pad[104]; }; struct B2 { virtual ~B2(); }; struct D2 : A2, B2 { D2(); virtual ~D2(); };
 D2::D2() {} // 0xb8f150 ??_ED2@@W
 struct A3 { virtual void a(); char pad[104]; }; struct B3 { virtual ~B3(); }; struct D3 : A3, B3 { D3(); virtual ~D3(); };

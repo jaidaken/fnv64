@@ -39,6 +39,9 @@ class Coff:
         strptr = symptr + symcount * 18
         strlen, = struct.unpack_from('<I', self.data, strptr)
         strings = self.data[strptr:strptr + strlen]
+        for s in self.sections[1:]:
+            if s['name'].startswith('/'):       # a name longer than eight characters
+                s['name'] = strings[int(s['name'][1:]):].split(b'\0', 1)[0].decode()
         self.symbols = {}
         self.by_name = {}
         i = 0

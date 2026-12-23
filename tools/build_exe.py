@@ -13,8 +13,10 @@ build_and_match.py proves each listed function on its own. This tool lays the co
 
   4. the resources are assembled from files: the icons from FalloutNV.ico in the game's folder (--game), the others
      (version, manifest, a bitmap, the Games for Windows LIVE file) from --resources. Those have no source; run once
-     with --extract-resources to write them there from your executable. The report counts them as "resource";
-  5. the headers, the relocation table and the padding are written as the linker writes them.
+     with --extract-resources to write them there from your executable, with the publisher's signature that follows
+     the last section. The report counts them as "resource";
+  5. the headers, the relocation table and the padding are written as the linker writes them, and the import tables
+     from the DLL and function names of build/imports.json.
 
 A class with virtual functions has its name in the executable, so a class the source calls something else would not
 match. build/class_names.json gives the real name of each such class, and the object's name record (??_R0) takes it
@@ -199,17 +201,17 @@ class Layout:
             return 'address fields differ'      # equal bytes by chance: another object belongs here
         return bytes(built), fixups, bound, reached
 
-    def start_entries(self):
+    def start_entries(self, known):
         """A library's start-up entries (.CRT$): nothing refers to one, the function it points to finds it."""
-        there, seeds = dict(self.placed), []
+        there, seeds = {piece: at for piece, at in self.placed}, []
         for i, relocs in self.relocs.items():
             if self.coff.sections[i]['name'].startswith('.CRT$'):
                 self.cuts[i] = sorted({0} | {offset for offset, _, _ in relocs})
                 for offset, index, _ in relocs:
                     s = self.coff.symbols[index]
-                    for (piece, at) in there:
-                        if piece == (s['section'], s['value']) and len(PE.pointers[at]) == 1:
-                            seeds.append(((i, offset), PE.pointers[at][0]))
+                    at = there.get((s['section'], s['value'])) if s['section'] else known.get(s['name'])
+                    if len(PE.pointers[at]) == 1:
+                        seeds.append(((i, offset), PE.pointers[at][0]))
         self.run(seeds)
 
     def exports(self):
@@ -362,7 +364,7 @@ def lay_member(job):
         piece, symbols = pieces
         seeds += [(piece, known[s['name']] - s['value'] + piece[1]) for s in symbols if s['name'] in known]
     layout.run(seeds)
-    layout.start_entries()
+    layout.start_entries(known)
     done = {p for p, _ in layout.placed}
     names = {**known, **layout.exports()}
     for i in range(1, len(coff.sections)):
@@ -390,7 +392,7 @@ def lay_member(job):
             if len(hits) == 1:
                 layout.run([((i, start), hits[0])])
                 done = {p for p, _ in layout.placed}
-    layout.start_entries()
+    layout.start_entries(known)
     return layout.result(label) if layout.placed else None
 
 
@@ -418,10 +420,10 @@ def lay_at(job):
                     continue
                 layout = Layout(coff, PE)
                 layout.run([((i, start), at)])
-                layout.start_entries()
+                layout.start_entries(known)
                 named = sum(known.get(n) == a for n, a in verdict[2].items()) + 2 * sum(n in sure for n in verdict[2])
                 score = named + present + len(layout.placed) - 1 - 2 * len(layout.failed), size
-                if (named or present or size >= 12 or size == starts[at]) and score > best.get(at, ((-99, 0),))[0]:
+                if (named or present or size >= 12 or starts[at] % size == 0) and score > best.get(at, ((-99, 0),))[0]:
                     best[at] = score, layout.result(label)
     return [(at, score, r) for at, (score, r) in best.items()]
 
@@ -518,6 +520,15 @@ def extract_resources(pe, folder):
                 start, size = struct.unpack_from('<II', pe.data, offset + child)
                 (folder / '.'.join(path)).write_bytes(pe.read(pe.base + start, size))
     walk(0, [])
+    at, size = signature(pe)
+    (folder / 'signature').write_bytes(pe.data[at:at + size])
+
+
+def signature(pe):
+    """File offset and size of the publisher's signature, which follows the last section. The header gives its size; the
+    offset there is from before the Steam wrapper was removed, so it is not used."""
+    size, = struct.unpack_from('<I', pe.data, struct.unpack_from('<I', pe.data, 0x3c)[0] + 120 + 8 * 4 + 4)
+    return max(raw + offset for _, _, raw, offset in pe.sections), size
 
 
 def icon_resources(path):
@@ -696,13 +707,16 @@ def main():
             if not taken:
                 break
             known, sure = agreed(results + found), agreed(found)
+        for r in pool.map(lay_member, [(n, b, known, sure, exe.unclaimed(), False) for n, b in libraries], chunksize=16):    # data the last functions name
+            for at, data, fix, _ in r['pieces'] if r else ():
+                exe.put(at, data, LIBRARY); exe.fixups.update(fix)
     if a.learn_class_names:
         added, twice = learn_class_names(pe, results)
         print('class names added: %d; stand-ins used for more than one class: %d' % (added, len(twice)))
         for (source, name), reals in sorted(twice.items())[:10]:
             print('  %s %s is %s' % (source, name, ', '.join(reals)))
     for base, body in exe.holes():
-        for m in re.finditer(rb'^\x90+$|\xcc+', body):     # the linker fills between functions with INT3, the assembler with NOP
+        for m in re.finditer(rb'(?<![^\xcc])\x90+(?![^\xcc])|\xcc+', body):     # the linker fills between functions with INT3, the assembler with NOP
             exe.put(base + m.start(), m.group(), LINKER)
 
     # The start-up table has empty slots: for each template variable with a start-up function, the compiler repeats the
@@ -759,10 +773,13 @@ def main():
             exe.fill(offset + virtual, bytes(raw - virtual), LINKER)
     exe.fill(start, section + (FILL * room)[:room - len(section)], LINKER)
     exe.origin[start:start + len(section)] = origins
+    end, signed = signature(pe)
+    if (Path(a.resources) / 'signature').exists():
+        exe.fill(end, (Path(a.resources) / 'signature').read_bytes()[:signed], RESOURCE)
     report = dict(sections={}, failed=sorted({(at, size, why, label, r['source']) for r in results + found for at, size, why, label in r['failed']}))
     first = min(s[3] for s in pe.sections)
     print('%-8s %10s  %s' % ('section', 'bytes', '  '.join('%10s' % v for v in ORIGINS.values())))
-    for name, start, size in [('headers', 0, first)] + [(n, s[3], s[2]) for n, s in zip(pe.names, pe.sections)]:
+    for name, start, size in [('headers', 0, first)] + [(n, s[3], s[2]) for n, s in zip(pe.names, pe.sections)] + [('signed', end, signed)]:
         c = Counter(exe.origin[start:start + size])
         report['sections'][name] = {v: c[k] for k, v in ORIGINS.items()}
         print('%-8s %10d  %s' % (name, size, '  '.join('%10d' % c[k] for k in ORIGINS)))

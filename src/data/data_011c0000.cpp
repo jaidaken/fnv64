@@ -181,10 +181,6 @@ unsigned int data_011c2744[2] = {0xb9d7a7dc, 0xb1716685}; // 0x011c2744
 unsigned char data_011c274c[] = {13, 64}; // 0x011c274c
 unsigned int data_011c2758[2] = {0xc4336f7, 0x95f61998}; // 0x011c2758
 unsigned char data_011c2760[] = {253, 63}; // 0x011c2760
-unsigned char data_011c276a[] = {3, 101}; // 0x011c276a
-const void* table_011c276c[8] = {
-    (void*)28792, 0, (void*)0x1000000, (void*)0x93010014,
-    (void*)0x265d00ed, (void*)0x266200ed, (void*)0x944100ed, (void*)237}; // 0x011c276c
 int data_011c2898 = 120; // 0x011c2898
 int data_011c28a0[2] = {16, 0}; // 0x011c28a0
 const void* table_011c29c8[48] = {

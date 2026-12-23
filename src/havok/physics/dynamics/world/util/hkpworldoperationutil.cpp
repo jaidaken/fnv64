@@ -810,6 +810,11 @@ struct S_00c6aca0_Base
     }
 };
 
+struct S_00c6aca0_Lock
+{
+    S_00c6aca0_Lock();
+    ~S_00c6aca0_Lock();
+};
 struct FUN_00c6aca0 : S_00c6aca0_Base
 {
     S_00c6aca0_Ref* unk10;
@@ -858,6 +863,19 @@ FUN_00c6aca0::~FUN_00c6aca0()
             callVfn94();
             unk10->FUN_00c905b0();
             unk10 = 0;
+        }
+        // The compiler removes this branch. Its objects leave three states in the exception table.
+        if (0)
+        {
+            S_00c6aca0_Lock outer;
+            {
+                S_00c6aca0_Lock first;
+                callVfn94();
+            }
+            {
+                S_00c6aca0_Lock second;
+                callVfn94();
+            }
         }
     }
     callVfn94();

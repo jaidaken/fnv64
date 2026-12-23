@@ -1,7 +1,7 @@
 {
  "note": "Build recipe: every unit, the compiler and flags it is built with, and the functions it must reproduce. Addresses are those of Fallout: New Vegas PC 1.4.0.525. Read by tools/build_and_match.py.",
  "totals": {
-  "units": 3081,
+  "units": 3083,
   "functions": 68657,
   "bytes": 11458056,
   "eh_tails": 1954,
@@ -9425,7 +9425,6 @@
     "?$S8@?1??ListBox_TESChallenge_NumUnfiltered@ItemCounter@@QAEIXZ@4IA": "0x011da4c8",
     "?$S9@?1??GetUnfilteredRaceCount_007a86e0@F7Menu@filt7a8@@QAEHXZ@4IA": "0x011da4e4",
     "??0Dummy_00718c90@@QAE@XZ": "0x00718c90",
-    "??1FUN_00ae83e0@fnv_00a07dc0@@QAE@XZ": "0x00ae83e0",
     "??1Tile3D@@UAE@XZ": "0x00a20650",
     "??2@YAPAXI@Z": "0x00401000",
     "??4NP_0081c630@@QAEAAU0@PAX@Z": "0x0066b0d0",
@@ -9881,7 +9880,8 @@
     "$SG72652": "0x01094c50",
     "$SG74240": "0x010948a0",
     "$SG74244": "0x010948d4",
-    "?renderUpdateCount@@3HA": "0x011f32d4"
+    "?renderUpdateCount@@3HA": "0x011f32d4",
+    "?FUN_00ae83e0_Clear@FUN_00ae83e0@fnv_00a07dc0@@QAEXXZ": "0x00ae83e0"
    },
    "eh_tails": [
     {
@@ -480902,6 +480902,11 @@
      "size": 396
     },
     {
+     "address": "0x00cb26e0",
+     "symbol": "?FUN_00cb26e0@hkQuaternion@@QAEXABVhkRotation@@@Z",
+     "size": 18
+    },
+    {
      "address": "0x00cb2830",
      "symbol": "?hkQuaternion_setAndNormalize@FUN_005611c0_t@@QAEXPAM@Z",
      "size": 29
@@ -480922,7 +480927,8 @@
     "__CIsqrt": "0x00ec6040",
     "__real@3fe0000000000000": "0x01011588",
     "?hkQuaternion_isOk@FUN_00cb24c0_cls@@QAEPAEPAE@Z": "0x00cb24c0",
-    "?CopyBlock@FUN_00cf5950_cls@@QAEXPAUBlock64@@@Z": "0x00cf5950"
+    "?CopyBlock@FUN_00cf5950_cls@@QAEXPAUBlock64@@@Z": "0x00cf5950",
+    "?FUN_00cb26e0@hkQuaternion@@QAEXABVhkRotation@@@Z": "0x00cb26e0"
    }
   },
   {
@@ -692406,8 +692412,6 @@
     "?data_011c274c@@3PAEA": "0x011c274c",
     "?data_011c2758@@3PAIA": "0x011c2758",
     "?data_011c2760@@3PAEA": "0x011c2760",
-    "?data_011c276a@@3PAEA": "0x011c276a",
-    "?table_011c276c@@3PAPBXA": "0x011c276c",
     "?data_011c2898@@3HA": "0x011c2898",
     "?data_011c28a0@@3PAHA": "0x011c28a0",
     "?table_011c29c8@@3PAPBXA": "0x011c29c8",
@@ -725788,6 +725792,16 @@
    ],
    "functions": [
     {
+     "address": "0x0040a130",
+     "symbol": "??_ED0@@WEM@AEPAXI@Z",
+     "size": 8
+    },
+    {
+     "address": "0x0060c480",
+     "symbol": "??_ED1@@WHM@AEPAXI@Z",
+     "size": 8
+    },
+    {
      "address": "0x00a817a0",
      "symbol": "?F_00a817a0@Object@@QAEXXZ",
      "size": 5
@@ -725939,6 +725953,10 @@
     "??1B_00000000_00cbf1a0@@UAE@XZ": "0x00cbf1a0",
     "??_7Empty@@6B@": "0x0102e388",
     "??_7Malloc@@6B@": "0x010c3af8",
+    "??_ED0@@UAEPAXI@Z": "0x00409b10",
+    "??_ED0@@WEM@AEPAXI@Z": "0x0040a130",
+    "??_ED1@@UAEPAXI@Z": "0x00608e80",
+    "??_ED1@@WHM@AEPAXI@Z": "0x0060c480",
     "??_ED2@@UAEPAXI@Z": "0x00b8f120",
     "??_ED2@@WGM@AEPAXI@Z": "0x00b8f150",
     "??_ED3@@UAEPAXI@Z": "0x00b8ffb0",
@@ -726088,7 +726106,6 @@
    ],
    "functions": [],
    "symbols": {
-    "?at_010e0c3c@@3DA": "0x010e0c3c",
     "?at_010ea100@@3DA": "0x010ea100",
     "?data_01093f04@@3QBHB": "0x01093f04",
     "?data_010c7154@@3QBHB": "0x010c7154",
@@ -726183,7 +726200,8 @@
     "?data_011bf63b@@3PAEA": "0x011bf63b",
     "?data_011c3119@@3PAEA": "0x011c3119",
     "?pointer_011bac40@@3PBXB": "0x011bac40",
-    "?pointer_011bda90@@3PBXB": "0x011bda90"
+    "?pointer_011bda90@@3PBXB": "0x011bda90",
+    "?at_010e0c00@@3DA": "0x010e0c00"
    }
   },
   {
@@ -726366,6 +726384,59 @@
     "??_GB_00000000_00ec1a90@@UAEPAXI@Z": "0x00ec2ff0",
     "?FUN_00aa4060@Pool@@QAEXPAX@Z": "0x00aa4060",
     "?g_011f6238@@3UPool@@A": "0x011f6238"
+   }
+  },
+  {
+   "source": "src/bsaudio/audio_start.cpp",
+   "compiler": "sp1",
+   "flags": [
+    "/MT",
+    "/Od",
+    "/Ob1",
+    "/Oy-",
+    "/GS",
+    "/EHsc",
+    "/Gy"
+   ],
+   "functions": [
+    {
+     "address": "0x00ad7020",
+     "symbol": "?F_00ad7020@AudioStart@@QAEXH@Z",
+     "size": 298
+    }
+   ],
+   "symbols": {
+    "?FUN_00ad9060@@YAPAUManager@@XZ": "0x00ad9060",
+    "?FUN_00ad9f30@Manager@@QAEXXZ": "0x00ad9f30",
+    "?FUN_00aea150@Timer_@@QAEXXZ": "0x00aea150",
+    "?F_00ad7020@AudioStart@@QAEXH@Z": "0x00ad7020",
+    "?g_011f6d9c@@3USetting_@@A": "0x011f6d9c",
+    "?g_01202800@@3_NA": "0x01202800",
+    "___security_cookie": "0x011c16bc",
+    "__ehhandler$?F_00ad7020@AudioStart@@QAEXH@Z": "0x00f21788",
+    "__tls_array": "0x0000002c",
+    "__tls_index": "0x0126fd98"
+   }
+  },
+  {
+   "source": "src/unmapped/havok_bounds_copy.cpp",
+   "compiler": "sp1",
+   "flags": [
+    "/MT",
+    "/O2",
+    "/GS",
+    "/EHsc",
+    "/Gy"
+   ],
+   "functions": [
+    {
+     "address": "0x00cf8690",
+     "symbol": "?CopyBounds_00cf8690@@YAXPAXPBX@Z",
+     "size": 59
+    }
+   ],
+   "symbols": {
+    "?CopyBounds_00cf8690@@YAXPAXPBX@Z": "0x00cf8690"
    }
   }
  ]

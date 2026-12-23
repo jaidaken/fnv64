@@ -1050,7 +1050,7 @@ struct P03FadeNode { P03FadeItem* item; P03FadeNode* next; };
 struct P03FadeList { P03FadeItem* item; P03FadeNode* next; void ProcessEntries_00a0cbe0(P03FadeItem**); };
 extern P03FadeList DAT_011f3348;
 struct FUN_00a0c7c0_Helper { void AddToHead(Tile__TileTemplate**); };
-struct FUN_00ae83e0 { P03FadeItem* item; P03FadeNode* next; ~FUN_00ae83e0(); };
+struct FUN_00ae83e0 { P03FadeItem* item; P03FadeNode* next; ~FUN_00ae83e0() { FUN_00ae83e0_Clear(); } void FUN_00ae83e0_Clear(); };
 // @fnv 0x00a07dc0
 // pdb: Tile::RemoveFadeControl | Tile.obj | retail, call graph, high
 // pdb params: aiTrait

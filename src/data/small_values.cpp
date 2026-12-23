@@ -93,7 +93,7 @@ extern const int data_010ec7b0[4] = {0, 0, 0, 0}; // 0x010ec7b0
 extern const unsigned char data_010cb441[1] = {0}; // 0x010cb441
 extern const unsigned char data_010d33c0[1] = {0}; // 0x010d33c0
 extern const unsigned char data_010d529d[2] = {0, 0}; // 0x010d529d
-extern char at_010e0c3c;
+extern char at_010e0c00;
 extern char at_010ea100;
-const void* pointer_011bac40 = &at_010e0c3c; // 0x011bac40
+const void* pointer_011bac40 = &at_010e0c00; // 0x011bac40
 const void* pointer_011bda90 = &at_010ea100; // 0x011bda90
