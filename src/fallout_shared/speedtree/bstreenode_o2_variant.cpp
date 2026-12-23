@@ -745,6 +745,8 @@ struct S_00cb79d0_B : S_00cb79d0_A
 
 struct S_00cb79d0_C : S_00cb79d0_B
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     S_00cb79d0_C()
     {
         DAT_012683dc++;

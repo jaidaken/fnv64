@@ -43,6 +43,7 @@ struct Area75
 };
 struct AvoidArray75
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00, unk04, unk08, unk0c, unk10, unk14;
     AvoidArray75();
     static void* operator new(unsigned int) throw();

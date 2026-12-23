@@ -704,6 +704,7 @@ struct Path
 
 struct PathRef
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

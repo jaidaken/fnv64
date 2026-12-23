@@ -52,11 +52,15 @@ struct xNiAlloc
 };
 struct xShape : xNiAlloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xShape(xPoint3*);
     int m_auiShapeKeys[5];
 };
 struct xBody : xNiAlloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xBody(xCinfo*);
     int m_auiShapeKeys[6];
 };

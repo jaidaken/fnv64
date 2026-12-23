@@ -52,7 +52,7 @@ class Line807
 {
   public:
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* pvMem);
+    static void operator delete(void* memory, unsigned int size);
     Line807(int iType);
     void SetLocalRotation(Matrix807& kRot);
     void GetTransformScale(NiPoint3& kPos);

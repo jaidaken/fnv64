@@ -10003,7 +10003,7 @@ struct Output : Scene
     unsigned int unk27c;
     Output(int, int, int);
     static __forceinline void* operator new(unsigned int);
-    static __forceinline void operator delete(void*)
+    static __forceinline void operator delete(void* memory, unsigned int size)
     {}
 };
 void* Object_DispatchCommandFour(unsigned int);

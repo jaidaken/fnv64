@@ -1588,7 +1588,7 @@ struct ShadowRenderTarget : RefObj
 {
     ShadowRenderTarget(int a);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk08;
     int unk0c;
     int unk10;
@@ -2393,6 +2393,8 @@ struct Alloc
 
 struct Fog : Ref, Alloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     Fog();
     unsigned unk008;
     unsigned unk00c;

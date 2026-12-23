@@ -3960,7 +3960,7 @@ struct FUN_00cab710 : ShapeRef
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct FUN_00c6d290 : ShapeRef
 {
@@ -3969,7 +3969,7 @@ struct FUN_00c6d290 : ShapeRef
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct FUN_00cd8160
 {

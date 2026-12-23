@@ -1981,6 +1981,8 @@ extern int DAT_01268678;
 extern int DAT_012686d0;
 
 struct BD70_Object : S_00cb79d0_Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     void* m_pVtable;
     int m_unused04;
     int m_unused08;
@@ -2529,6 +2531,7 @@ FUN_00cc1e40_cls::~FUN_00cc1e40_cls() {
 }
 
 struct FUN_00cc1d80_object {
+    static void operator delete(void* memory, unsigned int size);
     void* unk00;
     void* unk04;
     void* unk08;
@@ -2690,6 +2693,10 @@ struct TlsHeapGuard
 
 class SpawnedThing
 {
+  public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
 public:
     unsigned int unk00;
     unsigned int unk04;
@@ -6298,6 +6305,7 @@ extern int DAT_0108febc;
 extern int DAT_010c9b0c;
 
 struct Obj {
+    static void operator delete(void* memory, unsigned int size);
     void* m_pVtable;
     unsigned int m_uiRefCount;
     unsigned int m_uiValue1;
@@ -13108,6 +13116,7 @@ void __cdecl bhkSerializable_CloneCritLock();
 void __cdecl bhkSerializable_CloneCritUnlock();
 
 struct SpawnedObj_b9412 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -16276,7 +16285,7 @@ struct BccObj : S_00c87c30_Base {
         DAT_01268678 += 1;
     }
     static void* operator new(unsigned int size) { return Object_DispatchCommandFour(size); }
-    static void operator delete(void* p) {}
+    static void operator delete(void* memory, unsigned int size) {}
 };
 
 struct BccOwner {
@@ -24585,8 +24594,12 @@ struct ResultBase {
     int unk00; int unk04; int unk08; int unk0C;
     static void* __cdecl operator new(unsigned int size);
 };
-struct ResultA : ResultBase { ResultA(CinfoA& a); };
-struct ResultB : ResultBase { ResultB(CinfoB& b); };
+struct ResultA : ResultBase {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size); ResultA(CinfoA& a); };
+struct ResultB : ResultBase {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size); ResultB(CinfoB& b); };
 
 // Fills a CinfoA from the param's body and shape data and returns a ResultA, or a ResultB with SetScale(f) applied when f is below 1.0.
 // @fnv 0x00cc81c0

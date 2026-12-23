@@ -2868,6 +2868,7 @@ void* __cdecl Create_00ee8330(unsigned int size, NiRenderer* renderer, TexPrefs_
 
 struct RenderTarget_b6d170
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -3512,6 +3513,11 @@ class BlobBase_cls
 
 class BlobObj_cls : public BlobBase_cls
 {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
   public:
     virtual void unk60();
     Blob60_cls m_60;
@@ -7044,6 +7050,7 @@ void CopyObject::WaterShaderProperty_CopyMembers(CopyObject* pDest, int arCloneD
 
 struct B6AE60Obj
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -11371,6 +11378,11 @@ class B61PropBase
 };
 class B61AlphaProperty : public B61PropBase
 {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
   public:
     B61AlphaProperty()
     {

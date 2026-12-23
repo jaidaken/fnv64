@@ -7516,7 +7516,7 @@ struct Shape
 
     Shape();
     static __forceinline void* operator new(unsigned int);
-    static __forceinline void operator delete(void*)
+    static __forceinline void operator delete(void* memory, unsigned int size)
     {}
     float FUN_004a7bd0();
     void Reset();
@@ -7947,6 +7947,7 @@ struct ParentNode
 };
 struct LoadAnim
 {
+    static void operator delete(void* memory, unsigned int size);
     int x00;
     int x04;
     int x08;

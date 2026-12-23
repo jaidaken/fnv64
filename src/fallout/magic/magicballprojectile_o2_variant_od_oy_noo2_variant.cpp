@@ -104,6 +104,8 @@ struct xNiAlloc
 };
 struct xShape : xNiAlloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xShape(float, bool);
     int m_auiShapeKeys[5];
 };

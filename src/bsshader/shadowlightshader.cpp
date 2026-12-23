@@ -4380,6 +4380,10 @@ FUN_00e76700_desc* __cdecl NiDX9ShaderDeclaration_Create(void* apRenderer, int a
 class FUN_00b79b00
 {
   public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     virtual void v000();
     virtual void v001();
     virtual void v002();

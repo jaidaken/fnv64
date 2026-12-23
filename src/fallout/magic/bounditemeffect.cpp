@@ -1775,7 +1775,7 @@ class BIShader
     virtual void v0c0();
     virtual bool Init();  // +0xc4
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* pvMem);
+    static void operator delete(void* memory, unsigned int size);
     int unk04[14];
 };
 

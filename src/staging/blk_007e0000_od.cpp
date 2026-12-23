@@ -1095,7 +1095,7 @@ FUN_007faa20::FUN_007faa20()
 struct Accum
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     Accum(int, unsigned int, unsigned int);
     void SetEnabled(bool);
     int unk000;

@@ -1465,6 +1465,8 @@ struct bhkSerializableLvl : bhkRefObjectLvl
 struct bhkRigidBodyInline : bhkSerializableLvl
 
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
 
     int unk14;
 

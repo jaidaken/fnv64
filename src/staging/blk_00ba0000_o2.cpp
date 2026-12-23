@@ -1074,6 +1074,7 @@ void __thiscall FUN_00bae930_Class::NiPhysXProp_SetSnapshot(RefCounted* apTextur
 
 struct FUN_00bb7170_Class
 {
+    static void operator delete(void* memory, unsigned int size);
     char m0[0x68];
     FUN_00bb7170_Class();
     static void* operator new(unsigned int);
@@ -2685,6 +2686,7 @@ extern "C" void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct Obj_b10008
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -3072,6 +3074,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct SpawnedObject
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00, unk04, unk08, unk0C, unk10, unk14, unk18, unk1C;
     unsigned int unk20, unk24, unk28, unk2C, unk30, unk34;
 
@@ -4481,6 +4484,7 @@ SpawnedObject90* SpawnFactory::SkyShaderProperty_CreateClone(int arCloneData)
 namespace fnv_00baee40 {
 struct SpawnedObject90
 {
+    static void operator delete(void* memory, unsigned int size);
     SpawnedObject90();
     static void* operator new(unsigned int size);
     unsigned int unk00;
@@ -5069,7 +5073,7 @@ struct MatProp
     int unk48;
     MatProp();
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     void SetAmb(const NiColor& c)
     {
         m_amb = c;
@@ -5697,6 +5701,10 @@ struct TlsFlagGuard
 
 class SpawnedObject
 {
+  public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
   public:
     void* m_vtbl;
     unsigned int unk04;
@@ -6579,6 +6587,7 @@ struct BaseObj_b9933
 
 struct Obj_b9933 : public BaseObj_b9933
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk04;
     int unk08;
     int unk0C;
@@ -6841,6 +6850,8 @@ struct ImageSource
 };
 struct ImageBuffer
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     void* pixels;
     void* pixelFormat;
     unsigned int width, height, stride, sliceSize, layers, options, resourceId;
@@ -8084,6 +8095,10 @@ class ObjectBase_b9105
 class ObjectDerived_b9105 : public ObjectBase_b9105
 {
   public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     ObjectDerived_b9105()
     {
         m100 = 0;
@@ -8369,6 +8384,7 @@ struct BaseObj_b9974
 
 struct Obj_b9974 : public BaseObj_b9974
 {
+    static void operator delete(void* memory, unsigned int size);
     Obj_b9974()
     {
         m100 = 0;
@@ -8636,6 +8652,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct FUN_00bb7170_Node
 {
+    static void operator delete(void* memory, unsigned int size);
     FUN_00bb7170_Node();
     static void* operator new(unsigned int size)
     {
@@ -10017,6 +10034,8 @@ FUN_00baec90::~FUN_00baec90()
 
 struct FUN_00b6abb0 : NiMemObjectAllocation_blk_00ba0000_o2
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00b6abb0();
     int unk000;
     int unk004;
@@ -10106,6 +10125,8 @@ struct FUN_00b6abb0 : NiMemObjectAllocation_blk_00ba0000_o2
 
 struct FUN_00bc37b0 : NiMemObjectAllocation_blk_00ba0000_o2
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00bc37b0();
     int unk000;
     int unk004;
@@ -10138,6 +10159,8 @@ struct FUN_00bc37b0 : NiMemObjectAllocation_blk_00ba0000_o2
 };
 struct FUN_00baeb80 : NiMemObjectAllocation_blk_00ba0000_o2
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00baeb80();
     int unk000;
     int unk004;
@@ -10178,6 +10201,8 @@ struct FUN_00baeb80 : NiMemObjectAllocation_blk_00ba0000_o2
 };
 struct FUN_00b60cb0 : NiMemObjectAllocation_blk_00ba0000_o2
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00b60cb0();
     int unk000;
     int unk004;
@@ -10221,6 +10246,8 @@ struct FUN_00b60cb0 : NiMemObjectAllocation_blk_00ba0000_o2
 
 struct FUN_00c05880 : NiMemObjectAllocation_blk_00ba0000_o2
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00c05880();
     int unk000;
     int unk004;

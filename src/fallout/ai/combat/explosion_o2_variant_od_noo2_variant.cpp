@@ -721,7 +721,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int n);
 struct BigObj
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk04;
     int unk08;
     int unk0c;
@@ -837,7 +837,7 @@ struct PathReq
 struct InitObj
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -851,7 +851,7 @@ struct InitObj
 struct Sphere
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -938,7 +938,7 @@ void* __cdecl Modelloader_GetReferencedThis(void* a);
 struct Body
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -955,7 +955,7 @@ struct Body
 struct Acc
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

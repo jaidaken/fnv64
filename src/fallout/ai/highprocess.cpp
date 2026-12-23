@@ -15589,7 +15589,7 @@ struct Queue65
     virtual bool Poll(Result65&);
     int unk04, unk08, unk0c, unk10, unk14, unk18;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     Queue65();
 };
 struct QueryPtr65

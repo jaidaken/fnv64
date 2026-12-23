@@ -706,6 +706,8 @@ struct Q64_Sub
 
 struct Q64_Buf : Q64_Obj
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -724,6 +726,8 @@ struct Q64_Buf : Q64_Obj
 };
 struct Q64_Geo : Q64_Obj
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -752,6 +756,8 @@ struct Q64_Geo : Q64_Obj
 };
 struct Q64_Ren : Q64_Obj
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;
@@ -839,6 +845,8 @@ struct Q64_Ren : Q64_Obj
 };
 struct Q64_Top : Q64_Obj
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

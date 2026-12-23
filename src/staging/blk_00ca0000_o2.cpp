@@ -5686,6 +5686,7 @@ extern __declspec(thread) FUN_00cac250_tls g_tls;
 
 struct FUN_00cac250_obj
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk0000;
     int unk0004;
     int unk0008;
@@ -6974,6 +6975,7 @@ extern "C" void* __cdecl Object_DispatchCommandFour(unsigned int);
 
 struct FUN_00cbc550
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00, unk04, unk08, unk0c;
     int unk10, unk14, unk18, unk1c;
     int unk20, unk24, unk28, unk2c;
@@ -11971,6 +11973,7 @@ extern int DAT_011f49e0;
 
 struct FUN_00cbaf20_class
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

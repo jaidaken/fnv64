@@ -735,7 +735,7 @@ class FUN_00ba63e0 : public NiObject
 {
   public:
     static void* operator new(unsigned int size);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     int unk08;
     int unk0c;
     int unk10;
@@ -755,7 +755,7 @@ class FUN_00a7b630 : public NiObject
 {
   public:
     static void* operator new(unsigned int size);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     int unk08;
     int unk0c;
     NiBound m_kBound;
@@ -781,7 +781,7 @@ class FUN_00a74480 : public NiAVObject
 {
   public:
     static void* operator new(unsigned int size);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     int unk9c;
     int unka0;
     int unka4;
@@ -807,7 +807,7 @@ class FUN_00bc1d40 : public NiShadeProperty
 {
   public:
     static void* operator new(unsigned int size);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     int unk20;
     int unk24;
     int unk28;

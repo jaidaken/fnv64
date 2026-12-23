@@ -14007,38 +14007,56 @@ struct Temp
 };
 struct CNB8EFA0 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8EFA0();
 };
 struct CNB8F010 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8F010();
 };
 struct CNB8F660 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8F660();
 };
 struct CNB8F520 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8F520();
 };
 struct CNB8F1B0 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8F1B0();
 };
 struct CNB8F360 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8F360();
 };
 struct CNB92180 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB92180();
 };
 struct CNB8D330 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8D330();
 };
 struct CNB8D850 : Header6c, ISSBase
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     CNB8D850();
 };
 struct CNB8FEA0 : Header6c, ISSBase

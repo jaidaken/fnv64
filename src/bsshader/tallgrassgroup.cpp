@@ -261,7 +261,7 @@ struct OutputData : RefObject
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     OutputData();
 
     void NiAVObject_AttachProperty(int);
@@ -344,10 +344,14 @@ struct C1AClass : RefObject
 };
 struct StyleOne : C1AClass
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     StyleOne(RefObject*);
 };
 struct StyleTwo : C1AClass
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     StyleTwo(RefObject*);
 };
 void __cdecl FinalizeRoot(C1AClass*, int, int);
@@ -409,7 +413,7 @@ struct C469Class : RefObject
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     C469Class();
 
     virtual void vf2();
@@ -479,7 +483,7 @@ struct SmallRef : RefObject
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     SmallRef();
 };
 
@@ -497,7 +501,7 @@ struct OtherRef : RefObject
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     OtherRef();
 };
 
@@ -517,7 +521,7 @@ struct GridBuffer : RefObject
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     GridBuffer(int, int);
 
     void SetSize_Thunk(int);

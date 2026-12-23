@@ -1025,6 +1025,11 @@ struct A0FE20ScopedLock {
 struct A0FE20PropertyParent { void NiNode_UpdatePropertiesUpward(A0FE20PropertyState*&); };
 
 class TESObjectDoorController : public NiMemObjectBase {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
 public:
     TESObjectDoorController(unsigned int);
     void Update(A0FE20Upd const&);

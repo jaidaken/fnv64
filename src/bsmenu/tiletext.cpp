@@ -502,7 +502,7 @@ struct NewTextNode
 
     NewTextNode(unsigned);
     static void* operator new(unsigned);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 
 struct NodePtr
@@ -583,7 +583,7 @@ struct TileExtra
         AssignFixedString(extraName);
     }
     static void* operator new(unsigned);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 
 int __cdecl FUN_00a305b0(char*, unsigned, const char*, ...);

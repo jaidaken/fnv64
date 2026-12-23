@@ -688,7 +688,7 @@ struct JackGeometry
     unsigned int unk80, unk84, unk88, unk8c, unk90, unk94, unk98, unk9c;
     unsigned int unka0, unka4, unka8, unkac, unkb0, unkb4, unkb8, unkbc, unkc0;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     JackGeometry(int, PointJack*, ColorJack*, int, int, int, char*);
     void SetName(const NameJack&);
 };

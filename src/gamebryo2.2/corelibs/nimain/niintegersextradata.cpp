@@ -248,6 +248,8 @@ struct A51BF0Base
 
 struct FUN_00c53f10 : A51BF0Base
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     unsigned char padding[28];
     FUN_00c53f10();
 };

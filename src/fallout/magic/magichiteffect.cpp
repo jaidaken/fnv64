@@ -562,11 +562,21 @@ struct FUN_00aa13e0
 class FUN_0081c630 : public EffBase, public FUN_00aa13e0
 {
   public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     FUN_0081c630(TESObjectREFR* pRef);
     unsigned int unk[14];
 };
 class FUN_0081f350 : public EffBase, public FUN_00aa13e0
 {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
   public:
     FUN_0081f350(TESObjectREFR* pRef);
     unsigned int unk[26];

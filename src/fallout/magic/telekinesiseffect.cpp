@@ -487,7 +487,7 @@ struct ShaderEffect
     unsigned int unk64;
     unsigned int unk68;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     ShaderEffect(TelekinesisReference*, ShaderDefinition*, float);
 };
 struct EffectManager

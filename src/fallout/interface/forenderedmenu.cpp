@@ -1437,7 +1437,7 @@ struct NewScene
     int unk0A8;
     NewScene(unsigned);
     static void* operator new(unsigned);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct NewCamera
 {
@@ -1512,7 +1512,7 @@ struct NewCamera
     int unk110;
     NewCamera();
     static void* operator new(unsigned);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct EngineView
 {

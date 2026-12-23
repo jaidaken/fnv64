@@ -430,6 +430,8 @@ struct A51BF0Base : ShaderVTable
 
 struct FUN_00bd5670 : A51BF0Base
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00bd5670(NiD3DVertexDeclaration*);
 };
 

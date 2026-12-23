@@ -2532,7 +2532,7 @@ struct ColorData
     int unk10;
     ColorData(float, int);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct Resource
 {

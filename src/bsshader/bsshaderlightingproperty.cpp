@@ -936,6 +936,8 @@ struct FUN_00ba8e50
 };
 struct NewObj : FUN_00ba8e50
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     NewObj();
     virtual void vf();
 };
@@ -985,6 +987,8 @@ struct FUN_00b71720
 };
 struct NewObj : FUN_00b71720
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     NewObj();
     virtual void vf();
 };

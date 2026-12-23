@@ -890,6 +890,7 @@ namespace fnv_00c537f0 {
 void* __cdecl Object_DispatchCommandFour(unsigned int size);
 struct FUN_00c53d70
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

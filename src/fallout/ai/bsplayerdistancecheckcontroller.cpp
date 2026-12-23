@@ -35,7 +35,7 @@ void* __thiscall BSPlayerDistanceCheckController::ScalarDeletingDestructor(unsig
 struct TESObjectDoorController
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     TESObjectDoorController();
     void* vtable;
     unsigned int references;

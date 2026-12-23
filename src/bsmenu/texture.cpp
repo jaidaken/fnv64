@@ -12,7 +12,7 @@ class B6B610Wrapper
 {
   public:
     static void* operator new(unsigned int size);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
 
     B6B610Wrapper(B6B610Geometry* geometry, void* f, void* g);
 

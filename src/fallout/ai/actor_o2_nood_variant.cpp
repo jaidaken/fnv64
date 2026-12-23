@@ -511,7 +511,7 @@ struct CachedScene : RefBase {
     virtual void Reserved();
     virtual void Destroy();
     __forceinline static void* operator new(unsigned int n) { return Object_DispatchCommandFour(n); }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct SceneRef {
     CachedScene* p;

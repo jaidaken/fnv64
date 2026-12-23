@@ -816,6 +816,8 @@ struct __declspec(align(16)) CapsuleParams
 };
 struct FUN_0066d6a0 : MemObjX
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00, unk04;
     void* shape;
     int unk0c, material;
@@ -885,6 +887,8 @@ struct __declspec(align(16)) FUN_00c8f510
 };
 struct FUN_0056d380 : MemObjX
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     int unk00, unk04, unk08, unk0c, unk10, unk14, unk18;
     FUN_0056d380(FUN_00c8f510*);
 };

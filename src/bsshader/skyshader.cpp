@@ -585,7 +585,7 @@ struct SpawnedObject
     {
         return Object_DispatchCommandFour(sz);
     }
-    void operator delete(void*)
+    void operator delete(void* memory, unsigned int size)
     {}
     virtual void v0();
     virtual void v1();

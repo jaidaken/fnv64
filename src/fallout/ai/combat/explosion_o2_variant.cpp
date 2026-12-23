@@ -384,6 +384,7 @@ inline AutoMemContext::~AutoMemContext()
 }
 struct FUN_00cbc550_class
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

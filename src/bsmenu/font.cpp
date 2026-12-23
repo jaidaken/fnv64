@@ -740,6 +740,7 @@ struct AttachWrap {
 
 // Unit-local view of TileShaderProperty for 0x00a14a20 (namespace fnv_00a14a20): built on the shared TileShaderProperty, that code does not compile or does not match.
 struct TileShaderProperty_00a14a20 {
+    static void operator delete(void* memory, unsigned int size);
     static void* operator new(unsigned int n) { return BSFadeNode::operator new(n); }
     char pad[0xb0];
     TileShaderProperty_00a14a20(bool);
@@ -1464,6 +1465,8 @@ struct AtlasData {
 struct AtlasColor { float r,g,b,a; };
 extern AtlasColor DAT_011a9be0;
 struct AtlasShader : NiMemObjectAllocation_font {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
  virtual void Unknown0();
  virtual void Unknown1();
  virtual void Unknown2();
@@ -1556,6 +1559,8 @@ struct AtlasPropertyList { AtlasPropertyNode* head;AtlasPropertyNode* tail;Atlas
  void NiAVObject_AttachProperty_00439fd0(const AtlasPropertyPointer& property) {AtlasPropertyNode* node=NewNode();node->value.FUN_006e5cc0(property);NiTListBase_NiTPointerAllocator_unsigned_int_unsigned_int_AddNodeHead(node);}
 };
 struct AtlasGeometry : NiMemObjectAllocation_font {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
  unsigned unk00;
  unsigned unk04;
  unsigned unk08;
@@ -1958,7 +1963,7 @@ int unk4c;
 unsigned char* pixels; int unk54; int unk58; unsigned int* offsets; unsigned int levels; int unk64; int unk68; int unk6c; bool changed;
 PixelData(unsigned int,unsigned int,const PixelFormat&,unsigned int,unsigned int);
 static void* __cdecl operator new(unsigned int);
-static void __cdecl operator delete(void*);
+static void __cdecl operator delete(void* memory, unsigned int size);
 __forceinline unsigned char* GetPixels(unsigned int level=0,unsigned int face=0) { return pixels+face*offsets[levels]+offsets[level]; }
 };
 struct Preferences { int layout; int alpha; int mip; };
@@ -1969,7 +1974,7 @@ struct TextureMap { int unk00; int unk04; int unk08; int unk0c; TextureMap(); vo
 struct TextureMaps { int unk00; int unk04; int unk08; int unk0c; int unk10; TextureMap*& At(unsigned int); void SetAt(unsigned int,TextureMap*&); };
 struct Texture { virtual void V00(); virtual void Destroy(); long unk04; int unk08; int unk0c; int unk10; int unk14; int unk18; TextureMaps maps;
 Texture(PixelData*,const NiFixedString&,const Preferences&);
-static void* __cdecl operator new(unsigned int); static void __cdecl operator delete(void*);
+static void* __cdecl operator new(unsigned int); static void __cdecl operator delete(void* memory, unsigned int size);
 void FUN_0060aeb0(int mode) { TextureMap* map=maps.At(0); if(!map) { TextureMap* created=new TextureMap; map=created; maps.SetAt(0,map); } map->SetFilter(mode); } void Release() { if(DecrementRef(&unk04)==0) Destroy(); } long Retain() { return IncrementRef(&unk04); }
 };
 struct TexturePtr { Texture* value; TexturePtr& operator=(Texture* incoming) { if(value!=incoming) { if(value) value->Release(); value=incoming; if(value) value->Retain(); } return *this; } };
@@ -5009,6 +5014,10 @@ struct TQPropertyLock {
 extern TQPropertyLock DAT_011f42a0;
 
 class TQShape {
+  public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
 public:
     virtual void v000();
     virtual void v004();
@@ -5125,6 +5134,7 @@ int unk0D0;
 };
 
 struct TQProperty : TQExtra {
+    static void operator delete(void* memory, unsigned int size);
     virtual void v008();
     virtual void v00C();
     virtual void v010();

@@ -781,7 +781,7 @@ struct xCam : xAV
 {
     xCam();
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     void FUN_00712e60(const NiColorA&);
     void NiCamera_SetMinNearPlaneDist(float);
     void NiCamera_SetMaxFarNearRatio(float);
@@ -792,7 +792,7 @@ struct xLight : xAV
 {
     xLight();
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     void SetEffectColor(const xPoint3&);
     void FUN_0050dd50(const xPoint3&);
     void NiLight_SetDimmer(float);
@@ -800,6 +800,8 @@ struct xLight : xAV
 };
 struct xAlpha : xNiMem
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xAlpha();
     int m_auiShapeKeys[7];
 };

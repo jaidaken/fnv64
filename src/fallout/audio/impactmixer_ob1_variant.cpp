@@ -847,7 +847,7 @@ struct CollisionGenerator : CollisionShape
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     CollisionGenerator(unsigned int usVertices, NiPoint3* pkVertex, int pkNormal, FilterData* pkColor, int pkTexture, int usNumTextureSets, int eNBTMethod,
                        int usTriangles, void* pusTriList);
 };

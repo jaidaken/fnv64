@@ -1193,6 +1193,7 @@ class CloningProcess;
 void* __cdecl Object_DispatchCommandFour(unsigned int size);
 struct FUN_00c4f8e0
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk000;
     int unk004;
     int unk008;

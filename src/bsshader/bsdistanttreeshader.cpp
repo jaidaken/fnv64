@@ -512,6 +512,7 @@ TreeVertexDecl* NiDX9ShaderDeclaration_Create(void*, int, bool);
 void* Object_DispatchCommandFour(unsigned int);
 struct FUN_00bb6c30
 {
+    static void operator delete(void* memory, unsigned int size);
     virtual void Slot0();
     virtual void Slot1();
     virtual void Slot2();

@@ -369,6 +369,7 @@ struct FUN_00c80660_t
 };
 struct FUN_00c9aeb0_t
 {
+    static void operator delete(void* memory, unsigned int size);
     char m_data[0x5c];
     FUN_00c9aeb0_t();
     ~FUN_00c9aeb0_t();

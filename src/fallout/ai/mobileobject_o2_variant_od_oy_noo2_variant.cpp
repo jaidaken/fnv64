@@ -151,11 +151,15 @@ struct xNiAlloc
 };
 struct xShape : xNiAlloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xShape(float, bool);
     int m_auiShapeKeys[5];
 };
 struct xBody : xNiAlloc
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     xBody(xCinfo*);
     int m_auiShapeKeys[6];
 };
@@ -407,7 +411,7 @@ class Shape9BE
 {
   public:
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* pvMem);
+    static void operator delete(void* memory, unsigned int size);
     Shape9BE(float afRadius, int abBS);
     int unk00;
     int unk04;

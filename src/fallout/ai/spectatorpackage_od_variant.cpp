@@ -1829,6 +1829,7 @@ void __thiscall FUN_009f7f20_class::SpectatorPackage_LookAtCombatants(MobileObje
 extern "C" void* __cdecl Object_DispatchCommandFour(unsigned int bytes);
 struct FUN_006e3850
 {
+    static void operator delete(void* memory, unsigned int size);
     void* begin;
     void* end;
     void* reservedEnd;

@@ -888,6 +888,7 @@ NiTArray<BSAttachPointPair*, NiTMallocInterface<BSAttachPointPair*> >::NiTArray(
 
 struct FUN_00c61b10
 {
+    static void operator delete(void* memory, unsigned int size);
     char m_iWordAt00[0x6c];
     FUN_00c61b10();
     ~FUN_00c61b10();
@@ -1140,6 +1141,8 @@ struct A51BF0Base
 
 struct FUN_00c612b0_Class : A51BF0Base
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     unsigned char m_data[20];
 
     FUN_00c612b0_Class();
@@ -1295,6 +1298,8 @@ struct A51BF0Base
 
 struct FUN_00c63ab0 : public A51BF0Base
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00c63ab0(int iValue);
 };
 
@@ -1400,6 +1405,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct SpawnedObject_b9118
 {
+    static void operator delete(void* memory, unsigned int size);
     char m00[0x60];
     SpawnedObject_b9118();
     static void* operator new(unsigned int size)
@@ -1788,6 +1794,7 @@ ParticlePositionClone* FUN_00c637b0_Class::CreateParticlePositionClone(CloningPr
 void* __cdecl Object_DispatchCommandFour(unsigned int size);
 struct PositionModifierObject_b9439
 {
+    static void operator delete(void* memory, unsigned int size);
     char m00[0x3c];
     PositionModifierObject_b9439();
     static void* operator new(unsigned int size)

@@ -55,6 +55,11 @@ class CA34C0Base : public CA34C0Object
 class CA34C0Derived : public CA34C0Base
 {
   public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     CA34C0Derived()
     {
         unk08 = 0;
@@ -1330,7 +1335,7 @@ struct FUN_0056e550
     {
         return Object_DispatchCommandFour(n);
     }
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct PayloadArgs
 {

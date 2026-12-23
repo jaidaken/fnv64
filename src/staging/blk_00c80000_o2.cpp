@@ -581,6 +581,7 @@ void* __thiscall FUN_00c80660_t::FUN_00c80660(bool abFree)
 
 struct FUN_00c9aeb0_t
 {
+    static void operator delete(void* memory, unsigned int size);
     char m_data[0x5c];
     FUN_00c9aeb0_t();
     ~FUN_00c9aeb0_t();
@@ -3670,6 +3671,7 @@ int __cdecl bhkUtilFunctions_FindNextCollisionObject(int);
 void* __cdecl Object_DispatchCommandFour(unsigned int);
 struct FUN_00c894d0
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00;
     unsigned int unk04;
     unsigned int unk08;
@@ -7454,7 +7456,7 @@ class C11F0Material
     virtual ~C11F0Material();
 
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* pvMem);
+    static void operator delete(void* memory, unsigned int size);
 
     void SetEmittance(const NiColor& kColor)
     {
@@ -8283,6 +8285,11 @@ class BC88760Base
 
 class BC88760Derived : public BC88760Base
 {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
   public:
     BC88760Derived()
     {}
@@ -11737,6 +11744,11 @@ extern const C90160Matrix DAT_011a9448;
 class C90160Derived : public BC88760Base
 {
   public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     C90160Matrix matrix;
     C90160Derived() : matrix(DAT_011a9448)
     {}
@@ -14488,6 +14500,7 @@ struct FUN_00653290_class
 
 struct FUN_00cca4e0
 {
+    static void operator delete(void* memory, unsigned int size);
     void* m_00;
     void* m_04;
     void* m_08;
@@ -15372,6 +15385,7 @@ struct ShapeLocal
 };
 struct WrapperLocal
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

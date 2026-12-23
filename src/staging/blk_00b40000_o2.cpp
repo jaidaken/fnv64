@@ -1218,7 +1218,7 @@ struct BlobObj : public BlobBase
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p) throw()
+    static void operator delete(void* memory, unsigned int size) throw()
     {}
 };
 

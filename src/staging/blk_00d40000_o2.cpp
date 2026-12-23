@@ -1610,6 +1610,8 @@ struct DataIntermediate : DataBase
 
 struct DataObject : DataIntermediate
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     DataObject()
     {
         ++DAT_01268f74;

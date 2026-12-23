@@ -23282,7 +23282,7 @@ struct ResourceC73
     int unk14;
     ResourceC73(DescriptorC73*);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     void IncRefCount()
     {
         InterlockedIncrement(&m_lRefs);

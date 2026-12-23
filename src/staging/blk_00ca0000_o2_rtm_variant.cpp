@@ -11846,6 +11846,7 @@ struct ScalarValue
 namespace RagdollConstruction {
 struct FUN_00cb9a90 : S_cb9a90_C
 {
+    static void operator delete(void* memory, unsigned int size);
     FUN_00cb9a90(int, int, float);
     static __forceinline void* operator new(unsigned int size)
     {
@@ -11854,6 +11855,7 @@ struct FUN_00cb9a90 : S_cb9a90_C
 };
 struct FUN_00cb9a10 : SpawnMidBase
 {
+    static void operator delete(void* memory, unsigned int size);
     FUN_00cb9a10(char*);
     static __forceinline void* operator new(unsigned int size)
     {
@@ -11862,6 +11864,7 @@ struct FUN_00cb9a10 : SpawnMidBase
 };
 struct FUN_00cb9b80 : CB9B80WorldObject
 {
+    static void operator delete(void* memory, unsigned int size);
     FUN_00cb9b80(CB9B80Info*);
     static __forceinline void* operator new(unsigned int size)
     {

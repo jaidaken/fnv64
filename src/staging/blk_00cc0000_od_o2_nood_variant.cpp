@@ -3970,6 +3970,7 @@ struct FUN_00a5d3a0
 
 struct Mesh : FUN_00a5d3a0
 {
+    static void operator delete(void* memory, unsigned int size);
 
     unsigned count;
 

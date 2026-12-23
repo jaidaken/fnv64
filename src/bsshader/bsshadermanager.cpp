@@ -3921,7 +3921,7 @@ struct AccumulatorInit : NiRefObject
     unsigned int unk27c;
     AccumulatorInit(int, unsigned int, unsigned int);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
 };
 struct AccumPointerInit
 {

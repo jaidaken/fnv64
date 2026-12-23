@@ -920,6 +920,7 @@ struct FUN_00a5d3a0 : RefY
 };
 struct Z : FUN_00a5d3a0
 {
+    static void operator delete(void* memory, unsigned int size);
     void* operator new(unsigned int n);
     void* m8;
     Z(void* p)

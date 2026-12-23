@@ -171,6 +171,7 @@ struct MVEffectSetting
 
 struct MVActiveEffect
 {
+    static void operator delete(void* memory, unsigned int size);
     virtual ~MVActiveEffect();
     virtual void v004();
     virtual void v008();

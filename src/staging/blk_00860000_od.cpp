@@ -4024,6 +4024,10 @@ extern FUN_00633c90 DAT_011dec64;
 class FUN_00a712f0
 {
   public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     static void* operator new(unsigned int);
     FUN_00a712f0();
     int unk000;

@@ -37,6 +37,7 @@ int __fastcall BSShaderPPLightingProperty_GetTexture(char* pThis, int, int idx1,
 
 struct NewObj
 {
+    static void operator delete(void* memory, unsigned int size);
     char pad[0x104];
     NewObj();
     static void* operator new(unsigned int n)

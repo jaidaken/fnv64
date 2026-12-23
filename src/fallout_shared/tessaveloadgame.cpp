@@ -5693,7 +5693,7 @@ struct PixelData
     int unk6c;
     int unk70;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     PixelData(unsigned int, unsigned int, const PixelFormat&, unsigned int, unsigned int);
     void* NiPixelData_GetPixels(unsigned int, unsigned int);
 };

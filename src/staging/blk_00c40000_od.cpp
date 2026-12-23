@@ -3611,6 +3611,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 extern int DAT_011f49e0;
 
 struct SpawnedObject_b9874 {
+    static void operator delete(void* memory, unsigned int size);
     char m00[0x10];
     SpawnedObject_b9874();
     void Init(int* arg);
@@ -9242,6 +9243,7 @@ bool NodeQueue::LockFreeMap_int64_NiPointer_BSTask_int64_LockFreeMapInterface_Ge
 }
 
 struct C45440_Obj : FUN_00c450d0 {
+    static void operator delete(void* memory, unsigned int size);
     int u64;
     int u68;
     int u6C;

@@ -4638,6 +4638,7 @@ void __cdecl TESRegionDataImposter_SetImposterVisible(kRef* apImposter, int abVi
 
 struct kZ
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk0, unk4, unk8, unkC, unk10;
     static void* operator new(unsigned int n);
     kZ();
@@ -4710,6 +4711,7 @@ struct __declspec(align(16)) kH
 
 struct kW
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk0, unk4, unk8, unkC, unk10, unk14, unk18;
     static void* operator new(unsigned int n);
     kW(kH* arInfo);

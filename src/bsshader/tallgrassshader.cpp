@@ -248,6 +248,7 @@ void __fastcall Tallgrassshader_ReleaseStorage_00ba9230(void** self, int)
 
 struct FUN_00ba8e50
 {
+    static void operator delete(void* memory, unsigned int size);
     static __forceinline void* operator new(unsigned int size)
     {
         return BSFadeNode::operator new(size);
@@ -674,6 +675,7 @@ struct NiD3DVertexDeclaration
 extern NiRenderer* DAT_011f9508;
 struct FUN_00bacd00
 {
+    static void operator delete(void* memory, unsigned int size);
     static __forceinline void* operator new(unsigned int size)
     {
         return BSFadeNode::operator new(size);

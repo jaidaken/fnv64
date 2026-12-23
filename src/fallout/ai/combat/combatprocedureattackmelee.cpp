@@ -4899,7 +4899,7 @@ struct Avoid
 {
     int data[6];
     static void* operator new(unsigned);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     Avoid();
     void AppendNode(Shape const&);
 };

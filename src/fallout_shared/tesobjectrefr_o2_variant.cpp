@@ -483,6 +483,8 @@ struct S_00cb79d0_Base
 
 struct Object_00c9f5a0 : S_00cb79d0_Base, A51BF0Base
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     Object_00c9f5a0() : S_00cb79d0_Base()
     {
         vtbl = (void*)&DAT_01030394;

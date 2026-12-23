@@ -16845,6 +16845,8 @@ extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(volatile lo
 
 struct ObjC57 : TESObjectDoorController
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     void __thiscall SetName(const NiFixedString& name);
     virtual void vfn_0000();
     virtual void vfn_0004();
@@ -17094,6 +17096,7 @@ struct MeshColor
 extern float DAT_010c2c34;
 struct CylinderMesh
 {
+    static void operator delete(void* memory, unsigned int size);
     virtual void slot00();
     virtual void slot01();
     virtual void slot02();
@@ -18467,7 +18470,7 @@ class FUN_00a746e0 : public NiAVObject
     {
         return Object_DispatchCommandFour(size);
     }
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00a746e0(int usVertices, NiPoint3* pts, ColorA* cols, int a, int b, int c, unsigned char* pkFlags);
     int unk9c;
     int unka0;

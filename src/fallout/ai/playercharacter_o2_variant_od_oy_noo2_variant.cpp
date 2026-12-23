@@ -460,6 +460,7 @@ struct GrabSave
 };
 struct GrabConstraint
 {
+    static void operator delete(void* memory, unsigned int size);
     virtual void v000();
     virtual void v004();
     virtual void v008();

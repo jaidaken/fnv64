@@ -2486,6 +2486,7 @@ struct SpawnedBase_b10020
 
 struct SpawnedObj_b10020 : SpawnedBase_b10020
 {
+    static void operator delete(void* memory, unsigned int size);
     SpawnedObj_b10020();
     static void* operator new(unsigned int size) throw()
     {
@@ -2852,6 +2853,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct SpawnedObj_b9965
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00;
     unsigned int unk04;
     unsigned int unk08;
@@ -3181,6 +3183,7 @@ struct Base_b9218
 
 struct Obj_b9218 : Base_b9218
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk04;
     int unk08;
     int unk0c;
@@ -3320,6 +3323,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct SpawnedObj_b9755
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00;
     unsigned int unk04;
     unsigned int unk08;
@@ -3697,6 +3701,7 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 
 struct SpawnedObj9441
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00;
     unsigned int unk04;
     unsigned int unk08;
@@ -5592,7 +5597,7 @@ struct ShaderObj
     virtual void Init84();
     ShaderObj(PassStub* p);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     int unk04;
     int unk08;
     int unk0c;
@@ -11135,6 +11140,10 @@ NiD3DShaderDeclaration* __cdecl NiDX9ShaderDeclaration_Create(void* apRenderer, 
 class FUN_00bcf7f0
 {
   public:
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+  public:
     static void* operator new(unsigned int size)
     {
         return BSFaceGenMorphData::operator new(size);
@@ -11692,7 +11701,7 @@ struct CreatedShader
     int unke4;
     int unke8;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     CreatedShader(ShaderLayout*, ShaderLayout*);
 };
 // @fnv 0x00bd14b0
@@ -12035,7 +12044,7 @@ struct ShaderDecl
 struct ShaderObj
 {
     static void* operator new(unsigned int uiSize);
-    static void operator delete(void* p);
+    static void operator delete(void* memory, unsigned int size);
     ShaderObj();
     void Setup();
     virtual void v00();
@@ -12604,6 +12613,7 @@ struct Source : Ref
 };
 struct FUN_00ba63e0
 {
+    static void operator delete(void* memory, unsigned int size);
     FUN_00ba63e0(int, bool);
     static void* operator new(unsigned size)
     {
@@ -12693,14 +12703,19 @@ struct Geometry : Ref
 };
 struct FUN_00c1a480 : Geometry
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00c1a480(int);
 };
 struct FUN_00c1a660 : Geometry
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00c1a660(int);
 };
 struct FUN_00b57f90 : Ref
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk08;
     int unk0c;
     int unk10;
@@ -23711,7 +23726,7 @@ void ShellBC::BoltShaderProperty_CreateSegment(int aiBolt, int aiSegment, int ai
 
 struct FUN_00bd44c0 : NiMemObject
 {
-    static void operator delete(void* pvMem);
+    static void operator delete(void* memory, unsigned int size);
     FUN_00bd44c0(NiD3DShaderDeclaration* apDecl);
     virtual ~FUN_00bd44c0();
     virtual void Unk_01();

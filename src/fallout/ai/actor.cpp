@@ -133183,7 +133183,7 @@ struct Node
 
     Node(unsigned short);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void* memory, unsigned int size);
     unsigned int Call_0043b480();
     Node* Call_0043b4a0(unsigned int);
     Fixed& Call_00413f40();

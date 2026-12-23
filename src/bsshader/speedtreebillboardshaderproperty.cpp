@@ -172,6 +172,7 @@ struct SpawnedBase
 
 struct SpawnedObject : SpawnedBase
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk04;
     int unk08;
     int unk0C;

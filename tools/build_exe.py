@@ -91,7 +91,7 @@ class Layout:
             i = s['section']
             if i > 0:
                 sec = coff.sections[i]
-                exact = sec['name'].startswith('.text$x') or not sec['flags'] & (CODE | COMDAT)
+                exact = sec['name'].startswith('.text$x') and not s['name'].startswith('$LN') or not sec['flags'] & (CODE | COMDAT)    # $LN: a jump target inside a funclet
                 if s['value'] < len(sec['data']) and (exact or sec['flags'] & CODE and s['type'] & 0x20
                                                       and not s['name'].startswith('__catch$')):
                     marks[i].add(s['value'])
@@ -231,6 +231,10 @@ NAMES = {'names': {}, 'units': {}}
 
 
 class Reference(Pe):
+    def offset(self, address):
+        rva = address - self.base
+        return next((offset + rva - at for at, _, raw, offset in self.sections if at <= rva < at + raw), len(self.data))
+
     def holds(self, address):
         return any(self.base + rva <= address < self.base + rva + size for rva, size, _, _ in self.sections)
 
@@ -345,29 +349,63 @@ def lay_member(job):
         seeds += [(piece, known[s['name']] - s['value'] + piece[1]) for s in symbols if s['name'] in known]
     layout.run(seeds)
     done = {p for p, _ in layout.placed}
+    names = {**known, **layout.exports()}
     for i in range(1, len(coff.sections)):
         sec = coff.sections[i]
         if not sec['flags'] & CODE or sec['flags'] & SKIP:
             continue
         for start in layout.cuts[i]:
-            if not hunt or (i, start) in done:
+            if (i, start) in done:
                 continue
             end = layout.extent((i, start))
             edges = [start] + [e for r in layout.relocs[i] if start <= r[0] < end for e in (r[0], r[0] + 4)] + [end]
             size, at = max((b - a, a) for a, b in zip(edges[::2], edges[1::2]))    # the longest run without a relocation
-            if size < 12:
+            tied = done or any(coff.symbols[r[1]]['name'] in names for r in layout.relocs[i] if start <= r[0] < end)
+            if size < (4 if tied and not hunt else 12):     # a short one needs a tie: its object is there, or a name it uses is
                 continue
             hits, spot = [], code.find(sec['data'][at:at + size])
             while spot >= 0:
                 k = bisect_right(where, (spot, 1 << 32)) - 1
                 address = where[k][1] + spot - where[k][0] - (at - start)
-                if not isinstance(layout.check(i, start, end, address), str):
-                    hits.append(address)
+                verdict = layout.check(i, start, end, address)
+                if not isinstance(verdict, str):
+                    hits.append((address, sum(known.get(n) == a for n, a in verdict[2].items())))
                 spot = code.find(sec['data'][at:at + size], spot + 1)
+            hits = [a for a, tie in hits if tie == max(t for _, t in hits) and (tie or len(hits) == 1)]    # the one its names agree with
             if len(hits) == 1:
                 layout.run([((i, start), hits[0])])
                 done = {p for p, _ in layout.placed}
     return layout.result(label) if layout.placed else None
+
+
+def lay_at(job):
+    """For each address where unclaimed code starts: the function of this library object that fits best there."""
+    label, data, known, starts = job
+    try:
+        coff = Member(data)
+    except (ValueError, struct.error, UnicodeDecodeError):
+        return []
+    probe, best = Layout(coff, PE), {}
+    for i in range(1, len(coff.sections)):
+        sec = coff.sections[i]
+        if not sec['flags'] & CODE or sec['flags'] & SKIP:
+            continue
+        for start in probe.cuts[i]:
+            end = probe.extent((i, start))
+            head = sec['data'][start:min([end] + [r[0] for r in probe.relocs[i] if r[0] >= start])]
+            for at in starts:
+                if end - start < 5 or not PE.data.startswith(bytes(head), PE.offset(at)):
+                    continue
+                verdict = probe.check(i, start, end, at)
+                if isinstance(verdict, str) or any(known.get(n, a) != a for n, a in verdict[2].items()):
+                    continue
+                layout = Layout(coff, PE)
+                layout.run([((i, start), at)])
+                ties = sum(n in known for n in verdict[2]) + len(layout.placed) - 1 - 2 * len(layout.failed)
+                score = ties, end - start
+                if (ties > 0 or end - start >= 12) and score > best.get(at, ((-1, 0),))[0]:
+                    best[at] = score, layout.result(label)
+    return [(at, score, r) for at, (score, r) in best.items()]
 
 
 def compile_unit(unit, obj):
@@ -406,6 +444,9 @@ class Exe:
                         self.origin[k] = origin
                 return
         raise ValueError('0x%08x is outside the file' % address)
+
+    def free(self, address):
+        return not self.origin[self.pe.offset(address)]
 
     def fill(self, offset, data, origin):
         self.data[offset:offset + len(data)] = data
@@ -545,7 +586,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--image', default=os.environ.get('FNV_IMAGE'))
     p.add_argument('--jobs', type=int, default=max(1, (os.cpu_count() or 2) // 2))
-    p.add_argument('--reuse', action='store_true', help='keep the objects of the last run')
+    p.add_argument('--reuse', action='store_true', help='keep the objects of the last run that are newer than their source')
     p.add_argument('--game', help='the folder of the installed game')
     p.add_argument('--resources', default=str(ROOT / 'out/resources'), help='folder of the extracted resource files')
     p.add_argument('--extract-resources', action='store_true', help='first write that folder from the reference')
@@ -563,7 +604,7 @@ def main():
     out = Path(a.out); (out / 'obj').mkdir(parents=True, exist_ok=True)
     units = json.loads((ROOT / 'build/units.json').read_text())['units']
     objects = [out / 'obj' / ('%04d.obj' % i) for i in range(len(units))]
-    todo = [(u, o) for u, o in zip(units, objects) if not (a.reuse and o.exists())]
+    todo = [(u, o) for u, o in zip(units, objects) if not (a.reuse and o.exists() and o.stat().st_mtime > (ROOT / u['source']).stat().st_mtime)]
     with ThreadPoolExecutor(a.jobs) as pool:
         for n, _ in enumerate(pool.map(lambda x: compile_unit(*x), todo), 1):
             if n % 250 == 0:
@@ -592,6 +633,24 @@ def main():
             if names == known:
                 break
             known = names
+        # Library functions that differ only in what they call: the address decides, and the names they use.
+        while True:
+            starts = [base + k for base, body in exe.holes() if body.strip(b'\xcc') and len(body) > 4 for k in range(3)]
+            fits = {}
+            for found_at in pool.map(lay_at, [(n, b, known, starts) for n, b in libraries], chunksize=16):
+                for at, score, r in found_at:
+                    if score > fits.get(at, ((-1, 0),))[0]:
+                        fits[at] = score, r
+            taken = 0
+            for at, (score, r) in sorted(fits.items(), key=lambda x: (-x[1][0][0], x[0])):
+                if exe.free(at):
+                    for where, data, fix, _ in r['pieces']:
+                        exe.put(where, data, LIBRARY); exe.fixups.update(fix)
+                    found.append(r); taken += 1
+            print('library functions placed by address: %d' % taken, flush=True)
+            if not taken:
+                break
+            known = agreed(results + found)
     if a.learn_class_names:
         added, twice = learn_class_names(pe, results)
         print('class names added: %d; stand-ins used for more than one class: %d' % (added, len(twice)))
