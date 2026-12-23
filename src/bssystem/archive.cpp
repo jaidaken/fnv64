@@ -64,9 +64,9 @@ inline bool ArchivePointerNotEqual(const NiPointer<Archive>& pointer, Archive* o
 
 // bssystem/archive.cpp: archive management and file streams (114 functions).
 
-extern "C" int __cdecl _strnicmp(const char*, const char*, unsigned int);
-extern "C" int __cdecl strcat_s(char*, unsigned int, const char*);
-extern "C" int __cdecl _strlwr_s(char*, unsigned int);
+extern "C" int __cdecl _strnicmp(const char*, const char*, size_t);
+extern "C" int __cdecl strcat_s(char*, size_t, const char*);
+extern "C" int __cdecl _strlwr_s(char*, size_t);
 extern "C" const char kDataPrefix[];
 extern "C" const char kTexturePrefix[];
 
@@ -107,10 +107,14 @@ bool __cdecl CleanPath(const char* apInPath, char* output, unsigned int aiOutSiz
 
 // Shared PC file-stream hierarchy.
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 110
 typedef char _sizecheck_NiFile[sizeof(NiFile) == 0x30 ? 1 : -1];
 typedef char _sizecheck_BSFile[sizeof(BSFile) == 0x158 ? 1 : -1];
 typedef char _sizecheck_ArchiveFile[sizeof(ArchiveFile) == 0x160 ? 1 : -1];
 typedef char _sizecheck_CompressedArchiveFile[sizeof(CompressedArchiveFile) == 0x178 ? 1 : -1];
+#endif
+#line 114
 
 // @fnv 0x00afbfa0
 // pdb: ArchiveFile::SetEndianSwap | Archive.obj | debug, upstream name already matches, high
@@ -437,40 +441,37 @@ struct FUN_00afb670_shell : public ArchiveFile
 // pdb locals: ioldFilePos
 void FUN_00afb670_shell::ArchiveFile_Seek(int aiByteCount, int aiSeekFlags)
 {
-    unsigned int ioldFilePos = *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150);
+    unsigned int ioldFilePos = m_uiBufferSize;
 
     switch (aiSeekFlags)
     {
     case 1:
-        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) += aiByteCount;
-        if (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) >
-            *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154))
-            *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) =
-                *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154);
+        m_uiBufferSize += aiByteCount;
+        if (m_uiBufferSize > m_uiValueId)
+            m_uiBufferSize = m_uiValueId;
         break;
     case 2:
         if (aiByteCount < 0)
             aiByteCount = -aiByteCount;
-        if ((unsigned int)aiByteCount > *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154))
+        if ((unsigned int)aiByteCount > m_uiValueId)
         {
-            unsigned int tmp = *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154);
+            unsigned int tmp = m_uiValueId;
             aiByteCount = tmp;
         }
-        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) =
-            *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154) - aiByteCount;
+        m_uiBufferSize = m_uiValueId - aiByteCount;
         break;
     default:
-        if ((unsigned int)aiByteCount > *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154))
+        if ((unsigned int)aiByteCount > m_uiValueId)
         {
-            unsigned int tmp = *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x154);
+            unsigned int tmp = m_uiValueId;
             aiByteCount = tmp;
         }
-        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) = aiByteCount;
+        m_uiBufferSize = aiByteCount;
         break;
     }
 
-    (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x18)) += *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x150) - ioldFilePos;
-    if ((*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x18)) >= (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x14)))
+    m_uiPos += m_uiBufferSize - ioldFilePos;
+    if (m_uiPos >= m_uiBufferReadSize)
         Flush();
 }
 
@@ -532,7 +533,11 @@ struct ZlibStream
     unsigned long m_ulAdler32Checksum;
     unsigned long reserved;
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 535
 typedef char _sizecheck_z_stream_s[sizeof(ZlibStream) == 56 ? 1 : -1];
+#endif
+#line 536
 struct FUN_00afbfe0_shell : public CompressedArchiveFile
 {
     void DestroyCompressedArchiveFile();
@@ -551,16 +556,16 @@ void FUN_00afbfe0_shell::DestroyCompressedArchiveFile()
 {
     ZlibStream* pzstream;
     *(int**)this = &DAT_010a464c;
-    if (*(ZlibStream**)((char*)this + 0x160) != 0)
+    if (m_pArchiveStream != 0)
     {
-        pzstream = *(ZlibStream**)((char*)this + 0x160);
+        pzstream = reinterpret_cast<ZlibStream*>(m_pArchiveStream);
         _inflateEnd(pzstream);
         void* p1 = pzstream;
         g_memoryManager._DeallocateAlias(p1);
     }
-    if (*(void**)((char*)this + 0x164) != 0)
+    if (m_pCompressedBuffer != 0)
     {
-        void* p2 = *(void**)((char*)this + 0x164);
+        void* p2 = m_pCompressedBuffer;
         g_memoryManager._DeallocateAlias(p2);
     }
     ::FUN_00afb520(this);
@@ -754,10 +759,10 @@ struct FileNameHash
 };
 typedef char _sizecheck_BSHash[sizeof(FileNameHash) == 8 ? 1 : -1];
 
-extern "C" int __cdecl _splitpath_s(const char*, char*, unsigned int, char*, unsigned int, char*, unsigned int, char*,
+extern "C" int __cdecl _splitpath_s(const char*, char*, size_t, char*, size_t, char*, size_t, char*,
                                     unsigned int);
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
-extern "C" unsigned int __cdecl strlen(const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
+extern "C" size_t __cdecl strlen(const char*);
 void __cdecl ComputeNameHash(char*, char*, FileNameHash*);
 
 // Splits a path into drive, directory, file and extension, hashes the file name with its extension and the directory path into the two output hashes.
@@ -799,10 +804,10 @@ void __cdecl HashPathComponents(const char* apString, FileNameHash* arDirHash, F
     ComputeNameHash(pfile, 0, arDirHash);
 }
 
-extern "C" int __cdecl _splitpath_s(const char*, char*, unsigned int, char*, unsigned int, char*, unsigned int, char*,
+extern "C" int __cdecl _splitpath_s(const char*, char*, size_t, char*, size_t, char*, size_t, char*,
                                     unsigned int);
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
-extern "C" unsigned int __cdecl strlen(const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
+extern "C" size_t __cdecl strlen(const char*);
 void __cdecl ComputeNameHash(const char*, const char*, void*);
 
 struct FUN_00afd390_class
@@ -1235,7 +1240,11 @@ void ArchiveManager_SetStartupFinished()
 
 namespace fnv_00af56d0 {
 extern "C" int __cdecl RemoveArchiveFile(int);
+#ifdef __clang__   // clang: one name, one language linkage; this declaration takes the earlier one's
+extern "C++" int DAT_011f8160 __asm__("_DAT_011f8160");
+#else
 extern "C" int DAT_011f8160;
+#endif
 
 // Returns false if DAT_011f8160 or arg is zero; otherwise calls RemoveArchiveFile with arg and returns true.
 // @fnv 0x00af56d0
@@ -1466,7 +1475,7 @@ void FUN_00afc720_shell::EnterInnerCriticalSection()
     if (owner)
     {
         Inner* p = reinterpret_cast<Inner*>(reinterpret_cast<char*>(owner) + sizeof(BSFile));
-        if (!TryEnterCriticalSection((CRITICAL_SECTION*)&p->field))
+        if (!InterlockedDecrement((volatile long*)&p->field))
             p->Slot1();
     }
 }
@@ -1537,7 +1546,7 @@ const char* __cdecl ArchiveManager_TrimFileName(const char* apFileName)
 }
 
 namespace fnv_00af5700 {
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
 int __cdecl _stricmp(const char*, const char*);
 struct FileFinder
 {
@@ -2391,8 +2400,8 @@ bool BSFile::SetBufferSize(unsigned int auiSize)
 }
 
 namespace fnv_00af96d0 {
-extern "C" unsigned int __cdecl strlen(const char*);
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
+extern "C" size_t __cdecl strlen(const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
 
 struct MemMgrStand
 {
@@ -3348,8 +3357,8 @@ bool ArchiveFileHashLookup::Archive_FindFileInDirectory(unsigned int aiDirectory
 }  // namespace fnv_00afa120
 
 namespace fnv_00afad00 {
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
-extern "C" int __cdecl strcat_s(char*, unsigned int, const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
+extern "C" int __cdecl strcat_s(char*, size_t, const char*);
 template <unsigned int N> inline int strcat_s(char (&dest)[N], const char* src)
 {
     return strcat_s(dest, N, src);
@@ -3558,7 +3567,7 @@ int ArchiveMatchedEntries::ClearMatchedEntries()
 }
 }  // namespace fnv_00afad00
 
-extern "C" int __cdecl _strnicmp(const char*, const char*, unsigned int);
+extern "C" int __cdecl _strnicmp(const char*, const char*, size_t);
 
 struct FUN_00afb520_mm
 {
@@ -3591,7 +3600,7 @@ ArchiveFile::~ArchiveFile()
             if (*pSp != 0)
             {
                 sub = (FUN_00afb520_sub*)((char*)(*pSp) + 0x158);
-                if (TryEnterCriticalSection((CRITICAL_SECTION*)&sub->unk08) == 0)
+                if (InterlockedDecrement((volatile long*)&sub->unk08) == 0)
                 {
                     sub->Slot1();
                 }
@@ -4004,7 +4013,7 @@ bool __cdecl RemoveArchiveFile(Archive* apFile)
 // The buffer size (+0x10, an NiFile field) that 0x00af4550 compares with the per-type minimum.
 inline unsigned long Archive::BufferSize()
 {
-    return (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x10));
+    return m_uiBufferAllocSize;
 }
 
 namespace fnv_00af4550 {
@@ -4591,8 +4600,8 @@ inline void* __cdecl operator new[](unsigned int n)
 {
     return _g_memoryManager.Allocate(n);
 }
-extern "C" unsigned int __cdecl strlen(const char*);
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
+extern "C" size_t __cdecl strlen(const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
 extern "C" __declspec(dllimport) void __stdcall EnterCriticalSection(void*);
 extern "C" __declspec(dllimport) void __stdcall LeaveCriticalSection(void*);
 
@@ -4771,7 +4780,7 @@ extern unsigned char DAT_011acdf9;
 extern bool DAT_011f8154;
 extern int DAT_011acdfc, DAT_011ace00, DAT_011ace04;
 extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(volatile long*);
-extern "C" unsigned int __cdecl strlen(const char*);
+extern "C" size_t __cdecl strlen(const char*);
 extern "C" __declspec(dllimport) unsigned long __stdcall GetTickCount();
 struct FileStat077
 {
@@ -5494,8 +5503,8 @@ __declspec(dllimport) void __stdcall EnterCriticalSection(void*);
 
 __declspec(dllimport) void __stdcall LeaveCriticalSection(void*);
 
-extern "C" unsigned int __cdecl strlen(const char*);
-extern "C" int __cdecl strcpy_s(char*, unsigned int, const char*);
+extern "C" size_t __cdecl strlen(const char*);
+extern "C" int __cdecl strcpy_s(char*, size_t, const char*);
 extern "C" char* __cdecl strrchr(const char*, int);
 extern "C" __declspec(dllimport) long __stdcall InterlockedIncrement(volatile long*);
 extern "C" __declspec(dllimport) long __stdcall InterlockedDecrement(volatile long*);
@@ -5851,7 +5860,7 @@ struct ArcInflateReadState
     unsigned char* m_pNextOutputByte;
     unsigned int m_uiAvailableOutputBytes;
 };
-extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
+extern "C" void* __cdecl memcpy(void*, const void*, size_t);
 int __cdecl FUN_00b44000(ArcInflateReadState* state, int flush);
 int __cdecl FUN_00b45db0(ArcInflateReadState* state);
 struct DecompReadFile : public CompressedArchiveFile
@@ -5897,9 +5906,9 @@ unsigned int DecompReadFile::CompressedArchiveFile_ReadF(char* apReadBuffer, uns
 
             while (state->m_uiAvailableOutputBytes != 0)
             {
-                available = (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x14)) - (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x18));
+                available = m_uiBufferReadSize - m_uiPos;
                 state->m_uiAvailableInputBytes = available;
-                state->m_pNextInputByte = (unsigned char*)((*reinterpret_cast<char**>(reinterpret_cast<char*>(this) + 0x20)) + (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x18)));
+                state->m_pNextInputByte = (unsigned char*)(m_pBuffer + m_uiPos);
 
                 if (available != 0)
                 {
@@ -5913,12 +5922,12 @@ unsigned int DecompReadFile::CompressedArchiveFile_ReadF(char* apReadBuffer, uns
                     if (status == 1)
                         break;
                 }
-                (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x18)) += available - state->m_uiAvailableInputBytes;
+                m_uiPos += available - state->m_uiAvailableInputBytes;
                 m_uiBufferSize += available - state->m_uiAvailableInputBytes;
                 if (state->m_uiAvailableInputBytes == 0)
                 {
                     FUN_00aa15a0();
-                    (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x14)) = ReadAtOffset((*reinterpret_cast<char**>(reinterpret_cast<char*>(this) + 0x20)), (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this) + 0x10)), 0);
+                    m_uiBufferReadSize = ReadAtOffset(m_pBuffer, m_uiBufferAllocSize, 0);
                 }
             }
 

@@ -54,8 +54,12 @@ class IdleSystem
     }
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 57
 FNV_STATIC_ASSERT(sizeof(DownloadableContentManager) == 36);
 FNV_STATIC_ASSERT(sizeof(IdleSystem) == 8);
+#endif
+#line 59
 
 extern DownloadableContentManager* DAT_011f7244;
 extern IdleSystem* DAT_011f7178;
@@ -90,7 +94,7 @@ class SteamUserStats
     virtual bool StoreStats();
 };
 extern "C" __declspec(dllimport) SteamUserStats* __cdecl SteamUserStatsAccessor();
-extern "C" int __cdecl sprintf_s(char*, unsigned int, const char*, ...);
+extern "C" int __cdecl sprintf_s(char*, size_t, const char*, ...);
 struct AwardData
 {
     int id;

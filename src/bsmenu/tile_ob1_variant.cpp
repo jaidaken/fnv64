@@ -3618,7 +3618,7 @@ if(0){} GetDebrisManager()->Leave();
 }
 }  // namespace fnv_00a01b00
 
-extern "C" unsigned int __cdecl strlen(const char*);
+extern "C" size_t __cdecl strlen(const char*);
 template <> inline unsigned int BSStringT<char>::Length() const {
     return sLen == 0xffff ? strlen(pString) : sLen;
 }
@@ -3668,7 +3668,7 @@ inline BSStringT<char>& AssignParsedText(BSStringT<char>& destination, const cha
 }
 
 namespace fnv_00a0a410 {
-extern "C" unsigned int __cdecl strlen(const char*);
+extern "C" size_t __cdecl strlen(const char*);
 extern "C" int __cdecl sscanf(const char*, const char*, ...);
 
 // src: XBOX_PDB 0x0044a670
@@ -3977,8 +3977,12 @@ struct UITile {
     UITile* Tile_GetChildByName(const char* pcName);
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 3980
 enum { TilePathLayout = 1 / (sizeof(UITile) == 0x2c) };
 enum { TileChildrenLayout = 1 / (sizeof(TileChildren) == 0xc) };
+#endif
+#line 3982
 
 int Tile_TextToTraitAndParam(const char* pcPath, char* pcName);
 int FUN_00ec68e4(const char* pcA, const char* pcB);
@@ -4224,7 +4228,7 @@ extern const char str_01094ac0[];
 
 typedef unsigned int R_u32;
 
-extern "C" unsigned strlen(const char*);
+extern "C" size_t strlen(const char*);
 // src: XBOX_PDB 0x0044a670
 inline unsigned BSstrlen(const char* s){return strlen(s);}
 struct R_Val {
