@@ -1,1981 +1,1981 @@
 // Initialised variables of the executable from 0x01180000: text and numbers the code refers to, in address order.
 
-extern "C" void FUN_005b1ba0();
-extern "C" void FUN_005b5b90();
-extern "C" void FUN_005b5bb0();
-extern "C" void FUN_005b5cc0();
-extern "C" void FUN_005b5cf0();
-extern "C" void FUN_005b5d20();
-extern "C" void FUN_005b5d40();
-extern "C" void FUN_005b5da0();
-extern "C" void FUN_005b5db0();
-extern "C" void FUN_005b5dd0();
-extern "C" void FUN_005b5e20();
-extern "C" void FUN_005b5e60();
-extern "C" void FUN_005b6800();
-extern "C" void FUN_005b6a30();
-extern "C" void FUN_005b6b50();
-extern "C" void FUN_005b6c50();
-extern "C" void FUN_005b6c90();
-extern "C" void FUN_005b6d20();
-extern "C" void FUN_005b6f10();
-extern "C" void FUN_005b6f80();
-extern "C" void FUN_005b7070();
-extern "C" void FUN_005b70c0();
-extern "C" void FUN_005b71b0();
-extern "C" void FUN_005b7250();
-extern "C" void FUN_005b72a0();
-extern "C" void FUN_005b72f0();
-extern "C" void FUN_005b7420();
-extern "C" void FUN_005b7490();
-extern "C" void FUN_005b7520();
-extern "C" void FUN_005b78a0();
-extern "C" void FUN_005b7b40();
-extern "C" void FUN_005b9070();
-extern "C" void FUN_005b9100();
-extern "C" void FUN_005b9170();
-extern "C" void FUN_005b91b0();
-extern "C" void FUN_005b9220();
-extern "C" void FUN_005b9240();
-extern "C" void FUN_005b9260();
-extern "C" void FUN_005b9300();
-extern "C" void FUN_005b9370();
-extern "C" void FUN_005b9400();
-extern "C" void FUN_005b9490();
-extern "C" void FUN_005b9500();
-extern "C" void FUN_005b9520();
-extern "C" void FUN_005b9540();
-extern "C" void FUN_005b9640();
-extern "C" void FUN_005b9720();
-extern "C" void FUN_005b97f0();
-extern "C" void FUN_005b98a0();
-extern "C" void FUN_005b9950();
-extern "C" void FUN_005b9b40();
-extern "C" void FUN_005b9c90();
-extern "C" void FUN_005b9ea0();
-extern "C" void FUN_005b9ed0();
-extern "C" void FUN_005b9ef0();
-extern "C" void FUN_005b9fe0();
-extern "C" void FUN_005ba1a0();
-extern "C" void FUN_005ba380();
-extern "C" void FUN_005ba560();
-extern "C" void FUN_005ba5d0();
-extern "C" void FUN_005ba690();
-extern "C" void FUN_005ba6d0();
-extern "C" void FUN_005ba760();
-extern "C" void FUN_005ba7c0();
-extern "C" void FUN_005ba8f0();
-extern "C" void FUN_005bac90();
-extern "C" void FUN_005bb030();
-extern "C" void FUN_005bb390();
-extern "C" void FUN_005bb4f0();
-extern "C" void FUN_005bb570();
-extern "C" void FUN_005bb610();
-extern "C" void FUN_005bb6c0();
-extern "C" void FUN_005bb800();
-extern "C" void FUN_005bb870();
-extern "C" void FUN_005bb8c0();
-extern "C" void FUN_005bb9e0();
-extern "C" void FUN_005bbc30();
-extern "C" void FUN_005bbc50();
-extern "C" void FUN_005bbda0();
-extern "C" void FUN_005bbf70();
-extern "C" void FUN_005bc0d0();
-extern "C" void FUN_005bc150();
-extern "C" void FUN_005bc260();
-extern "C" void FUN_005bc310();
-extern "C" void FUN_005bc3b0();
-extern "C" void FUN_005bc430();
-extern "C" void FUN_005bc4a0();
-extern "C" void FUN_005bc510();
-extern "C" void FUN_005bc580();
-extern "C" void FUN_005bc5f0();
-extern "C" void FUN_005bc950();
-extern "C" void FUN_005bcfe0();
-extern "C" void FUN_005bd3c0();
-extern "C" void FUN_005bd410();
-extern "C" void FUN_005bd5e0();
-extern "C" void FUN_005bd660();
-extern "C" void FUN_005bd780();
-extern "C" void FUN_005bd960();
-extern "C" void FUN_005beb00();
-extern "C" void FUN_005becf0();
-extern "C" void FUN_005bee90();
-extern "C" void FUN_005bf130();
-extern "C" void FUN_005bf860();
-extern "C" void FUN_005bf880();
-extern "C" void FUN_005bf8d0();
-extern "C" void FUN_005bf9e0();
-extern "C" void FUN_005bfaf0();
-extern "C" void FUN_005bfbf0();
-extern "C" void FUN_005bfd40();
-extern "C" void FUN_005bfd50();
-extern "C" void FUN_005bfe90();
-extern "C" void FUN_005c0300();
-extern "C" void FUN_005c12a0();
-extern "C" void FUN_005c25f0();
-extern "C" void FUN_005c3450();
-extern "C" void FUN_005c3960();
-extern "C" void FUN_005c3bf0();
-extern "C" void FUN_005c3c90();
-extern "C" void FUN_005c3cf0();
-extern "C" void FUN_005c40d0();
-extern "C" void FUN_005c4240();
-extern "C" void FUN_005c42a0();
-extern "C" void FUN_005c42e0();
-extern "C" void FUN_005c4320();
-extern "C" void FUN_005c4360();
-extern "C" void FUN_005c5440();
-extern "C" void FUN_005c54d0();
-extern "C" void FUN_005c55d0();
-extern "C" void FUN_005c5680();
-extern "C" void FUN_005c57f0();
-extern "C" void FUN_005c5a20();
-extern "C" void FUN_005c5a70();
-extern "C" void FUN_005c6430();
-extern "C" void FUN_005c9980();
-extern "C" void FUN_005c9a00();
-extern "C" void FUN_005c9cf0();
-extern "C" void FUN_005ca200();
-extern "C" void FUN_005ca260();
-extern "C" void FUN_005ca2d0();
-extern "C" void FUN_005ca330();
-extern "C" void FUN_005ca390();
-extern "C" void FUN_005ca3f0();
-extern "C" void FUN_005ca470();
-extern "C" void FUN_005ca510();
-extern "C" void FUN_005ca540();
-extern "C" void FUN_005ca570();
-extern "C" void FUN_005ca5a0();
-extern "C" void FUN_005ca5d0();
-extern "C" void FUN_005ca600();
-extern "C" void FUN_005ca670();
-extern "C" void FUN_005ca6e0();
-extern "C" void FUN_005ca800();
-extern "C" void FUN_005ca860();
-extern "C" void FUN_005ca8d0();
-extern "C" void FUN_005ca930();
-extern "C" void FUN_005ca950();
-extern "C" void FUN_005ca9b0();
-extern "C" void FUN_005caa20();
-extern "C" void FUN_005caa90();
-extern "C" void FUN_005cab00();
-extern "C" void FUN_005cab30();
-extern "C" void FUN_005cab60();
-extern "C" void FUN_005cabd0();
-extern "C" void FUN_005cac40();
-extern "C" void FUN_005cacb0();
-extern "C" void FUN_005cb580();
-extern "C" void FUN_005cb8e0();
-extern "C" void FUN_005cbbb0();
-extern "C" void FUN_005cbdb0();
-extern "C" void FUN_005cd330();
-extern "C" void FUN_005cd4b0();
-extern "C" void FUN_005d1290();
-extern "C" void FUN_005d1340();
-extern "C" void FUN_005d29d0();
-extern "C" void FUN_005d2a50();
-extern "C" void FUN_005d2a80();
-extern "C" void FUN_005d35d0();
-extern "C" void FUN_005d3780();
-extern "C" void FUN_005d3930();
-extern "C" void FUN_005d4190();
-extern "C" void FUN_005d41f0();
-extern "C" void FUN_005d4280();
-extern "C" void FUN_005d4400();
-extern "C" void FUN_005d4480();
-extern "C" void FUN_005d4510();
-extern "C" void FUN_005d4580();
-extern "C" void FUN_005d4600();
-extern "C" void FUN_005d4660();
-extern "C" void FUN_005d4740();
-extern "C" void FUN_005d47c0();
-extern "C" void FUN_005d4870();
-extern "C" void FUN_005d4a40();
-extern "C" void FUN_005d5020();
-extern "C" void FUN_005d5720();
-extern "C" void FUN_005d5780();
-extern "C" void FUN_005d5850();
-extern "C" void FUN_005d67f0();
-extern "C" void FUN_005d6d40();
-extern "C" void FUN_005d74d0();
-extern "C" void FUN_005d7610();
-extern "C" void FUN_005d7850();
-extern "C" void FUN_005d78c0();
-extern "C" void FUN_005d8420();
-extern "C" void FUN_005d8570();
-extern "C" void FUN_005d8660();
-extern "C" void FUN_005d8790();
-extern "C" void FUN_005d8930();
-extern "C" void FUN_005d8b40();
-extern "C" void FUN_005d9160();
-extern "C" void FUN_005d9170();
-extern "C" void FUN_005d9350();
-extern "C" void FUN_005db290();
-extern "C" void FUN_005db6c0();
-extern "C" void FUN_005dc530();
-extern "C" void FUN_005dc9a0();
-extern "C" void FUN_005ddae0();
-extern "C" void FUN_005de1d0();
-extern "C" void FUN_005de250();
-extern "C" void FUN_005de3a0();
-extern "C" void FUN_005de420();
-extern const char str_0101142c[];
-extern "C" char DAT_01011584;
-extern "C" char DAT_01011e2c;
-extern const char str_01011e34[];
-extern const char str_01011e44[];
-extern const char str_01011e54[];
-extern const char str_01011e60[];
-extern const char str_01011e6c[];
-extern const char str_01011e7c[];
-extern const char str_01011e8c[];
-extern const char str_01011e98[];
-extern const char str_01011ea4[];
-extern const char str_01011eb0[];
-extern const char str_01011ebc[];
-extern "C" char DAT_01011ec8;
-extern const char str_01011ed4[];
-extern const char str_01011ee8[];
-extern const char str_01011efc[];
-extern const char str_01011f08[];
-extern const char str_01011f14[];
-extern const char str_01011f24[];
-extern "C" char DAT_01011f30;
-extern const char g_011c328c_arg1[];
-extern const char str_01011f40[];
-extern const char str_01011f4c[];
-extern const char DAT_01011f58[];
-extern "C" char DAT_01011f60;
-extern "C" char DAT_01011f6c;
-extern const char str_01011f7c[];
-extern const char str_01011f90[];
-extern const char str_01011fa4[];
-extern const char str_01011fac[];
-extern const char str_01011fb8[];
-extern const char str_01011fc0[];
-extern const char g_011c32e4_arg1[];
-extern const char str_01011fd0[];
-extern const char str_01011fe0[];
-extern const char str_01011fe8[];
-extern const char str_01011ff0[];
-extern "C" char DAT_0101200c;
-extern "C" char DAT_01012010;
-extern "C" char DAT_01012014;
-extern const int g_011d3d6c_arg1[];
-extern const char g_011c3628_arg1[];
-extern const char g_011c3728_arg1[];
-extern const char g_011c3608_arg1[];
-extern "C" char DAT_01013be8;
-extern const char g_011c3658_arg1[];
-extern const char str_01015a48[];
-extern const char str_01015a5c[];
-extern const char str_01015a70[];
-extern const char str_01015a90[];
-extern "C" char DAT_01015a9c;
-extern const char g_011d2b8c_arg1[];
-extern const char str_01015ab0[];
-extern const char str_01015ac0[];
-extern const char str_01015acc[];
-extern const int data_01015ad8;
-extern const char str_01015adc[];
-extern "C" char DAT_010168f4;
-extern "C" char DAT_01017b68;
-extern const char str_01017c90[];
-extern "C" char DAT_01018348;
-extern "C" char DAT_0101a6c0;
-extern const char g_011d1ef0_arg1[];
-extern const char str_0101a940[];
-extern const char str_0101a948[];
-extern const char str_0101a954[];
-extern const char str_0101a95c[];
-extern const char str_0101a968[];
-extern const char str_0101a974[];
-extern const char str_0101a980[];
-extern const char str_0101a988[];
-extern const char str_0101a998[];
-extern "C" char DAT_0101a9a8;
-extern const char str_0101a9b8[];
-extern "C" char DAT_0101a9c4;
-extern "C" char DAT_0101a9d4;
-extern const char str_0101b070[];
-extern const char str_0101b07c[];
-extern const char g_011d457c_arg1[];
-extern "C" char DAT_0101b090;
-extern const char g_011d41b0_arg1[];
-extern const char str_0101c294[];
-extern "C" char DAT_0101c29c;
-extern const char str_0101c2a4[];
-extern const char str_0101c2ac[];
-extern const char str_0101c2b4[];
-extern const char str_0101c2bc[];
-extern const char str_0101c2c4[];
-extern const char str_0101c2cc[];
-extern const char str_0101c2d4[];
-extern const char str_0101c2dc[];
-extern const char str_0101c2e4[];
-extern const char str_0101c2ec[];
-extern const char str_0101c2f4[];
-extern const char str_0101c2fc[];
-extern const char str_0101c304[];
-extern const char str_0101c30c[];
-extern const char str_0101c314[];
-extern const char str_0101c31c[];
-extern const char str_0101c324[];
-extern const char str_0101c32c[];
-extern const char str_0101c334[];
-extern const char str_0101c33c[];
-extern const char str_0101c344[];
-extern const char str_0101c34c[];
-extern const char str_0101c354[];
-extern const char str_0101c35c[];
-extern const char str_0101c364[];
-extern const char str_0101c36c[];
-extern const char str_0101c374[];
-extern const char str_0101c37c[];
-extern const char str_0101c384[];
-extern const char str_0101c38c[];
-extern const char str_0101c394[];
-extern const char str_0101c39c[];
-extern const char str_0101c3a4[];
-extern const char str_0101c3ac[];
-extern const char str_0101c3b4[];
-extern const char str_0101c3bc[];
-extern const char str_0101c3c4[];
-extern const char str_0101c3cc[];
-extern const char str_0101c3d4[];
-extern const char str_0101c3dc[];
-extern const char str_0101c3e4[];
-extern const char str_0101c3ec[];
-extern const char str_0101c3f4[];
-extern const char str_0101c3fc[];
-extern const char str_0101c404[];
-extern const char str_0101c40c[];
-extern const char str_0101c414[];
-extern const char str_0101c41c[];
-extern const char str_0101c424[];
-extern "C" char DAT_0101c42c;
-extern const char str_0101c434[];
-extern const char str_0101c43c[];
-extern const char str_0101c444[];
-extern const char str_0101c44c[];
-extern const char str_0101c454[];
-extern "C" char DAT_0101c45c;
-extern const char str_0101c464[];
-extern const char str_0101c46c[];
-extern const char str_0101c474[];
-extern const char str_0101c47c[];
-extern const char str_0101c484[];
-extern const char str_0101c48c[];
-extern const char str_0101c494[];
-extern const char str_0101c49c[];
-extern const char str_0101c4a4[];
-extern const char str_0101c4ac[];
-extern const char str_0101c4b4[];
-extern const char str_0101c4bc[];
-extern const char str_0101c4c4[];
-extern const char str_0101c4cc[];
-extern const char str_0101c4d4[];
-extern const char str_0101c4dc[];
-extern const char str_0101c4e4[];
-extern const char str_0101c4ec[];
-extern const char str_0101c4f4[];
-extern const char str_0101c4fc[];
-extern const char str_0101c504[];
-extern const char str_0101c50c[];
-extern const char str_0101c514[];
-extern const char str_0101c51c[];
-extern const char g_011d4918_arg1[];
-extern const char str_0101c52c[];
-extern const char str_0101c534[];
-extern const char str_0101c53c[];
-extern "C" char DAT_0101c544;
-extern const char str_0101c54c[];
-extern const char str_0101c554[];
-extern const char str_0101c55c[];
-extern const char str_0101c564[];
-extern const char str_0101c56c[];
-extern const char str_0101c574[];
-extern const char str_0101c57c[];
-extern const char str_0101c584[];
-extern const char str_0101c58c[];
-extern const char str_0101c594[];
-extern const char str_0101c59c[];
-extern const char str_0101c5a4[];
-extern const char str_0101c5ac[];
-extern const char str_0101c5b4[];
-extern const char str_0101c5bc[];
-extern const char str_0101c5c4[];
-extern const char str_0101c5cc[];
-extern const char str_0101c5d4[];
-extern const char str_0101c5dc[];
-extern const char str_0101c5e4[];
-extern const char str_0101c5ec[];
-extern const char str_0101c5f4[];
-extern const char str_0101c5fc[];
-extern const char str_0101c604[];
-extern const char str_0101c60c[];
-extern const char str_0101c614[];
-extern "C" char DAT_0101c61c;
-extern const char str_0101c624[];
-extern const char str_0101c62c[];
-extern const char str_0101c634[];
-extern const char str_0101c63c[];
-extern const char str_0101c644[];
-extern const char str_0101c64c[];
-extern const char str_0101c654[];
-extern const char str_0101c65c[];
-extern "C" char DAT_0101c664;
-extern "C" char DAT_0101e520;
-extern const char str_0101eb48[];
-extern const char str_0101eb58[];
-extern const char str_0101eb64[];
-extern const char str_0101eb7c[];
-extern const char str_0101eb84[];
-extern const char str_0101eb94[];
-extern const char str_0101eba4[];
-extern const char str_0101ebb4[];
-extern "C" char DAT_0101ebc4;
-extern const char str_0101ebd0[];
-extern const char str_0101ebe4[];
-extern const char str_0101ebf0[];
-extern const char str_0101ebfc[];
-extern const char str_0101ec0c[];
-extern "C" char DAT_0101ec1c;
-extern const char str_0101ec24[];
-extern const char str_0101f54c[];
-extern const char str_0101f558[];
-extern const char str_0101f564[];
-extern const char str_0101f570[];
-extern const char str_0101f57c[];
-extern const char str_0101f584[];
-extern const char str_0101f58c[];
-extern const char str_0101f598[];
-extern const char str_0101f5a4[];
-extern const int data_0101f5b0;
-extern const char str_0101f5b4[];
-extern const char str_0101f5c0[];
-extern "C" char DAT_0101f5cc;
-extern const char str_0101f5d8[];
-extern const char str_0101f5e0[];
-extern const char str_0101f5ec[];
-extern const char DAT_0101f5f8[];
-extern "C" char DAT_0101f604;
-extern const char str_0101f60c[];
-extern "C" char DAT_0101f618;
-extern const char str_0101f628[];
-extern "C" char DAT_0101f63c;
-extern const char str_0101fb28[];
-extern "C" char DAT_0101fb30;
-extern "C" char DAT_0101fcf0;
-extern "C" char DAT_0101fcf8;
-extern "C" char DAT_0101fd00;
-extern "C" char DAT_0101fd08;
-extern const char str_0101fd10[];
-extern const char str_0101fd18[];
-extern const char str_0101fd1c[];
-extern const char str_0101fd24[];
-extern const char g_011d2e68_arg1[];
-extern const char str_0101fd38[];
-extern const char str_0101fd48[];
-extern const char str_0101fd58[];
-extern const char str_0101fd64[];
-extern const char str_0101fd70[];
-extern const char str_0101fd8c[];
-extern const char str_0101fd98[];
-extern const char str_0101fdac[];
-extern const char str_0101fdb4[];
-extern const char str_0101fdc4[];
-extern const char str_0101fdd4[];
-extern const char g_011d4144_arg1[];
-extern const char str_0101fde8[];
-extern const char str_0101fdf4[];
-extern const char str_0101fe04[];
-extern const char str_0101fe18[];
-extern const char g_011d2d18_arg1[];
-extern const char str_0101fe2c[];
-extern const char str_0101fe38[];
-extern const char str_0101fe48[];
-extern const char g_011d3084_arg1[];
-extern const char str_0101fe5c[];
-extern const char str_0101fe68[];
-extern const char str_0101fe70[];
-extern const char str_0101fe78[];
-extern const char str_0101fe80[];
-extern "C" char DAT_0101fe88;
-extern const char str_0101fe94[];
-extern const char str_0101fea4[];
-extern const char str_0101feb4[];
-extern const char str_0101febc[];
-extern const char str_0101fec4[];
-extern const char str_0101fecc[];
-extern const char str_0101fed4[];
-extern const char str_0101fedc[];
-extern "C" char DAT_0101feec;
-extern "C" char DAT_0101fef4;
-extern "C" char DAT_0102045c;
-extern "C" char DAT_01020770;
-extern const char str_01020a28[];
-extern const char str_01020a3c[];
-extern const char str_01020a54[];
-extern const char str_01020a6c[];
-extern const char str_01020a84[];
-extern const char str_01020a98[];
-extern "C" char DAT_01020aac;
-extern const char str_01020ac0[];
-extern const char str_01020ad4[];
-extern const char str_01020ae4[];
-extern const char str_01020afc[];
-extern const char str_01020b0c[];
-extern const char str_01020b1c[];
-extern const char str_01020b30[];
-extern const char str_01020b40[];
-extern const char str_01020b5c[];
-extern const char str_01020b74[];
-extern const char str_01020b88[];
-extern const char str_01020ba4[];
-extern const char str_01020bb4[];
-extern const char str_01020bc0[];
-extern const char str_01020bd0[];
-extern const char str_01020be4[];
-extern const char str_01020bf4[];
-extern const char str_01020c04[];
-extern const char str_01020c18[];
-extern const char str_01020c28[];
-extern const char str_01020c40[];
-extern const char str_01020c4c[];
-extern const char str_01020c5c[];
-extern const char str_01020c6c[];
-extern const char str_01020c80[];
-extern const char str_01020c90[];
-extern const char str_01020ca0[];
-extern const char str_01020cac[];
-extern const char str_01020cbc[];
-extern const char str_01020cc8[];
-extern const char str_01020cd8[];
-extern const char str_01020cec[];
-extern const char str_01020cfc[];
-extern const char str_01020d10[];
-extern const char str_01020d20[];
-extern const char str_01020d38[];
-extern const char str_010250d4[];
-extern const char str_010250e4[];
-extern const char str_010250ec[];
-extern const char str_010250f4[];
-extern const char str_010250fc[];
-extern const char str_010292a8[];
-extern const char str_010292b4[];
-extern const char str_010292c0[];
-extern const char str_010292d4[];
-extern const char str_010292e0[];
-extern const char str_010292e8[];
-extern const char str_010292f8[];
-extern const char str_01029310[];
-extern const char str_01029318[];
-extern const char str_01029328[];
-extern const char str_0102933c[];
-extern const char str_01029348[];
-extern const char str_01029354[];
-extern const char str_0102935c[];
-extern const char str_01029368[];
-extern const char str_01029370[];
-extern const char str_01029380[];
-extern const char str_0102938c[];
-extern const char str_01029398[];
-extern "C" char DAT_010293a8;
-extern const char str_010293b4[];
-extern const char str_010293c4[];
-extern const char str_010293d0[];
-extern const char str_010293e0[];
-extern const char str_010293e8[];
-extern const char str_010293f4[];
-extern const char DAT_01029400[];
-extern const char str_01029408[];
-extern const char str_01029414[];
-extern const char str_01029428[];
-extern const char str_01029434[];
-extern const char str_01029444[];
-extern const char str_01029450[];
-extern const char str_0102945c[];
-extern const char str_01029468[];
-extern const char str_01029478[];
-extern const char str_01029484[];
-extern const char str_01029494[];
-extern "C" char DAT_010294a4;
-extern const char str_010294b0[];
-extern const char g_011d3258_arg1[];
-extern const int data_010294c0;
-extern const char str_010294c4[];
-extern const char str_010294d4[];
-extern const char str_010294e0[];
-extern const char str_010294f4[];
-extern const char str_01029508[];
-extern const int data_01029514[];
-extern "C" char DAT_01029518;
-extern "C" char DAT_01029520;
-extern const char str_01029528[];
-extern const char str_01029534[];
-extern const char str_01029540[];
-extern const char str_01029548[];
-extern const char str_01029554[];
-extern const char str_0102955c[];
-extern const char str_01029564[];
-extern const char g_011d219c_arg1[];
-extern const char str_01029578[];
-extern const char str_01029588[];
-extern const char str_01029594[];
-extern const char str_010295a4[];
-extern const char str_010295b4[];
-extern "C" char DAT_010295c4;
-extern const char str_0102c190[];
-extern const char str_0102c1ac[];
-extern const char str_0102c1c4[];
-extern const char str_0102c1dc[];
-extern const char str_0102c1f0[];
-extern const char str_0102c208[];
-extern const char str_0102c21c[];
-extern const char str_0102c234[];
-extern const char str_0102c254[];
-extern const char str_0102c264[];
-extern const char str_0102c278[];
-extern const char str_0102c284[];
-extern const char str_0102c294[];
-extern const char str_0102c2a4[];
-extern const char str_0102c2b4[];
-extern const char str_0102c2c8[];
-extern const char str_0102c2dc[];
-extern const char str_0102c2ec[];
-extern const char str_0102c300[];
-extern const char str_0102c310[];
-extern const char str_0102c320[];
-extern const char str_0102c330[];
-extern const char str_01031290[];
-extern const char str_0103129c[];
-extern const char str_010312a8[];
-extern const char str_010312b0[];
-extern const char str_010312c4[];
-extern const char str_010312d4[];
-extern const char str_010312e4[];
-extern const char str_010312f4[];
-extern const char str_0103130c[];
-extern const char str_01031320[];
-extern const char str_01031334[];
-extern const char str_01031340[];
-extern const char str_0103134c[];
-extern const char str_01031360[];
-extern const char str_01031378[];
-extern const char str_01031380[];
-extern const char str_0103138c[];
-extern const char str_01031398[];
-extern const char str_01032754[];
-extern "C" char DAT_0103275c;
-extern const int data_01032760;
-extern const char str_01032764[];
-extern const char str_0103276c[];
-extern const char str_01032b14[];
-extern const char str_01032b30[];
-extern const char str_01032b48[];
-extern const char str_01032b58[];
-extern const char str_01032b6c[];
-extern const char str_01032b80[];
-extern const char str_01032b94[];
-extern const char str_01032ba4[];
-extern const char str_01032bb8[];
-extern const char str_01032bcc[];
-extern const char str_01032be0[];
-extern const char str_01032bf8[];
-extern const char str_01032c0c[];
-extern const char str_01032c1c[];
-extern const char str_01032c38[];
-extern const char str_01032c4c[];
-extern const char str_01032c68[];
-extern const char str_01032c84[];
-extern const char str_01032c9c[];
-extern const char str_01032cb8[];
-extern const char str_01032ccc[];
-extern const char str_01032cdc[];
-extern const char str_01032cec[];
-extern const char str_01032cf8[];
-extern const char str_01032d08[];
-extern const char str_01032d18[];
-extern const char str_01032d34[];
-extern const char str_01032d4c[];
-extern const char str_01032d5c[];
-extern const char g_011d40fc_arg1[];
-extern const char str_01032d78[];
-extern const char str_01032d80[];
-extern const char str_01032d88[];
-extern const char g_011d2568_arg1[];
-extern const char str_01033138[];
-extern const char str_01033140[];
-extern const char str_0103314c[];
-extern const char str_01033158[];
-extern const char str_01033164[];
-extern const char str_01033170[];
-extern const char str_0103317c[];
-extern const char str_0103318c[];
-extern const char str_01033198[];
-extern "C" char DAT_010331a8;
-extern const char str_010331b0[];
-extern const char str_010331b8[];
-extern const char str_010331c0[];
-extern const char str_010331c8[];
-extern const char str_010331d0[];
-extern const char str_010331d8[];
-extern const char str_010331e0[];
-extern const char str_01033ec0[];
-extern const char str_01033ee4[];
-extern const char str_01033f00[];
-extern const char str_01033f20[];
-extern const char str_01033f44[];
-extern const char str_01033f64[];
-extern const char str_01033f84[];
-extern const char str_01034c84[];
-extern const char str_01034c90[];
-extern const char str_01034ca0[];
-extern const char str_01034cac[];
-extern const char str_01034cb8[];
-extern const char str_01034cc0[];
-extern const char str_010391f0[];
-extern const char str_010391fc[];
-extern const char str_01039204[];
-extern const char str_01039218[];
-extern const char str_01039224[];
-extern const char str_01039234[];
-extern const char str_0103923c[];
-extern const char str_0103924c[];
-extern const char str_01039258[];
-extern const char str_01039270[];
-extern const char str_01039280[];
-extern const char str_01039294[];
-extern const char str_010392a4[];
-extern const char str_010392ac[];
-extern const char str_010392c4[];
-extern const char str_010392d0[];
-extern const char str_010392e0[];
-extern const char str_010392ec[];
-extern const char str_010392f8[];
-extern const char str_01039300[];
-extern const char str_01039308[];
-extern const char str_01039350[];
-extern "C" char DAT_0103b178;
-extern const char str_010417e4[];
-extern const int data_01041810;
-extern const char str_01041814[];
-extern const char str_0104182c[];
-extern const char str_01041854[];
-extern const int data_01041864;
-extern const char str_01041868[];
-extern const char str_0104187c[];
-extern const char str_010418b8[];
-extern const char str_010418d4[];
-extern const char str_01041908[];
-extern const char str_01041920[];
-extern const char str_01041974[];
-extern const char str_01041988[];
-extern const char str_010419e0[];
-extern const char str_010419f8[];
-extern const char str_01041a0c[];
-extern const char str_01041a14[];
-extern const char str_01041a24[];
-extern const int data_01041a44;
-extern const char str_01041a48[];
-extern const char str_01041a58[];
-extern const char str_01041a84[];
-extern const char str_01041a8c[];
-extern const char str_01041aa8[];
-extern const char str_01041ad0[];
-extern const char str_01041ad8[];
-extern const char str_01041af0[];
-extern const int data_01041b18;
-extern const char str_01041b1c[];
-extern const char str_01041b30[];
-extern const char str_01041b9c[];
-extern const char str_01041ba8[];
-extern const int data_01041c1c;
-extern const char str_01041c20[];
-extern const int data_01041c30;
-extern const char str_01041c34[];
-extern const char str_01041c44[];
-extern const char str_01041c6c[];
-extern const char str_01041c74[];
-extern const char str_01041c88[];
-extern const int data_01041ca4;
-extern const char str_01041ca8[];
-extern const char str_01041cb8[];
-extern const char str_01041cf8[];
-extern const char str_01041d04[];
-extern const int data_01041d34;
-extern const char str_01041d38[];
-extern const char str_01041d4c[];
-extern const char str_01041d6c[];
-extern const char str_01041d74[];
-extern const char str_01041d88[];
-extern const int data_01041dc4;
-extern const char str_01041dc8[];
-extern const char str_01041dd8[];
-extern const int data_01041df4;
-extern const char str_01041df8[];
-extern const char str_01041e0c[];
-extern const char str_01041e34[];
-extern const char str_01041e3c[];
-extern const char str_01041e50[];
-extern const char str_01041e84[];
-extern const char str_01041e8c[];
-extern const char str_01041ea0[];
-extern const int data_01041ec8;
-extern const char str_01041ecc[];
-extern const char str_01041edc[];
-extern const char str_01041f04[];
-extern const char str_01041f0c[];
-extern const char str_01041f20[];
-extern const int data_01041f38;
-extern const char str_01041f3c[];
-extern const char str_01041f4c[];
-extern const char str_01041f84[];
-extern const char str_01041f90[];
-extern const char str_01041fa4[];
-extern const int data_01041fd0;
-extern const char str_01041fd4[];
-extern const char str_01041fe8[];
-extern const int data_01042010;
-extern const char str_01042014[];
-extern const char str_01042028[];
-extern const char str_01042048[];
-extern const char str_01042050[];
-extern const char str_01042060[];
-extern const int data_01042074;
-extern const char str_01042078[];
-extern const char str_0104208c[];
-extern const int data_010420a0;
-extern const char str_010420a4[];
-extern const char str_010420b4[];
-extern const char str_010420e0[];
-extern const char str_010420e8[];
-extern const char str_010420fc[];
-extern const char str_01042128[];
-extern const char str_01042130[];
-extern const char str_01042144[];
-extern const int data_0104216c;
-extern const char str_01042170[];
-extern const char str_01042184[];
-extern const int data_010421a0;
-extern const char str_010421a4[];
-extern const char str_010421b8[];
-extern const char str_010421d0[];
-extern const char str_010421d8[];
-extern const char str_010421e8[];
-extern const char str_01042200[];
-extern const char str_01042208[];
-extern const char str_01042218[];
-extern const int data_01042244;
-extern const char str_01042248[];
-extern const int data_01042260;
-extern const char str_01042264[];
-extern const char str_0104227c[];
-extern const int data_010422b8;
-extern const char str_010422bc[];
-extern const char str_010422d0[];
-extern const int data_010422f8;
-extern const char str_010422fc[];
-extern const char str_0104230c[];
-extern const int data_01042330;
-extern const char str_01042334[];
-extern const char str_01042344[];
-extern const char str_01042360[];
-extern const char str_01042368[];
-extern const char str_0104237c[];
-extern const char str_010423ac[];
-extern const char str_010423b4[];
-extern const char str_010423d4[];
-extern const int data_010423ec;
-extern const char str_010423f0[];
-extern const char str_01042408[];
-extern const int data_01042468;
-extern const char str_0104246c[];
-extern const char str_01042480[];
-extern const int data_010424a0;
-extern const char str_010424a4[];
-extern const char str_010424bc[];
-extern const int data_010424d8;
-extern const char str_010424dc[];
-extern const char str_010424ec[];
-extern const int data_01042508;
-extern const char str_0104250c[];
-extern const char str_01042528[];
-extern const int data_01042548;
-extern const char str_0104254c[];
-extern const char str_01042560[];
-extern const int data_0104257c;
-extern const char str_01042580[];
-extern const char str_01042594[];
-extern const int data_010425b8;
-extern const char str_010425bc[];
-extern const char str_010425d0[];
-extern const int data_010425f4;
-extern const char str_010425f8[];
-extern const char str_01042608[];
-extern const char str_01042628[];
-extern const char str_01042630[];
-extern const char str_01042648[];
-extern const char str_01042650[];
-extern const char str_01042660[];
-extern const int data_0104267c;
-extern const char str_01042680[];
-extern const char str_01042690[];
-extern const char str_010426b0[];
-extern const char str_010426b8[];
-extern const char str_010426d4[];
-extern const char str_01042700[];
-extern const char str_01042708[];
-extern const char str_01042718[];
-extern const char str_01042734[];
-extern const char str_0104273c[];
-extern const char str_01042754[];
-extern const char str_01042778[];
-extern const char str_01042784[];
-extern const char str_010427a8[];
-extern const char str_010427b8[];
-extern const char str_010427c0[];
-extern const char str_010427d0[];
-extern const char str_010427e0[];
-extern const char str_01042800[];
-extern const char str_01042808[];
-extern const char str_0104281c[];
-extern const char str_01042824[];
-extern const char str_0104283c[];
-extern const char str_0104286c[];
-extern const char str_01042874[];
-extern const char str_01042888[];
-extern const char str_01042894[];
-extern const char str_010428b4[];
-extern const char str_010428bc[];
-extern const int data_010428d0;
-extern const char str_010428d4[];
-extern const char str_010428e8[];
-extern const int data_01042910;
-extern const char str_01042914[];
-extern const char str_01042928[];
-extern const int data_01042948;
-extern const char str_0104294c[];
-extern const char str_01042958[];
-extern const int data_01042970;
-extern const char str_01042974[];
-extern const char str_01042980[];
-extern const char str_010429a4[];
-extern const char str_010429ac[];
-extern const char str_010429c4[];
-extern const char str_010429e0[];
-extern const char str_010429e8[];
-extern const char str_010429f8[];
-extern const char str_01042a30[];
-extern const char str_01042a38[];
-extern const char str_01042a50[];
-extern const char str_01042a68[];
-extern const char str_01042a70[];
-extern const char str_01042a88[];
-extern const int data_01042a9c;
-extern const char str_01042aa0[];
-extern const char str_01042ab0[];
-extern const int data_01042ac4;
-extern const char str_01042ac8[];
-extern const char str_01042ad4[];
-extern const int data_01042af8;
-extern const char str_01042afc[];
-extern const char str_01042b08[];
-extern const char str_01042b28[];
-extern const char str_01042b30[];
-extern const char str_01042b48[];
-extern const char str_01042b64[];
-extern const char str_01042b6c[];
-extern const char str_01042b7c[];
-extern const char str_01042b9c[];
-extern const char str_01042ba4[];
-extern const char str_01042bb8[];
-extern const int data_01042bd8;
-extern const char str_01042bdc[];
-extern const char str_01042bec[];
-extern const int data_01042c14;
-extern const char str_01042c18[];
-extern const char str_01042c28[];
-extern const char str_01042c40[];
-extern const char str_01042c48[];
-extern const char str_01042c58[];
-extern const char str_01042c78[];
-extern const char str_01042c80[];
-extern const int data_01042c98;
-extern const char str_01042c9c[];
-extern const char str_01042cb0[];
-extern const int data_01042ccc;
-extern const char str_01042cd0[];
-extern const char str_01042ce4[];
-extern const int data_01042cfc;
-extern const char str_01042d00[];
-extern const char str_01042d14[];
-extern const int data_01042d30;
-extern const char str_01042d34[];
-extern const char str_01042d44[];
-extern const int data_01042d64;
-extern const char str_01042d68[];
-extern const char str_01042d78[];
-extern const int data_01042d98;
-extern const char str_01042d9c[];
-extern const char str_01042dac[];
-extern const char str_01042dc8[];
-extern const char str_01042dd0[];
-extern const char str_01042de0[];
-extern const int data_01042e08;
-extern const char str_01042e0c[];
-extern const char str_01042e18[];
-extern const int data_01042e40;
-extern const char str_01042e44[];
-extern const char str_01042e5c[];
-extern const int data_01042e70;
-extern const char str_01042e74[];
-extern const char str_01042e80[];
-extern const int data_01042e9c;
-extern const char str_01042ea0[];
-extern const char str_01042eb0[];
-extern const int data_01042ed0;
-extern const char str_01042ed4[];
-extern const char str_01042ee8[];
-extern const int data_01042f34;
-extern const char str_01042f38[];
-extern const char str_01042f44[];
-extern const int data_01042f6c;
-extern const char str_01042f70[];
-extern const char str_01042f7c[];
-extern const int data_01042f9c;
-extern const char str_01042fa0[];
-extern const char str_01042fac[];
-extern const char str_01042fe4[];
-extern const char str_01042fec[];
-extern const char str_01043000[];
-extern const char str_01043024[];
-extern const char str_0104302c[];
-extern const char str_01043048[];
-extern const int data_01043070;
-extern const char str_01043074[];
-extern const char str_0104308c[];
-extern const char str_010430bc[];
-extern const char str_010430c4[];
-extern const char str_010430dc[];
-extern const int data_01043104;
-extern const char str_01043108[];
-extern const char str_0104311c[];
-extern const int data_01043154;
-extern const char str_01043158[];
-extern const char str_01043170[];
-extern const int data_01043190;
-extern const char str_01043194[];
-extern const char str_010431a4[];
-extern const int data_010431c8;
-extern const char str_010431cc[];
-extern const char str_010431e0[];
-extern const char str_01043204[];
-extern const char str_0104320c[];
-extern const char str_0104321c[];
-extern const int data_01043250;
-extern const char str_01043254[];
-extern const char str_01043270[];
-extern const int data_0104329c;
-extern const char str_010432a0[];
-extern const char str_010432b4[];
-extern const char str_010432f0[];
-extern const char str_01043300[];
-extern const char str_01043314[];
-extern const char str_0104331c[];
-extern const char str_01043330[];
-extern const char str_01043378[];
-extern const char str_01043384[];
-extern const char str_01043398[];
-extern const int data_010433cc;
-extern const char str_010433d0[];
-extern const char str_010433e0[];
-extern const int data_01043408;
-extern const char str_0104340c[];
-extern const char str_0104341c[];
-extern const int data_01043444;
-extern const char str_01043448[];
-extern const char str_01043460[];
-extern const int data_01043488;
-extern const char str_0104348c[];
-extern const char str_010434a4[];
-extern const char str_010434bc[];
-extern const char str_010434c8[];
-extern const int data_010434f8;
-extern const char str_010434fc[];
-extern const char str_0104350c[];
-extern const int data_01043540;
-extern const char str_01043544[];
-extern const char str_01043558[];
-extern const int data_010435a0;
-extern const char str_010435a4[];
-extern const char str_010435b4[];
-extern const char str_010435c8[];
-extern const char str_010435d4[];
-extern const char str_010435e8[];
-extern const char str_010435f0[];
-extern const char str_010435fc[];
-extern "C" char DAT_01043608;
-extern const char str_01043614[];
-extern const int data_01043630;
-extern const char str_01043634[];
-extern const char str_01043648[];
-extern const int data_0104365c;
-extern const char str_01043660[];
-extern const char str_0104366c[];
-extern const int data_01043688;
-extern const char str_0104368c[];
-extern const char str_0104369c[];
-extern const char str_010436a8[];
-extern const char str_010436b4[];
-extern const char str_010436d0[];
-extern const char str_010436d8[];
-extern const char str_010436e8[];
-extern const char str_01043708[];
-extern const char str_01043710[];
-extern const char str_0104371c[];
-extern const char str_01043724[];
-extern const char str_01043734[];
-extern const int data_0104374c;
-extern const char str_01043750[];
-extern const char str_0104375c[];
-extern const int data_01043774;
-extern const char str_01043778[];
-extern const char str_01043788[];
-extern const int data_010437a8;
-extern const char str_010437ac[];
-extern "C" char DAT_010437c0;
-extern const int data_0104381c;
-extern const char str_01043820[];
-extern const char str_01043834[];
-extern const char str_0104385c[];
-extern const char str_01043864[];
-extern const char str_01043878[];
-extern const int data_01043888;
-extern const char str_0104388c[];
-extern const char str_0104389c[];
-extern const int data_010438b0;
-extern const char str_010438b4[];
-extern const char str_010438c4[];
-extern const char str_010438e0[];
-extern const char str_010438e8[];
-extern const char str_010438fc[];
-extern const char str_0104391c[];
-extern const char str_01043924[];
-extern const char str_01043934[];
-extern const int data_01043954;
-extern const char str_01043958[];
-extern const char str_01043968[];
-extern const int data_01043978;
-extern const char str_0104397c[];
-extern const char str_0104398c[];
-extern const char str_010439b0[];
-extern const char str_010439b8[];
-extern const char str_010439c0[];
-extern const int data_010439d4;
-extern const char str_010439d8[];
-extern const char str_010439e8[];
-extern const int data_01043a40;
-extern const char str_01043a44[];
-extern "C" char DAT_01043a58;
-extern const int data_01043ac8;
-extern const char str_01043acc[];
-extern const char str_01043ad8[];
-extern const char str_01043ae4[];
-extern const char str_01043aec[];
-extern const char str_01043b00[];
-extern const char str_01043b10[];
-extern const char str_01043b28[];
-extern const char str_01043b38[];
-extern const char str_01043b50[];
-extern const char str_01043b5c[];
-extern const char str_01043b70[];
-extern const char str_01043b80[];
-extern const char str_01043b94[];
-extern const char str_01043b9c[];
-extern const char str_01043bac[];
-extern const char str_01043bb4[];
-extern const int data_01043bc8;
-extern const char str_01043bcc[];
-extern const char str_01043be0[];
-extern const char str_01043bfc[];
-extern const char str_01043c08[];
-extern const char str_01043c28[];
-extern const char str_01043c30[];
-extern const char str_01043c64[];
-extern const char str_01043c6c[];
-extern const int data_01043c80;
-extern const char str_01043c84[];
-extern const int data_01043c94;
-extern const char str_01043c98[];
-extern const char str_01043cac[];
-extern const char str_01043cc0[];
-extern const char str_01043cc8[];
-extern const char str_01043cd8[];
-extern const char str_01043cf4[];
-extern const char str_01043cfc[];
-extern const char str_01043d0c[];
-extern const char str_01043d14[];
-extern const int data_01043d24;
-extern const char str_01043d28[];
-extern const int data_01043d38;
-extern const char str_01043d3c[];
-extern const char str_01043d50[];
-extern const int data_01043d6c;
-extern const char str_01043d70[];
-extern const char str_01043d88[];
-extern const int data_01043da0;
-extern const char str_01043da4[];
-extern const char str_01043dc4[];
-extern const int data_01043dd8;
-extern const char str_01043ddc[];
-extern const char str_01043df0[];
-extern const int data_01043e04;
-extern const char str_01043e08[];
-extern const char str_01043e18[];
-extern const char str_01043e20[];
-extern const char str_01043e34[];
-extern const char str_01043e3c[];
-extern const int data_01043e54;
-extern const char str_01043e58[];
-extern const char str_01043e68[];
-extern const int g_011d246c_arg1;
-extern const char str_01043e98[];
-extern const char str_01043eac[];
-extern const char str_01043ed8[];
-extern const char str_01043ee0[];
-extern const char str_01043eec[];
-extern const int data_01043f04;
-extern const char str_01043f08[];
-extern const char str_01043f18[];
-extern const int data_01043f30;
-extern const char str_01043f34[];
-extern const char str_01043f44[];
-extern const char g_011d2580_arg1[];
-extern const char str_01043f60[];
-extern const char str_01043fc0[];
-extern const char str_01043fc8[];
-extern const char str_01043fd8[];
-extern const int data_01043ffc;
-extern const char str_01044000[];
-extern const int data_0104400c;
-extern const char str_01044010[];
-extern const char str_01044028[];
-extern const char str_0104409c[];
-extern const char str_010440a8[];
-extern const int data_01044108;
-extern const char str_0104410c[];
-extern const int data_0104411c;
-extern const char str_01044120[];
-extern const char str_01044134[];
-extern const int data_01044168;
-extern const char str_0104416c[];
-extern const char str_01044178[];
-extern const int data_0104419c;
-extern const char str_010441a0[];
-extern const int data_010441b0;
-extern const char str_010441b4[];
-extern const char str_010441c4[];
-extern const int data_010441e4;
-extern const char str_010441e8[];
-extern const int data_010441f8;
-extern const char str_010441fc[];
-extern const int data_0104420c;
-extern const char str_01044210[];
-extern const char str_0104421c[];
-extern const int data_01044240;
-extern const char str_01044244[];
-extern const char str_01044254[];
-extern const int data_0104426c;
-extern const char str_01044270[];
-extern const char str_01044288[];
-extern const int data_010442a4;
-extern const char str_010442a8[];
-extern const int data_010442c0;
-extern const char str_010442c4[];
-extern const char str_010442d0[];
-extern const int data_010442f8;
-extern const char str_010442fc[];
-extern const int data_0104430c;
-extern const char str_01044310[];
-extern const char str_01044324[];
-extern const int data_01044334;
-extern const char str_01044338[];
-extern const char str_01044344[];
-extern const int data_01044368;
-extern const char str_0104436c[];
-extern const char str_0104437c[];
-extern const int data_010443a4;
-extern const char str_010443a8[];
-extern const char str_010443b4[];
-extern const int data_010443d8[];
-extern "C" char DAT_010443dc;
-extern const char str_010443e4[];
-extern const char str_010443f4[];
-extern const char str_010443fc[];
-extern const char str_01044418[];
-extern const char str_01044424[];
-extern const char str_0104442c[];
-extern const char str_01044434[];
-extern const char str_0104443c[];
-extern const char str_01044444[];
-extern const char str_01044454[];
-extern const char str_01044464[];
-extern const char str_01044474[];
-extern const char str_01044484[];
-extern const char str_01044494[];
-extern const char str_010444a0[];
-extern const char str_010444a8[];
-extern const char str_010444bc[];
-extern const char str_010444c4[];
-extern const char str_010444d4[];
-extern const char str_010444e8[];
-extern const char str_010444fc[];
-extern const char str_01044510[];
-extern const char str_01044520[];
-extern const char str_01044530[];
-extern const char str_01044540[];
-extern const char str_01044548[];
-extern const char str_01044550[];
-extern const char str_0104455c[];
-extern const char str_01044568[];
-extern const char str_01044570[];
-extern const char str_0104457c[];
-extern const char str_01044584[];
-extern const char str_01044590[];
-extern const char str_01044598[];
-extern const char str_010445a4[];
-extern const char str_010445ac[];
-extern const char str_010445b4[];
-extern const char str_010445c0[];
-extern const char str_010445cc[];
-extern const char str_010445d8[];
-extern const char str_010445e8[];
-extern const char str_010445f8[];
-extern const char str_01044608[];
-extern const char str_01044610[];
-extern const char str_0104461c[];
-extern const char str_01044628[];
-extern const char str_01044634[];
-extern const char str_01044648[];
-extern const char str_01044658[];
-extern const char str_01044660[];
-extern const char str_01044668[];
-extern const char str_01044680[];
-extern const char str_01044690[];
-extern const char str_0104469c[];
-extern const char str_010446a4[];
-extern const char str_010446b0[];
-extern const char g_011d2028_arg1[];
-extern const char str_010446d8[];
-extern const char str_010446f4[];
-extern const char str_01044708[];
-extern const char str_01044714[];
-extern const char str_01044724[];
-extern const char str_01044730[];
-extern const char str_01044744[];
-extern const char str_01044750[];
-extern const char str_01044760[];
-extern const char str_01044770[];
-extern const char str_0104477c[];
-extern const char str_0104478c[];
-extern const char str_01044798[];
-extern const char str_010447a4[];
-extern const char str_010447b0[];
-extern const char str_010447c0[];
-extern "C" char DAT_010447cc;
-extern const char str_010447d8[];
-extern const char str_010447e8[];
-extern const char str_010447f4[];
-extern const char str_0104480c[];
-extern const int data_01044820;
-extern const char str_01044824[];
-extern const char str_01044834[];
-extern const char str_0104484c[];
-extern const char str_01044860[];
-extern const char str_01044874[];
-extern const int data_01044884;
-extern const char str_01044888[];
-extern const char str_0104489c[];
-extern const char str_010448ac[];
-extern const char str_010448bc[];
-extern const char str_010448c8[];
-extern const char str_010448d4[];
-extern const char str_010448f4[];
-extern const char str_01044904[];
-extern const char str_01044920[];
-extern const char str_0104493c[];
-extern const char str_0104494c[];
-extern const char str_01044964[];
-extern const char str_0104497c[];
-extern const char str_01044984[];
-extern const char str_0104498c[];
-extern const char str_01044998[];
-extern const char str_010449b0[];
-extern const char str_010449c0[];
-extern "C" char DAT_010449cc;
-extern const int data_010449d8[];
-extern "C" char DAT_010449dc;
-extern const char str_010449e0[];
-extern const char str_010449e8[];
-extern const char str_010449f4[];
-extern const char str_01044a00[];
-extern const char str_01044a10[];
-extern const char str_01044a18[];
-extern const char str_01044a24[];
-extern const char str_01044a38[];
-extern const char str_01044a50[];
-extern const char str_01044a58[];
-extern const char str_01044a64[];
-extern const int g_011d1f38_arg1;
-extern const char str_01044a74[];
-extern "C" char DAT_01044a7c;
-extern const char str_01044a84[];
-extern const char str_01044a94[];
-extern const char str_01044aa0[];
-extern const char str_01044aac[];
-extern const char g_011d3054_arg1[];
-extern const char str_01044ac4[];
-extern const char str_01044ad0[];
-extern "C" char DAT_01044adc;
-extern const char str_01044ae4[];
-extern "C" char DAT_01044aec;
-extern const char str_01044af4[];
-extern const char str_01044b04[];
-extern const char str_01044b0c[];
-extern const char str_01044b18[];
-extern "C" char DAT_01044b20;
-extern const char str_01044b28[];
-extern const char str_01044b34[];
-extern "C" char DAT_01044b44;
-extern const char str_01044b50[];
-extern const char str_01044b5c[];
-extern const char str_01044b68[];
-extern const char str_01044b70[];
-extern const char str_01044b80[];
-extern const char str_01044b90[];
-extern const char str_01044b98[];
-extern const char str_01044ba4[];
-extern const char str_01044bb8[];
-extern const char str_01044bcc[];
-extern const char str_01044bd4[];
-extern const char str_01044be4[];
-extern const char str_01044bf8[];
-extern const char str_01044c0c[];
-extern const char g_011d21c0_arg1[];
-extern const int data_01044c18;
-extern const char str_01044c1c[];
-extern "C" char DAT_01044c28;
-extern const char str_01044c2c[];
-extern const char str_01044c40[];
-extern const char str_01044c54[];
-extern const char str_01044c5c[];
-extern const char str_01044c64[];
-extern const int data_01044c6c[];
-extern "C" char DAT_01044c70;
-extern const char str_01044c74[];
-extern const char str_01044c7c[];
-extern const int data_01044c84;
-extern const char str_01044c88[];
-extern const char DAT_01044c90[];
-extern const char DAT_01044c94[];
-extern const char str_01044c9c[];
-extern const char str_01044cb4[];
-extern const char str_01044ccc[];
-extern const char str_01044cdc[];
-extern const char str_01044cfc[];
-extern const char str_01044d18[];
-extern const char str_01044d34[];
-extern const char str_01044d4c[];
-extern const char str_01044d6c[];
-extern const char str_01044d88[];
-extern const char str_01044da8[];
-extern const char str_01044dc8[];
-extern const char str_01044de8[];
-extern const char str_01044e08[];
-extern const char str_01044e2c[];
-extern const char str_01044e48[];
-extern const char str_01044e64[];
-extern const char str_01044e84[];
-extern const char str_01044ea4[];
-extern const char str_01044ebc[];
-extern const char str_01044ee0[];
-extern "C" char DAT_010f1ee0;
-extern "C" char DAT_0118d000;
-extern "C" char DAT_0118d00c;
-extern "C" char DAT_0118d024;
-extern "C" char DAT_0118d03c;
-extern "C" char DAT_0118d09c;
-extern "C" char DAT_0118d0a8;
-extern "C" char DAT_0118d0c0;
-extern "C" char DAT_0118d108;
-extern "C" char DAT_0118d120;
-extern "C" char DAT_0118d1bc;
-extern "C" char DAT_0118d1d4;
-extern "C" char DAT_0118d1f8;
-extern "C" char DAT_0118d234;
-extern "C" char DAT_0118d24c;
-extern "C" char DAT_0118d27c;
-extern "C" char DAT_0118d2a0;
-extern "C" char DAT_0118d2ac;
-extern "C" char DAT_0118d2c4;
-extern "C" char DAT_0118d30c;
-extern "C" char DAT_0118d324;
-extern "C" char DAT_0118d33c;
-extern "C" char DAT_0118d348;
-extern "C" char DAT_0118d528;
-extern "C" char DAT_0118d540;
-extern "C" char DAT_0118d6cc;
-extern "C" char DAT_0118d8c4;
-extern "C" char DAT_0118d8d0;
-extern "C" char DAT_0118d8dc;
-extern "C" char DAT_0118d9b4;
-extern "C" char DAT_0118d9d8;
-extern "C" char DAT_0118d9f0;
-extern "C" char DAT_0118dbb8;
-extern "C" char DAT_0118dbf4;
-extern "C" char DAT_0118dc30;
-extern "C" char DAT_0118dc78;
-extern "C" char DAT_0118dca8;
-extern "C" char DAT_0118dcd8;
-extern "C" char DAT_0118df18;
-extern "C" char DAT_0118e0e0;
-extern "C" char DAT_011c3598;
-extern "C" char DAT_011c35a8;
-extern "C" char DAT_011c35c0;
-extern "C" char DAT_011c35d0;
-extern "C" char DAT_011c35e8;
-extern "C" char DAT_011c35fc;
-extern "C" char DAT_011c3608;
-extern "C" char DAT_011c3628;
-extern "C" char DAT_011c3644;
-extern "C" char DAT_011c3658;
-extern "C" char DAT_011c3670;
-extern "C" char DAT_011c3680;
-extern "C" char DAT_011c368c;
-extern "C" char DAT_011c369c;
-extern "C" char DAT_011c36b4;
-extern "C" char DAT_011c3710;
-extern "C" char DAT_011c3728;
-extern "C" char DAT_011c374c;
-extern "C" char DAT_011c3764;
-extern "C" char DAT_011c377c;
-extern "C" char DAT_011c3790;
-extern "C" char DAT_011c379c;
-extern "C" char DAT_011c37a8;
-extern "C" char DAT_011c37b4;
-extern "C" char DAT_011c37c0;
-extern "C" char DAT_011c37d8;
-extern "C" char DAT_011c37f8;
-extern "C" char DAT_011c3804;
-extern "C" char DAT_011c39a8;
-extern "C" char DAT_011c39c4;
-extern "C" char DAT_011c39dc;
-extern "C" char DAT_011c39e8;
-extern "C" char DAT_011c3a10;
-extern "C" char DAT_011c3a40;
-extern "C" char DAT_011c3a58;
-extern "C" char DAT_011c3a70;
-extern "C" char DAT_011c3a7c;
-extern "C" char DAT_011c3a94;
-extern "C" char DAT_011c4d6c;
-extern "C" char DAT_011c4d80;
-extern "C" char DAT_011c4d94;
-extern "C" char DAT_011c4da0;
-extern "C" char DAT_011c4dac;
-extern "C" char DAT_011c4db8;
-extern "C" char DAT_011c4dc4;
-extern "C" char DAT_011c4dd0;
-extern "C" char DAT_011c4ddc;
-extern "C" char DAT_011c4de8;
-extern "C" char DAT_011c4df4;
-extern "C" char DAT_011c4e00;
-extern "C" char DAT_011c4e0c;
-extern "C" char DAT_011c4e18;
-extern "C" char DAT_011c4e28;
-extern "C" char DAT_011c4e34;
-extern "C" char DAT_011c4e44;
-extern "C" char DAT_011c4e64;
-extern "C" char DAT_011c4e70;
-extern "C" char DAT_011c4e7c;
-extern "C" char DAT_011c4e88;
-extern "C" char DAT_011c4e94;
-extern "C" char DAT_011c4ea0;
-extern "C" char DAT_011c4eac;
-extern "C" char DAT_011c4eb8;
-extern "C" char DAT_011c4ec4;
-extern "C" char DAT_011c4ee8;
-extern "C" char DAT_011c4ef4;
-extern "C" char DAT_011c4f00;
-extern "C" char DAT_011c4f0c;
-extern "C" char DAT_011c4f18;
-extern "C" char DAT_011c4f24;
-extern "C" char DAT_011c4f30;
-extern "C" char DAT_011c4f40;
-extern "C" char DAT_011c4f4c;
-extern "C" char DAT_011c4f58;
-extern "C" char DAT_011c4f70;
-extern "C" char DAT_011c4f7c;
-extern "C" char DAT_011c4f88;
-extern "C" char DAT_011c4f98;
-extern "C" char DAT_011c4fb0;
-extern "C" char DAT_011c4fbc;
-extern "C" char DAT_011c4fc8;
-extern "C" char DAT_011c4fd4;
-extern "C" char DAT_011c4fe4;
-extern "C" char DAT_011c4ff0;
-extern "C" char DAT_011c4ffc;
-extern "C" char DAT_011c500c;
-extern "C" char DAT_011c5018;
-extern "C" char DAT_011c5024;
-extern "C" char DAT_011c5030;
-extern "C" char DAT_011c503c;
-extern "C" char DAT_011c5050;
-extern "C" char DAT_011c505c;
-extern "C" char DAT_011c5068;
-extern "C" char DAT_011c5080;
-extern "C" char DAT_011c509c;
-extern "C" char DAT_011c50a8;
-extern "C" char DAT_011c50b4;
-extern "C" char DAT_011c50c0;
-extern "C" char DAT_011c50cc;
-extern "C" char DAT_011c50e4;
-extern "C" char DAT_011c50f0;
-extern "C" char DAT_011c50fc;
-extern "C" char DAT_011c5118;
-extern "C" char DAT_011c5128;
-extern "C" char DAT_011c5134;
-extern "C" char DAT_011c5150;
-extern "C" char DAT_011c5170;
-extern "C" char DAT_011c517c;
-extern "C" char DAT_011c5188;
-extern "C" char DAT_011c5198;
-extern "C" char DAT_011c51a4;
-extern "C" char DAT_011c51b8;
-extern "C" char DAT_011c51c4;
-extern "C" char DAT_011c51d0;
-extern "C" char DAT_011c51dc;
-extern "C" char DAT_011c51e8;
-extern "C" char DAT_011c51f4;
-extern "C" char DAT_011c5200;
-extern "C" char DAT_011c520c;
-extern "C" char DAT_011c5218;
-extern "C" char DAT_011c5224;
-extern "C" char DAT_011c5234;
-extern "C" char DAT_011c5244;
-extern "C" char DAT_011c5250;
-extern "C" char DAT_011c525c;
-extern "C" char DAT_011c5268;
-extern "C" char DAT_011c5274;
-extern "C" char DAT_011c5284;
-extern "C" char DAT_011c5954;
-extern "C" char DAT_011c5968;
-extern "C" char DAT_011c5984;
-extern "C" char DAT_011c5994;
-extern "C" char DAT_011c59a0;
-extern "C" char DAT_011c59ac;
-extern "C" char DAT_011c59b8;
-extern "C" char DAT_011c59cc;
-extern "C" char DAT_011c59ec;
-extern "C" char DAT_011c59f8;
-extern "C" char DAT_011c5a04;
-extern "C" char DAT_011c5a10;
-extern "C" char DAT_011c5a1c;
-extern "C" char DAT_011c5a2c;
-extern "C" char DAT_011c5a40;
-extern "C" char DAT_011c5a4c;
-extern "C" char DAT_011c5a58;
-extern "C" char DAT_011c5a64;
-extern "C" char DAT_011c5a84;
-extern "C" char DAT_011c5a90;
-extern "C" char DAT_011c5a9c;
-extern "C" char DAT_011c5aa8;
-extern "C" char DAT_011c5ac4;
-extern "C" char DAT_011c5af0;
-extern "C" char DAT_011c5afc;
-extern "C" char DAT_011c5b08;
-extern "C" char DAT_011c5b14;
-extern "C" char DAT_011c5b3c;
-extern "C" char DAT_011c5b5c;
-extern "C" char DAT_011c5b68;
-extern "C" char DAT_011c5b80;
-extern "C" char DAT_011c5b8c;
-extern "C" char DAT_011c5ba0;
-extern "C" char DAT_011c5bb0;
-extern "C" char DAT_011c5bbc;
-extern "C" char DAT_011c5bcc;
-extern "C" char DAT_011c5bdc;
-extern "C" char DAT_011c5bf8;
-extern "C" char DAT_011c5c10;
-extern "C" char DAT_011c5c24;
-extern "C" char DAT_011c5c34;
-extern "C" char DAT_011c5c50;
-extern "C" char DAT_011c5c60;
-extern "C" char DAT_011c5c70;
-extern "C" char DAT_011c5c80;
-extern "C" char DAT_011c7874;
-extern "C" char DAT_011c7880;
-extern "C" char DAT_011c788c;
-extern "C" char DAT_011c7898;
-extern "C" char DAT_011c78a4;
-extern "C" char DAT_011c78b0;
-extern "C" char DAT_011c78bc;
-extern "C" char DAT_011c78c8;
-extern "C" char DAT_011c78d4;
-extern "C" char DAT_011c78e0;
-extern "C" char DAT_011c78ec;
-extern "C" char DAT_011c78f8;
-extern "C" char DAT_011c7904;
-extern "C" char DAT_011c7910;
-extern "C" char DAT_011c791c;
-extern "C" char DAT_011c7928;
-extern "C" char DAT_011c7934;
-extern "C" char DAT_011c7940;
-extern "C" char DAT_011c794c;
-extern "C" char DAT_011c7958;
-extern "C" char DAT_011c7964;
-extern "C" char DAT_011c7970;
-extern "C" char DAT_011c797c;
-extern "C" char DAT_011c7988;
-extern "C" char DAT_011c7994;
-extern "C" char DAT_011c79a0;
-extern "C" char DAT_011c79ac;
-extern "C" char DAT_011c79b8;
-extern "C" char DAT_011c79c4;
-extern "C" char DAT_011c79d0;
-extern "C" char DAT_011c79dc;
-extern "C" char DAT_011c79e8;
-extern "C" char DAT_011c79f4;
-extern "C" char DAT_011c7a00;
-extern "C" char DAT_011c7a0c;
-extern "C" char DAT_011c7a18;
-extern "C" char DAT_011c7a24;
-extern "C" char DAT_011c7a30;
-extern "C" char DAT_011c82e4;
-extern "C" char DAT_011c82f0;
-extern "C" char DAT_011c8300;
-extern "C" char DAT_011c830c;
-extern "C" char DAT_011c8320;
-extern "C" char DAT_011c8334;
-extern "C" char DAT_011c8348;
-extern "C" char DAT_011c8354;
-extern "C" char DAT_011c83a0;
-extern "C" char DAT_011c83b8;
-extern "C" char DAT_011c85c8;
-extern "C" char DAT_011c85d4;
-extern "C" char DAT_011c85e8;
-extern "C" char DAT_011c85f4;
-extern "C" char DAT_011c8600;
-extern "C" char DAT_011c8610;
-extern "C" char DAT_011c861c;
-extern "C" char DAT_011c862c;
-extern "C" char DAT_011c8638;
-extern "C" char DAT_011c8644;
-extern "C" char DAT_011c8650;
-extern "C" char DAT_011c865c;
-extern "C" char DAT_011c8668;
-extern "C" char DAT_011c8674;
-extern "C" char DAT_011c8680;
-extern "C" char DAT_011c868c;
-extern "C" char DAT_011c869c;
-extern "C" char DAT_011c86a8;
-extern "C" char DAT_011c86b4;
-extern "C" char DAT_011c86c4;
-extern "C" char DAT_011c86d0;
-extern "C" char DAT_011c86dc;
-extern "C" char DAT_011c86f0;
-extern "C" char DAT_011c86fc;
-extern "C" char DAT_011c8708;
-extern "C" char DAT_011c8714;
-extern "C" char DAT_011c8720;
-extern "C" char DAT_011c872c;
-extern "C" char DAT_011c8738;
-extern "C" char DAT_011c8744;
-extern "C" char DAT_011c8750;
-extern "C" char DAT_011c875c;
-extern "C" char DAT_011c8768;
-extern "C" char DAT_011c8774;
-extern "C" char DAT_011c8780;
-extern "C" char DAT_011c878c;
-extern "C" char DAT_011c8798;
-extern "C" char DAT_011c87a4;
-extern "C" char DAT_011c87b0;
-extern "C" char DAT_011c87bc;
-extern "C" char DAT_011c87c8;
-extern "C" char DAT_011c87d8;
-extern "C" char DAT_011c87e4;
-extern "C" char DAT_011c87f0;
-extern "C" char DAT_011c87fc;
-extern "C" char DAT_011c8810;
-extern "C" char DAT_011c881c;
-extern "C" char DAT_011c8828;
-extern "C" char DAT_011c8834;
-extern "C" char DAT_011c8840;
-extern "C" char DAT_011c884c;
-extern "C" char DAT_011c8858;
-extern "C" char DAT_011c8864;
-extern "C" char DAT_011c8870;
-extern "C" char DAT_011c887c;
-extern "C" char DAT_011c8888;
-extern "C" char DAT_011c8898;
-extern "C" char DAT_011c88a4;
-extern "C" char DAT_011c88b0;
-extern "C" char DAT_011c88bc;
-extern "C" char DAT_011c88c8;
-extern "C" char DAT_011c88d4;
-extern "C" char DAT_011c88e0;
-extern "C" char DAT_011c88ec;
-extern "C" char DAT_011c88f8;
-extern "C" char DAT_011c8904;
-extern "C" char DAT_011c8910;
-extern "C" char DAT_011c891c;
-extern "C" char DAT_011c8928;
-extern "C" char DAT_011c8934;
-extern "C" char DAT_011c8940;
-extern "C" char DAT_011c8950;
-extern "C" char DAT_011c895c;
-extern "C" char DAT_011c8968;
-extern "C" char DAT_011c8974;
-extern "C" char DAT_011c8980;
-extern "C" char DAT_011c898c;
-extern "C" char DAT_011c8998;
-extern "C" char DAT_011c89a4;
-extern "C" char DAT_011c89b0;
-extern "C" char DAT_011c89bc;
-extern "C" char DAT_011c89c8;
-extern "C" char DAT_011c89d4;
-extern "C" char DAT_011c89e0;
-extern "C" char DAT_011c89f0;
-extern "C" char DAT_011c89fc;
-extern "C" char DAT_011c8a08;
-extern "C" char DAT_011c8a14;
-extern "C" char DAT_011c8a20;
-extern "C" char DAT_011c8a30;
-extern "C" char DAT_011c8a3c;
-extern "C" char DAT_011c8a48;
-extern "C" char DAT_011c8a54;
-extern "C" char DAT_011c8a60;
-extern "C" char DAT_011c8a6c;
-extern "C" char DAT_011c8a78;
-extern "C" char DAT_011c8a84;
-extern "C" char DAT_011c8a90;
-extern "C" char DAT_011c8a9c;
-extern "C" char DAT_011c8aa8;
-extern "C" char DAT_011c8ab4;
-extern "C" char DAT_011c8ac0;
-extern "C" char DAT_011c8ad8;
-extern "C" char DAT_011c8ae4;
-extern "C" char DAT_011c8af0;
-extern "C" char DAT_011c8afc;
-extern "C" char DAT_011c8b08;
-extern "C" char DAT_011c8b14;
-extern "C" char DAT_011c8b20;
-extern "C" char DAT_011c8b2c;
-extern "C" char DAT_011c8b38;
-extern "C" char DAT_011c8b44;
-extern "C" char DAT_011c8b50;
-extern "C" char DAT_011c8b5c;
-extern "C" char DAT_011c8b68;
-extern "C" char DAT_011c8b74;
-extern "C" char DAT_011c8b80;
-extern "C" char DAT_011c8b8c;
-extern "C" char DAT_011c8b98;
-extern "C" char DAT_011c8ba4;
-extern "C" char DAT_011c8bb4;
-extern "C" char DAT_011c8bc0;
-extern "C" char DAT_011c8bd0;
-extern "C" char DAT_011c8bdc;
-extern "C" char DAT_011c8bec;
-extern "C" char DAT_011c8bf8;
-extern "C" char DAT_011c8c04;
-extern "C" char DAT_011c8c10;
-extern "C" char DAT_011c8c1c;
-extern "C" char DAT_011c8c28;
-extern "C" char DAT_011c8c34;
-extern "C" char DAT_011c8c44;
-extern "C" char DAT_011c8c50;
-extern "C" char DAT_011c8c60;
-extern "C" char DAT_011c8c6c;
-extern "C" char DAT_011c8c78;
-extern "C" char DAT_011c8c84;
-extern "C" char DAT_011c8c90;
-extern "C" char DAT_011c8c9c;
-extern "C" char DAT_011c8ca8;
-extern "C" char DAT_011c8cb4;
-extern "C" char DAT_011c8cc0;
-extern "C" char DAT_011c8cd4;
-extern "C" char DAT_011c8ce0;
-extern "C" char DAT_011c8cf0;
-extern "C" char DAT_011c8cfc;
-extern "C" char DAT_011c8d08;
-extern "C" char DAT_011c8d14;
-extern "C" char DAT_011c8d20;
-extern "C" char DAT_011c8d2c;
-extern "C" char DAT_011c8d38;
-extern "C" char DAT_011c8d44;
-extern "C" char DAT_011c8d50;
-extern "C" char DAT_011c8d5c;
-extern "C" char DAT_011c8d68;
-extern "C" char DAT_011c8d78;
-extern "C" char DAT_011c8d88;
-extern "C" char DAT_011c8d94;
-extern "C" char DAT_011c8da0;
-extern "C" char DAT_011c8dac;
-extern "C" char DAT_011c91e0;
-extern "C" char DAT_011c9204;
-extern "C" char DAT_011c9210;
+extern "C" void StandardCompile();
+extern "C" void ToggleCombatStatsFunction();
+extern "C" void PlayerSpellBook();
+extern "C" void ShowWhoDetectsPlayer();
+extern "C" void PrintAILists();
+extern "C" void Cmd_PrintNPCDialog_Execute();
+extern "C" void ExecuteSetParsedBooleanFlag();
+extern "C" void Cmd_ShowRenderPasses_Execute();
+extern "C" void FreezeRendererAccumulation();
+extern "C" void ToggleOcclusion();
+extern "C" void OutputMemContexts();
+extern "C" void Cmd_OutputMemStats_Execute();
+extern "C" void OutputTextureUseMap();
+extern "C" void OutputMemStatsFullWalk();
+extern "C" void OutputArchiveProfile();
+extern "C" void SaveIniFiles();
+extern "C" void QuitGame();
+extern "C" void Cmd_RevertWorld_Execute();
+extern "C" void ToggleVerboseFunction();
+extern "C" void ToggleGodModeFunction();
+extern "C" void ToggleScriptsFunction();
+extern "C" void ToggleGrassFunction();
+extern "C" void TestAllCellsFunction();
+extern "C" void Cmd_RenderTestCell_Execute();
+extern "C" void Cmd_RenderTestHere_Execute();
+extern "C" void Cmd_RefreshINI_Execute();
+extern "C" void ToggleEmotionsFunction();
+extern "C" void Cmd_ReloadCurrentClimate_Execute();
+extern "C" void Cmd_ReloadCurrentWeather_Execute();
+extern "C" void Cmd_TestSeenData_Execute();
+extern "C" void Cmd_TestLocalMap_Execute();
+extern "C" void TestCode();
+extern "C" void ToggleConversationStatsFunction();
+extern "C" void ToggleFullHelp();
+extern "C" void ToggleMagicStatsFunction();
+extern "C" void Cmd_ToggleCollisionGeometry_Execute();
+extern "C" void Cmd_ToggleMaterialGeometry_Execute();
+extern "C" void ExecuteToggleCharControllerShape();
+extern "C" void Cmd_SaveWorld_Execute();
+extern "C" void ToggleBordersFunction();
+extern "C" void ToggleProjectileDebugFunction();
+extern "C" void ToggleMenusFunction();
+extern "C" void TogglePrimitivesFunction();
+extern "C" void ToggleSafeZoneFunction();
+extern "C" void ToggleSkyFunction();
+extern "C" void ToggleCollisionFunction();
+extern "C" void ToggleLeavesFunction();
+extern "C" void ToggleWireframeFunction();
+extern "C" void ToggleDetectionStats();
+extern "C" void SetTargetRefraction();
+extern "C" void SetTargetRefractionFire();
+extern "C" void SetTargetFalloff();
+extern "C" void SetTargetDOF();
+extern "C" void Cmd_ToggleFullScreenMotionBlur_Execute();
+extern "C" void Cmd_SetMotionBlur_Execute();
+extern "C" void ToggleFootIK();
+extern "C" void ToggleGrabIK();
+extern "C" void ToggleLookIK();
+extern "C" void ToggleRagdollAnim();
+extern "C" void Cmd_SetVel_Execute();
+extern "C" void Cmd_ToggleRefractionDebug_Execute();
+extern "C" void ToggleLiteBriteFunction();
+extern "C" void ToggleDebugTextFunction();
+extern "C" void SetDebugTextFunction();
+extern "C" void Cmd_ShowScenegraph_Execute();
+extern "C" void ExecuteShowScenegraphCommand();
+extern "C" void ToggleLODLandFunction();
+extern "C" void Cmd_SetLODObjectDistance_Execute();
+extern "C" void Cmd_SetTerminalMenuPos_Execute();
+extern "C" void Cmd_HighlightBodyPart_Execute();
+extern "C" void Cmd_HighlightAdditionalReference_Execute();
+extern "C" void Cmd_DeactivateAllHighlights_Execute();
+extern "C" void Cmd_MovePipboyKnob_Execute();
+extern "C" void Cmd_SetUFOCamSpeedMult_Execute();
+extern "C" void Cmd_ToggleTestLight_Execute();
+extern "C" void Cmd_AddOcclusionPlane_Execute();
+extern "C" void Cmd_ToggleEOFImageSpace_Execute();
+extern "C" void SetGlobalRadialBlur();
+extern "C" void ToggleAiDetection();
+extern "C" void ToggleAI();
+extern "C" void ToggleCombatAI();
+extern "C" void ExecuteParseParametersOnly();
+extern "C" void Cmd_ToggleFlyCam_Execute();
+extern "C" void ShowHeadTrackTarget();
+extern "C" void ToggleHighProcess();
+extern "C" void ToggleLowProcess();
+extern "C" void ToggleMiddleLowProcess();
+extern "C" void ToggleMiddleHighProcess();
+extern "C" void ToggleAISchedules();
+extern "C" void SpeakSoundFunction();
+extern "C" void HelpFunction();
+extern "C" void Cmd_ToggleNavMesh_Execute();
+extern "C" void TogglePathingInfoFunction();
+extern "C" void Cmd_PickRefByID_Execute();
+extern "C" void Cmd_CenterOnCell_Execute();
+extern "C" void Cmd_CenterOnExterior_Execute();
+extern "C" void Cmd_CenterOnWorld_Execute();
+extern "C" void GetActorValueInfoFunction();
+extern "C" void Cmd_SetGameSetting_Execute();
+extern "C" void Cmd_GetINISetting_Execute();
+extern "C" void Cmd_SetINISetting_Execute();
+extern "C" void SetLightingPassesFunction();
+extern "C" void Cmd_ToggleGrassUpdate_Execute();
+extern "C" void Cmd_ToggleShadowVolumes_Execute();
+extern "C" void Cmd_SetFog_Execute();
+extern "C" void Cmd_SetClipDist_Execute();
+extern "C" void Cmd_SetHudGlowConstants_Execute();
+extern "C" void SetTreeMipmapBias();
+extern "C" void Cmd_DumpMenuPackingInfo_Execute();
+extern "C" void ForceCloseFile();
+extern "C" void Cmd_AddDecal_Execute();
+extern "C" void Cmd_HairTint_Execute();
+extern "C" void PlayExplosionFunction();
+extern "C" void CalcLowPathToPointFunction();
+extern "C" void ShowVarsFunction();
+extern "C" void ShowQuestVarsFunction();
+extern "C" void ShowQuestsFunction();
+extern "C" void ShowFunction();
+extern "C" void ShowAnimFunction();
+extern "C" void Show1stPersonFunction();
+extern "C" void EvaluateParsedScriptFunction();
+extern "C" void Script_GameMode();
+extern "C" void Script_ScriptEffectStart();
+extern "C" void Script_ScriptEffectFinish();
+extern "C" void ScriptEffectUpdateFunction();
+extern "C" void Cmd_SaveGame_Execute();
+extern "C" void Cmd_LoadGame_Execute();
+extern "C" void Cmd_CopySaves_Execute();
+extern "C" void ToggleCellNode();
+extern "C" void ToggleTrees();
+extern "C" void Cmd_RefreshShaders_Execute();
+extern "C" void DumpTexturePalette();
+extern "C" void DumpModelMap();
+extern "C" void SetSkyParamFunction();
+extern "C" void PrintHDRParamFunction();
+extern "C" void Cmd_ShowPivot_Execute();
+extern "C" void OnAddFunction();
+extern "C" void OnSellFunction();
+extern "C" void OnEquipFunction();
+extern "C" void OnUnequipFunction();
+extern "C" void Event_OnDrop();
+extern "C" void EvaluateScriptCall();
+extern "C" void Cmd_OnNPCActivate_Execute();
+extern "C" void OnFireFunction();
+extern "C" void OnOpenFunction();
+extern "C" void OnCloseFunction();
+extern "C" void OnGrabFunction();
+extern "C" void OnReleaseFunction();
+extern "C" void OnDestructionStageChangeFunction();
+extern "C" void OnHitFunction();
+extern "C" void OnHitWithFunction();
+extern "C" void OnDeathFunction();
+extern "C" void OnStartCombatFunction();
+extern "C" void OnMurderFunction();
+extern "C" void OnCombatEndFunction();
+extern "C" void OnSayToDoneFunction();
+extern "C" void OnPackageStartFunction();
+extern "C" void OnPackageEndFunction();
+extern "C" void OnPackageChangeFunction();
+extern "C" void OnLoadFunction();
+extern "C" void OnResetFunction();
+extern "C" void OnMagicEffectHitFunction();
+extern "C" void OnTriggerFunction();
+extern "C" void OnTriggerEnterFunction();
+extern "C" void OnTriggerLeaveFunction();
+extern "C" void PlayVATSCamerasFunction();
+extern "C" void ShowQuestTargetsFunction();
+extern "C" void ShowQuestLogFunction();
+extern "C" void ShowFullQuestLogFunction();
+extern "C" void MoveToQuestTargetFunction();
+extern "C" void AddFaceAnimNoteFunction();
+extern "C" void Cmd_DamageWeapon_Execute();
+extern "C" void GetWeaponHealthFunction();
+extern "C" void ToggleWaterSystem();
+extern "C" void Cmd_ToggleWaterRadius_Execute();
+extern "C" void ModifyWaterShader();
+extern "C" void ModifyWaterShaderShallowColor();
+extern "C" void ModifyWaterShaderDeepColor();
+extern "C" void ModifyWaterShaderReflectionColor();
+extern "C" void RunCellTest();
+extern "C" void StartAllQuests();
+extern "C" void CompleteAllQuestStages();
+extern "C" void FlushPersistantActors();
+extern "C" void DeleteReference();
+extern "C" void ToggleFogOfWar();
+extern "C" void Cmd_OutputLocalMapPictures_Execute();
+extern "C" void Cmd_SetGamma_Execute();
+extern "C" void SetDepthOfField();
+extern "C" void Cmd_WasteMemory_Execute();
+extern "C" void Cmd_ClearAdaptedLight_Execute();
+extern "C" void ToggleCastShadows();
+extern "C" void Cmd_Default_Execute();
+extern "C" void SendSherlockDebugPage();
+extern "C" void DebugCombatPlanFunction();
+extern "C" void SetCombatActionCostFunction();
+extern "C" void ToggleCombatDebugFunction();
+extern "C" void ForceCombatGroupStrategyFunction();
+extern "C" void ShowInventoryFunction();
+extern "C" void Cmd_ResetPerformanceTimers_Execute();
+extern "C" void ToggleDecalDebug();
+extern "C" void ToggleDecalRendering();
+extern "C" void Cmd_SetImageSpaceModifiersEnable_Execute();
+extern "C" void Cmd_PlaceLocationMarker_Execute();
+extern "C" void Cmd_ClearLocationMarkers_Execute();
+extern "C" void ToggleVATSLight();
+extern "C" void Cmd_ClearScreenBlood_Execute();
+extern "C" void Cmd_ResetDialogueFlags_Execute();
+extern "C" void Cmd_ResetAllTerminals_Execute();
+extern "C" void Cmd_CloseAllMenus_Execute();
+extern "C" void SetConsoleOutputFileFunction();
+extern "C" void Cmd_TestRaceSexTerimnal_Execute();
+extern "C" void Cmd_DrawSkeleton_Execute();
+extern "C" void Cmd_DumpNiUpdates_Execute();
+extern "C" void ToggleDepthBiasFunction();
+extern "C" void ModifyFaceGen();
+extern "C" void Cmd_EnableWeaponMod_Execute();
+extern "C" void Cmd_SetEmitterParticleMax_Execute();
+extern "C" void Cmd_SetMPSParticleMax_Execute();
+extern "C" void SetTaskThreadSleepFunction();
+extern "C" void SetTaskThreadUpdateSleepFunction();
+extern const char str_BadAllocation[];
+extern "C" char g_emptyTopicInfoPrompt_01011584;
+extern "C" char str_Turbo;
+extern const char str_LimbCondition[];
+extern const char str_ValueAndParts[];
+extern const char str_Concussion[];
+extern const char str_CurePoison[];
+extern const char str_CureAddiction[];
+extern const char str_CureParalysis[];
+extern const char str_Vampirism[];
+extern const char str_SunDamage[];
+extern const char str_TurnUndead[];
+extern const char str_SoulTrap[];
+extern const char str_Reanimate[];
+extern "C" char str_Paralysis;
+extern const char str_DisinitgrateWeapon[];
+extern const char str_DisintigrateArmor[];
+extern const char str_Telekinesis[];
+extern const char str_DetectLife[];
+extern const char str_SummonCreature[];
+extern const char str_BoundItem[];
+extern "C" char str_Open;
+extern const char sMagicEffectItemLock_default[];
+extern const char str_NightEye[];
+extern const char str_Darkness[];
+extern const char str_Light[];
+extern "C" char str_Chameleon;
+extern "C" char str_Invisibility;
+extern const char str_CommandHumanoid[];
+extern const char str_CommandCreature[];
+extern const char str_Frenzy[];
+extern const char str_Demoralize[];
+extern const char str_Calm[];
+extern const char str_Shield[];
+extern const char sMagicEffectItemAbsorb_default[];
+extern const char str_CureDisease[];
+extern const char str_Dispel[];
+extern const char str_Script[];
+extern const char str_ValueModifier[];
+extern "C" char kDataBlock_0101200c;
+extern "C" char kDataBlock_01012010;
+extern "C" char kDataBlock_01012014;
+extern const int sPluralPlain_default[];
+extern const char sMagicTypeSpell_default[];
+extern const char sMagicTypePoison_default[];
+extern const char sMagicTypeEnchantment_default[];
+extern "C" char str_Weapon;
+extern const char sMagicRangeTarget_default[];
+extern const char str_CurrentCellOnly[];
+extern const char str_LinkedInteriors[];
+extern const char str_WorldspaceAndLinkedInteriors[];
+extern const char str_Everywhere[];
+extern "C" char str_Radius;
+extern const char sStatsRadiation_default[];
+extern const char str_ObjectImpact[];
+extern const char str_HandToHand[];
+extern const char str_BluntWeapon[];
+extern const int kDataBlock_01015ad8;
+extern const char str_Explosion[];
+extern "C" char str_Load;
+extern "C" char g_szRestrictionFlagClearText;
+extern const char str_TestAllCellsXls[];
+extern "C" char ENGLISH;
+extern "C" char str_NONE;
+extern const char sStatsAlcohol_default[];
+extern const char str_Food[];
+extern const char str_Stimpack[];
+extern const char str_Chems[];
+extern const char str_HandWear[];
+extern const char str_HeadWear[];
+extern const char str_BodyWear[];
+extern const char str_Mine[];
+extern const char str_ThrowWeapons[];
+extern const char str_UnarmedWeapons[];
+extern "C" char str_MeleeWeapons;
+extern const char str_SmallGuns[];
+extern "C" char str_EnergyWeapons;
+extern "C" char str_BigGuns;
+extern const char str_VeryEvil[];
+extern const char str_VeryGood[];
+extern const char sAlignEvil_default[];
+extern "C" char str_Neutral;
+extern const char sAlignGood_default[];
+extern const char str_Silent[];
+extern "C" char str_Normal;
+extern const char str_Loud[];
+extern const char str_SLPD[];
+extern const char str_HUNG[];
+extern const char str_DEHY[];
+extern const char str_CDCK[];
+extern const char str_CMNY[];
+extern const char str_CCRD[];
+extern const char str_AMEF[];
+extern const char str_CHAL[];
+extern const char str_ALOC[];
+extern const char str_MSET[];
+extern const char str_LSCT[];
+extern const char str_CSNO[];
+extern const char str_CHIP[];
+extern const char str_RCCT[];
+extern const char str_RCPE[];
+extern const char str_PCBE[];
+extern const char str_REPU[];
+extern const char str_IMOD[];
+extern const char str_MUSC[];
+extern const char str_LGTM[];
+extern const char str_DOBJ[];
+extern const char str_RGDL[];
+extern const char str_MESG[];
+extern const char str_ECZN[];
+extern const char str_ARMA[];
+extern const char str_IPDS[];
+extern const char str_IPCT[];
+extern const char str_VTYP[];
+extern const char str_CPTH[];
+extern const char str_CAMS[];
+extern const char str_RADS[];
+extern const char str_AVIF[];
+extern const char str_ADDN[];
+extern const char str_BPTD[];
+extern const char str_PERK[];
+extern const char str_FLST[];
+extern const char str_IMAD[];
+extern const char str_IMGS[];
+extern const char str_DEBR[];
+extern const char str_EXPL[];
+extern const char str_TOFT[];
+extern const char str_EFSH[];
+extern const char str_WATR[];
+extern const char str_ANIO[];
+extern const char str_LVSP[];
+extern const char str_LSCR[];
+extern const char str_CSTY[];
+extern const char str_PACK[];
+extern "C" char str_IDLE;
+extern const char str_QUST[];
+extern const char str_INFO[];
+extern const char str_DIAL[];
+extern const char str_TLOD[];
+extern const char str_NAVM[];
+extern "C" char str_LAND;
+extern const char str_WRLD[];
+extern const char str_PFLA[];
+extern const char str_PBEA[];
+extern const char str_PGRE[];
+extern const char str_PMIS[];
+extern const char str_ACRE[];
+extern const char str_ACHR[];
+extern const char str_REFR[];
+extern const char str_CELL[];
+extern const char str_NAVI[];
+extern const char str_REGN[];
+extern const char str_CLMT[];
+extern const char str_WTHR[];
+extern const char str_LVLI[];
+extern const char str_PROJ[];
+extern const char str_COBJ[];
+extern const char str_NOTE[];
+extern const char str_IDLM[];
+extern const char str_ALCH[];
+extern const char str_KEYM[];
+extern const char str_LVLN[];
+extern const char str_LVLC[];
+extern const char str_CREA[];
+extern const char str_NPC[];
+extern const char sInventoryAmmo_default[];
+extern const char str_WEAP[];
+extern const char str_FURN[];
+extern const char str_FLOR[];
+extern "C" char str_TREE;
+extern const char str_GRAS[];
+extern const char str_PWAT[];
+extern const char str_MSTT[];
+extern const char str_SCOL[];
+extern const char str_STAT[];
+extern const char str_MISC[];
+extern const char str_LIGH[];
+extern const char str_INGR[];
+extern const char str_DOOR[];
+extern const char str_CONT[];
+extern const char str_CLOT[];
+extern const char str_BOOK[];
+extern const char str_ARMO[];
+extern const char str_TERM[];
+extern const char str_TACT[];
+extern const char str_ACTI[];
+extern const char str_SPEL[];
+extern const char str_ENCH[];
+extern const char str_LTEX[];
+extern const char str_SCPT[];
+extern const char str_MGEF[];
+extern const char str_SKIL[];
+extern const char str_ASPC[];
+extern const char str_SOUN[];
+extern const char str_RACE[];
+extern const char str_EYES[];
+extern "C" char shader_HAIR;
+extern const char str_HDPT[];
+extern const char str_FACT[];
+extern const char str_CLAS[];
+extern const char str_GLOB[];
+extern const char str_MICN[];
+extern const char str_TXST[];
+extern const char str_GMST[];
+extern const char str_GRUP[];
+extern "C" char str_TES4;
+extern "C" char str_Hair;
+extern const char str_HavokTriCount[];
+extern const char str_DecalCount[];
+extern const char str_LightsWExcessGeom[];
+extern const char str_Lights[];
+extern const char str_WaterMemory[];
+extern const char str_TextureMemory[];
+extern const char str_GeometryMemory[];
+extern const char str_WaterObjects[];
+extern "C" char str_Triangles;
+extern const char str_GeometryObjects[];
+extern const char str_Emitters[];
+extern const char str_Particles[];
+extern const char str_UniqueAnims[];
+extern const char str_ActiveObjects[];
+extern "C" char str_Actors;
+extern const char str_References[];
+extern const char str_BodyAddOn3[];
+extern const char str_BodyAddOn2[];
+extern const char str_BodyAddOn1[];
+extern const char str_MouthObject[];
+extern const char str_Choker[];
+extern const char str_Mask[];
+extern const char str_Earrings[];
+extern const char str_NoseRing[];
+extern const char str_EyeGlasses[];
+extern const int kDataBlock_0101f5b0;
+extern const char str_Headband[];
+extern const char str_Necklace[];
+extern "C" char str_Backpack;
+extern const char str_PipBoy[];
+extern const char str_RightHand[];
+extern const char str_LeftHand[];
+extern const char str_UpperBody[];
+extern "C" char str_Head;
+extern const char str_Bip01Neck1[];
+extern "C" char str_Bip01Spine2;
+extern const char str_Bip01LForeTwist[];
+extern "C" char str_Bip01Head;
+extern const char str_Arms[];
+extern "C" char str_Pipboy;
+extern "C" char str_ITALIAN;
+extern "C" char str_SPANISH;
+extern "C" char str_FRENCH;
+extern "C" char str_GERMAN;
+extern const char str_PS3O[];
+extern const char str_PS3[];
+extern const char str_XBOX[];
+extern const char str_PC[];
+extern const char sCaravanDeckText_default[];
+extern const char str_CaravanMoney[];
+extern const char str_CaravanCard[];
+extern const char str_AmmoEffect[];
+extern const char str_Challenge[];
+extern const char str_MediaLocationController[];
+extern const char str_MediaSet[];
+extern const char str_LoadScreenType[];
+extern const char str_Casino[];
+extern const char str_CasinoChips[];
+extern const char str_RecipeCategory[];
+extern const char str_Recipe[];
+extern const char sReputationButton_default[];
+extern const char str_MusicType[];
+extern const char str_AcousticSpace[];
+extern const char str_ImageSpaceModifier[];
+extern const char str_ImageSpace[];
+extern const char sNotesToggle_default[];
+extern const char str_AIPackage[];
+extern const char str_IdleAnimation[];
+extern const char str_Reference[];
+extern const char sEyes_default[];
+extern const char str_HeadPart[];
+extern const char str_Quest[];
+extern const char str_Skill[];
+extern const char str_Weather[];
+extern const char str_Climate[];
+extern "C" char str_WorldSpace;
+extern const char str_EffectSetting[];
+extern const char str_GameSetting[];
+extern const char str_Region[];
+extern const char str_Global[];
+extern const char str_Sound[];
+extern const char str_Faction[];
+extern const char str_Cell[];
+extern const char str_DialogueTopic[];
+extern "C" char str_Class;
+extern "C" char str_Race;
+extern "C" char str_Grass;
+extern "C" char xszSpace;
+extern const char str_SlotsGamesPlayed[];
+extern const char str_BlackjackGamesPlayed[];
+extern const char str_RouletteGamesPlayed[];
+extern const char str_BarterAmountTraded[];
+extern const char str_CaravanGamesLost[];
+extern const char str_CaravanGamesWon[];
+extern "C" char str_DismemberedLimbs;
+extern const char str_TotalThingsKilled[];
+extern const char str_ItemsRepaired[];
+extern const char str_WeaponModifications[];
+extern const char str_ItemsCrafted[];
+extern const char str_SpeechFailures[];
+extern const char str_HaveLimbsCrippled[];
+extern const char str_Disintegrations[];
+extern const char str_MissFortunateOccurrences[];
+extern const char str_ChallengesCompleted[];
+extern const char str_DoctorBagsUsed[];
+extern const char str_MysteriousStrangerVisits[];
+extern const char str_CorpsesEaten[];
+extern const char str_TimesSlept[];
+extern const char str_RobotsDisabled[];
+extern const char str_ParalyzingPunches[];
+extern const char str_SandmanKills[];
+extern const char str_WaterConsumed[];
+extern const char str_HealthFromFood[];
+extern const char str_WeaponsCreated[];
+extern const char str_HealthFromStimpaks[];
+extern const char str_BooksRead[];
+extern const char str_PantsExploded[];
+extern const char str_PocketsPicked[];
+extern const char str_SpeechSuccesses[];
+extern const char str_MinesDisarmed[];
+extern const char str_TimesAddicted[];
+extern const char str_ChemsTaken[];
+extern const char str_RadAwayTaken[];
+extern const char str_RadXTaken[];
+extern const char str_StimpaksTaken[];
+extern const char str_ComputersHacked[];
+extern const char str_LocksPicked[];
+extern const char str_CreaturesKilled[];
+extern const char str_PeopleKilled[];
+extern const char str_LocationsDiscovered[];
+extern const char str_QuestsCompleted[];
+extern const char str_ContinuousBeam[];
+extern const char str_Flame[];
+extern const char str_Beam[];
+extern const char str_Lobber[];
+extern const char str_Missile[];
+extern const char str_CasinoChip[];
+extern const char str_ItemMod[];
+extern const char str_StaticCollection[];
+extern const char str_BaseEffect[];
+extern const char str_Ragdoll[];
+extern const char str_AcousticSpace_010292e8[];
+extern const char str_ConstructibleObject[];
+extern const char str_Message[];
+extern const char str_EncounterZone[];
+extern const char str_ImagespaceModifier[];
+extern const char str_Imagespace[];
+extern const char str_ArmorAddon[];
+extern const char str_Note[];
+extern const char str_VoiceType[];
+extern const char str_Package[];
+extern const char str_ImpactDataSet[];
+extern const char str_ImpactData[];
+extern const char str_CameraShot[];
+extern const char str_PlaceableWater[];
+extern "C" char str_Terminal;
+extern const char str_MovableStatic[];
+extern const char str_AddOnNode[];
+extern const char str_BodyPartData[];
+extern const char str_Perk[];
+extern const char str_FormList[];
+extern const char str_MenuIcon[];
+extern const char str_Debris[];
+extern const char str_TextureSet[];
+extern const char str_TalkingActivator[];
+extern const char str_Projectile[];
+extern const char str_EffectShader[];
+extern const char str_IdleMarker[];
+extern const char str_WaterType[];
+extern const char str_AnimObject[];
+extern const char str_LeveledSpell[];
+extern const char str_LoadScreen[];
+extern const char str_CombatStyle[];
+extern const char str_LandTexture[];
+extern "C" char str_Furniture;
+extern const char str_Flora[];
+extern const char sInventoryAmmoTab_default[];
+extern const int kDataBlock_010294c0;
+extern const char str_LeveledItem[];
+extern const char str_Ingestible[];
+extern const char str_LeveledCharacter[];
+extern const char str_LeveledCreature[];
+extern const char str_Creature[];
+extern const int kDataBlock_01029514[];
+extern "C" char str_Tree;
+extern "C" char str_Static;
+extern const char str_MiscItem[];
+extern const char str_Ingredient[];
+extern const char str_Door[];
+extern const char str_Container[];
+extern const char str_Book[];
+extern const char str_Armor[];
+extern const char str_Activator[];
+extern const char sAudio_default[];
+extern const char str_SpecialEffects[];
+extern const char str_ActorData[];
+extern const char str_Miscellaneous[];
+extern const char str_WorldObjects[];
+extern const char str_GameEffects[];
+extern "C" char str_Items;
+extern const char str_COMBATWEAPONTYPEINVALID[];
+extern const char str_COMBATWEAPONTYPENONE[];
+extern const char str_COMBATWEAPONTHROWN[];
+extern const char str_COMBATWEAPONMINE[];
+extern const char str_COMBATWEAPONGRENADE[];
+extern const char str_COMBATWEAPONMELEE[];
+extern const char str_COMBATWEAPONRANGED[];
+extern const char str_COMBATWEAPONRANGEDEXPLOSIVE[];
+extern const char str_OneHandThrown[];
+extern const char str_OneHandLunchboxMine[];
+extern const char str_OneHandMine[];
+extern const char str_OneHandGrenade[];
+extern const char str_TwoHandLauncher[];
+extern const char str_TwoHandHandle[];
+extern const char str_TwoHandRifleEnergy[];
+extern const char str_TwoHandAutomatic[];
+extern const char str_TwoHandRifle[];
+extern const char str_OneHandPistolEnergy[];
+extern const char str_OneHandPistol[];
+extern const char str_TwoHandMelee[];
+extern const char str_OneHandMelee[];
+extern const char str_HandToHandMelee[];
+extern const char str_UnderWater[];
+extern const char str_AboveWater[];
+extern const char str_Normals[];
+extern const char str_NoiseLayerThree[];
+extern const char str_NoiseLayerTwo[];
+extern const char str_NoiseLayerOne[];
+extern const char str_NoiseNormalmap[];
+extern const char str_NoiseHeightmapThree[];
+extern const char str_NoiseHeightmapTwo[];
+extern const char str_NoiseHeightmapOne[];
+extern const char str_Refraction[];
+extern const char str_Reflection[];
+extern const char str_RidgedMultifractal[];
+extern const char str_FractalBrownianMotion[];
+extern const char str_Perlin[];
+extern const char str_Underwater[];
+extern const char str_Nighttime[];
+extern const char str_Daytime[];
+extern const char str_Zoom[];
+extern "C" char table_Functions_0103275c;
+extern const int kDataBlock_01032760;
+extern const char str_Shoot[];
+extern const char str_Attacker[];
+extern const char str_CateyeMobileEffectNYI[];
+extern const char str_ItemDetectedEffect[];
+extern const char str_SpotterEffect[];
+extern const char str_UnarmedCounterPA[];
+extern const char str_UnarmedCrouchPA[];
+extern const char str_UnarmedRightPA[];
+extern const char str_UnarmedLeftPA[];
+extern const char str_UnarmedBackwardPA[];
+extern const char str_UnarmedForwardPA[];
+extern const char str_MeltdownExplosion[];
+extern const char str_MissFortuneFaction[];
+extern const char str_MissFortuneNPC[];
+extern const char str_DoctorSBag[];
+extern const char str_DrugWearsOffImageSpace[];
+extern const char str_EveryActorAbility[];
+extern const char str_EatPackageDefaultFood[];
+extern const char str_PlayerVoiceFemaleChild[];
+extern const char str_PlayerVoiceFemale[];
+extern const char str_PlayerVoiceMaleChild[];
+extern const char str_PlayerVoiceMale[];
+extern const char str_LevelUpMusic[];
+extern const char str_SuccessMusic[];
+extern const char str_DeathMusic[];
+extern const char str_BattleMusic[];
+extern const char str_DefaultMusic[];
+extern const char str_MysteriousStrangerFaction[];
+extern const char str_MysteriousStrangerNPC[];
+extern const char str_PlayerFaction[];
+extern const char str_PerkParalysis[];
+extern const char sMorphine_default[];
+extern const char str_RadAway[];
+extern const char str_RadX[];
+extern const char str_SuperStimpak[];
+extern const char sStimpak_default[];
+extern const char str_Sand[];
+extern const char str_MetalSheet[];
+extern const char str_MetalHollow[];
+extern const char str_MetalSolid[];
+extern const char str_ConcBroken[];
+extern const char str_ConcSolid[];
+extern const char str_OrganicGlow[];
+extern const char str_OrganicBug[];
+extern const char str_HollowMetal[];
+extern "C" char str_Water;
+extern const char str_Cloth[];
+extern const char str_Organic[];
+extern const char str_Wood[];
+extern const char str_Metal[];
+extern const char str_Glass[];
+extern const char str_Dirt[];
+extern const char str_Stone[];
+extern const char str_ExpressionErrorBADOBJECTPOINTER[];
+extern const char str_ExpressionErrorSYNTAX[];
+extern const char str_ExpressionErrorDIVIDEBYZERO[];
+extern const char str_ExpressionErrorSTACKUNDERFLOW[];
+extern const char str_ExpressionErrorSTACKOVERFLOW[];
+extern const char str_ExpressionErrorOUTOFMEMORY[];
+extern const char str_ExpressionErrorNOERROR[];
+extern const char str_Sneaking[];
+extern const char str_RolloverText[];
+extern const char str_POVSwitch[];
+extern const char str_Fighting[];
+extern const char str_Looking[];
+extern const char str_Movement[];
+extern const char str_GettingUp[];
+extern const char str_Queued[];
+extern const char str_KnockOutLeadIn[];
+extern const char str_KnockedOut[];
+extern const char str_ExplodeLeadIn[];
+extern const char str_Explode[];
+extern const char str_WantToWake[];
+extern const char str_Sleeping[];
+extern const char str_WaitingForSleepAnim[];
+extern const char str_WantToSleep[];
+extern const char str_LoadingSleepIdle[];
+extern const char str_WantToStand[];
+extern const char str_Sitting[];
+extern const char str_WaitingForSitAnim[];
+extern const char str_WantToSit[];
+extern const char str_LoadSitIdle[];
+extern const char str_Restrained[];
+extern const char str_Unconscious[];
+extern const char str_Dead[];
+extern const char str_Dying[];
+extern const char str_Alive[];
+extern const char str_String[];
+extern "C" char str_Actor;
+extern const char str_ShowDebugLinesShapesForProjectiles[];
+extern const int kDataBlock_01041810;
+extern const char str_ToggleProjectileDebug[];
+extern const char str_ModsTheCurrentWeaponWithTheSlot[];
+extern const char str_EnableWeaponMod[];
+extern const int kDataBlock_01041864;
+extern const char str_EvalActorTextures[];
+extern const char str_SetsTheTaskThreadUpdateSleepValue1To[];
+extern const char str_SetTaskThreadUpdateSleep[];
+extern const char str_SetsTheTaskThreadSleepValue1To[];
+extern const char str_SetTaskThreadSleep[];
+extern const char str_SetsTheMaximumNumberOfParticles[];
+extern const char str_SetMPSParticleMax[];
+extern const char str_SetsTheMaximumNumberOfParticles_01041988[];
+extern const char str_SetEmitterParticleMax[];
+extern const char str_ForcesAnRSXCrash[];
+extern const char str_FRSX[];
+extern const char str_ForceRSXCrash[];
+extern const char str_ModifyFaceGenFunctionality[];
+extern const int kDataBlock_01041a44;
+extern const char str_ModifyFaceGen[];
+extern const char str_TogglesTheSPUTransformUpdateOnOrOff[];
+extern const char str_TSPUTU[];
+extern const char str_ToggleSPUTransformUpdate[];
+extern const char str_TogglesTheSPURenderBatchOnOrOff[];
+extern const char str_TSPURB[];
+extern const char str_ToggleSPURenderBatch[];
+extern const char str_TogglesDepthBiasForDecalsOnOrOff[];
+extern const int kDataBlock_01041b18;
+extern const char str_ToggleDepthBias[];
+extern const char str_DegradesTheSpecifiedNumberOfMBOf[];
+extern const char str_TestDegrade[];
+extern const char str_DumpsTheNextFrameSCallsToNiNode[];
+extern const int kDataBlock_01041c1c;
+extern const char str_DumpNiUpdates[];
+extern const int kDataBlock_01041c30;
+extern const char str_ForceFileCache[];
+extern const char str_TogglesEndOfFrameImagespaceEffects[];
+extern const char str_Teofis[];
+extern const char str_ToggleEOFImageSpace[];
+extern const char str_EnablesSkeletonDrawing[];
+extern const int kDataBlock_01041ca4;
+extern const char str_DrawSkeleton[];
+extern const char str_CopySaveGamesFromTheHostMachineOrA[];
+extern const char str_CopySaves[];
+extern const char str_TogglesActorMovementThroughPathing[];
+extern const int kDataBlock_01041d34;
+extern const char str_ToggleActorMover[];
+extern const char str_SetsTheFalloffOfTheTarget[];
+extern const char str_Stfo[];
+extern const char str_SetTargetFalloff[];
+extern const char str_PlayThisSetOfVATSCamerasForTheNext[];
+extern const int kDataBlock_01041dc4;
+extern const char str_PlayVATSCameras[];
+extern const char str_IgnoreTheGivenRenderpass[];
+extern const int kDataBlock_01041df4;
+extern const char str_IgnoreRenderPass[];
+extern const char str_TestRaceSexMenuRenderedTerminal[];
+extern const char str_Trst[];
+extern const char str_TestRaceSexTerimnal[];
+extern const char str_SetsTheGivenFileAsTargetForConsole[];
+extern const char str_Scof[];
+extern const char str_SetConsoleOuputFile[];
+extern const char str_EnumeratesMilesSamplesAndStreams[];
+extern const int kDataBlock_01041ec8;
+extern const char str_DebugMilesPS3[];
+extern const char str_TogglesBoundVisualizationForARef[];
+extern const char str_Tbvg[];
+extern const char str_ToggleBoundVisGeom[];
+extern const char str_ClosesAllOpenMenus[];
+extern const int kDataBlock_01041f38;
+extern const char str_CloseAllMenus[];
+extern const char str_GetDetailedAnActorValueInfoPlayer[];
+extern const char str_GetAVInfo[];
+extern const char str_GetActorValueInfo[];
+extern const char str_DebugResetsAllHackedLockedTerminals[];
+extern const int kDataBlock_01041fd0;
+extern const char str_ResetAllTerminals[];
+extern const char str_DebugResetsSayOnceTalkedToPcEtc[];
+extern const int kDataBlock_01042010;
+extern const char str_ResetDialogueFlags[];
+extern const char str_ToggleScreenBloodDebugging[];
+extern const char str_TsbTEST[];
+extern const char str_ScreenBloodTest[];
+extern const char str_ClearScreenBlood[];
+extern const int kDataBlock_01042074;
+extern const char str_ClearScreenBlood_01042078[];
+extern const char str_ToggleVATSLight[];
+extern const int kDataBlock_010420a0;
+extern const char str_ToggleVATSLight_010420a4[];
+extern const char str_WritesOutTextureUseMapDataToFile[];
+extern const char str_OTUM[];
+extern const char str_OutputTextureUseMap[];
+extern const char str_SetParametersForTheGlobalRadialBlur[];
+extern const char str_Sgrb[];
+extern const char str_SetGlobalRadialBlur[];
+extern const char str_AddOcclusionPlaneXSizeYSize[];
+extern const int kDataBlock_0104216c;
+extern const char str_AddOcclusionPlane[];
+extern const char str_TogglesRagdollAnimSystem[];
+extern const int kDataBlock_010421a0;
+extern const char str_ToggleRagdollAnim[];
+extern const char str_TogglesLookIKSystem[];
+extern const char str_Tlik[];
+extern const char str_ToggleLookIK[];
+extern const char str_TogglesGrabIKSystem[];
+extern const char str_Tgik[];
+extern const char str_ToggleGrabIK[];
+extern const char str_ToggleAllMultiboundCheck[];
+extern const int kDataBlock_01042244;
+extern const char str_ToggleMultiboundCheck[];
+extern const int kDataBlock_01042260;
+extern const char str_ClearLocationMarkers[];
+extern const char str_PlaceLocationMarkerXYZOptionalName[];
+extern const int kDataBlock_010422b8;
+extern const char str_PlaceLocationMarker[];
+extern const char str_ToggleTestLightRadiusMagnitude[];
+extern const int kDataBlock_010422f8;
+extern const char str_ToggleTestLight[];
+extern const char str_DeletesTheSpecifiedObjectRef[];
+extern const int kDataBlock_01042330;
+extern const char str_DeleteReference[];
+extern const char str_SetSpeedMultForUFOCam[];
+extern const char str_Sucsm[];
+extern const char str_SetUFOCamSpeedMult[];
+extern const char str_SetImagespaceModifiersEnable0Off1On[];
+extern const char str_Sisme[];
+extern const char str_SetImageSpaceModifiersEnable[];
+extern const char str_ToggleDecalRendering[];
+extern const int kDataBlock_010423ec;
+extern const char str_ToggleDecalRendering_010423f0[];
+extern const char str_ToggleDebugDisplaysForDecalCreation0[];
+extern const int kDataBlock_01042468;
+extern const char str_ToggleDebugDecal[];
+extern const char str_ResetsThePerformanceTimers[];
+extern const int kDataBlock_010424a0;
+extern const char str_ResetPerformanceTimers[];
+extern const char str_ShowsReferenceInventory[];
+extern const int kDataBlock_010424d8;
+extern const char str_ShowInventory[];
+extern const char str_TogglePathingInformation[];
+extern const int kDataBlock_01042508;
+extern const char str_TogglePathingInfoFunction[];
+extern const char str_ForcesACombatGroupStrategy[];
+extern const int kDataBlock_01042548;
+extern const char str_ForceGroupStrategy[];
+extern const char str_TogglesCombatDebugInfo[];
+extern const int kDataBlock_0104257c;
+extern const char str_ToggleCombatDebug[];
+extern const char str_SetsTheCostOnACombatAction[];
+extern const int kDataBlock_010425b8;
+extern const char str_SetCombatActionCost[];
+extern const char str_DebugsTheCombatPlanOnAnActor[];
+extern const int kDataBlock_010425f4;
+extern const char str_DebugCombatPlan[];
+extern const char str_SetsVelocityOnAReference[];
+extern const char str_SetVel[];
+extern const char str_TogglesFootIKSystem[];
+extern const char str_Tfik[];
+extern const char str_ToggleFootIK[];
+extern const char str_SetTheMotionBlurParams[];
+extern const int kDataBlock_0104267c;
+extern const char str_SetMotionBlur[];
+extern const char str_TogglesFullScreenMotionBlur[];
+extern const char str_Tfsmb[];
+extern const char str_ToggleFullScreenMotionBlur[];
+extern const char str_SetsTheDepthOfFieldBasedOnTheTarget[];
+extern const char str_Stdof[];
+extern const char str_SetTargetDOF[];
+extern const char str_SetsDepthOfFieldRange[];
+extern const char str_Sdofr[];
+extern const char str_SetDepthOfFieldRange[];
+extern const char str_SetsDepthOfFieldFocalDistance[];
+extern const char str_SetMaxAniso[];
+extern const char str_PlaysExplosionSeqInSelectedObj[];
+extern const char str_PlayExplosion[];
+extern const char str_Omsfw[];
+extern const char str_GetWeaponHealth[];
+extern const char str_DamageWeapon[];
+extern const char str_DumpMenuPackingInformation[];
+extern const char str_Dpmi[];
+extern const char str_DumpMenuPackingInfo[];
+extern const char str_Ssdt[];
+extern const char str_SendSherlockDebugText[];
+extern const char str_SetMipmapLODBiasValuesForTree[];
+extern const char str_Stmb[];
+extern const char str_SetTreeMipmapBias[];
+extern const char str_CloseFile[];
+extern const char str_SetParametersForHUDGlow[];
+extern const char str_Shgc[];
+extern const char str_SetHudGlowConstants[];
+extern const int kDataBlock_010428d0;
+extern const char str_ToggleCastShadows[];
+extern const char str_ClearsTheHDRAdaptedLightTexture[];
+extern const int kDataBlock_01042910;
+extern const char str_ClearAdaptedLight[];
+extern const char str_AllocatesSomeMemoryInMB[];
+extern const int kDataBlock_01042948;
+extern const char str_WasteMemory[];
+extern const char str_SetsNewGammaRamp[];
+extern const int kDataBlock_01042970;
+extern const char str_SetGamma[];
+extern const char str_WritesOutTheCurrentLocalMap[];
+extern const char str_OLMP[];
+extern const char str_OutputLocalMapPictures[];
+extern const char str_TurnsFogOfWarOnOrOff[];
+extern const char str_TFOW[];
+extern const char str_ToggleFogOfWar[];
+extern const char str_DeletesAllTheActorsInHighWhoAreNot[];
+extern const char str_Flush[];
+extern const char str_FlushNonPersistActors[];
+extern const char str_SetsAllQuestStages[];
+extern const char str_Caqs[];
+extern const char str_CompleteAllQuestStages[];
+extern const char str_StartsAllQuests[];
+extern const int kDataBlock_01042a9c;
+extern const char str_StartAllQuests[];
+extern const char str_RunsACellTest[];
+extern const int kDataBlock_01042ac4;
+extern const char str_RunCellTest[];
+extern const char str_CreatesATraceFileXenonOnly[];
+extern const int kDataBlock_01042af8;
+extern const char str_BeginTrace[];
+extern const char str_ModifiesWaterReflectionColor[];
+extern const char str_Refl[];
+extern const char str_WaterReflectionColor[];
+extern const char str_ModifiesWaterDeepColor[];
+extern const char str_Deep[];
+extern const char str_WaterDeepColor[];
+extern const char str_ModifiesWaterShallowColor[];
+extern const char str_Shallow[];
+extern const char str_WaterShallowColor[];
+extern const char str_ModifiesWaterShaderSettings[];
+extern const int kDataBlock_01042bd8;
+extern const char str_ModWaterShader[];
+extern const char str_TogglesTheFreeFlyCameraUFOCam[];
+extern const int kDataBlock_01042c14;
+extern const char str_ToggleFlyCam[];
+extern const char str_TogglesALLCombatAI[];
+extern const char str_Tcai[];
+extern const char str_ToggleCombatAI[];
+extern const char str_ShowWhoDetectsThePlayer[];
+extern const char str_SWDP[];
+extern const char str_ShowWhoDetectsPlayer[];
+extern const int kDataBlock_01042c98;
+extern const char str_ToggleWaterRadius[];
+extern const char str_TogglesTheWaterSystem[];
+extern const int kDataBlock_01042ccc;
+extern const char str_ToggleWaterSystem[];
+extern const char str_ResetMaxMemContexts[];
+extern const int kDataBlock_01042cfc;
+extern const char str_ResetMemContexts[];
+extern const char str_RunsACleanupMemoryPass[];
+extern const int kDataBlock_01042d30;
+extern const char str_RunMemoryPass[];
+extern const char str_TogglesLiteBriteRenderMode[];
+extern const int kDataBlock_01042d64;
+extern const char str_ToggleLiteBrite[];
+extern const char str_SetsWhichDebugTextIsShown[];
+extern const int kDataBlock_01042d98;
+extern const char str_SetDebugText[];
+extern const char str_WritesAllTheIniFiles[];
+extern const char str_Saveini[];
+extern const char str_SaveIniFiles[];
+extern const char str_ExitGameWithoutGoingThroughMenus[];
+extern const int kDataBlock_01042e08;
+extern const char str_QuitGame[];
+extern const char str_OutputArchiveProfileInfoToAFile[];
+extern const int kDataBlock_01042e40;
+extern const char str_OutputArchiveProfile[];
+extern const char str_RevertTheWorld[];
+extern const int kDataBlock_01042e70;
+extern const char str_RevertWorld[];
+extern const char str_TogglesHDRDebugTextures[];
+extern const int kDataBlock_01042e9c;
+extern const char str_ToggleHDRDebug[];
+extern const char str_PrintsCurrentHDRSettings[];
+extern const int kDataBlock_01042ed0;
+extern const char str_PrintHDRParam[];
+extern const char str_PutsATemporaryYellowPlusAtThePivot[];
+extern const int kDataBlock_01042f34;
+extern const char str_ShowPivot[];
+extern const char str_SetsVariousValuesForTheHDRShader[];
+extern const int kDataBlock_01042f6c;
+extern const char str_SetHDRParam[];
+extern const char str_SetsVariousValuesForTheSky[];
+extern const int kDataBlock_01042f9c;
+extern const char str_SetSkyParam[];
+extern const char str_ShowTheHeadTrackTargetIfSetFromLook[];
+extern const char str_SHeadT[];
+extern const char str_ShowHeadTrackTarget[];
+extern const char str_ToggleCharControllerShapeType[];
+extern const char str_TCCS[];
+extern const char str_ToggleCharControllerShape[];
+extern const char str_TogglesRefractionDebugRenderTexture[];
+extern const int kDataBlock_01043070;
+extern const char str_ToggleRefractionDebug[];
+extern const char str_SetsTheRefractiveFireValueOfThe[];
+extern const char str_Strf[];
+extern const char str_SetTargetRefractionFire[];
+extern const char str_SetsTheRefractiveValueOfTheTarget[];
+extern const int kDataBlock_01043104;
+extern const char str_SetTargetRefraction[];
+extern const char str_ShowTheDetectionStatsOfTheCurrent[];
+extern const int kDataBlock_01043154;
+extern const char str_ToggleDetectionStats[];
+extern const char str_OutputMemStatsInfoToAFile[];
+extern const int kDataBlock_01043190;
+extern const char str_OutputMemStats[];
+extern const char str_OutputMemContextInfoToAFile[];
+extern const int kDataBlock_010431c8;
+extern const char str_OutputMemContexts[];
+extern const char str_ToggleOcclusionQueryForGeometry[];
+extern const char str_Tocc[];
+extern const char str_ToggleOcclusion[];
+extern const char str_OnlyReRenderGeometryVisibleDuring[];
+extern const int kDataBlock_01043250;
+extern const char str_FreezeRenderAccumulation[];
+extern const char str_DisplayRenderPassesForTheNextFrame[];
+extern const int kDataBlock_0104329c;
+extern const char str_ShowRenderPasses[];
+extern const char str_ShowAllDialogSubtitles1ShowsAlways0[];
+extern const char str_ShowSubtitle[];
+extern const char str_PrintsNPCDialog[];
+extern const char str_Pdialog[];
+extern const char str_PrintNPCDialog[];
+extern const char str_MovePlayerToCurrentQuestTarget[];
+extern const char str_Movetoqt[];
+extern const char str_MoveToQuestTarget[];
+extern const char str_SimulatesTheLocalMap1Or0ForFOWOnOr[];
+extern const int kDataBlock_010433cc;
+extern const char str_TestLocalMap[];
+extern const char str_VisuallyDisplaysTheCurrentSeenData[];
+extern const int kDataBlock_01043408;
+extern const char str_TestSeenData[];
+extern const char str_ReloadsValuesFromTheCurrentWeather[];
+extern const int kDataBlock_01043444;
+extern const char str_ReloadCurrentWeather[];
+extern const char str_ReloadsValuesFromTheCurrentClimate[];
+extern const int kDataBlock_01043488;
+extern const char str_ReloadCurrentClimate[];
+extern const char str_SaveHkWorldFilename[];
+extern const char str_SaveWorld[];
+extern const char str_RunsRenderTestOnPlayerSCurrent[];
+extern const int kDataBlock_010434f8;
+extern const char str_RenderTestHere[];
+extern const char str_RunsRenderTestOnPlayerSCurrentParent[];
+extern const int kDataBlock_01043540;
+extern const char str_RenderTestCell[];
+extern const char str_TestAllCells0Stop1Start2Interiors3[];
+extern const int kDataBlock_010435a0;
+extern const char str_TestAllCells[];
+extern const char str_LoadGameFilename[];
+extern const char str_LoadGame[];
+extern const char str_SaveGameFilename[];
+extern const char str_Save[];
+extern const char str_SaveGame[];
+extern const char str_3IntsRGB[];
+extern "C" char str_HairTint;
+extern const char str_ShowCurrentQuestTargets[];
+extern const int kDataBlock_01043630;
+extern const char str_ShowQuestTargets[];
+extern const char str_PrintedAiLists[];
+extern const int kDataBlock_0104365c;
+extern const char str_PrintAiList[];
+extern const char str_AddAllSpellsToPlayer[];
+extern const int kDataBlock_01043688;
+extern const char str_PlayerSpellBook[];
+extern const char str_TestCode[];
+extern const char str_AddDecal[];
+extern const char str_ToggleNPCFacialEmotions[];
+extern const char str_Temo[];
+extern const char str_ToggleEmotions[];
+extern const char str_RefreshINISettingsFromFile[];
+extern const char str_REFINI[];
+extern const char str_RefreshINI[];
+extern const char str_AFAN[];
+extern const char str_AddFaceAnimNote[];
+extern const char str_ToggleGrassDisplay[];
+extern const int kDataBlock_0104374c;
+extern const char str_ToggleGrass[];
+extern const char str_COWWorldname105[];
+extern const int kDataBlock_01043774;
+extern const char str_CenterOnWorld[];
+extern const char str_DumpModelMapContentsToFile[];
+extern const int kDataBlock_010437a8;
+extern const char str_DumpModelMap[];
+extern "C" char str_DumpTexturePaletteContentsToFile;
+extern const int kDataBlock_0104381c;
+extern const char str_DumpTexturePalette[];
+extern const char str_ShowAllLogEntriesForASingleQuest[];
+extern const char str_SFQL[];
+extern const char str_ShowFullQuestLog[];
+extern const char str_ShowQuestLog[];
+extern const int kDataBlock_01043888;
+extern const char str_ShowQuestLog_0104388c[];
+extern const char str_ToggleFullHelp[];
+extern const int kDataBlock_010438b0;
+extern const char str_ToggleFullHelp_010438b4[];
+extern const char str_ToggleConversationStats[];
+extern const char str_TCONV[];
+extern const char str_ToggleConversations[];
+extern const char str_TurnScriptProcessingOnOff[];
+extern const char str_TSCR[];
+extern const char str_ToggleScripts[];
+extern const char str_ReloadHLSLShadersFromDisk[];
+extern const int kDataBlock_01043954;
+extern const char str_RefreshShaders[];
+extern const char str_ToggleGodMode[];
+extern const int kDataBlock_01043978;
+extern const char str_ToggleGodMode_0104397c[];
+extern const char str_ToggleVerboseCombatAIMessages[];
+extern const char str_VERBOSE[];
+extern const char str_Verbose[];
+extern const char str_TurnTreesOnOff[];
+extern const int kDataBlock_010439d4;
+extern const char str_ToggleTrees[];
+extern const char str_Toggle3DForACellChildNode0Actor1[];
+extern const int kDataBlock_01043a40;
+extern const char str_ToggleCellNode[];
+extern "C" char str_AddCommentToGeneralSBetaCommentFile;
+extern const int kDataBlock_01043ac8;
+extern const char str_BetaComment[];
+extern const char str_SpeakSound[];
+extern const char str_TAIS[];
+extern const char str_ToggleAiSchedules[];
+extern const char str_TMHIGHPROCESS[];
+extern const char str_ToggleMiddleHighProcess[];
+extern const char str_TMLOWPROCESS[];
+extern const char str_ToggleMiddleLowProcess[];
+extern const char str_TLOWPROCESS[];
+extern const char str_ToggleLowProcess[];
+extern const char str_THIGHPROCESS[];
+extern const char str_ToggleHighProcess[];
+extern const char str_TDETECT[];
+extern const char str_ToggleDetection[];
+extern const char str_SISG[];
+extern const char str_SetImageSpaceGlow[];
+extern const int kDataBlock_01043bc8;
+extern const char str_ToggleShadowVolumes[];
+extern const char str_FloatNewClipDistance[];
+extern const char str_SetClipDist[];
+extern const char str_2FloatsStartAndEndDepths[];
+extern const char str_SetFog[];
+extern const char str_IgnoreLocksAllowDisabledDoorsIgnore[];
+extern const char str_LP2P[];
+extern const char str_CalcLowPathToPoint[];
+extern const int kDataBlock_01043c80;
+extern const char str_CalcPathToPoint[];
+extern const int kDataBlock_01043c94;
+extern const char str_CenterOnExterior[];
+extern const char str_SettingCategory[];
+extern const char str_GetINI[];
+extern const char str_GetINISetting[];
+extern const char str_SettingCategoryValue[];
+extern const char str_SetINI[];
+extern const char str_SetINISetting[];
+extern const char str_SetGS[];
+extern const char str_SetGameSetting[];
+extern const int kDataBlock_01043d24;
+extern const char str_CenterOnCell[];
+extern const int kDataBlock_01043d38;
+extern const char str_ToggleGrassUpdate[];
+extern const char str_RemoveAllVATSHighlights[];
+extern const int kDataBlock_01043d6c;
+extern const char str_DeactivateAllHighlights[];
+extern const char str_HighlightAReference[];
+extern const int kDataBlock_01043da0;
+extern const char str_HighlightAdditionalReference[];
+extern const char str_HighlightBodyPart[];
+extern const int kDataBlock_01043dd8;
+extern const char str_HighlightBodyPart_01043ddc[];
+extern const char str_MovePipboyKnob[];
+extern const int kDataBlock_01043e04;
+extern const char str_MovePipboyKnob_01043e08[];
+extern const char str_STMP[];
+extern const char str_SetTerminalMenuPos[];
+extern const char str_SLOD[];
+extern const char str_SetLODObjectDistance[];
+extern const int kDataBlock_01043e54;
+extern const char str_ToggleLODLand[];
+extern const char str_401ValuesAmbDiffTexSpecEx1010[];
+extern const int sStatsSLPAbbrev_default;
+extern const char str_SetLightingPasses[];
+extern const char str_SelectAReferenceByIdForTheConsole[];
+extern const char str_PRID[];
+extern const char str_PickRefByID[];
+extern const char str_TogglePathDisplay[];
+extern const int kDataBlock_01043f04;
+extern const char str_TogglePathLine[];
+extern const char str_ToggleBlockedDisplay[];
+extern const int kDataBlock_01043f30;
+extern const char str_ToggleNavMesh[];
+extern const char str_ShowThisHelp[];
+extern const char sHelp_default[];
+extern const char str_ShowThe1stPersonModelFromThe3rd[];
+extern const char str_S1ST[];
+extern const char str_Show1stPerson[];
+extern const char str_ShowAnimationAndActorStatus[];
+extern const int kDataBlock_01043ffc;
+extern const char str_ShowAnim[];
+extern const int kDataBlock_0104400c;
+extern const char str_ToggleMagicStats[];
+extern const char str_CreateAWindowWithTheFullGameScene[];
+extern const char str_SFSG[];
+extern const char str_CreateAWindowWithTheFullGameScene_010440a8[];
+extern const int kDataBlock_01044108;
+extern const char str_ShowScenegraph[];
+extern const int kDataBlock_0104411c;
+extern const char str_TogglePrimitives[];
+extern const char str_HideAllTheMenusUsedForTakingScreen[];
+extern const int kDataBlock_01044168;
+extern const char str_ToggleMenus[];
+extern const char str_ShowDebugNumbersOnTheScreen[];
+extern const int kDataBlock_0104419c;
+extern const char str_ToggleDebugText[];
+extern const int kDataBlock_010441b0;
+extern const char str_ToggleCollision[];
+extern const char str_ShowTheWorldAsWireframe[];
+extern const int kDataBlock_010441e4;
+extern const char str_ToggleWireframe[];
+extern const int kDataBlock_010441f8;
+extern const char str_ToggleLeaves[];
+extern const int kDataBlock_0104420c;
+extern const char str_ToggleSky[];
+extern const char str_ShowBorderLinesForEachCell[];
+extern const int kDataBlock_01044240;
+extern const char str_ToggleBorders[];
+extern const char str_ShowMaterialGeometry[];
+extern const int kDataBlock_0104426c;
+extern const char str_ToggleMaterialGeometry[];
+extern const char str_ShowCollisionGeometry[];
+extern const int kDataBlock_010442a4;
+extern const char str_ToggleCollisionGeometry[];
+extern const int kDataBlock_010442c0;
+extern const char str_ToggleAI[];
+extern const char str_DisplayTheTelevision85SafeZone[];
+extern const int kDataBlock_010442f8;
+extern const char str_ToggleSafeZone[];
+extern const int kDataBlock_0104430c;
+extern const char str_ToggleCombatStats[];
+extern const char str_ListQuests[];
+extern const int kDataBlock_01044334;
+extern const char str_ShowQuests[];
+extern const char str_ShowQuestVariablesSvqQuestID[];
+extern const int kDataBlock_01044368;
+extern const char str_ShowQuestVars[];
+extern const char str_ShowVariablesOnObjectPlayerSv[];
+extern const int kDataBlock_010443a4;
+extern const char str_ShowVars[];
+extern const char str_ShowGlobalScriptsAndVariables[];
+extern const int kDataBlock_010443d8[];
+extern "C" char str_Show;
+extern const char str_OnNPCActivate[];
+extern const char str_OnFire[];
+extern const char str_OnDestructionStageChange[];
+extern const char str_OnRelease[];
+extern const char str_OnGrab[];
+extern const char str_OnClose[];
+extern const char str_OnOpen[];
+extern const char str_OnReset[];
+extern const char str_OnActorUnequip[];
+extern const char str_OnActorEquip[];
+extern const char str_OnTriggerLeave[];
+extern const char str_OnTriggerEnter[];
+extern const char str_OnStartCombat[];
+extern const char str_OnTrigger[];
+extern const char str_OnSell[];
+extern const char str_OnMagicEffectHit[];
+extern const char str_OnLoad[];
+extern const char str_OnPackageChange[];
+extern const char str_ScriptEffectUpdate[];
+extern const char str_ScriptEffectFinish[];
+extern const char str_ScriptEffectStart[];
+extern const char str_OnPackageEnd[];
+extern const char str_OnPackageDone[];
+extern const char str_OnPackageStart[];
+extern const char str_Unused2[];
+extern const char str_Unused[];
+extern const char str_OnCombatEnd[];
+extern const char str_OnMurder[];
+extern const char str_OnDeath[];
+extern const char str_OnHitWith[];
+extern const char str_OnHit[];
+extern const char str_SayToDone[];
+extern const char str_OnDrop[];
+extern const char str_OnUnequip[];
+extern const char str_OnEquip[];
+extern const char str_OnAdd[];
+extern const char str_OnActivate[];
+extern const char str_MenuMode[];
+extern const char str_GameMode[];
+extern const char str_WinningLevel[];
+extern const char str_MaxWinnings[];
+extern const char str_BETPERCENTAGE[];
+extern const char str_AITYPE[];
+extern const char str_CaravanDeck[];
+extern const char str_MaxDistance[];
+extern const char str_MinDistance[];
+extern const char str_ObjectReference[];
+extern const char str_MinWinnings[];
+extern const char str_MaxBet[];
+extern const char str_MinBet[];
+extern const char str_HoldoutListOptional[];
+extern const char str_TypeOptional[];
+extern const char str_ModSlot[];
+extern const char str_Form[];
+extern const char str_ObjectID[];
+extern const char str_CreatureOrLeveledCreature[];
+extern const char sMenuDisplayLevelString_default[];
+extern const char str_NPCOrLeveledCharacter[];
+extern const char str_LeveledCharacter_010446f4[];
+extern const char str_AnyForm[];
+extern const char str_CriticalStage[];
+extern const char str_Integer[];
+extern const char str_FactionOptional[];
+extern const char str_IdleForm[];
+extern const char str_EncounterZone_01044750[];
+extern const char str_ValueOptional[];
+extern const char str_VoiceType_01044770[];
+extern const char str_TargetLocation[];
+extern const char str_DoNoDamage[];
+extern const char str_AlwaysHit[];
+extern const char str_HoldFire[];
+extern const char str_CrouchToReload[];
+extern const char str_NumAttacks[];
+extern "C" char str_Location;
+extern const char str_DataOptional[];
+extern const char str_VATSValue[];
+extern const char str_ImagespaceModifierID[];
+extern const char str_MiscellaneousStat[];
+extern const int kDataBlock_01044820;
+extern const char str_TESObjectREFR[];
+extern const char str_FormTypeOPTIONAL[];
+extern const char str_ColorOptional[];
+extern const char str_NameOptional[];
+extern const char str_IntOptional[];
+extern const int kDataBlock_01044884;
+extern const char str_EffectShaderID[];
+extern const char str_TimeOptional[];
+extern const char str_OwnerOptional[];
+extern const char str_WeatherID[];
+extern const char str_FormType[];
+extern const char str_ObjectReferenceIDOptional[];
+extern const char str_CellOptional[];
+extern const char str_NoMessageFlagOptional[];
+extern const char str_OwnershipAddedOptional[];
+extern const char str_MagicEffect[];
+extern const char str_MagicEffectOptional[];
+extern const char str_CombatStyleOptional[];
+extern const char str_CellY[];
+extern const char str_CellX[];
+extern const char str_WorldSpace_0104498c[];
+extern const char str_CrimeTypeOptional[];
+extern const char str_InteriorCell[];
+extern const char str_Worldspace[];
+extern "C" char str_Rotation;
+extern const int kDataBlock_010449d8[];
+extern "C" char kDataBlock_010449dc;
+extern const char str_Victim[];
+extern const char str_Criminal[];
+extern const char str_CrimeType[];
+extern const char str_EmotionValue[];
+extern const char str_Emotion[];
+extern const char str_Filename[];
+extern const char str_ActorOptional[];
+extern const char str_ContainerOptional[];
+extern const char str_Object[];
+extern const char str_ActorBase[];
+extern const char str_MapMarker[];
+extern const int sRSMSex_default;
+extern const char str_Stage[];
+extern "C" char str_State;
+extern const char str_ObjectiveIndex[];
+extern const char str_EquipType[];
+extern const char str_Alignment[];
+extern const char str_VariableName[];
+extern const char sMusicVolume_default[];
+extern const char str_MagicItem[];
+extern const char str_SpellItem[];
+extern "C" char str_Value;
+extern const char str_Topic[];
+extern "C" char str_Flags;
+extern const char str_AnimationGroup[];
+extern const char str_Amount[];
+extern const char str_ActorValue[];
+extern const char str_Speed[];
+extern "C" char str_Axis;
+extern const char str_ForcedZone[];
+extern const char str_LevelModifier[];
+extern "C" char str_Direction;
+extern const char str_Distance[];
+extern const char str_MessageFlag[];
+extern const char str_Flag[];
+extern const char str_HealthPercent[];
+extern const char str_FlagOptional[];
+extern const char str_Count[];
+extern const char str_ObjectID_01044b98[];
+extern const char str_FloatOptional[];
+extern const char str_ObjectReferenceID[];
+extern const char str_Integer_01044bcc[];
+extern const char str_FloatOptional_01044bd4[];
+extern const char str_IntegerOptional[];
+extern const char str_StringOptional[];
+extern const char str_Ref[];
+extern const char sReturn_default[];
+extern const int kDataBlock_01044c18;
+extern const char str_ScriptName[];
+extern "C" char kCurrentDirectoryName;
+extern const char str_EndWhileDEPRECATED[];
+extern const char str_WhileDEPRECATED[];
+extern const char str_EndIf[];
+extern const char str_ElseIf[];
+extern const char str_Else[];
+extern const int kDataBlock_01044c6c[];
+extern "C" char kDataBlock_01044c70;
+extern const char str_Float[];
+extern const char str_Long[];
+extern const int kDataBlock_01044c84;
+extern const char str_Short[];
+extern const char kEndTimeViewerLabel[];
+extern const char str_Begin[];
+extern const char str_DialogueCompileAndRun[];
+extern const char str_SysWindowCompileAndRun[];
+extern const char str_DefaultCompiler[];
+extern const char str_ScriptErrorUNKNOWNOBJECT[];
+extern const char str_ScriptErrorLINETOOLONG[];
+extern const char str_ScriptErrorFILECORRUPT[];
+extern const char str_ScriptErrorFILETYPE[];
+extern const char str_ScriptErrorUNHANDLEDCOMMAND[];
+extern const char str_ScriptErrorOUTOFMEMORY[];
+extern const char str_ScriptErrorIFSTACKUNDERFLOW[];
+extern const char str_ScriptErrorIFSTACKOVERFLOW[];
+extern const char str_ScriptErrorWSTACKUNDERFLOW[];
+extern const char str_ScriptErrorWSTACKOVERFLOW[];
+extern const char str_ScriptErrorMISSINGSETVARALIAS[];
+extern const char str_ScriptErrorEXPRESSION[];
+extern const char str_ScriptErrorNOCOMMANDS[];
+extern const char str_ScriptErrorUNKNOWNVARIABLE[];
+extern const char str_ScriptErrorBADVARIABLENAME[];
+extern const char str_ScriptErrorSYNTAX[];
+extern const char str_ScriptErrorSCRIPTNAMEMISSING[];
+extern const char str_ScriptErrorNOERROR[];
+extern "C" char type_info_vtable;
+extern "C" char table_String_0118d000;
+extern "C" char table_StringOptional_0118d00c;
+extern "C" char table_String_0118d024;
+extern "C" char table_String_0118d03c;
+extern "C" char table_String_0118d09c;
+extern "C" char table_String_0118d0a8;
+extern "C" char table_String_0118d0c0;
+extern "C" char table_Integer_0118d108;
+extern "C" char table_IntegerOptional_0118d120;
+extern "C" char table_Integer_0118d1bc;
+extern "C" char table_Integer_0118d1d4;
+extern "C" char table_Integer_0118d1f8;
+extern "C" char table_Integer_0118d234;
+extern "C" char table_Integer_0118d24c;
+extern "C" char table_Float_0118d27c;
+extern "C" char table_FloatOptional_0118d2a0;
+extern "C" char table_FloatOptional_0118d2ac;
+extern "C" char table_FloatOptional_0118d2c4;
+extern "C" char table_ObjectID_0118d30c;
+extern "C" char table_ObjectID_0118d324;
+extern "C" char table_ObjectReferenceID_0118d33c;
+extern "C" char table_ObjectReferenceID_0118d348;
+extern "C" char table_Axis_0118d528;
+extern "C" char table_ActorValue_0118d540;
+extern "C" char table_Quest_0118d6cc;
+extern "C" char table_ContainerOptional_0118d8c4;
+extern "C" char table_ActorOptional_0118d8d0;
+extern "C" char table_Filename_0118d8dc;
+extern "C" char table_WorldSpace_0118d9b4;
+extern "C" char table_Package_0118d9d8;
+extern "C" char table_MagicEffectOptional_0118d9f0;
+extern "C" char table_Float_0118dbb8;
+extern "C" char table_Pointers_0118dbf4;
+extern "C" char table_Float_0118dc30;
+extern "C" char table_Float_0118dc78;
+extern "C" char table_Float_0118dca8;
+extern "C" char table_IntegerOptional_0118dcd8;
+extern "C" char table_Topic_0118df18;
+extern "C" char table_Weapon_0118e0e0;
+extern "C" char sMagicCastConstant;
+extern "C" char sMagicRangeTouch;
+extern "C" char sMagicRangeSelf;
+extern "C" char sMagicSchoolIllusion;
+extern "C" char sMagicCastOnce;
+extern "C" char sMagicTypePower;
+extern "C" char sMagicTypeEnchantment;
+extern "C" char sMagicTypeSpell;
+extern "C" char sMagicSchoolMysticism;
+extern "C" char sMagicRangeTarget;
+extern "C" char sMagicTypeAbility;
+extern "C" char sMagicSchoolAlteration;
+extern "C" char sMagicTypeAddiction;
+extern "C" char sMagicSchoolRestoration;
+extern "C" char sMagicProjectileTypeBall;
+extern "C" char sMagicTypePotion;
+extern "C" char sMagicTypePoison;
+extern "C" char sMagicTypeDisease;
+extern "C" char sMagicSchoolDestruction;
+extern "C" char sMagicTypeWortcraft;
+extern "C" char sMagicTypeLevelled;
+extern "C" char sMagicProjectileTypeSpray;
+extern "C" char sMagicCastWhenUsed;
+extern "C" char sMagicSchoolConjuration;
+extern "C" char sMagicProjectileTypeFog;
+extern "C" char sMagicTypeLesserPower;
+extern "C" char sMagicProjectileTypeBolt;
+extern "C" char sMagicCastWhenStrikes;
+extern "C" char sLockLevelNameVeryHard;
+extern "C" char fLeveledActorMultMedium;
+extern "C" char fLeveledActorMultEasy;
+extern "C" char sLockLevelNameVeryEasy;
+extern "C" char fLeveledActorMultHard;
+extern "C" char sLockLevelNameImpossible;
+extern "C" char sLockLevelNameAverage;
+extern "C" char sLockLevelNameEasy;
+extern "C" char fLeveledActorMultBoss;
+extern "C" char sLockLevelNameHard;
+extern "C" char sKarmicTitleNeutral03;
+extern "C" char sKarmicTitleNeutral28;
+extern "C" char sKarmicTitleGood15;
+extern "C" char sKarmicTitleEvil21;
+extern "C" char sKarmicTitleGood08;
+extern "C" char sKarmicTitleEvil18;
+extern "C" char sKarmicTitleEvil06;
+extern "C" char sKarmicTitleNeutral30;
+extern "C" char sKarmicTitleNeutral24;
+extern "C" char sKarmicTitleNeutral19;
+extern "C" char sKarmicTitleGood27;
+extern "C" char sKarmicTitleGood25;
+extern "C" char sKarmicTitleEvil24;
+extern "C" char sKarmicTitleGood23;
+extern "C" char sKarmicTitleEvil10;
+extern "C" char sKarmicTitleNeutral04;
+extern "C" char sKarmicTitleEvil23;
+extern "C" char sKarmicTitleGood01;
+extern "C" char sKarmicTitleNeutral02;
+extern "C" char sKarmicTitleEvil13;
+extern "C" char sKarmicTitleGood05;
+extern "C" char sKarmicTitleGood12;
+extern "C" char sKarmicTitleNeutral17;
+extern "C" char sKarmicTitleNeutral13;
+extern "C" char sKarmicTitleEvil26;
+extern "C" char sKarmicTitleNeutral11;
+extern "C" char sKarmicTitleGood02;
+extern "C" char sKarmicTitleGood07;
+extern "C" char sKarmicTitleEvil05;
+extern "C" char sKarmicTitleEvil27;
+extern "C" char sKarmicTitleEvil19;
+extern "C" char sKarmicTitleGood11;
+extern "C" char sKarmicTitleGood17;
+extern "C" char sKarmicTitleGood06;
+extern "C" char sKarmicTitleGood13;
+extern "C" char sKarmicTitleEvil30;
+extern "C" char sKarmicTitleGood16;
+extern "C" char sKarmicTitleGood03;
+extern "C" char sKarmicTitleNeutral20;
+extern "C" char sKarmicTitleGood26;
+extern "C" char sKarmicTitleNeutral05;
+extern "C" char sKarmicTitleGood10;
+extern "C" char sKarmicTitleEvil16;
+extern "C" char sKarmicTitleEvil14;
+extern "C" char sKarmicTitleNeutral26;
+extern "C" char sKarmicTitleGood24;
+extern "C" char sKarmicTitleEvil07;
+extern "C" char sKarmicTitleNeutral18;
+extern "C" char sKarmicTitleEvil15;
+extern "C" char sKarmicTitleEvil01;
+extern "C" char sKarmicTitleGood19;
+extern "C" char sKarmicTitleEvil29;
+extern "C" char sKarmicTitleGood18;
+extern "C" char sKarmicTitleNeutral23;
+extern "C" char sKarmicTitleNeutral09;
+extern "C" char sKarmicTitleEvil04;
+extern "C" char sKarmicTitleEvil17;
+extern "C" char sKarmicTitleNeutral12;
+extern "C" char sKarmicTitleGood20;
+extern "C" char sKarmicTitleEvil20;
+extern "C" char sKarmicTitleNeutral01;
+extern "C" char sKarmicTitleGood21;
+extern "C" char sKarmicTitleNeutral10;
+extern "C" char sKarmicTitleEvil11;
+extern "C" char sKarmicTitleEvil03;
+extern "C" char sKarmicTitleGood04;
+extern "C" char sKarmicTitleNeutral22;
+extern "C" char sKarmicTitleNeutral07;
+extern "C" char sKarmicTitleEvil28;
+extern "C" char sKarmicTitleNeutral15;
+extern "C" char sKarmicTitleGood28;
+extern "C" char sKarmicTitleEvil08;
+extern "C" char sKarmicTitleGood09;
+extern "C" char sKarmicTitleEvil25;
+extern "C" char sKarmicTitleGood29;
+extern "C" char sKarmicTitleEvil22;
+extern "C" char sKarmicTitleEvil12;
+extern "C" char sKarmicTitleNeutral29;
+extern "C" char sKarmicTitleNeutral25;
+extern "C" char sKarmicTitleEvil09;
+extern "C" char sKarmicTitleNeutral14;
+extern "C" char sKarmicTitleNeutral27;
+extern "C" char sKarmicTitleNeutral21;
+extern "C" char sKarmicTitleNeutral16;
+extern "C" char sKarmicTitleGood30;
+extern "C" char sKarmicTitleNeutral08;
+extern "C" char sKarmicTitleGood14;
+extern "C" char sKarmicTitleGood22;
+extern "C" char sKarmicTitleEvil02;
+extern "C" char sKarmicTitleNeutral06;
+extern "C" char uGeometryCountInterior;
+extern "C" char fMsAnimatedObjectsCount;
+extern "C" char uAnimatedObjectsCountInterior;
+extern "C" char uHavokTriCountInterior;
+extern "C" char uHavokTriCount;
+extern "C" char fMsEmittersCount;
+extern "C" char uDecalCountInterior;
+extern "C" char fMsLightCount;
+extern "C" char uTriangleCount;
+extern "C" char fMsLightExcessGeometry;
+extern "C" char fMsParticlesCount;
+extern "C" char uWaterCount;
+extern "C" char uRefCount;
+extern "C" char fMsActorRefCount;
+extern "C" char uActorRefCount;
+extern "C" char uWaterMemoryInterior;
+extern "C" char uGeometryCount;
+extern "C" char uEmittersCount;
+extern "C" char uActiveRefCountInterior;
+extern "C" char uLightExcessGeometry;
+extern "C" char uTriangleCountInterior;
+extern "C" char fMsTriangleCount;
+extern "C" char uWaterCountInterior;
+extern "C" char uActiveRefCount;
+extern "C" char uRefCountInterior;
+extern "C" char uEmittersCountInterior;
+extern "C" char fMsActiveRefCount;
+extern "C" char uParticlesCount;
+extern "C" char uTextureMemory;
+extern "C" char fMsHavokTriCount;
+extern "C" char uLightCount;
+extern "C" char uParticlesCountInterior;
+extern "C" char uLightExcessGeometryInterior;
+extern "C" char fMsRefCount;
+extern "C" char uGeometryMemory;
+extern "C" char uLightCountInterior;
+extern "C" char uDecalCount;
+extern "C" char uActorRefCountInterior;
+extern "C" char fMsDecalCount;
+extern "C" char uAnimatedObjectsCount;
+extern "C" char fMsGeometryCount;
+extern "C" char uWaterMemory;
+extern "C" char uTextureMemoryInterior;
+extern "C" char fMsWaterCount;
+extern "C" char uGeometryMemoryInterior;
+extern "C" char sDaySunday;
+extern "C" char sDayWednesday;
+extern "C" char sMonthOctober;
+extern "C" char sHolidayOldLifeFestival;
+extern "C" char sDayThursday;
+extern "C" char sHolidayEmperorsBirthday;
+extern "C" char sHolidayJestersDay;
+extern "C" char sHolidayMerchantsFestival;
+extern "C" char sHolidaySouthWindsPrayer;
+extern "C" char sMonthDecember;
+extern "C" char sHolidayFirstPlanting;
+extern "C" char sHolidayHarvestsEnd;
+extern "C" char sMonthNovember;
+extern "C" char sDaySaturday;
+extern "C" char sMonthSeptember;
+extern "C" char sHolidayWitchesFestival;
+extern "C" char sHolidayNewLifeFestival;
+extern "C" char sHolidayMidYearCelebration;
+extern "C" char sMonthFebruary;
+extern "C" char sMonthAugust;
+extern "C" char sSeasonWinter;
+extern "C" char sMonthMay;
+extern "C" char sMonthApril;
+extern "C" char sSeasonFall;
+extern "C" char sHolidaySecondPlanting;
+extern "C" char sMonthMarch;
+extern "C" char sDayFriday;
+extern "C" char sHolidaySunsRest;
+extern "C" char sDayTuesday;
+extern "C" char sHolidayNorthWindsPrayer;
+extern "C" char sDayMonday;
+extern "C" char sMonthJuly;
+extern "C" char sHolidayWarriorsFestival;
+extern "C" char sSeasonSummer;
+extern "C" char sSeasonSpring;
+extern "C" char sHolidayTalesAndTallows;
+extern "C" char sMonthJanuary;
+extern "C" char sMonthJune;
+extern "C" char sTerminalServerText6;
+extern "C" char sTerminalServerText2;
+extern "C" char sTerminalServerText7;
+extern "C" char sTerminalServerText10;
+extern "C" char sTerminalServerText9;
+extern "C" char sTerminalServerText3;
+extern "C" char sTerminalServerText8;
+extern "C" char sTerminalServerText5;
+extern "C" char sTerminalServerText1;
+extern "C" char sTerminalServerText4;
+extern "C" char fFurnitureMarker14DeltaZ;
+extern "C" char fFurnitureMarker35DeltaY;
+extern "C" char fFurnitureMarker09DeltaY;
+extern "C" char fFurnitureMarker32DeltaZ;
+extern "C" char fFurnitureMarker13DeltaX;
+extern "C" char fFurnitureMarker15HeadingDelta;
+extern "C" char fFurnitureMarker32HeadingDelta;
+extern "C" char fFurnitureMarker11DeltaY;
+extern "C" char fFurnitureMarker08HeadingDelta;
+extern "C" char fFurnitureMarker23DeltaZ;
+extern "C" char fFurnitureMarker29DeltaY;
+extern "C" char fFurnitureMarker17DeltaX;
+extern "C" char fFurnitureMarker12DeltaY;
+extern "C" char fFurnitureMarker40DeltaZ;
+extern "C" char fFurnitureMarker25DeltaX;
+extern "C" char fFurnitureMarker08DeltaZ;
+extern "C" char fFurnitureMarker27DeltaY;
+extern "C" char fFurnitureMarker20DeltaZ;
+extern "C" char fFurnitureMarker23HeadingDelta;
+extern "C" char fFurnitureMarker15DeltaY;
+extern "C" char fFurnitureMarker07DeltaY;
+extern "C" char fFurnitureMarker11DeltaZ;
+extern "C" char fFurnitureMarker25DeltaY;
+extern "C" char fFurnitureMarker06DeltaY;
+extern "C" char fFurnitureMarker37DeltaX;
+extern "C" char fFurnitureMarker10HeadingDelta;
+extern "C" char fFurnitureMarker15DeltaZ;
+extern "C" char fFurnitureMarker20DeltaY;
+extern "C" char fFurnitureMarker20HeadingDelta;
+extern "C" char fFurnitureMarker09DeltaZ;
+extern "C" char fFurnitureMarker34DeltaY;
+extern "C" char fFurnitureMarker26DeltaY;
+extern "C" char fFurnitureMarker04DeltaZ;
+extern "C" char fFurnitureMarker26DeltaX;
+extern "C" char fFurnitureMarker35DeltaZ;
+extern "C" char fFurnitureMarker22DeltaY;
+extern "C" char fFurnitureMarker07DeltaX;
+extern "C" char fFurnitureMarker34DeltaX;
+extern "C" char fFurnitureMarker18DeltaX;
+extern "C" char fFurnitureMarker06DeltaZ;
+extern "C" char fFurnitureMarker06HeadingDelta;
+extern "C" char fFurnitureMarker33DeltaX;
+extern "C" char fFurnitureMarker16DeltaY;
+extern "C" char fFurnitureMarker38DeltaZ;
+extern "C" char fFurnitureMarker40DeltaY;
+extern "C" char fFurnitureMarker14HeadingDelta;
+extern "C" char fFurnitureMarker32DeltaY;
+extern "C" char fFurnitureMarker23DeltaX;
+extern "C" char fFurnitureMarker08DeltaY;
+extern "C" char fFurnitureMarker15DeltaX;
+extern "C" char fFurnitureMarker07HeadingDelta;
+extern "C" char fFurnitureMarker19DeltaX;
+extern "C" char fFurnitureMarker16DeltaX;
+extern "C" char fFurnitureMarker33HeadingDelta;
+extern "C" char fFurnitureMarker02DeltaX;
+extern "C" char fFurnitureMarker12HeadingDelta;
+extern "C" char fFurnitureMarker21DeltaX;
+extern "C" char fFurnitureMarker28DeltaX;
+extern "C" char fFurnitureMarker38HeadingDelta;
+extern "C" char fFurnitureMarker28HeadingDelta;
+extern "C" char fFurnitureMarker26HeadingDelta;
+extern "C" char fFurnitureMarker14DeltaY;
+extern "C" char fFurnitureMarker25HeadingDelta;
+extern "C" char fFurnitureMarker10DeltaZ;
+extern "C" char fFurnitureMarker30DeltaX;
+extern "C" char fFurnitureMarker12DeltaX;
+extern "C" char fFurnitureMarker24HeadingDelta;
+extern "C" char fFurnitureMarker05HeadingDelta;
+extern "C" char fFurnitureMarker39DeltaY;
+extern "C" char fFurnitureMarker03DeltaX;
+extern "C" char fFurnitureMarker38DeltaY;
+extern "C" char fFurnitureMarker06DeltaX;
+extern "C" char fFurnitureMarker39DeltaX;
+extern "C" char fFurnitureMarker17HeadingDelta;
+extern "C" char fFurnitureMarker01DeltaY;
+extern "C" char fFurnitureMarker22DeltaZ;
+extern "C" char fFurnitureMarker12DeltaZ;
+extern "C" char fFurnitureMarker31DeltaZ;
+extern "C" char fFurnitureMarker36DeltaZ;
+extern "C" char fFurnitureMarker27HeadingDelta;
+extern "C" char fFurnitureMarker36HeadingDelta;
+extern "C" char fFurnitureMarker20DeltaX;
+extern "C" char fFurnitureMarker31DeltaY;
+extern "C" char fFurnitureMarker40DeltaX;
+extern "C" char fFurnitureMarker19HeadingDelta;
+extern "C" char fFurnitureMarker29DeltaZ;
+extern "C" char fFurnitureMarker09HeadingDelta;
+extern "C" char fFurnitureMarker30HeadingDelta;
+extern "C" char fFurnitureMarker37DeltaY;
+extern "C" char fFurnitureMarker29HeadingDelta;
+extern "C" char fFurnitureMarker29DeltaX;
+extern "C" char fFurnitureMarker39DeltaZ;
+extern "C" char fFurnitureMarker37HeadingDelta;
+extern "C" char fFurnitureMarker04DeltaX;
+extern "C" char fFurnitureMarker05DeltaZ;
+extern "C" char fFurnitureMarker32DeltaX;
+extern "C" char fFurnitureMarker27DeltaX;
+extern "C" char fFurnitureMarker31DeltaX;
+extern "C" char fFurnitureMarker21DeltaZ;
+extern "C" char fFurnitureMarker11DeltaX;
+extern "C" char fFurnitureMarker01HeadingDelta;
+extern "C" char fFurnitureMarker36DeltaX;
+extern "C" char fFurnitureMarker13HeadingDelta;
+extern "C" char fFurnitureMarker39HeadingDelta;
+extern "C" char fFurnitureMarker24DeltaY;
+extern "C" char fFurnitureMarker05DeltaY;
+extern "C" char fFurnitureMarker24DeltaZ;
+extern "C" char fFurnitureMarker03HeadingDelta;
+extern "C" char fFurnitureMarker33DeltaY;
+extern "C" char fFurnitureMarker18HeadingDelta;
+extern "C" char fFurnitureMarker28DeltaY;
+extern "C" char fFurnitureMarker01DeltaX;
+extern "C" char fFurnitureMarker38DeltaX;
+extern "C" char fFurnitureMarker16HeadingDelta;
+extern "C" char fFurnitureMarker37DeltaZ;
+extern "C" char fFurnitureMarker23DeltaY;
+extern "C" char fFurnitureMarker18DeltaZ;
+extern "C" char fFurnitureMarker26DeltaZ;
+extern "C" char fFurnitureMarker19DeltaZ;
+extern "C" char fFurnitureMarker31HeadingDelta;
+extern "C" char fFurnitureMarker30DeltaY;
+extern "C" char fFurnitureMarker35DeltaX;
+extern "C" char fFurnitureMarker13DeltaZ;
+extern "C" char fFurnitureMarker08DeltaX;
+extern "C" char fFurnitureMarker01DeltaZ;
+extern "C" char fFurnitureMarker36DeltaY;
+extern "C" char fFurnitureMarker24DeltaX;
+extern "C" char fFurnitureMarker10DeltaY;
+extern "C" char fFurnitureMarker16DeltaZ;
+extern "C" char fFurnitureMarker18DeltaY;
+extern "C" char fFurnitureMarker07DeltaZ;
+extern "C" char fFurnitureMarker22HeadingDelta;
+extern "C" char fFurnitureMarker02DeltaY;
+extern "C" char fFurnitureMarker03DeltaY;
+extern "C" char fFurnitureMarker17DeltaY;
+extern "C" char fFurnitureMarker28DeltaZ;
+extern "C" char fFurnitureMarker05DeltaX;
+extern "C" char fFurnitureMarker03DeltaZ;
+extern "C" char fFurnitureMarker25DeltaZ;
+extern "C" char fFurnitureMarker35HeadingDelta;
+extern "C" char fFurnitureMarker40HeadingDelta;
+extern "C" char fFurnitureMarker21DeltaY;
+extern "C" char fFurnitureMarker21HeadingDelta;
+extern "C" char fFurnitureMarker14DeltaX;
+extern "C" char fFurnitureMarker02DeltaZ;
+extern "C" char fFurnitureMarker34HeadingDelta;
+extern "C" char fFurnitureMarker04DeltaY;
+extern "C" char fFurnitureMarker10DeltaX;
+extern "C" char fFurnitureMarker04HeadingDelta;
+extern "C" char fFurnitureMarker09DeltaX;
+extern "C" char fFurnitureMarker13DeltaY;
+extern "C" char fFurnitureMarker30DeltaZ;
+extern "C" char fFurnitureMarker34DeltaZ;
+extern "C" char fFurnitureMarker22DeltaX;
+extern "C" char fFurnitureMarker02HeadingDelta;
+extern "C" char fFurnitureMarker17DeltaZ;
+extern "C" char fFurnitureMarker27DeltaZ;
+extern "C" char fFurnitureMarker11HeadingDelta;
+extern "C" char fFurnitureMarker33DeltaZ;
+extern "C" char fFurnitureMarker19DeltaY;
+extern "C" char sArmorWeightMedium;
+extern "C" char sArmorWeightHeavy;
+extern "C" char sArmorWeightLight;
 
-const void* table_01183000[1] = {(void*)str_0101142c}; // 0x01183000
-const void* table_01183078[1] = {(void*)str_0101142c}; // 0x01183078
-const void* table_0118309c[1] = {(void*)str_0101142c}; // 0x0118309c
-const void* table_011830c8[1] = {(void*)str_0101142c}; // 0x011830c8
-const void* table_01183318[2] = {(void*)str_0101142c, 0}; // 0x01183318
-const void* table_01183320[1] = {(void*)str_01011ff0}; // 0x01183320
-const void* table_01183328[155] = {
-    (void*)2, (void*)0xffffffff, (void*)str_01011fe8, 0,
-    (void*)64, (void*)0xffffffff, (void*)str_01011fe0, 0,
-    0, (void*)0xffffffff, (void*)str_01011fd0, 0,
-    0, (void*)0xffffffff, (void*)g_011c32e4_arg1, 0,
-    (void*)3, (void*)0xffffffff, (void*)str_01011fc0, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011fb8, 0,
-    (void*)3, 0, (void*)str_01011fac, 0,
-    (void*)3, (void*)1, (void*)str_01011fa4, 0,
-    (void*)3, 0, (void*)str_01011f90, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011f7c, 0,
-    (void*)1, (void*)0xffffffff, (void*)&DAT_01011f6c, 0,
-    (void*)2, (void*)48, (void*)&DAT_01011f60, 0,
-    (void*)2, (void*)49, (void*)DAT_01011f58, 0,
-    0, (void*)0xffffffff, (void*)str_01011f4c, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011f40, 0,
-    (void*)3, (void*)50, (void*)g_011c328c_arg1, 0,
-    0, (void*)0xffffffff, (void*)&DAT_01011f30, 0,
-    0, (void*)0xffffffff, (void*)str_01011f24, 0,
-    (void*)48, (void*)0xffffffff, (void*)str_01011f14, 0,
-    (void*)12, (void*)0xffffffff, (void*)str_01011f08, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011efc, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011ee8, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011ed4, 0,
-    (void*)1, (void*)0xffffffff, (void*)&DAT_01011ec8, 0,
-    (void*)2, (void*)47, (void*)str_01011ebc, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011eb0, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011ea4, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011e98, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011e8c, 0,
-    (void*)1, (void*)0xffffffff, (void*)str_01011e7c, 0,
-    0, (void*)0xffffffff, (void*)str_01011e6c, 0,
-    0, (void*)0xffffffff, (void*)str_01011e60, 0,
-    0, (void*)0xffffffff, (void*)str_01011e54, 0,
-    0, (void*)0xffffffff, (void*)str_01011e44, 0,
-    (void*)2, (void*)0xffffffff, (void*)str_01011e34, 0,
-    0, (void*)0xffffffff, (void*)&DAT_01011e2c, 0,
-    (void*)2, (void*)51, (void*)str_0101142c, (void*)g_011d3d6c_arg1,
-    (void*)1, (void*)&DAT_01012014, (void*)60, (void*)&DAT_01012010,
-    (void*)3600, (void*)&DAT_0101200c, (void*)0x15180}; // 0x01183328
-const void* table_011837c0[1] = {(void*)str_0101142c}; // 0x011837c0
-const void* table_01183840[46] = {
-    (void*)str_0101142c, (void*)18, (void*)1, (void*)1,
+const void* table_BadAllocation_01183000[1] = {(void*)str_BadAllocation}; // 0x01183000
+const void* table_BadAllocation_01183078[1] = {(void*)str_BadAllocation}; // 0x01183078
+const void* table_BadAllocation_0118309c[1] = {(void*)str_BadAllocation}; // 0x0118309c
+const void* table_BadAllocation_011830c8[1] = {(void*)str_BadAllocation}; // 0x011830c8
+const void* table_BadAllocation_01183318[2] = {(void*)str_BadAllocation, 0}; // 0x01183318
+const void* g_aIndexedSlotTable[1] = {(void*)str_ValueModifier}; // 0x01183320
+const void* g_aEffectArchetypeFlagTable[155] = {
+    (void*)2, (void*)0xffffffff, (void*)str_Script, 0,
+    (void*)64, (void*)0xffffffff, (void*)str_Dispel, 0,
+    0, (void*)0xffffffff, (void*)str_CureDisease, 0,
+    0, (void*)0xffffffff, (void*)sMagicEffectItemAbsorb_default, 0,
+    (void*)3, (void*)0xffffffff, (void*)str_Shield, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_Calm, 0,
+    (void*)3, 0, (void*)str_Demoralize, 0,
+    (void*)3, (void*)1, (void*)str_Frenzy, 0,
+    (void*)3, 0, (void*)str_CommandCreature, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_CommandHumanoid, 0,
+    (void*)1, (void*)0xffffffff, (void*)&str_Invisibility, 0,
+    (void*)2, (void*)48, (void*)&str_Chameleon, 0,
+    (void*)2, (void*)49, (void*)str_Light, 0,
+    0, (void*)0xffffffff, (void*)str_Darkness, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_NightEye, 0,
+    (void*)3, (void*)50, (void*)sMagicEffectItemLock_default, 0,
+    0, (void*)0xffffffff, (void*)&str_Open, 0,
+    0, (void*)0xffffffff, (void*)str_BoundItem, 0,
+    (void*)48, (void*)0xffffffff, (void*)str_SummonCreature, 0,
+    (void*)12, (void*)0xffffffff, (void*)str_DetectLife, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_Telekinesis, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_DisintigrateArmor, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_DisinitgrateWeapon, 0,
+    (void*)1, (void*)0xffffffff, (void*)&str_Paralysis, 0,
+    (void*)2, (void*)47, (void*)str_Reanimate, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_SoulTrap, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_TurnUndead, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_SunDamage, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_Vampirism, 0,
+    (void*)1, (void*)0xffffffff, (void*)str_CureParalysis, 0,
+    0, (void*)0xffffffff, (void*)str_CureAddiction, 0,
+    0, (void*)0xffffffff, (void*)str_CurePoison, 0,
+    0, (void*)0xffffffff, (void*)str_Concussion, 0,
+    0, (void*)0xffffffff, (void*)str_ValueAndParts, 0,
+    (void*)2, (void*)0xffffffff, (void*)str_LimbCondition, 0,
+    0, (void*)0xffffffff, (void*)&str_Turbo, 0,
+    (void*)2, (void*)51, (void*)str_BadAllocation, (void*)sPluralPlain_default,
+    (void*)1, (void*)&kDataBlock_01012014, (void*)60, (void*)&kDataBlock_01012010,
+    (void*)3600, (void*)&kDataBlock_0101200c, (void*)0x15180}; // 0x01183328
+const void* table_BadAllocation_011837c0[1] = {(void*)str_BadAllocation}; // 0x011837c0
+const void* table_BadAllocation_01183840[46] = {
+    (void*)str_BadAllocation, (void*)18, (void*)1, (void*)1,
     (void*)2, (void*)1, (void*)4, (void*)1,
     (void*)16, (void*)1, (void*)32, (void*)1,
     (void*)64, (void*)1, (void*)128, (void*)1,
@@ -1987,266 +1987,266 @@ const void* table_01183840[46] = {
     (void*)4096, (void*)1, (void*)18, (void*)19,
     (void*)20, (void*)52, (void*)58, (void*)59,
     (void*)60, (void*)61}; // 0x01183840
-const void* table_01183954[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01183954
-const void* table_011839d8[1] = {(void*)str_0101142c}; // 0x011839d8
-const void* table_011839fc[1] = {(void*)str_0101142c}; // 0x011839fc
-const void* table_01183a50[20] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)&DAT_011c3680,
-    (void*)&DAT_011c37b4, (void*)&DAT_011c3764, (void*)&DAT_011c35d0, (void*)&DAT_011c3644,
-    (void*)&DAT_011c369c, (void*)&DAT_011c3628, (void*)&DAT_011c374c, (void*)&DAT_011c35fc,
-    (void*)&DAT_011c37d8, (void*)&DAT_011c3670, (void*)&DAT_011c3728, (void*)&DAT_011c3608,
-    (void*)&DAT_011c3710, (void*)&DAT_011c377c, (void*)&DAT_011c3790, (void*)&DAT_011c368c}; // 0x01183a50
-const void* table_01183aa0[13] = {
-    (void*)&DAT_011c35e8, (void*)&DAT_011c37a8, (void*)&DAT_011c3804, (void*)&DAT_011c3598,
-    (void*)&DAT_011c35c0, (void*)&DAT_011c35a8, (void*)&DAT_011c3658, (void*)&DAT_011c36b4,
-    (void*)&DAT_011c37f8, (void*)&DAT_011c379c, (void*)&DAT_011c37c0, (void*)str_0101142c,
-    (void*)str_0101142c}; // 0x01183aa0
-const void* table_01183af0[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* table_BadAllocation_01183954[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01183954
+const void* table_BadAllocation_011839d8[1] = {(void*)str_BadAllocation}; // 0x011839d8
+const void* table_BadAllocation_011839fc[1] = {(void*)str_BadAllocation}; // 0x011839fc
+const void* table_BadAllocation_01183a50[20] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)&sMagicSchoolAlteration,
+    (void*)&sMagicSchoolConjuration, (void*)&sMagicSchoolDestruction, (void*)&sMagicSchoolIllusion, (void*)&sMagicSchoolMysticism,
+    (void*)&sMagicSchoolRestoration, (void*)&sMagicTypeSpell, (void*)&sMagicTypeDisease, (void*)&sMagicTypePower,
+    (void*)&sMagicTypeLesserPower, (void*)&sMagicTypeAbility, (void*)&sMagicTypePoison, (void*)&sMagicTypeEnchantment,
+    (void*)&sMagicTypePotion, (void*)&sMagicTypeWortcraft, (void*)&sMagicTypeLevelled, (void*)&sMagicTypeAddiction}; // 0x01183a50
+const void* g_apMagicCastNameSettings[13] = {
+    (void*)&sMagicCastOnce, (void*)&sMagicCastWhenUsed, (void*)&sMagicCastWhenStrikes, (void*)&sMagicCastConstant,
+    (void*)&sMagicRangeSelf, (void*)&sMagicRangeTouch, (void*)&sMagicRangeTarget, (void*)&sMagicProjectileTypeBall,
+    (void*)&sMagicProjectileTypeBolt, (void*)&sMagicProjectileTypeSpray, (void*)&sMagicProjectileTypeFog, (void*)str_BadAllocation,
+    (void*)str_BadAllocation}; // 0x01183aa0
+const void* table_BadAllocation_01183af0[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x01183af0
-const void* table_01183d10[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* table_BadAllocation_01183d10[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x01183d10
-unsigned int DAT_01183d64[12] = {
+unsigned int g_uiExtraChangeFlag_13[12] = {
     0x80000400, 0, 0, 0, 0, 0, 0, 0,
     0, 1024, 0, 2048}; // 0x01183d64
-unsigned int DAT_01183d94 = 0x80000000; // 0x01183d94
-unsigned int DAT_01183d98[2] = {0x80000000, 0x80000000}; // 0x01183d98
-int DAT_01183da0 = 1024; // 0x01183da0
-unsigned int DAT_01183da4[14] = {
+unsigned int g_uiExtraChangeFlag_25 = 0x80000000; // 0x01183d94
+unsigned int g_uiExtraChangeFlag_26[2] = {0x80000000, 0x80000000}; // 0x01183d98
+int g_uiExtraChangeFlag_28 = 1024; // 0x01183da0
+unsigned int g_uiExtraChangeFlag_29[14] = {
     2048, 0x40000000, 0x80000000, 0, 1088, 1088, 1088, 1024,
     1024, 1024, 1024, 1024, 1024, 4096}; // 0x01183da4
-unsigned int DAT_01183ddc[7] = {0x20000, 0x80000000, 0, 0x40000, 1024, 1024, 0}; // 0x01183ddc
-unsigned int DAT_01183df8 = 0x80000000; // 0x01183df8
-unsigned int DAT_01183dfc[2] = {0x80000000, 0}; // 0x01183dfc
-unsigned int DAT_01183e04[4] = {0x80000000, 0, 0, 0}; // 0x01183e04
-unsigned int DAT_01183e14[3] = {0x80000000, 0, 0}; // 0x01183e14
-unsigned int DAT_01183e20[10] = {
+unsigned int g_uiExtraChangeFlag_43[7] = {0x20000, 0x80000000, 0, 0x40000, 1024, 1024, 0}; // 0x01183ddc
+unsigned int g_uiExtraChangeFlag_50 = 0x80000000; // 0x01183df8
+unsigned int g_uiExtraChangeFlag_51[2] = {0x80000000, 0}; // 0x01183dfc
+unsigned int g_uiExtraChangeFlag_53[4] = {0x80000000, 0, 0, 0}; // 0x01183e04
+unsigned int g_uiExtraChangeFlag_57[3] = {0x80000000, 0, 0}; // 0x01183e14
+unsigned int g_uiExtraChangeFlag_60[10] = {
     4096, 0, 1024, 1024, 0, 0, 0, 0,
     0, 0x80000000}; // 0x01183e20
-unsigned int DAT_01183e48[15] = {
+unsigned int g_uiExtraChangeFlag_70[15] = {
     0x80000000, 0, 0, 1024, 1024, 0, 0, 0x80000000,
     0x80000000, 0, 0x80000000, 0, 0, 0, 0x4000000}; // 0x01183e48
-unsigned int DAT_01183e84[10] = {
+unsigned int g_uiExtraChangeFlag_85[10] = {
     0x80000000, 0x80000000, 0, 0, 0, 0, 0x80000000, 0x40000000,
     0x40000000, 0x80000000}; // 0x01183e84
-unsigned int DAT_01183eac[13] = {
+unsigned int g_uiExtraChangeFlag_95[13] = {
     0x20000, 0x80000000, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0}; // 0x01183eac
-unsigned int DAT_01183ee0[4] = {0x80000000, 0, 2048, 0}; // 0x01183ee0
-unsigned int DAT_01183ef0[5] = {0x80000000, 0, 0, 0x80000000, 0x20000000}; // 0x01183ef0
-unsigned int data_01183f04[20] = {
+unsigned int g_uiExtraChangeFlag_108[4] = {0x80000000, 0, 2048, 0}; // 0x01183ee0
+unsigned int g_uiExtraChangeFlag_112[5] = {0x80000000, 0, 0, 0x80000000, 0x20000000}; // 0x01183ef0
+unsigned int g_uiExtraChangeFlag_117[20] = {
     0x80000000, 0, 0, 0, 0, 0, 0, 0x80000000,
     0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0}; // 0x01183f04
-unsigned int DAT_01183f54[10] = {
+unsigned int g_uiExtraChangeFlag_137[10] = {
     0x80000000, 0, 0x80000000, 0, 1024, 0, 0x80000000, 0,
     0, 0x80000000}; // 0x01183f54
-const void* table_01184a78[1] = {(void*)str_0101142c}; // 0x01184a78
+const void* table_BadAllocation_01184a78[1] = {(void*)str_BadAllocation}; // 0x01184a78
 const void* xg_CauseNames[7] = {
-    (void*)str_01015adc, (void*)&data_01015ad8, (void*)str_01015acc, (void*)str_01015ac0,
-    (void*)str_01015ab0, (void*)g_011c3728_arg1, (void*)g_011d2b8c_arg1}; // 0x01184a7c
-const void* table_01184a98[6] = {
-    (void*)&DAT_011c39e8, (void*)&DAT_011c3a70, (void*)&DAT_011c3a58, (void*)&DAT_011c3a94,
-    (void*)&DAT_011c39a8, (void*)&DAT_011c3a40}; // 0x01184a98
-const void* table_01184ab0[9] = {
-    (void*)&DAT_011c39dc, (void*)&DAT_011c39c4, (void*)&DAT_011c3a10, (void*)&DAT_011c3a7c,
-    (void*)&DAT_01015a9c, (void*)str_01015a90, (void*)str_01015a70, (void*)str_01015a5c,
-    (void*)str_01015a48}; // 0x01184ab0
-const void* table_01185468[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01185468
-const void* table_01185518[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01185518
-int DAT_01185520 = 1; // 0x01185520
-const void* table_01185ff4[1] = {(void*)str_0101142c}; // 0x01185ff4
+    (void*)str_Explosion, (void*)&kDataBlock_01015ad8, (void*)str_BluntWeapon, (void*)str_HandToHand,
+    (void*)str_ObjectImpact, (void*)sMagicTypePoison_default, (void*)sStatsRadiation_default}; // 0x01184a7c
+const void* xsLockLevels[6] = {
+    (void*)&sLockLevelNameVeryEasy, (void*)&sLockLevelNameEasy, (void*)&sLockLevelNameAverage, (void*)&sLockLevelNameHard,
+    (void*)&sLockLevelNameVeryHard, (void*)&sLockLevelNameImpossible}; // 0x01184a98
+const void* g_apLevCreaModifierSettings[9] = {
+    (void*)&fLeveledActorMultEasy, (void*)&fLeveledActorMultMedium, (void*)&fLeveledActorMultHard, (void*)&fLeveledActorMultBoss,
+    (void*)&str_Radius, (void*)str_Everywhere, (void*)str_WorldspaceAndLinkedInteriors, (void*)str_LinkedInteriors,
+    (void*)str_CurrentCellOnly}; // 0x01184ab0
+const void* table_BadAllocation_01185468[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01185468
+const void* table_BadAllocation_01185518[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01185518
+int g_bModelInitFlag = 1; // 0x01185520
+const void* table_BadAllocation_01185ff4[1] = {(void*)str_BadAllocation}; // 0x01185ff4
 int batchLog = 1; // 0x0118607c
 int batchInputDirection = 1; // 0x01186080
-const void* batchLogFile[1] = {(void*)str_01017c90}; // 0x01186084
-int DAT_01186088 = 0x7fffffff; // 0x01186088
-int DAT_0118608c = 0x7fffffff; // 0x0118608c
-const void* table_0118610c[1] = {(void*)str_0101142c}; // 0x0118610c
-const void* table_0118673c[1] = {(void*)str_0101142c}; // 0x0118673c
-int DAT_01186740 = 10240; // 0x01186740
-const void* table_0118688c[1] = {(void*)str_0101142c}; // 0x0118688c
-const void* table_011868ac[1] = {(void*)str_0101142c}; // 0x011868ac
-const void* table_011868d0[1] = {(void*)str_0101142c}; // 0x011868d0
-const void* table_011868f4[1] = {(void*)str_0101142c}; // 0x011868f4
-const void* table_011869b8[1] = {(void*)str_0101142c}; // 0x011869b8
+const void* batchLogFile[1] = {(void*)str_TestAllCellsXls}; // 0x01186084
+int g_iLastLandTextureX = 0x7fffffff; // 0x01186088
+int g_iLastLandTextureY = 0x7fffffff; // 0x0118608c
+const void* table_BadAllocation_0118610c[1] = {(void*)str_BadAllocation}; // 0x0118610c
+const void* table_BadAllocation_0118673c[1] = {(void*)str_BadAllocation}; // 0x0118673c
+int g_uiDefaultFileBufferSize = 10240; // 0x01186740
+const void* table_BadAllocation_0118688c[1] = {(void*)str_BadAllocation}; // 0x0118688c
+const void* table_BadAllocation_011868ac[1] = {(void*)str_BadAllocation}; // 0x011868ac
+const void* table_BadAllocation_011868d0[1] = {(void*)str_BadAllocation}; // 0x011868d0
+const void* table_BadAllocation_011868f4[1] = {(void*)str_BadAllocation}; // 0x011868f4
+const void* table_BadAllocation_011869b8[1] = {(void*)str_BadAllocation}; // 0x011869b8
 const void* g_iconNames[15] = {
-    (void*)&DAT_0101a9d4, (void*)&DAT_0101a9c4, (void*)str_0101a9b8, (void*)&DAT_0101a9a8,
-    (void*)str_0101a998, (void*)str_0101a988, (void*)str_0101a980, (void*)str_0101a974,
-    (void*)str_0101a968, (void*)str_0101a95c, (void*)str_0101a954, (void*)str_0101a948,
-    (void*)str_0101a940, (void*)g_011d1ef0_arg1, (void*)str_0101142c}; // 0x011869bc
-const void* table_01186a34[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01186a34
-const void* table_01186a5c[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01186a5c
-const void* table_01186a84[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01186a84
-const void* table_01186aac[1] = {(void*)str_0101142c}; // 0x01186aac
-const void* table_01186cf0[1] = {(void*)str_0101142c}; // 0x01186cf0
-const void* DAT_01186cf4[5] = {
-    (void*)g_011d41b0_arg1, (void*)&DAT_0101b090, (void*)g_011d457c_arg1, (void*)str_0101b07c,
-    (void*)str_0101b070}; // 0x01186cf4
-float DAT_01186d08[6] = {5e+02f, 0.0f, -5e+02f, 9e+02f, -9e+02f, 0.0f}; // 0x01186d08
-const void* table_01186d20[150] = {
-    (void*)&DAT_011c4e64, (void*)&DAT_011c4ee8, (void*)&DAT_011c4f7c, (void*)&DAT_011c5128,
-    (void*)&DAT_011c4e88, (void*)&DAT_011c4f40, (void*)&DAT_011c4ef4, (void*)&DAT_011c4dac,
-    (void*)&DAT_011c51a4, (void*)&DAT_011c4fbc, (void*)&DAT_011c4f24, (void*)&DAT_011c4e94,
-    (void*)&DAT_011c4f4c, (void*)&DAT_011c525c, (void*)&DAT_011c4d94, (void*)&DAT_011c4f70,
-    (void*)&DAT_011c4f30, (void*)&DAT_011c5050, (void*)&DAT_011c5030, (void*)&DAT_011c50b4,
-    (void*)&DAT_011c50e4, (void*)&DAT_011c5268, (void*)&DAT_011c4e18, (void*)&DAT_011c4ff0,
-    (void*)&DAT_011c4e00, (void*)&DAT_011c4f98, (void*)&DAT_011c4df4, (void*)&DAT_011c5188,
-    (void*)&DAT_011c51c4, (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244,
-    (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244,
-    (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244,
-    (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244,
-    (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c5244,
-    (void*)&DAT_011c5244, (void*)&DAT_011c5244, (void*)&DAT_011c50cc, (void*)&DAT_011c4e70,
-    (void*)&DAT_011c4d6c, (void*)&DAT_011c4e34, (void*)&DAT_011c4fb0, (void*)&DAT_011c5284,
-    (void*)&DAT_011c5150, (void*)&DAT_011c5250, (void*)&DAT_011c5068, (void*)&DAT_011c50f0,
-    (void*)&DAT_011c4ec4, (void*)&DAT_011c50a8, (void*)&DAT_011c4eac, (void*)&DAT_011c520c,
-    (void*)&DAT_011c517c, (void*)&DAT_011c5234, (void*)&DAT_011c4ea0, (void*)&DAT_011c500c,
-    (void*)&DAT_011c4de8, (void*)&DAT_011c4f88, (void*)&DAT_011c5224, (void*)&DAT_011c5134,
-    (void*)&DAT_011c505c, (void*)&DAT_011c4ddc, (void*)&DAT_011c51f4, (void*)&DAT_011c4fe4,
-    (void*)&DAT_011c5218, (void*)&DAT_011c4d80, (void*)&DAT_011c51e8, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0, (void*)&DAT_011c4dd0,
-    (void*)&DAT_011c5024, (void*)&DAT_011c5274, (void*)&DAT_011c5118, (void*)&DAT_011c5080,
-    (void*)&DAT_011c4f00, (void*)&DAT_011c4dc4, (void*)&DAT_011c4ffc, (void*)&DAT_011c5198,
-    (void*)&DAT_011c5200, (void*)&DAT_011c4e28, (void*)&DAT_011c50fc, (void*)&DAT_011c51dc,
-    (void*)&DAT_011c4e7c, (void*)&DAT_011c4fd4, (void*)&DAT_011c5018, (void*)&DAT_011c4fc8,
-    (void*)&DAT_011c509c, (void*)&DAT_011c4db8, (void*)&DAT_011c4f18, (void*)&DAT_011c50c0,
-    (void*)&DAT_011c4da0, (void*)&DAT_011c51d0, (void*)&DAT_011c4e44, (void*)&DAT_011c4e0c,
-    (void*)&DAT_011c51b8, (void*)&DAT_011c4eb8, (void*)&DAT_011c4f0c, (void*)&DAT_011c5170,
-    (void*)&DAT_011c503c, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58,
-    (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58,
-    (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58,
-    (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58,
-    (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58, (void*)&DAT_011c4f58,
-    (void*)&DAT_011c4f58, (void*)&DAT_011c4f58}; // 0x01186d20
-int DAT_01186f78 = -1; // 0x01186f78
-const void* table_01186f98[5] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c}; // 0x01186f98
-const void* table_01186fc8[1] = {(void*)str_0101142c}; // 0x01186fc8
-const void* table_01186fe8[6] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101c2a4,
-    (void*)&DAT_0101c29c, (void*)str_0101c294}; // 0x01186fe8
-const void* DAT_1187004[1] = {(void*)&DAT_0101a6c0}; // 0x01187004
-const void* table_01187008[3] = {0, (void*)1, (void*)&DAT_0101c664}; // 0x01187008
-const void* DAT_01187014[3] = {0, (void*)2, (void*)str_0101c65c}; // 0x01187014
+    (void*)&str_BigGuns, (void*)&str_EnergyWeapons, (void*)str_SmallGuns, (void*)&str_MeleeWeapons,
+    (void*)str_UnarmedWeapons, (void*)str_ThrowWeapons, (void*)str_Mine, (void*)str_BodyWear,
+    (void*)str_HeadWear, (void*)str_HandWear, (void*)str_Chems, (void*)str_Stimpack,
+    (void*)str_Food, (void*)sStatsAlcohol_default, (void*)str_BadAllocation}; // 0x011869bc
+const void* table_BadAllocation_01186a34[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01186a34
+const void* table_BadAllocation_01186a5c[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01186a5c
+const void* table_BadAllocation_01186a84[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01186a84
+const void* table_BadAllocation_01186aac[1] = {(void*)str_BadAllocation}; // 0x01186aac
+const void* table_BadAllocation_01186cf0[1] = {(void*)str_BadAllocation}; // 0x01186cf0
+const void* g_apAlignmentNames[5] = {
+    (void*)sAlignGood_default, (void*)&str_Neutral, (void*)sAlignEvil_default, (void*)str_VeryGood,
+    (void*)str_VeryEvil}; // 0x01186cf4
+float g_afAlignmentKarmaValues[6] = {5e+02f, 0.0f, -5e+02f, 9e+02f, -9e+02f, 0.0f}; // 0x01186d08
+const void* g_apKarmicTitleTable[150] = {
+    (void*)&sKarmicTitleGood01, (void*)&sKarmicTitleGood02, (void*)&sKarmicTitleGood03, (void*)&sKarmicTitleGood04,
+    (void*)&sKarmicTitleGood05, (void*)&sKarmicTitleGood06, (void*)&sKarmicTitleGood07, (void*)&sKarmicTitleGood08,
+    (void*)&sKarmicTitleGood09, (void*)&sKarmicTitleGood10, (void*)&sKarmicTitleGood11, (void*)&sKarmicTitleGood12,
+    (void*)&sKarmicTitleGood13, (void*)&sKarmicTitleGood14, (void*)&sKarmicTitleGood15, (void*)&sKarmicTitleGood16,
+    (void*)&sKarmicTitleGood17, (void*)&sKarmicTitleGood18, (void*)&sKarmicTitleGood19, (void*)&sKarmicTitleGood20,
+    (void*)&sKarmicTitleGood21, (void*)&sKarmicTitleGood22, (void*)&sKarmicTitleGood23, (void*)&sKarmicTitleGood24,
+    (void*)&sKarmicTitleGood25, (void*)&sKarmicTitleGood26, (void*)&sKarmicTitleGood27, (void*)&sKarmicTitleGood28,
+    (void*)&sKarmicTitleGood29, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30,
+    (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30,
+    (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30,
+    (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30,
+    (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30,
+    (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleGood30, (void*)&sKarmicTitleNeutral01, (void*)&sKarmicTitleNeutral02,
+    (void*)&sKarmicTitleNeutral03, (void*)&sKarmicTitleNeutral04, (void*)&sKarmicTitleNeutral05, (void*)&sKarmicTitleNeutral06,
+    (void*)&sKarmicTitleNeutral07, (void*)&sKarmicTitleNeutral08, (void*)&sKarmicTitleNeutral09, (void*)&sKarmicTitleNeutral10,
+    (void*)&sKarmicTitleNeutral11, (void*)&sKarmicTitleNeutral12, (void*)&sKarmicTitleNeutral13, (void*)&sKarmicTitleNeutral14,
+    (void*)&sKarmicTitleNeutral15, (void*)&sKarmicTitleNeutral16, (void*)&sKarmicTitleNeutral17, (void*)&sKarmicTitleNeutral18,
+    (void*)&sKarmicTitleNeutral19, (void*)&sKarmicTitleNeutral20, (void*)&sKarmicTitleNeutral21, (void*)&sKarmicTitleNeutral22,
+    (void*)&sKarmicTitleNeutral23, (void*)&sKarmicTitleNeutral24, (void*)&sKarmicTitleNeutral25, (void*)&sKarmicTitleNeutral26,
+    (void*)&sKarmicTitleNeutral27, (void*)&sKarmicTitleNeutral28, (void*)&sKarmicTitleNeutral29, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30, (void*)&sKarmicTitleNeutral30,
+    (void*)&sKarmicTitleEvil01, (void*)&sKarmicTitleEvil02, (void*)&sKarmicTitleEvil03, (void*)&sKarmicTitleEvil04,
+    (void*)&sKarmicTitleEvil05, (void*)&sKarmicTitleEvil06, (void*)&sKarmicTitleEvil07, (void*)&sKarmicTitleEvil08,
+    (void*)&sKarmicTitleEvil09, (void*)&sKarmicTitleEvil10, (void*)&sKarmicTitleEvil11, (void*)&sKarmicTitleEvil12,
+    (void*)&sKarmicTitleEvil13, (void*)&sKarmicTitleEvil14, (void*)&sKarmicTitleEvil15, (void*)&sKarmicTitleEvil16,
+    (void*)&sKarmicTitleEvil17, (void*)&sKarmicTitleEvil18, (void*)&sKarmicTitleEvil19, (void*)&sKarmicTitleEvil20,
+    (void*)&sKarmicTitleEvil21, (void*)&sKarmicTitleEvil22, (void*)&sKarmicTitleEvil23, (void*)&sKarmicTitleEvil24,
+    (void*)&sKarmicTitleEvil25, (void*)&sKarmicTitleEvil26, (void*)&sKarmicTitleEvil27, (void*)&sKarmicTitleEvil28,
+    (void*)&sKarmicTitleEvil29, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30,
+    (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30,
+    (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30,
+    (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30,
+    (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30,
+    (void*)&sKarmicTitleEvil30, (void*)&sKarmicTitleEvil30}; // 0x01186d20
+int g_iKarmaThresholdsCheckState = -1; // 0x01186f78
+const void* table_BadAllocation_01186f98[5] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation}; // 0x01186f98
+const void* table_BadAllocation_01186fc8[1] = {(void*)str_BadAllocation}; // 0x01186fc8
+const void* table_BadAllocation_01186fe8[6] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_Loud,
+    (void*)&str_Normal, (void*)str_Silent}; // 0x01186fe8
+const void* g_aFormTypeDescriptionTable[1] = {(void*)&str_NONE}; // 0x01187004
+const void* g_aRegFormTypes[3] = {0, (void*)1, (void*)&str_TES4}; // 0x01187008
+const void* g_uiGroupRecordTag[3] = {0, (void*)2, (void*)str_GRUP}; // 0x01187014
 const void* kGroupFormType[118] = {
-    0, (void*)3, (void*)str_0101c654, 0,
-    (void*)4, (void*)str_0101c64c, 0, (void*)5,
-    (void*)str_0101c644, 0, (void*)6, (void*)str_0101c63c,
-    0, (void*)7, (void*)str_0101c634, 0,
-    (void*)8, (void*)str_0101c62c, 0, (void*)9,
-    (void*)str_0101c624, 0, (void*)10, (void*)&DAT_0101c61c,
-    0, (void*)11, (void*)str_0101c614, 0,
-    (void*)12, (void*)str_0101c60c, 0, (void*)13,
-    (void*)str_0101c604, 0, (void*)14, (void*)str_0101c5fc,
-    0, (void*)15, (void*)str_0101c5f4, 0,
-    (void*)16, (void*)str_0101c5ec, 0, (void*)17,
-    (void*)str_0101c5e4, 0, (void*)18, (void*)str_0101c5dc,
-    0, (void*)19, (void*)str_0101c5d4, 0,
-    (void*)20, (void*)str_0101c5cc, 0, (void*)21,
-    (void*)str_0101c5c4, 0, (void*)22, (void*)str_0101c5bc,
-    0, (void*)23, (void*)str_0101c5b4, 0,
-    (void*)24, (void*)str_0101c5ac, 0, (void*)25,
-    (void*)str_0101c5a4, 0, (void*)26, (void*)str_0101c59c,
-    0, (void*)27, (void*)str_0101c594, 0,
-    (void*)28, (void*)str_0101c58c, 0, (void*)29,
-    (void*)str_0101c584, 0, (void*)30, (void*)str_0101c57c,
-    0, (void*)31, (void*)str_0101c574, 0,
-    (void*)32, (void*)str_0101c56c, 0, (void*)33,
-    (void*)str_0101c564, 0, (void*)34, (void*)str_0101c55c,
-    0, (void*)35, (void*)str_0101c554, 0,
-    (void*)36, (void*)str_0101c54c, 0, (void*)37,
-    (void*)&DAT_0101c544, 0, (void*)38, (void*)str_0101c53c,
-    0, (void*)39, (void*)str_0101c534, 0,
-    (void*)40, (void*)str_0101c52c, 0, (void*)41,
-    (void*)g_011d4918_arg1, 0}; // 0x01187020
-const void* DAT_011871f8[47] = {
-    (void*)42, (void*)str_0101c51c, 0, (void*)43,
-    (void*)str_0101c514, 0, (void*)44, (void*)str_0101c50c,
-    0, (void*)45, (void*)str_0101c504, 0,
-    (void*)46, (void*)str_0101c4fc, 0, (void*)47,
-    (void*)str_0101c4f4, 0, (void*)48, (void*)str_0101c4ec,
-    0, (void*)49, (void*)str_0101c4e4, 0,
-    (void*)50, (void*)str_0101c4dc, 0, (void*)51,
-    (void*)str_0101c4d4, 0, (void*)52, (void*)str_0101c4cc,
-    0, (void*)53, (void*)str_0101c4c4, 0,
-    (void*)54, (void*)str_0101c4bc, 0, (void*)55,
-    (void*)str_0101c4b4, 0, (void*)56, (void*)str_0101c4ac,
-    0, (void*)57, (void*)str_0101c4a4}; // 0x011871f8
-const void* DAT_011872b4[22] = {
-    0, (void*)58, (void*)str_0101c49c, 0,
-    (void*)59, (void*)str_0101c494, 0, (void*)60,
-    (void*)str_0101c48c, 0, (void*)61, (void*)str_0101c484,
-    0, (void*)62, (void*)str_0101c47c, 0,
-    (void*)63, (void*)str_0101c474, 0, (void*)64,
-    (void*)str_0101c46c, 0}; // 0x011872b4
-const void* DAT_0118730c[2] = {(void*)65, (void*)str_0101c464}; // 0x0118730c
-const void* DAT_01187314[9] = {
-    0, (void*)66, (void*)&DAT_0101c45c, 0,
-    (void*)67, (void*)str_0101c454, 0, (void*)68,
-    (void*)str_0101c44c}; // 0x01187314
-const void* DAT_01187338[3] = {0, (void*)69, (void*)str_0101c444}; // 0x01187338
-const void* table_01187344[33] = {
-    0, (void*)70, (void*)str_0101c43c, 0,
-    (void*)71, (void*)str_0101c434, 0, (void*)72,
-    (void*)&DAT_0101c42c, 0, (void*)73, (void*)str_0101c424,
-    0, (void*)74, (void*)str_0101c41c, 0,
-    (void*)75, (void*)str_0101c414, 0, (void*)76,
-    (void*)str_0101c40c, 0, (void*)77, (void*)str_0101c404,
-    0, (void*)78, (void*)str_0101c3fc, 0,
-    (void*)79, (void*)str_0101c3f4, 0, (void*)80,
-    (void*)str_0101c3ec}; // 0x01187344
-const void* DAT_011873c8[121] = {
-    0, (void*)81, (void*)str_0101c3e4, 0,
-    (void*)82, (void*)str_0101c3dc, 0, (void*)83,
-    (void*)str_0101c3d4, 0, (void*)84, (void*)str_0101c3cc,
-    0, (void*)85, (void*)str_0101c3c4, 0,
-    (void*)86, (void*)str_0101c3bc, 0, (void*)87,
-    (void*)str_0101c3b4, 0, (void*)88, (void*)str_0101c3ac,
-    0, (void*)89, (void*)str_0101c3a4, 0,
-    (void*)90, (void*)str_0101c39c, 0, (void*)91,
-    (void*)str_0101c394, 0, (void*)92, (void*)str_0101c38c,
-    0, (void*)93, (void*)str_0101c384, 0,
-    (void*)94, (void*)str_0101c37c, 0, (void*)95,
-    (void*)str_0101c374, 0, (void*)96, (void*)str_0101c36c,
-    0, (void*)97, (void*)str_0101c364, 0,
-    (void*)98, (void*)str_0101c35c, 0, (void*)99,
-    (void*)str_0101c354, 0, (void*)100, (void*)str_0101c34c,
-    0, (void*)101, (void*)str_0101c344, 0,
-    (void*)102, (void*)str_0101c33c, 0, (void*)103,
-    (void*)str_0101c334, 0, (void*)104, (void*)str_0101c32c,
-    0, (void*)105, (void*)str_0101c324, 0,
-    (void*)106, (void*)str_0101c31c, 0, (void*)107,
-    (void*)str_0101c314, 0, (void*)108, (void*)str_0101c30c,
-    0, (void*)109, (void*)str_0101c304, 0,
-    (void*)110, (void*)str_0101c2fc, 0, (void*)111,
-    (void*)str_0101c2f4, 0, (void*)112, (void*)str_0101c2ec,
-    0, (void*)113, (void*)str_0101c2e4, 0,
-    (void*)114, (void*)str_0101c2dc, 0, (void*)115,
-    (void*)str_0101c2d4, 0, (void*)116, (void*)str_0101c2cc,
-    0, (void*)117, (void*)str_0101c2c4, 0,
-    (void*)118, (void*)str_0101c2bc, 0, (void*)119,
-    (void*)str_0101c2b4, 0, (void*)120, (void*)str_0101c2ac,
+    0, (void*)3, (void*)str_GMST, 0,
+    (void*)4, (void*)str_TXST, 0, (void*)5,
+    (void*)str_MICN, 0, (void*)6, (void*)str_GLOB,
+    0, (void*)7, (void*)str_CLAS, 0,
+    (void*)8, (void*)str_FACT, 0, (void*)9,
+    (void*)str_HDPT, 0, (void*)10, (void*)&shader_HAIR,
+    0, (void*)11, (void*)str_EYES, 0,
+    (void*)12, (void*)str_RACE, 0, (void*)13,
+    (void*)str_SOUN, 0, (void*)14, (void*)str_ASPC,
+    0, (void*)15, (void*)str_SKIL, 0,
+    (void*)16, (void*)str_MGEF, 0, (void*)17,
+    (void*)str_SCPT, 0, (void*)18, (void*)str_LTEX,
+    0, (void*)19, (void*)str_ENCH, 0,
+    (void*)20, (void*)str_SPEL, 0, (void*)21,
+    (void*)str_ACTI, 0, (void*)22, (void*)str_TACT,
+    0, (void*)23, (void*)str_TERM, 0,
+    (void*)24, (void*)str_ARMO, 0, (void*)25,
+    (void*)str_BOOK, 0, (void*)26, (void*)str_CLOT,
+    0, (void*)27, (void*)str_CONT, 0,
+    (void*)28, (void*)str_DOOR, 0, (void*)29,
+    (void*)str_INGR, 0, (void*)30, (void*)str_LIGH,
+    0, (void*)31, (void*)str_MISC, 0,
+    (void*)32, (void*)str_STAT, 0, (void*)33,
+    (void*)str_SCOL, 0, (void*)34, (void*)str_MSTT,
+    0, (void*)35, (void*)str_PWAT, 0,
+    (void*)36, (void*)str_GRAS, 0, (void*)37,
+    (void*)&str_TREE, 0, (void*)38, (void*)str_FLOR,
+    0, (void*)39, (void*)str_FURN, 0,
+    (void*)40, (void*)str_WEAP, 0, (void*)41,
+    (void*)sInventoryAmmo_default, 0}; // 0x01187020
+const void* g_ucNPCSearchFormType[47] = {
+    (void*)42, (void*)str_NPC, 0, (void*)43,
+    (void*)str_CREA, 0, (void*)44, (void*)str_LVLC,
+    0, (void*)45, (void*)str_LVLN, 0,
+    (void*)46, (void*)str_KEYM, 0, (void*)47,
+    (void*)str_ALCH, 0, (void*)48, (void*)str_IDLM,
+    0, (void*)49, (void*)str_NOTE, 0,
+    (void*)50, (void*)str_COBJ, 0, (void*)51,
+    (void*)str_PROJ, 0, (void*)52, (void*)str_LVLI,
+    0, (void*)53, (void*)str_WTHR, 0,
+    (void*)54, (void*)str_CLMT, 0, (void*)55,
+    (void*)str_REGN, 0, (void*)56, (void*)str_NAVI,
+    0, (void*)57, (void*)str_CELL}; // 0x011871f8
+const void* kGroupRecordSignature[22] = {
+    0, (void*)58, (void*)str_REFR, 0,
+    (void*)59, (void*)str_ACHR, 0, (void*)60,
+    (void*)str_ACRE, 0, (void*)61, (void*)str_PMIS,
+    0, (void*)62, (void*)str_PGRE, 0,
+    (void*)63, (void*)str_PBEA, 0, (void*)64,
+    (void*)str_PFLA, 0}; // 0x011872b4
+const void* kWorldSpaceFileFormType[2] = {(void*)65, (void*)str_WRLD}; // 0x0118730c
+const void* kGroupRecordType[9] = {
+    0, (void*)66, (void*)&str_LAND, 0,
+    (void*)67, (void*)str_NAVM, 0, (void*)68,
+    (void*)str_TLOD}; // 0x01187314
+const void* kCellRecordType[3] = {0, (void*)69, (void*)str_DIAL}; // 0x01187338
+const void* g_pDefaultTopicInfoParent[33] = {
+    0, (void*)70, (void*)str_INFO, 0,
+    (void*)71, (void*)str_QUST, 0, (void*)72,
+    (void*)&str_IDLE, 0, (void*)73, (void*)str_PACK,
+    0, (void*)74, (void*)str_CSTY, 0,
+    (void*)75, (void*)str_LSCR, 0, (void*)76,
+    (void*)str_LVSP, 0, (void*)77, (void*)str_ANIO,
+    0, (void*)78, (void*)str_WATR, 0,
+    (void*)79, (void*)str_EFSH, 0, (void*)80,
+    (void*)str_TOFT}; // 0x01187344
+const void* g_uiComparedRecordTag[121] = {
+    0, (void*)81, (void*)str_EXPL, 0,
+    (void*)82, (void*)str_DEBR, 0, (void*)83,
+    (void*)str_IMGS, 0, (void*)84, (void*)str_IMAD,
+    0, (void*)85, (void*)str_FLST, 0,
+    (void*)86, (void*)str_PERK, 0, (void*)87,
+    (void*)str_BPTD, 0, (void*)88, (void*)str_ADDN,
+    0, (void*)89, (void*)str_AVIF, 0,
+    (void*)90, (void*)str_RADS, 0, (void*)91,
+    (void*)str_CAMS, 0, (void*)92, (void*)str_CPTH,
+    0, (void*)93, (void*)str_VTYP, 0,
+    (void*)94, (void*)str_IPCT, 0, (void*)95,
+    (void*)str_IPDS, 0, (void*)96, (void*)str_ARMA,
+    0, (void*)97, (void*)str_ECZN, 0,
+    (void*)98, (void*)str_MESG, 0, (void*)99,
+    (void*)str_RGDL, 0, (void*)100, (void*)str_DOBJ,
+    0, (void*)101, (void*)str_LGTM, 0,
+    (void*)102, (void*)str_MUSC, 0, (void*)103,
+    (void*)str_IMOD, 0, (void*)104, (void*)str_REPU,
+    0, (void*)105, (void*)str_PCBE, 0,
+    (void*)106, (void*)str_RCPE, 0, (void*)107,
+    (void*)str_RCCT, 0, (void*)108, (void*)str_CHIP,
+    0, (void*)109, (void*)str_CSNO, 0,
+    (void*)110, (void*)str_LSCT, 0, (void*)111,
+    (void*)str_MSET, 0, (void*)112, (void*)str_ALOC,
+    0, (void*)113, (void*)str_CHAL, 0,
+    (void*)114, (void*)str_AMEF, 0, (void*)115,
+    (void*)str_CCRD, 0, (void*)116, (void*)str_CMNY,
+    0, (void*)117, (void*)str_CDCK, 0,
+    (void*)118, (void*)str_DEHY, 0, (void*)119,
+    (void*)str_HUNG, 0, (void*)120, (void*)str_SLPD,
     0}; // 0x011873c8
-const void* table_01187758[12] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x01187758
-const void* table_011877f8[8] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x011877f8
-const void* table_01187834[5] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c}; // 0x01187834
-const void* table_01187994[1] = {(void*)str_0101142c}; // 0x01187994
-const void* table_01187a34[1] = {(void*)str_0101142c}; // 0x01187a34
-const void* table_01187ac0[2] = {(void*)str_0101142c, 0}; // 0x01187ac0
-unsigned int data_01187ac8[672] = {
+const void* table_BadAllocation_01187758[12] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01187758
+const void* table_BadAllocation_011877f8[8] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011877f8
+const void* table_BadAllocation_01187834[5] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation}; // 0x01187834
+const void* table_BadAllocation_01187994[1] = {(void*)str_BadAllocation}; // 0x01187994
+const void* table_BadAllocation_01187a34[1] = {(void*)str_BadAllocation}; // 0x01187a34
+const void* table_BadAllocation_01187ac0[2] = {(void*)str_BadAllocation, 0}; // 0x01187ac0
+unsigned int gSphereCoordinates[672] = {
     0, 0, 0, 0xbff00000, 0, 0x80000000, 0, 0,
     0x8eef1bac, 0xbfecd58c, 0x907d9125, 0xbfdbc165, 0, 0, 0, 0xbff00000,
     0, 0x80000000, 0x9791819d, 0x3fd5b135, 0x8eef1bac, 0xbfecd58c, 0xc0bdcad1, 0xbfd150ac,
@@ -2331,56 +2331,56 @@ unsigned int data_01187ac8[672] = {
     0x35bd513, 0xbfd6255b, 0x54434e33, 0x3feccfe1, 0x8fa7a85, 0xbfd0e1fc, 0xe41919ac, 0xbf54c22e,
     0xe7210be9, 0x3feffffd, 0x34373f31, 0xbf4fa765, 0x2de87097, 0xbf83de1e, 0x54434e33, 0x3feccfe1,
     0x36262cba, 0xbfdbd71f, 0x94ccab3f, 0xbf02dfd6, 0xe7210be9, 0x3feffffd, 0xfbdad752, 0xbf5a1554}; // 0x01187ac8
-const void* table_01188688[1] = {(void*)str_0101142c}; // 0x01188688
-unsigned char DAT_0118868c[] = {1}; // 0x0118868c
-unsigned char DAT_0118868d[] = {1, 0, 0}; // 0x0118868d
-const void* table_01188690[1] = {(void*)str_0101ec24}; // 0x01188690
-const void* table_01188694[1] = {(void*)&DAT_011c5a1c}; // 0x01188694
-const void* table_01188698[1] = {(void*)&DAT_011c5afc}; // 0x01188698
-const void* table_0118869c[1] = {(void*)&DAT_011c5bb0}; // 0x0118869c
-const void* table_011886a0[76] = {
-    0, (void*)&DAT_0101ec1c, (void*)&DAT_011c5a40, (void*)&DAT_011c5bf8,
-    (void*)&DAT_011c5a2c, 0, (void*)str_0101ec0c, (void*)&DAT_011c5af0,
-    (void*)&DAT_011c5a84, (void*)&DAT_011c5b14, 0, (void*)str_0101ebfc,
-    (void*)&DAT_011c5c24, (void*)&DAT_011c5984, (void*)&DAT_011c5968, 0,
-    (void*)str_0101ebf0, (void*)&DAT_011c5b3c, (void*)&DAT_011c5b8c, (void*)&DAT_011c5a04,
-    0, (void*)str_0101ebe4, (void*)&DAT_011c5a64, (void*)&DAT_011c5b08,
-    (void*)&DAT_011c59ac, 0, (void*)str_0101ebd0, (void*)&DAT_011c5a58,
-    (void*)&DAT_011c5954, (void*)&DAT_011c5c34, 0, (void*)&DAT_0101ebc4,
-    (void*)&DAT_011c59ec, (void*)&DAT_011c5a9c, (void*)&DAT_011c5aa8, 0,
-    (void*)str_0101ebb4, (void*)&DAT_011c5a10, (void*)&DAT_011c5ac4, (void*)&DAT_011c5c70,
-    0, (void*)str_0101eba4, (void*)&DAT_011c5bbc, (void*)&DAT_011c5c80,
-    0, (void*)1, (void*)str_0101eb94, (void*)&DAT_011c5b5c,
-    (void*)&DAT_011c5c60, 0, (void*)1, (void*)str_0101eb84,
-    (void*)&DAT_011c5c50, (void*)&DAT_011c5a4c, 0, (void*)1,
-    (void*)str_0101eb7c, (void*)&DAT_011c5b80, (void*)&DAT_011c5bcc, (void*)&DAT_011c59cc,
-    0, (void*)str_0101eb64, (void*)&DAT_011c5a90, (void*)&DAT_011c5ba0,
-    (void*)&DAT_011c59f8, 0, (void*)str_0101eb58, (void*)&DAT_011c5bdc,
-    (void*)&DAT_011c59b8, (void*)&DAT_011c5c10, 0, (void*)str_0101eb48,
-    (void*)&DAT_011c59a0, (void*)&DAT_011c5994, (void*)&DAT_011c5b68, 0}; // 0x011886a0
-const void* table_01188b6c[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01188b6c
-const void* DAT_01188b74[1] = {(void*)&DAT_0101f63c}; // 0x01188b74
-const void* table_01188b78[4] = {
-    (void*)&DAT_01013be8, (void*)str_0101f628, (void*)&DAT_0101f618, (void*)str_0101f60c}; // 0x01188b78
-int DAT_01188b88[4] = {2, 3, 4, 0}; // 0x01188b88
-const void* DAT_01188b98[20] = {
-    (void*)&DAT_0101f604, (void*)&DAT_0101e520, (void*)DAT_0101f5f8, (void*)str_0101f5ec,
-    (void*)str_0101f5e0, (void*)&DAT_01013be8, (void*)str_0101f5d8, (void*)&DAT_0101f5cc,
-    (void*)str_0101f5c0, (void*)str_0101f5b4, (void*)&data_0101f5b0, (void*)str_0101f5a4,
-    (void*)str_0101f598, (void*)str_0101f58c, (void*)str_0101f584, (void*)str_0101f57c,
-    (void*)str_0101f570, (void*)str_0101f564, (void*)str_0101f558, (void*)str_0101f54c}; // 0x01188b98
-int DAT_01188be8[20] = {
+const void* table_BadAllocation_01188688[1] = {(void*)str_BadAllocation}; // 0x01188688
+unsigned char g_bSceneAggregateInstances[] = {1}; // 0x0118868c
+unsigned char g_bSceneIncludeAddonNodes[] = {1, 0, 0}; // 0x0118868d
+const void* table_References_01188690[1] = {(void*)str_References}; // 0x01188690
+const void* g_apSceneBudgetSettingTable_0[1] = {(void*)&uRefCount}; // 0x01188694
+const void* g_apSceneBudgetSettingTable_1[1] = {(void*)&uRefCountInterior}; // 0x01188698
+const void* g_akA8F70Slots[1] = {(void*)&fMsRefCount}; // 0x0118869c
+const void* g_aSceneCostLimitTable[76] = {
+    0, (void*)&str_Actors, (void*)&uActorRefCount, (void*)&uActorRefCountInterior,
+    (void*)&fMsActorRefCount, 0, (void*)str_ActiveObjects, (void*)&uActiveRefCount,
+    (void*)&uActiveRefCountInterior, (void*)&fMsActiveRefCount, 0, (void*)str_UniqueAnims,
+    (void*)&uAnimatedObjectsCount, (void*)&uAnimatedObjectsCountInterior, (void*)&fMsAnimatedObjectsCount, 0,
+    (void*)str_Particles, (void*)&uParticlesCount, (void*)&uParticlesCountInterior, (void*)&fMsParticlesCount,
+    0, (void*)str_Emitters, (void*)&uEmittersCount, (void*)&uEmittersCountInterior,
+    (void*)&fMsEmittersCount, 0, (void*)str_GeometryObjects, (void*)&uGeometryCount,
+    (void*)&uGeometryCountInterior, (void*)&fMsGeometryCount, 0, (void*)&str_Triangles,
+    (void*)&uTriangleCount, (void*)&uTriangleCountInterior, (void*)&fMsTriangleCount, 0,
+    (void*)str_WaterObjects, (void*)&uWaterCount, (void*)&uWaterCountInterior, (void*)&fMsWaterCount,
+    0, (void*)str_GeometryMemory, (void*)&uGeometryMemory, (void*)&uGeometryMemoryInterior,
+    0, (void*)1, (void*)str_TextureMemory, (void*)&uTextureMemory,
+    (void*)&uTextureMemoryInterior, 0, (void*)1, (void*)str_WaterMemory,
+    (void*)&uWaterMemory, (void*)&uWaterMemoryInterior, 0, (void*)1,
+    (void*)str_Lights, (void*)&uLightCount, (void*)&uLightCountInterior, (void*)&fMsLightCount,
+    0, (void*)str_LightsWExcessGeom, (void*)&uLightExcessGeometry, (void*)&uLightExcessGeometryInterior,
+    (void*)&fMsLightExcessGeometry, 0, (void*)str_DecalCount, (void*)&uDecalCount,
+    (void*)&uDecalCountInterior, (void*)&fMsDecalCount, 0, (void*)str_HavokTriCount,
+    (void*)&uHavokTriCount, (void*)&uHavokTriCountInterior, (void*)&fMsHavokTriCount, 0}; // 0x011886a0
+const void* table_BadAllocation_01188b6c[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01188b6c
+const void* g_apBipedAttachBoneNameTable[1] = {(void*)&str_Bip01Head}; // 0x01188b74
+const void* g_nodeName[4] = {
+    (void*)&str_Weapon, (void*)str_Bip01LForeTwist, (void*)&str_Bip01Spine2, (void*)str_Bip01Neck1}; // 0x01188b78
+int g_aiRaceSexBipedPartTable[4] = {2, 3, 4, 0}; // 0x01188b88
+const void* g_apBipedObjectNameTable[20] = {
+    (void*)&str_Head, (void*)&str_Hair, (void*)str_UpperBody, (void*)str_LeftHand,
+    (void*)str_RightHand, (void*)&str_Weapon, (void*)str_PipBoy, (void*)&str_Backpack,
+    (void*)str_Necklace, (void*)str_Headband, (void*)&kDataBlock_0101f5b0, (void*)str_EyeGlasses,
+    (void*)str_NoseRing, (void*)str_Earrings, (void*)str_Mask, (void*)str_Choker,
+    (void*)str_MouthObject, (void*)str_BodyAddOn1, (void*)str_BodyAddOn2, (void*)str_BodyAddOn3}; // 0x01188b98
+int g_aiBipedObjectBoneTable[20] = {
     0, 0, -1, -1, -1, 1, 2, 3,
     4, 0, 0, 0, 0, 0, 0, 0,
     0, -1, -1, -1}; // 0x01188be8
-const void* DAT_01188c38[5] = {
-    (void*)DAT_0101f5f8, (void*)str_0101fb28, (void*)str_0101f5ec, (void*)str_0101f5e0,
-    (void*)&DAT_0101fb30}; // 0x01188c38
-const void* table_01188de4[1] = {(void*)str_0101142c}; // 0x01188de4
-const void* table_01188ec0[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x01188ec0
-int data_01188ecc[6] = {0x1c001f, 0x1e001f, 0x1e001f, 0x1f001f, 0x1f001e, 0x1f001e}; // 0x01188ecc
-int DAT_01188ee4[6] = {0x1f0000, 0x5a003b, 0x970078, 0xd400b5, 0x11100f3, 0x14e0130}; // 0x01188ee4
-const void* DAT_01188efc[32] = {
+const void* g_apSkinShapeNameTable[5] = {
+    (void*)str_UpperBody, (void*)str_Arms, (void*)str_LeftHand, (void*)str_RightHand,
+    (void*)&str_Pipboy}; // 0x01188c38
+const void* table_BadAllocation_01188de4[1] = {(void*)str_BadAllocation}; // 0x01188de4
+const void* table_BadAllocation_01188ec0[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01188ec0
+int kaDaysPerMonthTable[6] = {0x1c001f, 0x1e001f, 0x1e001f, 0x1f001f, 0x1f001e, 0x1f001e}; // 0x01188ecc
+int g_ausCumulativeMonthDays[6] = {0x1f0000, 0x5a003b, 0x970078, 0xd400b5, 0x11100f3, 0x14e0130}; // 0x01188ee4
+const void* g_usDaysPerYear[32] = {
     (void*)365, 0, (void*)1, 0,
     (void*)15, (void*)1, (void*)16, (void*)1,
     (void*)7, (void*)3, (void*)28, (void*)4,
@@ -2388,231 +2388,231 @@ const void* DAT_01188efc[32] = {
     (void*)20, (void*)7, (void*)27, (void*)8,
     (void*)3, (void*)9, (void*)13, (void*)9,
     (void*)30, (void*)10, (void*)20, (void*)11,
-    (void*)15, (void*)11, (void*)30, (void*)str_0101142c}; // 0x01188efc
-const void* DAT_01188f7c[2] = {(void*)2048, (void*)str_0101142c}; // 0x01188f7c
-const void* DAT_01188f84[5] = {
-    (void*)&DAT_01018348, (void*)&DAT_0101fd08, (void*)&DAT_0101fd00, (void*)&DAT_0101fcf8,
-    (void*)&DAT_0101fcf0}; // 0x01188f84
-const void* DAT_01188f98[1] = {(void*)&DAT_0101fef4}; // 0x01188f98
-const void* DAT_01188f9c[1] = {(void*)&DAT_0101feec}; // 0x01188f9c
-const void* DAT_01188fa0[1] = {(void*)str_01011fe8}; // 0x01188fa0
-const void* DAT_01188fa4[1] = {(void*)str_0101fedc}; // 0x01188fa4
-const void* DAT_01188fa8[1] = {(void*)str_0101fed4}; // 0x01188fa8
-const void* DAT_01188fac[1] = {(void*)str_0101fecc}; // 0x01188fac
-const void* DAT_01188fb0[1] = {(void*)str_0101fec4}; // 0x01188fb0
-const void* DAT_01188fb4[1] = {(void*)str_0101febc}; // 0x01188fb4
-const void* DAT_01188fb8[1] = {(void*)str_0101feb4}; // 0x01188fb8
-const void* DAT_01188fbc[1] = {(void*)str_0101fea4}; // 0x01188fbc
-const void* DAT_01188fc0[1] = {(void*)str_0101fe94}; // 0x01188fc0
-const void* DAT_01188fc4[1] = {(void*)&DAT_0101fe88}; // 0x01188fc4
-const void* DAT_01188fc8[1] = {(void*)str_0101fe80}; // 0x01188fc8
-const void* DAT_01188fcc[1] = {(void*)str_0101fe78}; // 0x01188fcc
-const void* DAT_01188fd0[1] = {(void*)str_0101fe70}; // 0x01188fd0
-const void* DAT_01188fd4[1] = {(void*)str_0101fe68}; // 0x01188fd4
-const void* DAT_01188fd8[1] = {(void*)str_0101fe5c}; // 0x01188fd8
-const void* DAT_01188fdc[1] = {(void*)&DAT_0101e520}; // 0x01188fdc
-const void* DAT_01188fe0[1] = {(void*)g_011d3084_arg1}; // 0x01188fe0
-const void* DAT_01188fe4[1] = {(void*)str_0101fe48}; // 0x01188fe4
-const void* DAT_01188fe8[1] = {(void*)str_0101fe38}; // 0x01188fe8
-const void* DAT_01188fec[1] = {(void*)str_0101fe2c}; // 0x01188fec
-const void* DAT_01188ff0[1] = {(void*)g_011d2d18_arg1}; // 0x01188ff0
-const void* DAT_01188ff4[1] = {(void*)str_0101fe18}; // 0x01188ff4
-const void* DAT_01188ff8[1] = {(void*)str_0101fe04}; // 0x01188ff8
-const void* DAT_01188ffc[1] = {(void*)str_0101fdf4}; // 0x01188ffc
-const void* DAT_01189000[1] = {(void*)str_0101fde8}; // 0x01189000
-const void* DAT_01189004[1] = {(void*)g_011d4144_arg1}; // 0x01189004
-const void* DAT_01189008[1] = {(void*)str_0101fdd4}; // 0x01189008
-const void* DAT_0118900c[1] = {(void*)str_0101fdc4}; // 0x0118900c
-const void* DAT_01189010[1] = {(void*)str_0101fdb4}; // 0x01189010
-const void* DAT_01189014[1] = {(void*)str_0101fdac}; // 0x01189014
-const void* DAT_01189018[1] = {(void*)str_0101fd98}; // 0x01189018
-const void* DAT_0118901c[1] = {(void*)str_0101fd8c}; // 0x0118901c
-const void* DAT_01189020[1] = {(void*)str_0101fd70}; // 0x01189020
-const void* DAT_01189024[1] = {(void*)str_0101fd64}; // 0x01189024
-const void* DAT_01189028[1] = {(void*)str_0101fd58}; // 0x01189028
-const void* DAT_0118902c[1] = {(void*)str_0101fd48}; // 0x0118902c
-const void* DAT_01189030[1] = {(void*)str_0101fd38}; // 0x01189030
-const void* DAT_01189034[1] = {(void*)g_011d2e68_arg1}; // 0x01189034
-const void* DAT_01189038[4] = {
-    (void*)str_0101fd24, (void*)str_0101fd1c, (void*)str_0101fd18, (void*)str_0101fd10}; // 0x01189038
-int data_011890e0 = -1; // 0x011890e0
-const void* table_01189164[1] = {(void*)str_0101142c}; // 0x01189164
-const void* table_01189180[1] = {(void*)str_0101142c}; // 0x01189180
-int DAT_01189184 = 1; // 0x01189184
-const void* table_011891a4[1] = {(void*)str_0101142c}; // 0x011891a4
-const void* table_01189228[2] = {(void*)str_0101142c, 0}; // 0x01189228
-char DAT_01189230[] = "333?33s?"; // 0x01189230
-const void* table_0118923c[17] = {
+    (void*)15, (void*)11, (void*)30, (void*)str_BadAllocation}; // 0x01188efc
+const void* g_uiPoolBlockSize[2] = {(void*)2048, (void*)str_BadAllocation}; // 0x01188f7c
+const void* g_apLanguageTags[5] = {
+    (void*)&ENGLISH, (void*)&str_GERMAN, (void*)&str_FRENCH, (void*)&str_SPANISH,
+    (void*)&str_ITALIAN}; // 0x01188f84
+const void* g_pFormIDString_0[1] = {(void*)&str_Race}; // 0x01188f98
+const void* g_pFormIDString_1[1] = {(void*)&str_Class}; // 0x01188f9c
+const void* g_pFormIDString_2[1] = {(void*)str_Script}; // 0x01188fa0
+const void* g_pFormIDString_3[1] = {(void*)str_DialogueTopic}; // 0x01188fa4
+const void* g_pFormIDString_4[1] = {(void*)str_Cell}; // 0x01188fa8
+const void* g_pFormIDString_5[1] = {(void*)str_Faction}; // 0x01188fac
+const void* g_pFormIDString_6[1] = {(void*)str_Sound}; // 0x01188fb0
+const void* g_pFormIDString_7[1] = {(void*)str_Global}; // 0x01188fb4
+const void* g_pFormIDString_8[1] = {(void*)str_Region}; // 0x01188fb8
+const void* g_pFormIDString_9[1] = {(void*)str_GameSetting}; // 0x01188fbc
+const void* g_pFormIDString_10[1] = {(void*)str_EffectSetting}; // 0x01188fc0
+const void* g_pFormIDString_11[1] = {(void*)&str_WorldSpace}; // 0x01188fc4
+const void* g_pFormIDString_12[1] = {(void*)str_Climate}; // 0x01188fc8
+const void* g_pFormIDString_13[1] = {(void*)str_Weather}; // 0x01188fcc
+const void* g_pFormIDString_14[1] = {(void*)str_Skill}; // 0x01188fd0
+const void* g_pFormIDString_15[1] = {(void*)str_Quest}; // 0x01188fd4
+const void* g_pFormIDString_16[1] = {(void*)str_HeadPart}; // 0x01188fd8
+const void* g_pFormIDString_17[1] = {(void*)&str_Hair}; // 0x01188fdc
+const void* g_pFormIDString_18[1] = {(void*)sEyes_default}; // 0x01188fe0
+const void* g_pFormIDString_19[1] = {(void*)str_Reference}; // 0x01188fe4
+const void* g_pFormIDString_20[1] = {(void*)str_IdleAnimation}; // 0x01188fe8
+const void* g_pFormIDString_21[1] = {(void*)str_AIPackage}; // 0x01188fec
+const void* g_pFormIDString_22[1] = {(void*)sNotesToggle_default}; // 0x01188ff0
+const void* g_pFormIDString_23[1] = {(void*)str_ImageSpace}; // 0x01188ff4
+const void* g_pFormIDString_24[1] = {(void*)str_ImageSpaceModifier}; // 0x01188ff8
+const void* g_pFormIDString_25[1] = {(void*)str_AcousticSpace}; // 0x01188ffc
+const void* g_pFormIDString_26[1] = {(void*)str_MusicType}; // 0x01189000
+const void* g_pFormIDString_27[1] = {(void*)sReputationButton_default}; // 0x01189004
+const void* g_pFormIDString_28[1] = {(void*)str_Recipe}; // 0x01189008
+const void* g_pFormIDString_29[1] = {(void*)str_RecipeCategory}; // 0x0118900c
+const void* g_pFormIDString_30[1] = {(void*)str_CasinoChips}; // 0x01189010
+const void* g_pFormIDString_31[1] = {(void*)str_Casino}; // 0x01189014
+const void* g_pFormIDString_32[1] = {(void*)str_LoadScreenType}; // 0x01189018
+const void* g_pFormIDString_33[1] = {(void*)str_MediaSet}; // 0x0118901c
+const void* g_pFormIDString_34[1] = {(void*)str_MediaLocationController}; // 0x01189020
+const void* g_pFormIDString_35[1] = {(void*)str_Challenge}; // 0x01189024
+const void* g_pFormIDString_36[1] = {(void*)str_AmmoEffect}; // 0x01189028
+const void* g_pFormIDString_37[1] = {(void*)str_CaravanCard}; // 0x0118902c
+const void* g_pFormIDString_38[1] = {(void*)str_CaravanMoney}; // 0x01189030
+const void* g_pFormIDString_39[1] = {(void*)sCaravanDeckText_default}; // 0x01189034
+const void* g_apPlatformTags[4] = {
+    (void*)str_PC, (void*)str_XBOX, (void*)str_PS3, (void*)str_PS3O}; // 0x01189038
+int kDataBlock_011890e0 = -1; // 0x011890e0
+const void* table_BadAllocation_01189164[1] = {(void*)str_BadAllocation}; // 0x01189164
+const void* table_BadAllocation_01189180[1] = {(void*)str_BadAllocation}; // 0x01189180
+int g_bCanopyShadowMaskCleared = 1; // 0x01189184
+const void* table_BadAllocation_011891a4[1] = {(void*)str_BadAllocation}; // 0x011891a4
+const void* table_BadAllocation_01189228[2] = {(void*)str_BadAllocation, 0}; // 0x01189228
+char g_afSpectrumBandWeights[] = "333?33s?"; // 0x01189230
+const void* kDataBlock_0118923c[17] = {
     0, 0, (void*)0x3ecccccd, (void*)0x3ecccccd,
     0, (void*)0x3f19999a, 0, 0,
     (void*)0x3f19999a, (void*)0x3f733333, (void*)0x3e4ccccd, (void*)0x3e4ccccd,
-    (void*)0x3ecccccd, (void*)str_0101142c, 0, (void*)str_0101142c,
+    (void*)0x3ecccccd, (void*)str_BadAllocation, 0, (void*)str_BadAllocation,
     0}; // 0x0118923c
-const void* DAT_01189280[46] = {
-    (void*)str_01020d38, (void*)str_01020d20, (void*)str_01020d10, (void*)str_01020cfc,
-    (void*)str_01020cec, (void*)str_01020cd8, (void*)str_01020cc8, (void*)str_01020cbc,
-    (void*)str_01020cac, (void*)str_01020ca0, (void*)str_01020c90, (void*)str_01020c80,
-    (void*)str_01020c6c, (void*)str_01020c5c, (void*)str_01020c4c, (void*)str_01020c40,
-    (void*)str_01020c28, (void*)str_01020c18, (void*)str_01020c04, (void*)str_01020bf4,
-    (void*)str_01020be4, (void*)str_01020bd0, (void*)str_01020bc0, (void*)str_01020bb4,
-    (void*)str_01020ba4, (void*)str_01020b88, (void*)str_01020b74, (void*)str_01020b5c,
-    (void*)str_01020b40, (void*)str_01020b30, (void*)str_01020b1c, (void*)str_01020b0c,
-    (void*)str_01020afc, (void*)str_01020ae4, (void*)str_01020ad4, (void*)str_01020ac0,
-    (void*)&DAT_01020aac, (void*)str_01020a98, (void*)str_01020a84, (void*)str_01020a6c,
-    (void*)str_01020a54, (void*)str_01020a3c, (void*)str_01020a28, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c}; // 0x01189280
-char DAT_01189338[] = "NiTreeCtrl"; // 0x01189338
-const void* table_01189454[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01189454
+const void* g_apMiscStatNames[46] = {
+    (void*)str_QuestsCompleted, (void*)str_LocationsDiscovered, (void*)str_PeopleKilled, (void*)str_CreaturesKilled,
+    (void*)str_LocksPicked, (void*)str_ComputersHacked, (void*)str_StimpaksTaken, (void*)str_RadXTaken,
+    (void*)str_RadAwayTaken, (void*)str_ChemsTaken, (void*)str_TimesAddicted, (void*)str_MinesDisarmed,
+    (void*)str_SpeechSuccesses, (void*)str_PocketsPicked, (void*)str_PantsExploded, (void*)str_BooksRead,
+    (void*)str_HealthFromStimpaks, (void*)str_WeaponsCreated, (void*)str_HealthFromFood, (void*)str_WaterConsumed,
+    (void*)str_SandmanKills, (void*)str_ParalyzingPunches, (void*)str_RobotsDisabled, (void*)str_TimesSlept,
+    (void*)str_CorpsesEaten, (void*)str_MysteriousStrangerVisits, (void*)str_DoctorBagsUsed, (void*)str_ChallengesCompleted,
+    (void*)str_MissFortunateOccurrences, (void*)str_Disintegrations, (void*)str_HaveLimbsCrippled, (void*)str_SpeechFailures,
+    (void*)str_ItemsCrafted, (void*)str_WeaponModifications, (void*)str_ItemsRepaired, (void*)str_TotalThingsKilled,
+    (void*)&str_DismemberedLimbs, (void*)str_CaravanGamesWon, (void*)str_CaravanGamesLost, (void*)str_BarterAmountTraded,
+    (void*)str_RouletteGamesPlayed, (void*)str_BlackjackGamesPlayed, (void*)str_SlotsGamesPlayed, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189280
+char g_acTreeWindowClassName[] = "NiTreeCtrl"; // 0x01189338
+const void* table_BadAllocation_01189454[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189454
 int g_fGRGamma[2] = {0x3f800000, 1}; // 0x0118945c
-int DAT_01189464 = 1; // 0x01189464
-int DAT_01189468 = 259; // 0x01189468
-int DAT_0118946c = 257; // 0x0118946c
-int DAT_01189470 = 3; // 0x01189470
-int DAT_01189474 = 75; // 0x01189474
-int DAT_01189478 = 41; // 0x01189478
-int DAT_0118947c = 640; // 0x0118947c
-int DAT_01189480 = 480; // 0x01189480
-int DAT_01189484 = 1; // 0x01189484
-float DAT_01189488 = 1.7777778f; // 0x01189488
-float g_0118948c = 1.28e+03f; // 0x0118948c
-float DAT_01189490 = 7.2e+02f; // 0x01189490
-float data_01189494 = 1.28e+03f; // 0x01189494
-float DAT_01189498 = 7.2e+02f; // 0x01189498
-const void* table_011894fc[1] = {(void*)str_0101142c}; // 0x011894fc
+int g_iBackBufferCount = 1; // 0x01189464
+int g_uiPixelShaderVersion = 259; // 0x01189468
+int g_uiVertexShaderVersion = 257; // 0x0118946c
+int g_iFrameBufferFormat = 3; // 0x01189470
+int g_iDepthStencilFormat = 75; // 0x01189474
+int g_uiRendererInitFlags = 41; // 0x01189478
+int g_uiScreenWidth = 640; // 0x0118947c
+int g_uiScreenHeight = 480; // 0x01189480
+int g_bAllowEyefinity = 1; // 0x01189484
+float g_fDisplayAspectRatio = 1.7777778f; // 0x01189488
+float g_fDisplayWidth = 1.28e+03f; // 0x0118948c
+float g_fDisplayHeight = 7.2e+02f; // 0x01189490
+float g_fCenterDisplayWidth = 1.28e+03f; // 0x01189494
+float g_fCenterDisplayHeight = 7.2e+02f; // 0x01189498
+const void* table_BadAllocation_011894fc[1] = {(void*)str_BadAllocation}; // 0x011894fc
 float g_fDebrisRangeX = 0.5f; // 0x01189500
 float g_fDebrisRangeY = 0.5f; // 0x01189504
-const void* table_0118954c[1] = {(void*)str_0101142c}; // 0x0118954c
+const void* table_BadAllocation_0118954c[1] = {(void*)str_BadAllocation}; // 0x0118954c
 float xScaleX = 0.5f; // 0x01189550
 float xScaleY = 0.5f; // 0x01189554
-const void* table_0118957c[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118957c
-const void* table_01189588[12] = {
-    (void*)&DAT_011c7a24, (void*)&DAT_011c794c, (void*)&DAT_011c79a0, (void*)&DAT_011c797c,
-    (void*)&DAT_011c7970, (void*)&DAT_011c7a30, (void*)&DAT_011c79e8, (void*)&DAT_011c7958,
-    (void*)&DAT_011c791c, (void*)&DAT_011c788c, (void*)&DAT_011c7904, (void*)&DAT_011c78e0}; // 0x01189588
-const void* table_011895b8[27] = {
-    (void*)&DAT_011c7874, (void*)&DAT_011c79dc, (void*)&DAT_011c79c4, (void*)&DAT_011c7880,
-    (void*)&DAT_011c78a4, (void*)&DAT_011c79ac, (void*)&DAT_011c7910, (void*)&DAT_011c7934,
-    (void*)&DAT_011c78d4, (void*)&DAT_011c78ec, (void*)&DAT_011c78bc, (void*)&DAT_011c7994,
-    (void*)&DAT_011c7940, (void*)&DAT_011c78c8, (void*)&DAT_011c79b8, (void*)&DAT_011c78f8,
-    (void*)&DAT_011c7a18, (void*)&DAT_011c7928, (void*)&DAT_011c78b0, (void*)&DAT_011c79f4,
-    (void*)&DAT_011c79d0, (void*)&DAT_011c7898, (void*)&DAT_011c7a0c, (void*)&DAT_011c7a00,
-    (void*)&DAT_011c7988, (void*)&DAT_011c7964, (void*)str_0101142c}; // 0x011895b8
+const void* table_BadAllocation_0118957c[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118957c
+const void* g_apMonthNameSettings[12] = {
+    (void*)&sMonthJanuary, (void*)&sMonthFebruary, (void*)&sMonthMarch, (void*)&sMonthApril,
+    (void*)&sMonthMay, (void*)&sMonthJune, (void*)&sMonthJuly, (void*)&sMonthAugust,
+    (void*)&sMonthSeptember, (void*)&sMonthOctober, (void*)&sMonthNovember, (void*)&sMonthDecember}; // 0x01189588
+const void* g_apDayOfWeekNameSettings[27] = {
+    (void*)&sDaySunday, (void*)&sDayMonday, (void*)&sDayTuesday, (void*)&sDayWednesday,
+    (void*)&sDayThursday, (void*)&sDayFriday, (void*)&sDaySaturday, (void*)&sHolidayNewLifeFestival,
+    (void*)&sHolidaySouthWindsPrayer, (void*)&sHolidayFirstPlanting, (void*)&sHolidayJestersDay, (void*)&sHolidaySecondPlanting,
+    (void*)&sHolidayMidYearCelebration, (void*)&sHolidayMerchantsFestival, (void*)&sHolidaySunsRest, (void*)&sHolidayHarvestsEnd,
+    (void*)&sHolidayTalesAndTallows, (void*)&sHolidayWitchesFestival, (void*)&sHolidayEmperorsBirthday, (void*)&sHolidayWarriorsFestival,
+    (void*)&sHolidayNorthWindsPrayer, (void*)&sHolidayOldLifeFestival, (void*)&sSeasonSpring, (void*)&sSeasonSummer,
+    (void*)&sSeasonFall, (void*)&sSeasonWinter, (void*)str_BadAllocation}; // 0x011895b8
 unsigned char waterEnabled[] = {1}; // 0x01189624
 unsigned char waterNewFrame[] = {1, 0, 0}; // 0x01189625
-int data_01189628 = 8; // 0x01189628
-const void* table_01189988[1] = {(void*)str_0101142c}; // 0x01189988
-const void* table_011899a8[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x011899a8
-const void* table_01189a30[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01189a30
-const void* table_01189a5c[1] = {(void*)str_0101142c}; // 0x01189a5c
-const void* table_01189a84[1] = {(void*)str_0101142c}; // 0x01189a84
-const void* table_01189ab0[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01189ab0
-const void* table_01189adc[1] = {(void*)str_0101142c}; // 0x01189adc
-const void* table_01189b00[4] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x01189b00
-const void* table_01189b58[1] = {(void*)str_0101142c}; // 0x01189b58
-const void* table_01189bbc[1] = {(void*)str_0101142c}; // 0x01189bbc
-const void* table_01189c08[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01189c08
-const void* table_01189c30[4] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x01189c30
-const void* DAT_01189c40[2] = {(void*)401, (void*)str_0101142c}; // 0x01189c40
-const void* table_01189c74[1] = {(void*)str_0101142c}; // 0x01189c74
-const void* table_01189ca0[1] = {(void*)str_0101142c}; // 0x01189ca0
-const void* table_01189d44[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x01189d44
-const void* table_01189d6c[1] = {(void*)str_0101142c}; // 0x01189d6c
-const void* table_01189d90[11] = {
-    (void*)str_0101142c, (void*)0x10000, (void*)0x20000, (void*)0x40000,
-    (void*)0x80000, (void*)0x100000, (void*)str_010250fc, (void*)str_010250f4,
-    (void*)str_010250ec, (void*)str_010250e4, (void*)str_010250d4}; // 0x01189d90
-const void* table_01189dd8[1] = {(void*)str_0101142c}; // 0x01189dd8
-const void* table_01189e00[1] = {(void*)str_0101142c}; // 0x01189e00
-const void* table_01189e90[1] = {(void*)str_0101142c}; // 0x01189e90
-const void* table_01189e94[10] = {
-    (void*)&DAT_011c83a0, (void*)&DAT_011c82f0, (void*)&DAT_011c8334, (void*)&DAT_011c83b8,
-    (void*)&DAT_011c8354, (void*)&DAT_011c82e4, (void*)&DAT_011c8300, (void*)&DAT_011c8348,
-    (void*)&DAT_011c8320, (void*)&DAT_011c830c}; // 0x01189e94
-const void* table_01189ed8[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x01189ed8
-const void* table_01189f04[30] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)1, (void*)1,
+int kDataBlock_01189628 = 8; // 0x01189628
+const void* table_BadAllocation_01189988[1] = {(void*)str_BadAllocation}; // 0x01189988
+const void* table_BadAllocation_011899a8[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011899a8
+const void* table_BadAllocation_01189a30[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189a30
+const void* table_BadAllocation_01189a5c[1] = {(void*)str_BadAllocation}; // 0x01189a5c
+const void* table_BadAllocation_01189a84[1] = {(void*)str_BadAllocation}; // 0x01189a84
+const void* table_BadAllocation_01189ab0[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189ab0
+const void* table_BadAllocation_01189adc[1] = {(void*)str_BadAllocation}; // 0x01189adc
+const void* table_BadAllocation_01189b00[4] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189b00
+const void* table_BadAllocation_01189b58[1] = {(void*)str_BadAllocation}; // 0x01189b58
+const void* table_BadAllocation_01189bbc[1] = {(void*)str_BadAllocation}; // 0x01189bbc
+const void* table_BadAllocation_01189c08[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189c08
+const void* table_BadAllocation_01189c30[4] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189c30
+const void* g_uiSettingMapBucketCount[2] = {(void*)401, (void*)str_BadAllocation}; // 0x01189c40
+const void* table_BadAllocation_01189c74[1] = {(void*)str_BadAllocation}; // 0x01189c74
+const void* table_BadAllocation_01189ca0[1] = {(void*)str_BadAllocation}; // 0x01189ca0
+const void* table_BadAllocation_01189d44[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189d44
+const void* table_BadAllocation_01189d6c[1] = {(void*)str_BadAllocation}; // 0x01189d6c
+const void* table_BadAllocation_01189d90[11] = {
+    (void*)str_BadAllocation, (void*)0x10000, (void*)0x20000, (void*)0x40000,
+    (void*)0x80000, (void*)0x100000, (void*)str_Missile, (void*)str_Lobber,
+    (void*)str_Beam, (void*)str_Flame, (void*)str_ContinuousBeam}; // 0x01189d90
+const void* table_BadAllocation_01189dd8[1] = {(void*)str_BadAllocation}; // 0x01189dd8
+const void* table_BadAllocation_01189e00[1] = {(void*)str_BadAllocation}; // 0x01189e00
+const void* table_BadAllocation_01189e90[1] = {(void*)str_BadAllocation}; // 0x01189e90
+const void* g_apTerminalServerTextSettings[10] = {
+    (void*)&sTerminalServerText1, (void*)&sTerminalServerText2, (void*)&sTerminalServerText3, (void*)&sTerminalServerText4,
+    (void*)&sTerminalServerText5, (void*)&sTerminalServerText6, (void*)&sTerminalServerText7, (void*)&sTerminalServerText8,
+    (void*)&sTerminalServerText9, (void*)&sTerminalServerText10}; // 0x01189e94
+const void* table_BadAllocation_01189ed8[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x01189ed8
+const void* table_BadAllocation_01189f04[30] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)1, (void*)1,
     (void*)2, (void*)3, (void*)4, (void*)5,
     (void*)6, (void*)7, (void*)8, (void*)9,
     (void*)10, (void*)11, (void*)1, (void*)1,
     (void*)2, (void*)3, (void*)4, (void*)5,
     (void*)1, (void*)1, (void*)2, (void*)3,
     (void*)4, (void*)5, (void*)6, (void*)7,
-    (void*)8, (void*)str_0101142c}; // 0x01189f04
-const void* table_01189f98[2] = {(void*)str_0101142c, 0}; // 0x01189f98
-const void* table_01189fa0[1] = {(void*)&DAT_011c8b44}; // 0x01189fa0
-const void* table_01189fa4[159] = {
-    (void*)&DAT_011c8974, (void*)&DAT_011c8bec, (void*)&DAT_011c8ab4, (void*)&DAT_011c887c,
-    (void*)&DAT_011c8c50, (void*)&DAT_011c8cf0, (void*)&DAT_011c8d68, (void*)&DAT_011c8934,
-    (void*)&DAT_011c8c60, (void*)&DAT_011c8c90, (void*)&DAT_011c8b14, (void*)&DAT_011c8a60,
-    (void*)&DAT_011c8d08, (void*)&DAT_011c8768, (void*)&DAT_011c8d20, (void*)&DAT_011c8c84,
-    (void*)&DAT_011c8afc, (void*)&DAT_011c8a6c, (void*)&DAT_011c891c, (void*)&DAT_011c8950,
-    (void*)&DAT_011c86fc, (void*)&DAT_011c87bc, (void*)&DAT_011c87c8, (void*)&DAT_011c8798,
-    (void*)&DAT_011c86d0, (void*)&DAT_011c8c34, (void*)&DAT_011c884c, (void*)&DAT_011c8bdc,
-    (void*)&DAT_011c8834, (void*)&DAT_011c868c, (void*)&DAT_011c8638, (void*)&DAT_011c8d2c,
-    (void*)&DAT_011c85e8, (void*)&DAT_011c8744, (void*)&DAT_011c8a08, (void*)&DAT_011c8d14,
-    (void*)&DAT_011c8c10, (void*)&DAT_011c88ec, (void*)&DAT_011c8714, (void*)&DAT_011c8aa8,
-    (void*)&DAT_011c862c, (void*)&DAT_011c86dc, (void*)&DAT_011c8d94, (void*)&DAT_011c8904,
-    (void*)&DAT_011c8668, (void*)&DAT_011c898c, (void*)&DAT_011c8888, (void*)&DAT_011c8600,
-    (void*)&DAT_011c8d38, (void*)&DAT_011c8bd0, (void*)&DAT_011c8ad8, (void*)&DAT_011c8ce0,
-    (void*)&DAT_011c88d4, (void*)&DAT_011c85c8, (void*)&DAT_011c8810, (void*)&DAT_011c8840,
-    (void*)&DAT_011c86c4, (void*)&DAT_011c8720, (void*)&DAT_011c8610, (void*)&DAT_011c8864,
-    (void*)&DAT_011c87e4, (void*)&DAT_011c8c1c, (void*)&DAT_011c8b5c, (void*)&DAT_011c865c,
-    (void*)&DAT_011c8c6c, (void*)&DAT_011c8d78, (void*)&DAT_011c8968, (void*)&DAT_011c87b0,
-    (void*)&DAT_011c8c28, (void*)&DAT_011c8b80, (void*)&DAT_011c8b2c, (void*)&DAT_011c8858,
-    (void*)&DAT_011c8dac, (void*)&DAT_011c8b98, (void*)&DAT_011c89f0, (void*)&DAT_011c89c8,
-    (void*)&DAT_011c872c, (void*)&DAT_011c86a8, (void*)&DAT_011c8738, (void*)&DAT_011c8898,
-    (void*)&DAT_011c8cc0, (void*)&DAT_011c8a9c, (void*)&DAT_011c8cd4, (void*)&DAT_011c8d5c,
-    (void*)&DAT_011c878c, (void*)&DAT_011c8980, (void*)&DAT_011c8c44, (void*)&DAT_011c8828,
-    (void*)&DAT_011c8b74, (void*)&DAT_011c8644, (void*)&DAT_011c86b4, (void*)&DAT_011c8c04,
-    (void*)&DAT_011c8af0, (void*)&DAT_011c8b08, (void*)&DAT_011c8910, (void*)&DAT_011c8680,
-    (void*)&DAT_011c86f0, (void*)&DAT_011c8c9c, (void*)&DAT_011c88e0, (void*)&DAT_011c8774,
-    (void*)&DAT_011c875c, (void*)&DAT_011c8b8c, (void*)&DAT_011c88c8, (void*)&DAT_011c8a84,
-    (void*)&DAT_011c869c, (void*)&DAT_011c8d88, (void*)&DAT_011c89b0, (void*)&DAT_011c88a4,
-    (void*)&DAT_011c8b38, (void*)&DAT_011c8c78, (void*)&DAT_011c88bc, (void*)&DAT_011c8a3c,
-    (void*)&DAT_011c8650, (void*)&DAT_011c89fc, (void*)&DAT_011c8a30, (void*)&DAT_011c88f8,
-    (void*)&DAT_011c8bb4, (void*)&DAT_011c8d44, (void*)&DAT_011c8a14, (void*)&DAT_011c8a90,
-    (void*)&DAT_011c89d4, (void*)&DAT_011c8998, (void*)&DAT_011c8ba4, (void*)&DAT_011c8a78,
-    (void*)&DAT_011c881c, (void*)&DAT_011c85f4, (void*)&DAT_011c861c, (void*)&DAT_011c87d8,
-    (void*)&DAT_011c8b20, (void*)&DAT_011c8da0, (void*)&DAT_011c8870, (void*)&DAT_011c87a4,
-    (void*)&DAT_011c8750, (void*)&DAT_011c8d50, (void*)&DAT_011c8cfc, (void*)&DAT_011c8bc0,
-    (void*)&DAT_011c85d4, (void*)&DAT_011c8780, (void*)&DAT_011c8ca8, (void*)&DAT_011c8ac0,
-    (void*)&DAT_011c8bf8, (void*)&DAT_011c89a4, (void*)&DAT_011c89bc, (void*)&DAT_011c8708,
-    (void*)&DAT_011c8a20, (void*)&DAT_011c8b68, (void*)&DAT_011c8a54, (void*)&DAT_011c8b50,
-    (void*)&DAT_011c8940, (void*)&DAT_011c87f0, (void*)&DAT_011c88b0, (void*)&DAT_011c895c,
-    (void*)&DAT_011c8928, (void*)&DAT_011c8a48, (void*)&DAT_011c8ae4, (void*)&DAT_011c89e0,
-    (void*)&DAT_011c87fc, (void*)&DAT_011c8674, (void*)&DAT_011c8cb4}; // 0x01189fa4
-const void* table_0118a25c[1] = {(void*)str_0101142c}; // 0x0118a25c
-const void* table_0118a278[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x0118a278
-const void* table_0118a2a0[14] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)&DAT_0101ec1c, (void*)&DAT_010295c4, (void*)str_010295b4,
-    (void*)str_010295a4, (void*)str_01029594, (void*)str_01029588, (void*)str_01029578,
-    (void*)g_011d219c_arg1, 0}; // 0x0118a2a0
+    (void*)8, (void*)str_BadAllocation}; // 0x01189f04
+const void* table_BadAllocation_01189f98[2] = {(void*)str_BadAllocation, 0}; // 0x01189f98
+const void* g_ppFurnitureMarkerOffsetSettings[1] = {(void*)&fFurnitureMarker01DeltaX}; // 0x01189fa0
+const void* g_aFurnitureMarkerDataTable[159] = {
+    (void*)&fFurnitureMarker01DeltaY, (void*)&fFurnitureMarker01DeltaZ, (void*)&fFurnitureMarker01HeadingDelta, (void*)&fFurnitureMarker02DeltaX,
+    (void*)&fFurnitureMarker02DeltaY, (void*)&fFurnitureMarker02DeltaZ, (void*)&fFurnitureMarker02HeadingDelta, (void*)&fFurnitureMarker03DeltaX,
+    (void*)&fFurnitureMarker03DeltaY, (void*)&fFurnitureMarker03DeltaZ, (void*)&fFurnitureMarker03HeadingDelta, (void*)&fFurnitureMarker04DeltaX,
+    (void*)&fFurnitureMarker04DeltaY, (void*)&fFurnitureMarker04DeltaZ, (void*)&fFurnitureMarker04HeadingDelta, (void*)&fFurnitureMarker05DeltaX,
+    (void*)&fFurnitureMarker05DeltaY, (void*)&fFurnitureMarker05DeltaZ, (void*)&fFurnitureMarker05HeadingDelta, (void*)&fFurnitureMarker06DeltaX,
+    (void*)&fFurnitureMarker06DeltaY, (void*)&fFurnitureMarker06DeltaZ, (void*)&fFurnitureMarker06HeadingDelta, (void*)&fFurnitureMarker07DeltaX,
+    (void*)&fFurnitureMarker07DeltaY, (void*)&fFurnitureMarker07DeltaZ, (void*)&fFurnitureMarker07HeadingDelta, (void*)&fFurnitureMarker08DeltaX,
+    (void*)&fFurnitureMarker08DeltaY, (void*)&fFurnitureMarker08DeltaZ, (void*)&fFurnitureMarker08HeadingDelta, (void*)&fFurnitureMarker09DeltaX,
+    (void*)&fFurnitureMarker09DeltaY, (void*)&fFurnitureMarker09DeltaZ, (void*)&fFurnitureMarker09HeadingDelta, (void*)&fFurnitureMarker10DeltaX,
+    (void*)&fFurnitureMarker10DeltaY, (void*)&fFurnitureMarker10DeltaZ, (void*)&fFurnitureMarker10HeadingDelta, (void*)&fFurnitureMarker11DeltaX,
+    (void*)&fFurnitureMarker11DeltaY, (void*)&fFurnitureMarker11DeltaZ, (void*)&fFurnitureMarker11HeadingDelta, (void*)&fFurnitureMarker12DeltaX,
+    (void*)&fFurnitureMarker12DeltaY, (void*)&fFurnitureMarker12DeltaZ, (void*)&fFurnitureMarker12HeadingDelta, (void*)&fFurnitureMarker13DeltaX,
+    (void*)&fFurnitureMarker13DeltaY, (void*)&fFurnitureMarker13DeltaZ, (void*)&fFurnitureMarker13HeadingDelta, (void*)&fFurnitureMarker14DeltaX,
+    (void*)&fFurnitureMarker14DeltaY, (void*)&fFurnitureMarker14DeltaZ, (void*)&fFurnitureMarker14HeadingDelta, (void*)&fFurnitureMarker15DeltaX,
+    (void*)&fFurnitureMarker15DeltaY, (void*)&fFurnitureMarker15DeltaZ, (void*)&fFurnitureMarker15HeadingDelta, (void*)&fFurnitureMarker16DeltaX,
+    (void*)&fFurnitureMarker16DeltaY, (void*)&fFurnitureMarker16DeltaZ, (void*)&fFurnitureMarker16HeadingDelta, (void*)&fFurnitureMarker17DeltaX,
+    (void*)&fFurnitureMarker17DeltaY, (void*)&fFurnitureMarker17DeltaZ, (void*)&fFurnitureMarker17HeadingDelta, (void*)&fFurnitureMarker18DeltaX,
+    (void*)&fFurnitureMarker18DeltaY, (void*)&fFurnitureMarker18DeltaZ, (void*)&fFurnitureMarker18HeadingDelta, (void*)&fFurnitureMarker19DeltaX,
+    (void*)&fFurnitureMarker19DeltaY, (void*)&fFurnitureMarker19DeltaZ, (void*)&fFurnitureMarker19HeadingDelta, (void*)&fFurnitureMarker20DeltaX,
+    (void*)&fFurnitureMarker20DeltaY, (void*)&fFurnitureMarker20DeltaZ, (void*)&fFurnitureMarker20HeadingDelta, (void*)&fFurnitureMarker21DeltaX,
+    (void*)&fFurnitureMarker21DeltaY, (void*)&fFurnitureMarker21DeltaZ, (void*)&fFurnitureMarker21HeadingDelta, (void*)&fFurnitureMarker22DeltaX,
+    (void*)&fFurnitureMarker22DeltaY, (void*)&fFurnitureMarker22DeltaZ, (void*)&fFurnitureMarker22HeadingDelta, (void*)&fFurnitureMarker23DeltaX,
+    (void*)&fFurnitureMarker23DeltaY, (void*)&fFurnitureMarker23DeltaZ, (void*)&fFurnitureMarker23HeadingDelta, (void*)&fFurnitureMarker24DeltaX,
+    (void*)&fFurnitureMarker24DeltaY, (void*)&fFurnitureMarker24DeltaZ, (void*)&fFurnitureMarker24HeadingDelta, (void*)&fFurnitureMarker25DeltaX,
+    (void*)&fFurnitureMarker25DeltaY, (void*)&fFurnitureMarker25DeltaZ, (void*)&fFurnitureMarker25HeadingDelta, (void*)&fFurnitureMarker26DeltaX,
+    (void*)&fFurnitureMarker26DeltaY, (void*)&fFurnitureMarker26DeltaZ, (void*)&fFurnitureMarker26HeadingDelta, (void*)&fFurnitureMarker27DeltaX,
+    (void*)&fFurnitureMarker27DeltaY, (void*)&fFurnitureMarker27DeltaZ, (void*)&fFurnitureMarker27HeadingDelta, (void*)&fFurnitureMarker28DeltaX,
+    (void*)&fFurnitureMarker28DeltaY, (void*)&fFurnitureMarker28DeltaZ, (void*)&fFurnitureMarker28HeadingDelta, (void*)&fFurnitureMarker29DeltaX,
+    (void*)&fFurnitureMarker29DeltaY, (void*)&fFurnitureMarker29DeltaZ, (void*)&fFurnitureMarker29HeadingDelta, (void*)&fFurnitureMarker30DeltaX,
+    (void*)&fFurnitureMarker30DeltaY, (void*)&fFurnitureMarker30DeltaZ, (void*)&fFurnitureMarker30HeadingDelta, (void*)&fFurnitureMarker31DeltaX,
+    (void*)&fFurnitureMarker31DeltaY, (void*)&fFurnitureMarker31DeltaZ, (void*)&fFurnitureMarker31HeadingDelta, (void*)&fFurnitureMarker32DeltaX,
+    (void*)&fFurnitureMarker32DeltaY, (void*)&fFurnitureMarker32DeltaZ, (void*)&fFurnitureMarker32HeadingDelta, (void*)&fFurnitureMarker33DeltaX,
+    (void*)&fFurnitureMarker33DeltaY, (void*)&fFurnitureMarker33DeltaZ, (void*)&fFurnitureMarker33HeadingDelta, (void*)&fFurnitureMarker34DeltaX,
+    (void*)&fFurnitureMarker34DeltaY, (void*)&fFurnitureMarker34DeltaZ, (void*)&fFurnitureMarker34HeadingDelta, (void*)&fFurnitureMarker35DeltaX,
+    (void*)&fFurnitureMarker35DeltaY, (void*)&fFurnitureMarker35DeltaZ, (void*)&fFurnitureMarker35HeadingDelta, (void*)&fFurnitureMarker36DeltaX,
+    (void*)&fFurnitureMarker36DeltaY, (void*)&fFurnitureMarker36DeltaZ, (void*)&fFurnitureMarker36HeadingDelta, (void*)&fFurnitureMarker37DeltaX,
+    (void*)&fFurnitureMarker37DeltaY, (void*)&fFurnitureMarker37DeltaZ, (void*)&fFurnitureMarker37HeadingDelta, (void*)&fFurnitureMarker38DeltaX,
+    (void*)&fFurnitureMarker38DeltaY, (void*)&fFurnitureMarker38DeltaZ, (void*)&fFurnitureMarker38HeadingDelta, (void*)&fFurnitureMarker39DeltaX,
+    (void*)&fFurnitureMarker39DeltaY, (void*)&fFurnitureMarker39DeltaZ, (void*)&fFurnitureMarker39HeadingDelta, (void*)&fFurnitureMarker40DeltaX,
+    (void*)&fFurnitureMarker40DeltaY, (void*)&fFurnitureMarker40DeltaZ, (void*)&fFurnitureMarker40HeadingDelta}; // 0x01189fa4
+const void* table_BadAllocation_0118a25c[1] = {(void*)str_BadAllocation}; // 0x0118a25c
+const void* table_BadAllocation_0118a278[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a278
+const void* table_BadAllocation_0118a2a0[14] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)&str_Actors, (void*)&str_Items, (void*)str_GameEffects,
+    (void*)str_WorldObjects, (void*)str_Miscellaneous, (void*)str_ActorData, (void*)str_SpecialEffects,
+    (void*)sAudio_default, 0}; // 0x0118a2a0
 const void* typeNames[176] = {
-    (void*)str_01029564, (void*)str_0102955c, (void*)str_01029554, (void*)str_01029548,
-    (void*)str_01029540, (void*)str_01029534, (void*)DAT_01011f58, (void*)str_01029528,
-    (void*)&DAT_01029520, (void*)&DAT_0102045c, (void*)&DAT_01029518, (void*)&DAT_01013be8,
-    (void*)data_01029514, (void*)str_01029508, (void*)str_010294f4, (void*)str_010294e0,
-    (void*)g_011c3628_arg1, (void*)g_011c3608_arg1, (void*)str_010294d4, (void*)str_010294c4,
-    (void*)&data_010294c0, (void*)g_011d3258_arg1, (void*)str_010294b0, (void*)&DAT_010294a4,
-    (void*)str_0101fec4, (void*)str_01029494, (void*)str_01029484, (void*)str_01029478,
-    (void*)str_01029468, (void*)str_0102945c, (void*)str_01029450, (void*)str_01029444,
-    (void*)str_01029434, (void*)str_01029428, (void*)str_01029414, (void*)str_01015adc,
-    (void*)str_01029408, (void*)DAT_01029400, (void*)str_010293f4, (void*)str_010293e8,
-    (void*)str_010293e0, (void*)str_010293d0, (void*)str_010293c4, (void*)str_010293b4,
-    (void*)&DAT_010293a8, (void*)str_01029398, (void*)str_0102938c, (void*)str_01029380,
-    (void*)str_01029370, (void*)str_0101fe68, (void*)str_01029368, (void*)str_0102935c,
-    (void*)&DAT_0101feec, (void*)&DAT_0101fef4, (void*)g_011d3084_arg1, (void*)str_0101fe5c,
-    (void*)str_0101fecc, (void*)str_01029354, (void*)str_0101fe78, (void*)str_0101fe80,
-    (void*)str_01029348, (void*)str_0101febc, (void*)str_0102933c, (void*)str_01029328,
-    (void*)str_01029318, (void*)str_01029310, (void*)str_010292f8, (void*)str_010292e8,
-    (void*)str_010292e0, (void*)str_01011fe8, (void*)str_010292d4, (void*)str_0101fde8,
-    (void*)str_010292c0, (void*)str_010292b4, (void*)g_011d4144_arg1, (void*)str_0101fdd4,
-    (void*)str_0101fdc4, (void*)str_010292a8, (void*)str_0101fdac, (void*)str_0101fd98,
-    (void*)str_0101fd8c, (void*)str_0101fd70, (void*)str_0101fd64, (void*)str_0101fd58,
-    (void*)str_0101fd48, (void*)str_0101fd38, (void*)g_011d2e68_arg1, 0,
+    (void*)str_Activator, (void*)str_Armor, (void*)str_Book, (void*)str_Container,
+    (void*)str_Door, (void*)str_Ingredient, (void*)str_Light, (void*)str_MiscItem,
+    (void*)&str_Static, (void*)&str_Grass, (void*)&str_Tree, (void*)&str_Weapon,
+    (void*)kDataBlock_01029514, (void*)str_Creature, (void*)str_LeveledCreature, (void*)str_LeveledCharacter,
+    (void*)sMagicTypeSpell_default, (void*)sMagicTypeEnchantment_default, (void*)str_Ingestible, (void*)str_LeveledItem,
+    (void*)&kDataBlock_010294c0, (void*)sInventoryAmmoTab_default, (void*)str_Flora, (void*)&str_Furniture,
+    (void*)str_Sound, (void*)str_LandTexture, (void*)str_CombatStyle, (void*)str_LoadScreen,
+    (void*)str_LeveledSpell, (void*)str_AnimObject, (void*)str_WaterType, (void*)str_IdleMarker,
+    (void*)str_EffectShader, (void*)str_Projectile, (void*)str_TalkingActivator, (void*)str_Explosion,
+    (void*)str_TextureSet, (void*)str_Debris, (void*)str_MenuIcon, (void*)str_FormList,
+    (void*)str_Perk, (void*)str_BodyPartData, (void*)str_AddOnNode, (void*)str_MovableStatic,
+    (void*)&str_Terminal, (void*)str_PlaceableWater, (void*)str_CameraShot, (void*)str_ImpactData,
+    (void*)str_ImpactDataSet, (void*)str_Quest, (void*)str_Package, (void*)str_VoiceType,
+    (void*)&str_Class, (void*)&str_Race, (void*)sEyes_default, (void*)str_HeadPart,
+    (void*)str_Faction, (void*)str_Note, (void*)str_Weather, (void*)str_Climate,
+    (void*)str_ArmorAddon, (void*)str_Global, (void*)str_Imagespace, (void*)str_ImagespaceModifier,
+    (void*)str_EncounterZone, (void*)str_Message, (void*)str_ConstructibleObject, (void*)str_AcousticSpace_010292e8,
+    (void*)str_Ragdoll, (void*)str_Script, (void*)str_BaseEffect, (void*)str_MusicType,
+    (void*)str_StaticCollection, (void*)str_ItemMod, (void*)sReputationButton_default, (void*)str_Recipe,
+    (void*)str_RecipeCategory, (void*)str_CasinoChip, (void*)str_Casino, (void*)str_LoadScreenType,
+    (void*)str_MediaSet, (void*)str_MediaLocationController, (void*)str_Challenge, (void*)str_AmmoEffect,
+    (void*)str_CaravanCard, (void*)str_CaravanMoney, (void*)sCaravanDeckText_default, 0,
     (void*)3, (void*)1, (void*)1, (void*)3,
     (void*)3, (void*)1, (void*)3, (void*)1,
     (void*)3, (void*)3, (void*)3, (void*)1,
@@ -2635,48 +2635,48 @@ const void* typeNames[176] = {
     (void*)4, (void*)4, (void*)4, (void*)4,
     (void*)7, (void*)7, (void*)5, (void*)2,
     (void*)1, (void*)1, (void*)4, 0}; // 0x0118a2d8
-int DAT_0118a598[18] = {
+int modelTypes[18] = {
     0x1b191815, 0x1f1e1d1c, 0x28252420, 0x2d2c2b2a, 0x342f1314, 0x2726292e, 0x4b4a120d, 0x304e4d4c,
     0x5116334f, 0x55055204, 0x22585756, 0x5e5b2317, 0x5d49475f, 0x90b0c07, 0x36353108, 0x54530660,
     0xe326261, 0x66101163}; // 0x0118a598
-char str_0118a5e0[] = "!ghjklmnopqrstu"; // 0x0118a5e0
-const void* table_0118a614[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118a614
-const void* table_0118a63c[1] = {(void*)str_0101142c}; // 0x0118a63c
-const void* table_0118a640[1] = {(void*)&DAT_011c9210}; // 0x0118a640
-const void* table_0118a644[1] = {(void*)&DAT_011c9204}; // 0x0118a644
-const void* table_0118a648[2] = {(void*)&DAT_011c91e0, (void*)str_0101142c}; // 0x0118a648
-const void* table_0118a66c[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x0118a66c
-const void* table_0118a6b4[1] = {(void*)str_0101142c}; // 0x0118a6b4
-const void* table_0118a750[1] = {(void*)str_0101142c}; // 0x0118a750
-const void* table_0118a770[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118a770
-const void* table_0118a834[1] = {(void*)str_0101142c}; // 0x0118a834
+char kDataBlock_0118a5e0[] = "!ghjklmnopqrstu"; // 0x0118a5e0
+const void* table_BadAllocation_0118a614[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a614
+const void* table_BadAllocation_0118a63c[1] = {(void*)str_BadAllocation}; // 0x0118a63c
+const void* g_pArmorStatLabelSetting_0[1] = {(void*)&sArmorWeightLight}; // 0x0118a640
+const void* g_pArmorStatLabelSetting_1[1] = {(void*)&sArmorWeightHeavy}; // 0x0118a644
+const void* g_pArmorStatLabelSetting_2[2] = {(void*)&sArmorWeightMedium, (void*)str_BadAllocation}; // 0x0118a648
+const void* table_BadAllocation_0118a66c[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a66c
+const void* table_BadAllocation_0118a6b4[1] = {(void*)str_BadAllocation}; // 0x0118a6b4
+const void* table_BadAllocation_0118a750[1] = {(void*)str_BadAllocation}; // 0x0118a750
+const void* table_BadAllocation_0118a770[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a770
+const void* table_BadAllocation_0118a834[1] = {(void*)str_BadAllocation}; // 0x0118a834
 int weaponAnimTypes[14] = {
     1, 2, 3, 4, 4, 5, 6, 5,
     7, 8, 9, 10, 11, 9}; // 0x0118a838
-const void* DAT_0118a870[14] = {
-    (void*)str_0102c330, (void*)str_0102c320, (void*)str_0102c310, (void*)str_0102c300,
-    (void*)str_0102c2ec, (void*)str_0102c2dc, (void*)str_0102c2c8, (void*)str_0102c2b4,
-    (void*)str_0102c2a4, (void*)str_0102c294, (void*)str_0102c284, (void*)str_0102c278,
-    (void*)str_0102c264, (void*)str_0102c254}; // 0x0118a870
-const void* DAT_0118a8a8[10] = {
-    (void*)str_0102c234, (void*)str_0102c21c, (void*)str_0102c208, (void*)str_0102c1f0,
-    (void*)str_0102c1dc, (void*)str_0102c1c4, (void*)str_0102c1ac, (void*)str_0102c190,
-    (void*)str_0101142c, (void*)str_0101142c}; // 0x0118a8a8
-const void* table_0118a8f4[1] = {(void*)str_0101142c}; // 0x0118a8f4
-const void* table_0118a9a8[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x0118a9a8
-const void* table_0118aa80[1] = {(void*)str_0101142c}; // 0x0118aa80
-const void* table_0118ab94[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118ab94
-float DAT_0118aba0[2] = {0.0f, 1.0f}; // 0x0118aba0
-float DAT_0118aba8[2] = {1.0f, 0.0f}; // 0x0118aba8
+const void* g_aiIndexedValueTable[14] = {
+    (void*)str_HandToHandMelee, (void*)str_OneHandMelee, (void*)str_TwoHandMelee, (void*)str_OneHandPistol,
+    (void*)str_OneHandPistolEnergy, (void*)str_TwoHandRifle, (void*)str_TwoHandAutomatic, (void*)str_TwoHandRifleEnergy,
+    (void*)str_TwoHandHandle, (void*)str_TwoHandLauncher, (void*)str_OneHandGrenade, (void*)str_OneHandMine,
+    (void*)str_OneHandLunchboxMine, (void*)str_OneHandThrown}; // 0x0118a870
+const void* g_apDrawWeaponValueNames[10] = {
+    (void*)str_COMBATWEAPONRANGEDEXPLOSIVE, (void*)str_COMBATWEAPONRANGED, (void*)str_COMBATWEAPONMELEE, (void*)str_COMBATWEAPONGRENADE,
+    (void*)str_COMBATWEAPONMINE, (void*)str_COMBATWEAPONTHROWN, (void*)str_COMBATWEAPONTYPENONE, (void*)str_COMBATWEAPONTYPEINVALID,
+    (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a8a8
+const void* table_BadAllocation_0118a8f4[1] = {(void*)str_BadAllocation}; // 0x0118a8f4
+const void* table_BadAllocation_0118a9a8[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118a9a8
+const void* table_BadAllocation_0118aa80[1] = {(void*)str_BadAllocation}; // 0x0118aa80
+const void* table_BadAllocation_0118ab94[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118ab94
+float g_afDefaultKeyTimes[2] = {0.0f, 1.0f}; // 0x0118aba0
+float g_afDefaultKeyValues[2] = {1.0f, 0.0f}; // 0x0118aba8
 unsigned char TESImageSpaceModifier_bEnable[] = {1}; // 0x0118abb0
-unsigned char DAT_0118abb1[] = {1, 0, 0}; // 0x0118abb1
-const void* table_0118abf0[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+unsigned char g_bGetHitImageSpaceEnabled[] = {1, 0, 0}; // 0x0118abb1
+const void* table_BadAllocation_0118abf0[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x0118abf0
-const void* table_0118ae88[2] = {(void*)str_0101142c, 0}; // 0x0118ae88
-unsigned char DAT_0118ae90[] = {136}; // 0x0118ae90
-unsigned char DAT_0118ae92[] = {119, 0}; // 0x0118ae92
-const void* DAT_0118ae94[512] = {
+const void* table_BadAllocation_0118ae88[2] = {(void*)str_BadAllocation, 0}; // 0x0118ae88
+unsigned char g_ausLandTriStripIndices_0[] = {136}; // 0x0118ae90
+unsigned char g_ausLandTriStripIndices_1[] = {119, 0}; // 0x0118ae92
+const void* g_ausLandTriStripIndices_2[512] = {
     (void*)0x660078, (void*)0x780066, (void*)0x890078, (void*)0x9a0088,
     (void*)0xaa0099, (void*)0x8900aa, (void*)0x890089, (void*)0x8a009a,
     (void*)0x9b009b, (void*)0x440044, (void*)0x560055, (void*)0x670066,
@@ -2804,138 +2804,138 @@ const void* DAT_0118ae94[512] = {
     (void*)0x160005, (void*)0x150004, (void*)0x150014, (void*)0x160026,
     (void*)0x280027, (void*)0x510028, (void*)0x510051, (void*)0x500040,
     (void*)0x3e003f, (void*)0x2e003f, (void*)0x2f0040, (void*)0x2f0030,
-    (void*)0x2e001e, (void*)29, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118ae94
-float DAT_0118b698[7] = {1.0f, 1.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 1e+04f}; // 0x0118b698
+    (void*)0x2e001e, (void*)29, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118ae94
+float g_fCellLowDetailFadeScale[7] = {1.0f, 1.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 1e+04f}; // 0x0118b698
 float portalVisitRemaining = 3.402823466e+38f; // 0x0118b6f4
-const void* table_0118bc7c[1] = {(void*)str_0101142c}; // 0x0118bc7c
-const void* table_0118bffc[1] = {(void*)str_0101142c}; // 0x0118bffc
-const void* DAT_0118c000[24] = {
-    (void*)1, (void*)str_0101142c, (void*)str_01031398, (void*)str_0103138c,
-    (void*)str_01031380, (void*)str_01031378, (void*)str_01031360, (void*)str_0103134c,
-    (void*)str_01031340, (void*)str_01031334, (void*)str_01031320, (void*)str_0103130c,
-    (void*)str_010312f4, (void*)str_010312e4, (void*)str_010312d4, (void*)str_010312c4,
-    (void*)str_010312b0, (void*)str_010312a8, (void*)str_0103129c, (void*)str_01031290,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, 0}; // 0x0118c000
-const void* table_0118c25c[3] = {(void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118c25c
-const void* table_0118c2a0[2] = {(void*)str_0101142c, 0}; // 0x0118c2a0
-const void* table_0118c338[10] = {
-    (void*)str_0101142c, (void*)str_0103276c, (void*)str_01029428, (void*)g_011c3658_arg1,
-    (void*)str_01032764, (void*)&data_01032760, (void*)&DAT_0103275c, (void*)str_01032754,
-    (void*)str_0101142c, 0}; // 0x0118c338
-const void* table_0118c360[68] = {
-    (void*)g_011d2568_arg1, (void*)47, (void*)str_01032d88, (void*)47,
-    (void*)str_01032d80, (void*)47, (void*)str_01032d78, (void*)47,
-    (void*)g_011d40fc_arg1, (void*)47, (void*)str_01032d5c, (void*)20,
-    (void*)str_01032d4c, (void*)8, (void*)str_01032d34, (void*)42,
-    (void*)str_01032d18, (void*)8, (void*)str_01032d08, (void*)102,
-    (void*)str_01032cf8, (void*)102, (void*)str_01032cec, (void*)102,
-    (void*)str_01032cdc, (void*)102, (void*)str_01032ccc, (void*)102,
-    (void*)str_01032cb8, (void*)93, (void*)str_01032c9c, (void*)93,
-    (void*)str_01032c84, (void*)93, (void*)str_01032c68, (void*)93,
-    (void*)str_01032c4c, (void*)85, (void*)str_01032c38, (void*)20,
-    (void*)str_01032c1c, (void*)84, (void*)str_01032c0c, (void*)47,
-    (void*)str_01032bf8, (void*)42, (void*)str_01032be0, (void*)8,
-    (void*)str_01032bcc, (void*)81, (void*)str_01032bb8, (void*)20,
-    (void*)str_01032ba4, (void*)20, (void*)str_01032b94, (void*)20,
-    (void*)str_01032b80, (void*)20, (void*)str_01032b6c, (void*)20,
-    (void*)str_01032b58, (void*)20, (void*)str_01032b48, (void*)79,
-    (void*)str_01032b30, (void*)79, (void*)str_01032b14, (void*)79}; // 0x0118c360
-const void* table_0118c498[24] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_010331e0, (void*)str_010331d8,
-    (void*)&DAT_0102045c, (void*)str_010331d0, (void*)str_010331c8, (void*)str_010331c0,
-    (void*)str_010331b8, (void*)str_010331b0, (void*)&DAT_010331a8, (void*)str_01033198,
-    (void*)str_0103318c, (void*)str_0103317c, (void*)str_01033170, (void*)str_01033164,
-    (void*)str_01033158, (void*)str_0103314c, (void*)str_01033140, (void*)str_010331c0,
-    (void*)str_01033138, (void*)str_010331d8, (void*)&DAT_0102045c, (void*)&DAT_010331a8}; // 0x0118c498
-const void* table_0118c55c[6] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c}; // 0x0118c55c
-const void* DAT_0118c574[8] = {
+const void* table_BadAllocation_0118bc7c[1] = {(void*)str_BadAllocation}; // 0x0118bc7c
+const void* table_BadAllocation_0118bffc[1] = {(void*)str_BadAllocation}; // 0x0118bffc
+const void* g_bGrassEnabled[24] = {
+    (void*)1, (void*)str_BadAllocation, (void*)str_Daytime, (void*)str_Nighttime,
+    (void*)str_Underwater, (void*)str_Perlin, (void*)str_FractalBrownianMotion, (void*)str_RidgedMultifractal,
+    (void*)str_Reflection, (void*)str_Refraction, (void*)str_NoiseHeightmapOne, (void*)str_NoiseHeightmapTwo,
+    (void*)str_NoiseHeightmapThree, (void*)str_NoiseNormalmap, (void*)str_NoiseLayerOne, (void*)str_NoiseLayerTwo,
+    (void*)str_NoiseLayerThree, (void*)str_Normals, (void*)str_AboveWater, (void*)str_UnderWater,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, 0}; // 0x0118c000
+const void* table_BadAllocation_0118c25c[3] = {(void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c25c
+const void* table_BadAllocation_0118c2a0[2] = {(void*)str_BadAllocation, 0}; // 0x0118c2a0
+const void* table_BadAllocation_0118c338[10] = {
+    (void*)str_BadAllocation, (void*)str_Attacker, (void*)str_Projectile, (void*)sMagicRangeTarget_default,
+    (void*)str_Shoot, (void*)&kDataBlock_01032760, (void*)&table_Functions_0103275c, (void*)str_Zoom,
+    (void*)str_BadAllocation, 0}; // 0x0118c338
+const void* g_aDefaultObjectInfoTable[68] = {
+    (void*)sStimpak_default, (void*)47, (void*)str_SuperStimpak, (void*)47,
+    (void*)str_RadX, (void*)47, (void*)str_RadAway, (void*)47,
+    (void*)sMorphine_default, (void*)47, (void*)str_PerkParalysis, (void*)20,
+    (void*)str_PlayerFaction, (void*)8, (void*)str_MysteriousStrangerNPC, (void*)42,
+    (void*)str_MysteriousStrangerFaction, (void*)8, (void*)str_DefaultMusic, (void*)102,
+    (void*)str_BattleMusic, (void*)102, (void*)str_DeathMusic, (void*)102,
+    (void*)str_SuccessMusic, (void*)102, (void*)str_LevelUpMusic, (void*)102,
+    (void*)str_PlayerVoiceMale, (void*)93, (void*)str_PlayerVoiceMaleChild, (void*)93,
+    (void*)str_PlayerVoiceFemale, (void*)93, (void*)str_PlayerVoiceFemaleChild, (void*)93,
+    (void*)str_EatPackageDefaultFood, (void*)85, (void*)str_EveryActorAbility, (void*)20,
+    (void*)str_DrugWearsOffImageSpace, (void*)84, (void*)str_DoctorSBag, (void*)47,
+    (void*)str_MissFortuneNPC, (void*)42, (void*)str_MissFortuneFaction, (void*)8,
+    (void*)str_MeltdownExplosion, (void*)81, (void*)str_UnarmedForwardPA, (void*)20,
+    (void*)str_UnarmedBackwardPA, (void*)20, (void*)str_UnarmedLeftPA, (void*)20,
+    (void*)str_UnarmedRightPA, (void*)20, (void*)str_UnarmedCrouchPA, (void*)20,
+    (void*)str_UnarmedCounterPA, (void*)20, (void*)str_SpotterEffect, (void*)79,
+    (void*)str_ItemDetectedEffect, (void*)79, (void*)str_CateyeMobileEffectNYI, (void*)79}; // 0x0118c360
+const void* table_BadAllocation_0118c498[24] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_Stone, (void*)str_Dirt,
+    (void*)&str_Grass, (void*)str_Glass, (void*)str_Metal, (void*)str_Wood,
+    (void*)str_Organic, (void*)str_Cloth, (void*)&str_Water, (void*)str_HollowMetal,
+    (void*)str_OrganicBug, (void*)str_OrganicGlow, (void*)str_ConcSolid, (void*)str_ConcBroken,
+    (void*)str_MetalSolid, (void*)str_MetalHollow, (void*)str_MetalSheet, (void*)str_Wood,
+    (void*)str_Sand, (void*)str_Dirt, (void*)&str_Grass, (void*)&str_Water}; // 0x0118c498
+const void* table_BadAllocation_0118c55c[6] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c55c
+const void* kTextureSetChunkTypeTable[8] = {
     (void*)0x30305854, (void*)0x31305854, (void*)0x32305854, (void*)0x33305854,
-    (void*)0x34305854, (void*)0x35305854, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118c574
+    (void*)0x34305854, (void*)0x35305854, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c574
 const void* g_expressionErrorStrings[12] = {
-    (void*)str_01033f84, (void*)str_01033f64, (void*)str_01033f44, (void*)str_01033f20,
-    (void*)str_01033f00, (void*)str_01033ee4, (void*)str_01033ec0, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c}; // 0x0118c594
-const void* table_0118c604[1] = {(void*)str_0101142c}; // 0x0118c604
-const void* table_0118c608[7] = {
-    (void*)str_01034cc0, (void*)str_01034cb8, (void*)&DAT_0101fb30, (void*)str_01034cac,
-    (void*)str_01034ca0, (void*)str_01034c90, (void*)str_01034c84}; // 0x0118c608
-const void* table_0118c66c[6] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c}; // 0x0118c66c
-unsigned char DAT_0118c684[] = {255}; // 0x0118c684
-unsigned char DAT_0118c685[] = {1, 0, 0}; // 0x0118c685
-const void* table_0118c688[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x0118c688
-const void* table_0118c690[6] = {
-    (void*)str_01039308, (void*)str_01039300, (void*)str_010392f8, (void*)str_010392ec,
-    (void*)str_01011ebc, (void*)str_010392e0}; // 0x0118c690
-const void* table_0118c6a8[11] = {
-    (void*)&DAT_0101c29c, (void*)str_010392d0, (void*)str_010392c4, (void*)str_010392ac,
-    (void*)str_010392a4, (void*)str_01039294, (void*)str_01039280, (void*)str_01039270,
-    (void*)str_01039258, (void*)str_0103924c, (void*)str_0103923c}; // 0x0118c6a8
-const void* table_0118c6d4[7] = {
-    (void*)&DAT_0101c29c, (void*)str_01039234, (void*)str_01039224, (void*)str_01039218,
-    (void*)str_01039204, (void*)str_010391fc, (void*)str_010391f0}; // 0x0118c6d4
-int DAT_0118c6f0 = 1; // 0x0118c6f0
-const void* table_0118c710[2] = {(void*)&DAT_010f1ee0, 0}; // 0x0118c710
-char str_0118c718[] = ".?AVMobDialogueFlagResetter@?1?\?ResetDialogueFlags@Script@@SA_NPBUSCRIPT_PARAMETER@@PBDPAVTESObjectREFR@@2PAV2@PAVScriptLocals@@AANAAI@Z@"; // 0x0118c718
-const void* table_0118ca74[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x0118ca74
-const void* table_0118ca7c[21] = {
-    (void*)str_01044ccc, (void*)str_01044cb4, (void*)str_01044c9c, (void*)str_01044ee0,
-    (void*)str_01044ebc, (void*)str_01044ea4, (void*)str_01044e84, (void*)str_01044e64,
-    (void*)str_01044e48, (void*)str_01044e2c, (void*)str_01044e08, (void*)str_01044de8,
-    (void*)str_01044dc8, (void*)str_01044da8, (void*)str_01044d88, (void*)str_01044d6c,
-    (void*)str_01044d4c, (void*)str_01044d34, (void*)str_01044d18, (void*)str_01044cfc,
-    (void*)str_01044cdc}; // 0x0118ca7c
-unsigned char DAT_0118cad5[] = {40, 0, 0}; // 0x0118cad5
-int data_0118cad8[30] = {
+    (void*)str_ExpressionErrorNOERROR, (void*)str_ExpressionErrorOUTOFMEMORY, (void*)str_ExpressionErrorSTACKOVERFLOW, (void*)str_ExpressionErrorSTACKUNDERFLOW,
+    (void*)str_ExpressionErrorDIVIDEBYZERO, (void*)str_ExpressionErrorSYNTAX, (void*)str_ExpressionErrorBADOBJECTPOINTER, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c594
+const void* table_BadAllocation_0118c604[1] = {(void*)str_BadAllocation}; // 0x0118c604
+const void* g_apPlayerControlNames[7] = {
+    (void*)str_Movement, (void*)str_Looking, (void*)&str_Pipboy, (void*)str_Fighting,
+    (void*)str_POVSwitch, (void*)str_RolloverText, (void*)str_Sneaking}; // 0x0118c608
+const void* table_BadAllocation_0118c66c[6] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c66c
+unsigned char g_cMessageButtonPressed[] = {255}; // 0x0118c684
+unsigned char g_bProcessScripts[] = {1, 0, 0}; // 0x0118c685
+const void* table_BadAllocation_0118c688[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118c688
+const void* g_tblC[6] = {
+    (void*)str_Alive, (void*)str_Dying, (void*)str_Dead, (void*)str_Unconscious,
+    (void*)str_Reanimate, (void*)str_Restrained}; // 0x0118c690
+const void* g_tblD[11] = {
+    (void*)&str_Normal, (void*)str_LoadSitIdle, (void*)str_WantToSit, (void*)str_WaitingForSitAnim,
+    (void*)str_Sitting, (void*)str_WantToStand, (void*)str_LoadingSleepIdle, (void*)str_WantToSleep,
+    (void*)str_WaitingForSleepAnim, (void*)str_Sleeping, (void*)str_WantToWake}; // 0x0118c6a8
+const void* g_tblE[7] = {
+    (void*)&str_Normal, (void*)str_Explode, (void*)str_ExplodeLeadIn, (void*)str_KnockedOut,
+    (void*)str_KnockOutLeadIn, (void*)str_Queued, (void*)str_GettingUp}; // 0x0118c6d4
+int g_bMenusVisible = 1; // 0x0118c6f0
+const void* table_Pointers_0118c710[2] = {(void*)&type_info_vtable, 0}; // 0x0118c710
+char kDataBlock_0118c718[] = ".?AVMobDialogueFlagResetter@?1?\?ResetDialogueFlags@Script@@SA_NPBUSCRIPT_PARAMETER@@PBDPAVTESObjectREFR@@2PAV2@PAVScriptLocals@@AANAAI@Z@"; // 0x0118c718
+const void* table_BadAllocation_0118ca74[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x0118ca74
+const void* g_apScriptCompilerNames[21] = {
+    (void*)str_DefaultCompiler, (void*)str_SysWindowCompileAndRun, (void*)str_DialogueCompileAndRun, (void*)str_ScriptErrorNOERROR,
+    (void*)str_ScriptErrorSCRIPTNAMEMISSING, (void*)str_ScriptErrorSYNTAX, (void*)str_ScriptErrorBADVARIABLENAME, (void*)str_ScriptErrorUNKNOWNVARIABLE,
+    (void*)str_ScriptErrorNOCOMMANDS, (void*)str_ScriptErrorEXPRESSION, (void*)str_ScriptErrorMISSINGSETVARALIAS, (void*)str_ScriptErrorWSTACKOVERFLOW,
+    (void*)str_ScriptErrorWSTACKUNDERFLOW, (void*)str_ScriptErrorIFSTACKOVERFLOW, (void*)str_ScriptErrorIFSTACKUNDERFLOW, (void*)str_ScriptErrorOUTOFMEMORY,
+    (void*)str_ScriptErrorUNHANDLEDCOMMAND, (void*)str_ScriptErrorFILETYPE, (void*)str_ScriptErrorFILECORRUPT, (void*)str_ScriptErrorLINETOOLONG,
+    (void*)str_ScriptErrorUNKNOWNOBJECT}; // 0x0118ca7c
+unsigned char g_acCameraShotKeywordText[] = {40, 0, 0}; // 0x0118cad5
+int kDataBlock_0118cad8[30] = {
     1, 10496, 2, 0x262601, 3, 0x7c7c02, 4, 0x3d3c03,
     5, 15363, 6, 0x3d3e03, 7, 15875, 8, 0x3d3d03,
     9, 0x3d2103, 10, 11524, 11, 11012, 12, 10757,
     13, 12037, 14, 9477, 15, 32262}; // 0x0118cad8
-const void* table_0118cb50[160] = {
-    (void*)DAT_01044c94, (void*)&DAT_01011584, (void*)16, 0,
+const void* g_aScriptStatementCommands[160] = {
+    (void*)str_Begin, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)16, 0,
     0, 0, 0, 0,
-    0, 0, (void*)DAT_01044c90, (void*)&DAT_01011584,
+    0, 0, (void*)kEndTimeViewerLabel, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)17, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)str_01044c88, (void*)&data_01044c84, (void*)18, 0,
+    (void*)str_Short, (void*)&kDataBlock_01044c84, (void*)18, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_01044c7c, (void*)&DAT_01011584,
+    0, 0, (void*)str_Long, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)19, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)str_01044c74, (void*)&DAT_01011584, (void*)20, 0,
+    (void*)str_Float, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)20, 0,
     0, 0, 0, 0,
-    0, 0, (void*)&DAT_01044c70, (void*)&DAT_01011584,
+    0, 0, (void*)&kDataBlock_01044c70, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)21, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)data_01044c6c, (void*)&DAT_01011584, (void*)22, 0,
+    (void*)kDataBlock_01044c6c, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)22, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_01044c64, (void*)&DAT_01011584,
+    0, 0, (void*)str_Else, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)23, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)str_01044c5c, (void*)&DAT_01011584, (void*)24, 0,
+    (void*)str_ElseIf, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)24, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_01044c54, (void*)&DAT_01011584,
+    0, 0, (void*)str_EndIf, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)25, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)str_01044c40, (void*)&DAT_01011584, (void*)26, 0,
+    (void*)str_WhileDEPRECATED, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)26, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_01044c2c, (void*)&DAT_01011584,
+    0, 0, (void*)str_EndWhileDEPRECATED, (void*)&g_emptyTopicInfoPrompt_01011584,
     (void*)27, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)&DAT_01044c28, (void*)&DAT_01011584, (void*)28, 0,
+    (void*)&kCurrentDirectoryName, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)28, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_01044c1c, (void*)&data_01044c18,
+    0, 0, (void*)str_ScriptName, (void*)&kDataBlock_01044c18,
     (void*)29, 0, 0, 0,
     0, 0, 0, 0,
-    (void*)g_011d21c0_arg1, (void*)&DAT_01011584, (void*)30, 0,
+    (void*)sReturn_default, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)30, 0,
     0, 0, 0, 0,
-    0, 0, (void*)str_0101fe48, (void*)str_01044c0c,
+    0, 0, (void*)str_Reference, (void*)str_Ref,
     (void*)31, 0, 0, 0,
     0, 0, 0, 0}; // 0x0118cb50
-const void* table_0118cdd8[1350] = {
+const void* kDataBlock_0118cdd8[1350] = {
     (void*)1, (void*)1, (void*)2, (void*)1,
     (void*)3, (void*)256, (void*)4, (void*)256,
     (void*)5, 0, (void*)6, (void*)256,
@@ -2970,917 +2970,917 @@ const void* table_0118cdd8[1350] = {
     (void*)63, (void*)256, (void*)64, (void*)256,
     (void*)65, (void*)256, (void*)66, (void*)256,
     (void*)67, (void*)256, (void*)68, (void*)256,
-    (void*)69, (void*)256, (void*)str_01039350, 0,
-    0, (void*)str_01044bf8, 0, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01039350,
-    0, 0, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01039350, 0, 0,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01039350, 0,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01039350, 0, (void*)1,
-    (void*)str_01039350, 0, 0, (void*)str_01039350,
-    0, 0, (void*)str_01039350, 0,
-    0, (void*)str_01044bd4, (void*)2, (void*)1,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_01044bb8,
-    (void*)4, 0, (void*)str_01039350, 0,
-    0, (void*)str_01044bb8, (void*)4, (void*)1,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_01044be4,
-    (void*)1, 0, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044bcc, (void*)1, 0,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_01044bcc,
-    (void*)1, 0, (void*)str_01044bcc, (void*)1,
-    0, (void*)str_01044bcc, (void*)1, 0,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044bcc, (void*)1,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044bcc,
-    (void*)1, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044bcc, (void*)1, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044ba4, (void*)2,
-    (void*)1, (void*)str_01044ba4, (void*)2, (void*)1,
-    (void*)str_01044ba4, (void*)2, (void*)1, (void*)str_01044ba4,
-    (void*)2, (void*)1, (void*)str_01044ba4, (void*)2,
-    (void*)1, (void*)str_01044ba4, (void*)2, (void*)1,
-    (void*)str_01044ba4, (void*)2, (void*)1, (void*)str_01044b98,
-    (void*)3, 0, (void*)str_01044b98, (void*)50,
-    0, (void*)str_01044b98, (void*)50, (void*)1,
-    (void*)str_01044b98, (void*)53, 0, (void*)str_01044b98,
-    (void*)21, 0, (void*)str_01044b98, (void*)21,
-    (void*)1, (void*)str_01044bb8, (void*)4, 0,
-    (void*)str_01044bb8, (void*)4, (void*)1, (void*)str_01044bb8,
-    (void*)4, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044bb8, (void*)4, 0,
-    (void*)str_01044ba4, (void*)2, (void*)1, (void*)str_01044ba4,
-    (void*)2, (void*)1, (void*)str_01044ba4, (void*)2,
-    (void*)1, (void*)str_01044bb8, (void*)4, 0,
-    (void*)str_01039350, 0, 0, (void*)str_01039350,
-    0, 0, (void*)&DAT_010294a4, (void*)20,
-    0, (void*)str_01044b98, (void*)3, 0,
-    (void*)str_01044b90, (void*)1, 0, (void*)str_01044b98,
-    (void*)50, 0, (void*)str_01044b90, (void*)1,
-    0, (void*)str_01044b80, (void*)1, (void*)1,
-    (void*)str_01044b98, (void*)3, 0, (void*)str_01044b90,
-    (void*)1, 0, (void*)str_01044b70, (void*)2,
-    0, (void*)str_01044b80, (void*)1, (void*)1,
-    (void*)str_01044b98, (void*)3, 0, (void*)str_01044b68,
-    (void*)1, (void*)1, (void*)str_01044b98, (void*)3,
-    0, (void*)str_01044b68, (void*)1, (void*)1,
-    (void*)str_01044b5c, (void*)1, (void*)1, (void*)str_01044b98,
-    (void*)21, 0, (void*)str_01044b90, (void*)1,
-    (void*)1, (void*)str_01044b50, (void*)1, (void*)1,
-    (void*)&DAT_01044b44, (void*)1, (void*)1, (void*)str_01044b98,
-    (void*)21, 0, (void*)str_01044b34, (void*)1,
-    (void*)1, (void*)str_01044b28, (void*)47, (void*)1,
-    (void*)str_01044b98, (void*)21, 0, (void*)str_01044b70,
-    (void*)2, 0, (void*)str_01044b90, (void*)1,
-    (void*)1, (void*)str_01044b50, (void*)1, (void*)1,
-    (void*)&DAT_01044b44, (void*)1, (void*)1, (void*)&DAT_01044b20,
-    (void*)8, 0, (void*)&DAT_01044b20, (void*)8,
-    0, (void*)str_01044b18, (void*)1, 0,
-    (void*)&DAT_01044b20, (void*)8, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044b0c, (void*)5,
-    0, (void*)str_01044b0c, (void*)5, 0,
-    (void*)str_01044b04, (void*)1, 0, (void*)str_01044b0c,
-    (void*)5, 0, (void*)str_01044b04, (void*)2,
-    0, (void*)str_01044af4, (void*)10, (void*)1,
-    (void*)str_01044af4, (void*)10, 0, (void*)&DAT_01044aec,
-    (void*)1, 0, (void*)str_01044af4, (void*)10,
-    0, (void*)str_01044bcc, (void*)1, 0,
-    (void*)&DAT_01044aec, (void*)1, 0, (void*)&DAT_0103b178,
-    (void*)6, 0, (void*)&DAT_0103b178, (void*)6,
-    0, (void*)str_01044ae4, (void*)13, 0,
-    (void*)&DAT_0103b178, (void*)6, 0, (void*)str_01044ae4,
-    (void*)13, (void*)1, (void*)&DAT_0103b178, (void*)6,
-    0, (void*)&DAT_01044adc, (void*)1, 0,
-    (void*)str_01044ad0, (void*)7, 0, (void*)str_01044ac4,
-    (void*)11, 0, (void*)str_01044bb8, (void*)4,
-    0, (void*)str_01044ac4, (void*)11, 0,
-    (void*)str_01044ae4, (void*)13, 0, (void*)str_0101fec4,
-    (void*)12, 0, (void*)str_0101fec4, (void*)12,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_0101fec4, (void*)12, 0, (void*)str_01044bb8,
-    (void*)4, 0, (void*)g_011d3054_arg1, (void*)54,
-    0, (void*)str_01044bb8, (void*)4, 0,
-    (void*)str_01044aac, (void*)22, 0, (void*)str_01044aa0,
-    (void*)51, 0, (void*)str_01044a94, (void*)52,
-    0, (void*)str_0101fe68, (void*)14, 0,
-    (void*)str_0101fe68, (void*)14, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_0101fe68, (void*)14,
-    0, (void*)str_01044a84, (void*)1, 0,
-    (void*)str_0101fe68, (void*)14, 0, (void*)str_01044a84,
-    (void*)1, 0, (void*)&DAT_01044a7c, (void*)1,
-    0, (void*)str_0101fe68, (void*)14, 0,
-    (void*)str_01044a74, (void*)23, 0, (void*)str_0101fed4,
-    (void*)9, 0, (void*)str_0101fed4, (void*)9,
-    0, (void*)str_01044bb8, (void*)4, 0,
-    (void*)str_0101fed4, (void*)9, 0, (void*)str_01044b68,
-    (void*)1, 0, (void*)str_0101fed4, (void*)9,
-    0, (void*)str_0101fe18, (void*)43, 0,
-    (void*)&DAT_0101feec, (void*)16, 0, (void*)str_0101fecc,
-    (void*)17, 0, (void*)str_0101fecc, (void*)17,
-    0, (void*)&DAT_01044adc, (void*)1, 0,
-    (void*)str_0101fecc, (void*)17, 0, (void*)&DAT_0103b178,
-    (void*)6, 0, (void*)str_0101fecc, (void*)17,
-    0, (void*)str_0101fecc, (void*)17, 0,
-    (void*)str_0101fecc, (void*)17, 0, (void*)str_0101fecc,
-    (void*)17, 0, (void*)&DAT_01044adc, (void*)1,
-    0, (void*)str_0101febc, (void*)19, 0,
-    (void*)&DAT_0101fef4, (void*)15, 0, (void*)&g_011d1f38_arg1,
-    (void*)18, 0, (void*)&g_011d1f38_arg1, (void*)18,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_0101fe68, (void*)14, 0, (void*)str_01044aac,
-    (void*)22, 0, (void*)str_01044a64, (void*)24,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044a58, (void*)25, 0, (void*)str_01044a58,
-    (void*)25, 0, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044a50, (void*)21, 0,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_01044a38,
-    (void*)26, (void*)1, (void*)str_01044a24, (void*)6,
-    (void*)1, (void*)str_01044a18, 0, 0,
-    (void*)str_01044a10, (void*)1, (void*)1, (void*)str_01044a00,
-    (void*)1, (void*)1, (void*)str_010449f4, (void*)28,
-    0, (void*)str_010449e8, (void*)6, 0,
-    (void*)str_010449e0, (void*)6, 0, (void*)&DAT_010449dc,
-    (void*)2, 0, (void*)&DAT_01017b68, (void*)2,
-    0, (void*)data_010449d8, (void*)2, 0,
-    (void*)&DAT_010449cc, (void*)2, 0, (void*)str_010449c0,
-    (void*)27, 0, (void*)&DAT_010449dc, (void*)2,
-    0, (void*)&DAT_01017b68, (void*)2, 0,
-    (void*)data_010449d8, (void*)2, 0, (void*)&DAT_010449cc,
-    (void*)2, 0, (void*)str_010449b0, (void*)9,
-    0, (void*)&DAT_0103b178, (void*)6, 0,
-    (void*)str_01044998, (void*)28, (void*)1, (void*)str_0104498c,
-    (void*)27, 0, (void*)str_01044984, (void*)1,
-    0, (void*)str_0104497c, (void*)1, 0,
-    (void*)str_01029368, (void*)29, 0, (void*)str_01044964,
-    (void*)30, (void*)1, (void*)str_0104494c, (void*)31,
-    (void*)1, (void*)str_0104493c, (void*)31, 0,
-    (void*)str_01044a38, (void*)26, (void*)1, (void*)str_01044920,
-    (void*)1, (void*)1, (void*)str_01044a38, (void*)26,
-    (void*)1, (void*)str_01044920, (void*)1, (void*)1,
-    (void*)str_01044904, (void*)1, (void*)1, (void*)str_010448f4,
-    (void*)9, (void*)1, (void*)str_010448d4, (void*)4,
-    (void*)1, (void*)str_010448c8, (void*)32, 0,
-    (void*)str_010448bc, (void*)33, 0, (void*)str_010448bc,
-    (void*)33, 0, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044ae4, (void*)13, 0,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044a58,
-    (void*)25, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)&DAT_0103b178, (void*)6, 0, (void*)str_01044ae4,
-    (void*)13, 0, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_010448ac, (void*)35, (void*)1, (void*)str_0101fed4,
-    (void*)9, 0, (void*)str_010448ac, (void*)35,
-    (void*)1, (void*)str_0101fed4, (void*)9, 0,
-    (void*)str_01029310, (void*)49, 0, (void*)str_0104493c,
-    (void*)31, 0, (void*)str_0104489c, (void*)2,
-    (void*)1, (void*)str_01044888, (void*)36, 0,
-    (void*)str_0104489c, (void*)2, (void*)1, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)&DAT_010449dc,
-    (void*)2, 0, (void*)&DAT_01017b68, (void*)2,
-    0, (void*)data_010449d8, (void*)2, 0,
-    (void*)str_01044860, 0, (void*)1, (void*)str_0104484c,
-    (void*)1, (void*)1, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01044c74, (void*)2, 0, (void*)str_01044c74,
-    (void*)2, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044bd4, (void*)2, (void*)1,
-    (void*)str_01044c74, (void*)2, 0, (void*)&data_01044884,
-    (void*)1, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)str_01044874, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044bcc, (void*)1,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_0104498c, (void*)27,
-    0, (void*)str_01044834, (void*)32, (void*)1,
-    (void*)str_01044824, (void*)4, 0, (void*)str_01044ae4,
-    (void*)13, (void*)1, (void*)str_01044824, (void*)4,
-    (void*)1, (void*)str_01044824, (void*)4, (void*)1,
-    (void*)str_01044be4, (void*)1, (void*)1, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_01044824, (void*)4,
-    0, (void*)str_01044824, (void*)4, (void*)1,
-    (void*)str_010293e8, (void*)37, 0, (void*)str_010293f4,
-    (void*)38, 0, (void*)str_01039350, 0,
-    0, (void*)str_010293e0, (void*)39, 0,
-    (void*)&data_01044820, (void*)1, (void*)1, (void*)&DAT_0103b178,
-    (void*)6, 0, (void*)&DAT_0103b178, (void*)6,
-    0, (void*)str_01044c74, (void*)2, 0,
-    (void*)str_01029354, (void*)40, 0, (void*)str_01044a24,
-    (void*)6, (void*)1, (void*)str_01044be4, (void*)1,
-    (void*)1, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01044bb8, (void*)4, 0, (void*)str_01044bcc,
-    (void*)1, 0, (void*)str_0104480c, (void*)41,
-    0, (void*)str_0104480c, (void*)41, 0,
-    (void*)str_01044bcc, (void*)1, 0, (void*)str_010447f4,
-    (void*)42, 0, (void*)str_01044ba4, (void*)2,
-    (void*)1, (void*)str_010447e8, (void*)44, 0,
-    (void*)str_010447d8, (void*)45, (void*)1, (void*)str_0101fe18,
-    (void*)43, (void*)1, (void*)&DAT_01013be8, (void*)21,
-    0, (void*)&DAT_010447cc, (void*)4, 0,
-    (void*)g_011c3658_arg1, (void*)4, 0, (void*)str_010447c0,
-    (void*)1, 0, (void*)str_010447b0, (void*)1,
-    (void*)1, (void*)str_010447a4, (void*)1, (void*)1,
-    (void*)str_01044798, (void*)1, (void*)1, (void*)str_0104478c,
-    (void*)1, (void*)1, (void*)str_0104477c, (void*)4,
-    (void*)1, (void*)str_01044770, (void*)46, 0,
-    (void*)str_01044ae4, (void*)13, (void*)1, (void*)str_0101fecc,
-    (void*)17, 0, (void*)str_0101fecc, (void*)17,
-    0, (void*)str_01044760, (void*)1, (void*)1,
-    (void*)str_01044760, (void*)1, (void*)1, (void*)str_01044750,
-    (void*)47, 0, (void*)str_01044750, (void*)47,
-    0, (void*)str_01044bcc, (void*)1, 0,
-    (void*)str_01044744, (void*)48, 0, (void*)str_01029310,
-    (void*)49, 0, (void*)str_01029310, (void*)49,
-    0, (void*)str_01044be4, (void*)1, (void*)1,
-    (void*)str_01029310, (void*)49, (void*)1, (void*)str_01044a24,
-    (void*)6, (void*)1, (void*)str_01044730, (void*)17,
-    (void*)1, (void*)&DAT_01013be8, (void*)21, 0,
-    (void*)str_01044824, (void*)4, 0, (void*)str_01044724,
-    (void*)1, 0, (void*)str_01044724, (void*)1,
-    (void*)1, (void*)str_01044714, (void*)55, 0,
-    (void*)str_01044bb8, (void*)4, 0, (void*)str_01044be4,
-    (void*)1, (void*)1, (void*)str_010447f4, (void*)42,
-    0, (void*)str_010293e8, (void*)37, 0,
-    (void*)str_01044708, (void*)61, 0, (void*)str_010446f4,
-    (void*)58, 0, (void*)str_010446d8, (void*)56,
-    0, (void*)g_011d2028_arg1, (void*)1, 0,
-    (void*)str_010294f4, (void*)59, 0, (void*)str_010446b0,
-    (void*)57, 0, (void*)g_011d2028_arg1, (void*)1,
-    0, (void*)str_010294c4, (void*)60, 0,
-    (void*)str_010446a4, (void*)3, 0, (void*)g_011d2028_arg1,
-    (void*)1, 0, (void*)str_01044b90, (void*)1,
-    0, (void*)str_01044b70, (void*)2, 0,
-    (void*)str_0104469c, (void*)61, 0, (void*)str_0104469c,
-    (void*)61, 0, (void*)&DAT_01013be8, (void*)21,
-    0, (void*)str_01044690, (void*)1, (void*)1,
-    (void*)g_011d4144_arg1, (void*)62, 0, (void*)&data_01044884,
-    (void*)1, 0, (void*)str_01044c74, (void*)2,
-    0, (void*)g_011d4144_arg1, (void*)62, 0,
-    (void*)&data_01044884, (void*)1, 0, (void*)&data_01044884,
-    (void*)1, 0, (void*)g_011d4144_arg1, (void*)62,
-    0, (void*)&data_01044884, (void*)1, 0,
-    (void*)str_01039350, 0, 0, (void*)&data_01044884,
-    (void*)1, 0, (void*)str_01044a38, (void*)26,
-    (void*)1, (void*)str_01044920, (void*)1, (void*)1,
-    (void*)str_01044904, (void*)1, (void*)1, (void*)str_01044680,
-    (void*)1, (void*)1, (void*)str_01044668, (void*)37,
-    (void*)1, (void*)str_0101fdac, 0, 0,
-    (void*)str_01044660, (void*)1, 0, (void*)str_01044658,
-    (void*)1, 0, (void*)str_01044648, (void*)1,
-    0, (void*)str_01044634, (void*)4, 0,
-    (void*)str_0104469c, (void*)61, (void*)1, (void*)str_0101fd64,
-    (void*)65, 0, (void*)str_0101fdac, (void*)63,
-    0, (void*)str_01044b98, (void*)21, 0,
-    (void*)str_01044b90, (void*)1, (void*)1, (void*)str_01044628,
-    (void*)2, (void*)1, (void*)str_0104461c, (void*)2,
-    (void*)1, (void*)str_0101feb4, (void*)69, 0,
-    (void*)str_01044628, (void*)2, (void*)1, (void*)str_0104461c,
-    (void*)2, (void*)1, (void*)str_01044610, 0,
-    0, (void*)str_01044608, (void*)1, 0,
-    (void*)str_010445f8, (void*)2, 0, (void*)str_0101fdac,
-    (void*)63, 0, (void*)str_01044660, (void*)1,
-    0, (void*)str_01044658, (void*)1, 0,
-    (void*)str_010445e8, (void*)1, 0, (void*)str_0101fdac,
-    (void*)63, 0, (void*)str_010445d8, (void*)1,
-    0, (void*)g_011d2e68_arg1, (void*)68, 0,
-    (void*)str_01044608, (void*)1, 0, (void*)str_010445f8,
+    (void*)69, (void*)256, (void*)str_String, 0,
+    0, (void*)str_StringOptional, 0, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_String,
+    0, 0, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_String, 0, 0,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_String, 0,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_String, 0, (void*)1,
+    (void*)str_String, 0, 0, (void*)str_String,
+    0, 0, (void*)str_String, 0,
+    0, (void*)str_FloatOptional_01044bd4, (void*)2, (void*)1,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_ObjectReferenceID,
+    (void*)4, 0, (void*)str_String, 0,
+    0, (void*)str_ObjectReferenceID, (void*)4, (void*)1,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_IntegerOptional,
+    (void*)1, 0, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_Integer_01044bcc, (void*)1, 0,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_Integer_01044bcc,
+    (void*)1, 0, (void*)str_Integer_01044bcc, (void*)1,
+    0, (void*)str_Integer_01044bcc, (void*)1, 0,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_Integer_01044bcc, (void*)1,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_Integer_01044bcc,
+    (void*)1, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Integer_01044bcc, (void*)1, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_FloatOptional, (void*)2,
+    (void*)1, (void*)str_FloatOptional, (void*)2, (void*)1,
+    (void*)str_FloatOptional, (void*)2, (void*)1, (void*)str_FloatOptional,
+    (void*)2, (void*)1, (void*)str_FloatOptional, (void*)2,
+    (void*)1, (void*)str_FloatOptional, (void*)2, (void*)1,
+    (void*)str_FloatOptional, (void*)2, (void*)1, (void*)str_ObjectID_01044b98,
+    (void*)3, 0, (void*)str_ObjectID_01044b98, (void*)50,
+    0, (void*)str_ObjectID_01044b98, (void*)50, (void*)1,
+    (void*)str_ObjectID_01044b98, (void*)53, 0, (void*)str_ObjectID_01044b98,
+    (void*)21, 0, (void*)str_ObjectID_01044b98, (void*)21,
+    (void*)1, (void*)str_ObjectReferenceID, (void*)4, 0,
+    (void*)str_ObjectReferenceID, (void*)4, (void*)1, (void*)str_ObjectReferenceID,
+    (void*)4, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_ObjectReferenceID, (void*)4, 0,
+    (void*)str_FloatOptional, (void*)2, (void*)1, (void*)str_FloatOptional,
+    (void*)2, (void*)1, (void*)str_FloatOptional, (void*)2,
+    (void*)1, (void*)str_ObjectReferenceID, (void*)4, 0,
+    (void*)str_String, 0, 0, (void*)str_String,
+    0, 0, (void*)&str_Furniture, (void*)20,
+    0, (void*)str_ObjectID_01044b98, (void*)3, 0,
+    (void*)str_Count, (void*)1, 0, (void*)str_ObjectID_01044b98,
+    (void*)50, 0, (void*)str_Count, (void*)1,
+    0, (void*)str_FlagOptional, (void*)1, (void*)1,
+    (void*)str_ObjectID_01044b98, (void*)3, 0, (void*)str_Count,
+    (void*)1, 0, (void*)str_HealthPercent, (void*)2,
+    0, (void*)str_FlagOptional, (void*)1, (void*)1,
+    (void*)str_ObjectID_01044b98, (void*)3, 0, (void*)str_Flag,
+    (void*)1, (void*)1, (void*)str_ObjectID_01044b98, (void*)3,
+    0, (void*)str_Flag, (void*)1, (void*)1,
+    (void*)str_MessageFlag, (void*)1, (void*)1, (void*)str_ObjectID_01044b98,
+    (void*)21, 0, (void*)str_Count, (void*)1,
+    (void*)1, (void*)str_Distance, (void*)1, (void*)1,
+    (void*)&str_Direction, (void*)1, (void*)1, (void*)str_ObjectID_01044b98,
+    (void*)21, 0, (void*)str_LevelModifier, (void*)1,
+    (void*)1, (void*)str_ForcedZone, (void*)47, (void*)1,
+    (void*)str_ObjectID_01044b98, (void*)21, 0, (void*)str_HealthPercent,
+    (void*)2, 0, (void*)str_Count, (void*)1,
+    (void*)1, (void*)str_Distance, (void*)1, (void*)1,
+    (void*)&str_Direction, (void*)1, (void*)1, (void*)&str_Axis,
+    (void*)8, 0, (void*)&str_Axis, (void*)8,
+    0, (void*)str_Speed, (void*)1, 0,
+    (void*)&str_Axis, (void*)8, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_ActorValue, (void*)5,
+    0, (void*)str_ActorValue, (void*)5, 0,
+    (void*)str_Amount, (void*)1, 0, (void*)str_ActorValue,
+    (void*)5, 0, (void*)str_Amount, (void*)2,
+    0, (void*)str_AnimationGroup, (void*)10, (void*)1,
+    (void*)str_AnimationGroup, (void*)10, 0, (void*)&str_Flags,
+    (void*)1, 0, (void*)str_AnimationGroup, (void*)10,
+    0, (void*)str_Integer_01044bcc, (void*)1, 0,
+    (void*)&str_Flags, (void*)1, 0, (void*)&str_Actor,
+    (void*)6, 0, (void*)&str_Actor, (void*)6,
+    0, (void*)str_Topic, (void*)13, 0,
+    (void*)&str_Actor, (void*)6, 0, (void*)str_Topic,
+    (void*)13, (void*)1, (void*)&str_Actor, (void*)6,
+    0, (void*)&str_Value, (void*)1, 0,
+    (void*)str_SpellItem, (void*)7, 0, (void*)str_MagicItem,
+    (void*)11, 0, (void*)str_ObjectReferenceID, (void*)4,
+    0, (void*)str_MagicItem, (void*)11, 0,
+    (void*)str_Topic, (void*)13, 0, (void*)str_Sound,
+    (void*)12, 0, (void*)str_Sound, (void*)12,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_Sound, (void*)12, 0, (void*)str_ObjectReferenceID,
+    (void*)4, 0, (void*)sMusicVolume_default, (void*)54,
+    0, (void*)str_ObjectReferenceID, (void*)4, 0,
+    (void*)str_VariableName, (void*)22, 0, (void*)str_Alignment,
+    (void*)51, 0, (void*)str_EquipType, (void*)52,
+    0, (void*)str_Quest, (void*)14, 0,
+    (void*)str_Quest, (void*)14, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Quest, (void*)14,
+    0, (void*)str_ObjectiveIndex, (void*)1, 0,
+    (void*)str_Quest, (void*)14, 0, (void*)str_ObjectiveIndex,
+    (void*)1, 0, (void*)&str_State, (void*)1,
+    0, (void*)str_Quest, (void*)14, 0,
+    (void*)str_Stage, (void*)23, 0, (void*)str_Cell,
+    (void*)9, 0, (void*)str_Cell, (void*)9,
+    0, (void*)str_ObjectReferenceID, (void*)4, 0,
+    (void*)str_Cell, (void*)9, 0, (void*)str_Flag,
+    (void*)1, 0, (void*)str_Cell, (void*)9,
+    0, (void*)str_ImageSpace, (void*)43, 0,
+    (void*)&str_Class, (void*)16, 0, (void*)str_Faction,
+    (void*)17, 0, (void*)str_Faction, (void*)17,
+    0, (void*)&str_Value, (void*)1, 0,
+    (void*)str_Faction, (void*)17, 0, (void*)&str_Actor,
+    (void*)6, 0, (void*)str_Faction, (void*)17,
+    0, (void*)str_Faction, (void*)17, 0,
+    (void*)str_Faction, (void*)17, 0, (void*)str_Faction,
+    (void*)17, 0, (void*)&str_Value, (void*)1,
+    0, (void*)str_Global, (void*)19, 0,
+    (void*)&str_Race, (void*)15, 0, (void*)&sRSMSex_default,
+    (void*)18, 0, (void*)&sRSMSex_default, (void*)18,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_Quest, (void*)14, 0, (void*)str_VariableName,
+    (void*)22, 0, (void*)str_MapMarker, (void*)24,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_ActorBase, (void*)25, 0, (void*)str_ActorBase,
+    (void*)25, 0, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_Object, (void*)21, 0,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_ContainerOptional,
+    (void*)26, (void*)1, (void*)str_ActorOptional, (void*)6,
+    (void*)1, (void*)str_Filename, 0, 0,
+    (void*)str_Emotion, (void*)1, (void*)1, (void*)str_EmotionValue,
+    (void*)1, (void*)1, (void*)str_CrimeType, (void*)28,
+    0, (void*)str_Criminal, (void*)6, 0,
+    (void*)str_Victim, (void*)6, 0, (void*)&kDataBlock_010449dc,
+    (void*)2, 0, (void*)&g_szRestrictionFlagClearText, (void*)2,
+    0, (void*)kDataBlock_010449d8, (void*)2, 0,
+    (void*)&str_Rotation, (void*)2, 0, (void*)str_Worldspace,
+    (void*)27, 0, (void*)&kDataBlock_010449dc, (void*)2,
+    0, (void*)&g_szRestrictionFlagClearText, (void*)2, 0,
+    (void*)kDataBlock_010449d8, (void*)2, 0, (void*)&str_Rotation,
+    (void*)2, 0, (void*)str_InteriorCell, (void*)9,
+    0, (void*)&str_Actor, (void*)6, 0,
+    (void*)str_CrimeTypeOptional, (void*)28, (void*)1, (void*)str_WorldSpace_0104498c,
+    (void*)27, 0, (void*)str_CellX, (void*)1,
+    0, (void*)str_CellY, (void*)1, 0,
+    (void*)str_Package, (void*)29, 0, (void*)str_CombatStyleOptional,
+    (void*)30, (void*)1, (void*)str_MagicEffectOptional, (void*)31,
+    (void*)1, (void*)str_MagicEffect, (void*)31, 0,
+    (void*)str_ContainerOptional, (void*)26, (void*)1, (void*)str_OwnershipAddedOptional,
+    (void*)1, (void*)1, (void*)str_ContainerOptional, (void*)26,
+    (void*)1, (void*)str_OwnershipAddedOptional, (void*)1, (void*)1,
+    (void*)str_NoMessageFlagOptional, (void*)1, (void*)1, (void*)str_CellOptional,
+    (void*)9, (void*)1, (void*)str_ObjectReferenceIDOptional, (void*)4,
+    (void*)1, (void*)str_FormType, (void*)32, 0,
+    (void*)str_WeatherID, (void*)33, 0, (void*)str_WeatherID,
+    (void*)33, 0, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_Topic, (void*)13, 0,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_ActorBase,
+    (void*)25, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)&str_Actor, (void*)6, 0, (void*)str_Topic,
+    (void*)13, 0, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_OwnerOptional, (void*)35, (void*)1, (void*)str_Cell,
+    (void*)9, 0, (void*)str_OwnerOptional, (void*)35,
+    (void*)1, (void*)str_Cell, (void*)9, 0,
+    (void*)str_Message, (void*)49, 0, (void*)str_MagicEffect,
+    (void*)31, 0, (void*)str_TimeOptional, (void*)2,
+    (void*)1, (void*)str_EffectShaderID, (void*)36, 0,
+    (void*)str_TimeOptional, (void*)2, (void*)1, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)&kDataBlock_010449dc,
+    (void*)2, 0, (void*)&g_szRestrictionFlagClearText, (void*)2,
+    0, (void*)kDataBlock_010449d8, (void*)2, 0,
+    (void*)str_NameOptional, 0, (void*)1, (void*)str_ColorOptional,
+    (void*)1, (void*)1, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Float, (void*)2, 0, (void*)str_Float,
+    (void*)2, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_FloatOptional_01044bd4, (void*)2, (void*)1,
+    (void*)str_Float, (void*)2, 0, (void*)&kDataBlock_01044884,
+    (void*)1, 0, (void*)str_Float, (void*)2,
+    0, (void*)str_IntOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_Integer_01044bcc, (void*)1,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_WorldSpace_0104498c, (void*)27,
+    0, (void*)str_FormTypeOPTIONAL, (void*)32, (void*)1,
+    (void*)str_TESObjectREFR, (void*)4, 0, (void*)str_Topic,
+    (void*)13, (void*)1, (void*)str_TESObjectREFR, (void*)4,
+    (void*)1, (void*)str_TESObjectREFR, (void*)4, (void*)1,
+    (void*)str_IntegerOptional, (void*)1, (void*)1, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_TESObjectREFR, (void*)4,
+    0, (void*)str_TESObjectREFR, (void*)4, (void*)1,
+    (void*)str_FormList, (void*)37, 0, (void*)str_MenuIcon,
+    (void*)38, 0, (void*)str_String, 0,
+    0, (void*)str_Perk, (void*)39, 0,
+    (void*)&kDataBlock_01044820, (void*)1, (void*)1, (void*)&str_Actor,
+    (void*)6, 0, (void*)&str_Actor, (void*)6,
+    0, (void*)str_Float, (void*)2, 0,
+    (void*)str_Note, (void*)40, 0, (void*)str_ActorOptional,
+    (void*)6, (void*)1, (void*)str_IntegerOptional, (void*)1,
+    (void*)1, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_ObjectReferenceID, (void*)4, 0, (void*)str_Integer_01044bcc,
+    (void*)1, 0, (void*)str_MiscellaneousStat, (void*)41,
+    0, (void*)str_MiscellaneousStat, (void*)41, 0,
+    (void*)str_Integer_01044bcc, (void*)1, 0, (void*)str_ImagespaceModifierID,
+    (void*)42, 0, (void*)str_FloatOptional, (void*)2,
+    (void*)1, (void*)str_VATSValue, (void*)44, 0,
+    (void*)str_DataOptional, (void*)45, (void*)1, (void*)str_ImageSpace,
+    (void*)43, (void*)1, (void*)&str_Weapon, (void*)21,
+    0, (void*)&str_Location, (void*)4, 0,
+    (void*)sMagicRangeTarget_default, (void*)4, 0, (void*)str_NumAttacks,
+    (void*)1, 0, (void*)str_CrouchToReload, (void*)1,
+    (void*)1, (void*)str_HoldFire, (void*)1, (void*)1,
+    (void*)str_AlwaysHit, (void*)1, (void*)1, (void*)str_DoNoDamage,
+    (void*)1, (void*)1, (void*)str_TargetLocation, (void*)4,
+    (void*)1, (void*)str_VoiceType_01044770, (void*)46, 0,
+    (void*)str_Topic, (void*)13, (void*)1, (void*)str_Faction,
+    (void*)17, 0, (void*)str_Faction, (void*)17,
+    0, (void*)str_ValueOptional, (void*)1, (void*)1,
+    (void*)str_ValueOptional, (void*)1, (void*)1, (void*)str_EncounterZone_01044750,
+    (void*)47, 0, (void*)str_EncounterZone_01044750, (void*)47,
+    0, (void*)str_Integer_01044bcc, (void*)1, 0,
+    (void*)str_IdleForm, (void*)48, 0, (void*)str_Message,
+    (void*)49, 0, (void*)str_Message, (void*)49,
+    0, (void*)str_IntegerOptional, (void*)1, (void*)1,
+    (void*)str_Message, (void*)49, (void*)1, (void*)str_ActorOptional,
+    (void*)6, (void*)1, (void*)str_FactionOptional, (void*)17,
+    (void*)1, (void*)&str_Weapon, (void*)21, 0,
+    (void*)str_TESObjectREFR, (void*)4, 0, (void*)str_Integer,
+    (void*)1, 0, (void*)str_Integer, (void*)1,
+    (void*)1, (void*)str_CriticalStage, (void*)55, 0,
+    (void*)str_ObjectReferenceID, (void*)4, 0, (void*)str_IntegerOptional,
+    (void*)1, (void*)1, (void*)str_ImagespaceModifierID, (void*)42,
+    0, (void*)str_FormList, (void*)37, 0,
+    (void*)str_AnyForm, (void*)61, 0, (void*)str_LeveledCharacter_010446f4,
+    (void*)58, 0, (void*)str_NPCOrLeveledCharacter, (void*)56,
+    0, (void*)sMenuDisplayLevelString_default, (void*)1, 0,
+    (void*)str_LeveledCreature, (void*)59, 0, (void*)str_CreatureOrLeveledCreature,
+    (void*)57, 0, (void*)sMenuDisplayLevelString_default, (void*)1,
+    0, (void*)str_LeveledItem, (void*)60, 0,
+    (void*)str_ObjectID, (void*)3, 0, (void*)sMenuDisplayLevelString_default,
+    (void*)1, 0, (void*)str_Count, (void*)1,
+    0, (void*)str_HealthPercent, (void*)2, 0,
+    (void*)str_Form, (void*)61, 0, (void*)str_Form,
+    (void*)61, 0, (void*)&str_Weapon, (void*)21,
+    0, (void*)str_ModSlot, (void*)1, (void*)1,
+    (void*)sReputationButton_default, (void*)62, 0, (void*)&kDataBlock_01044884,
+    (void*)1, 0, (void*)str_Float, (void*)2,
+    0, (void*)sReputationButton_default, (void*)62, 0,
+    (void*)&kDataBlock_01044884, (void*)1, 0, (void*)&kDataBlock_01044884,
+    (void*)1, 0, (void*)sReputationButton_default, (void*)62,
+    0, (void*)&kDataBlock_01044884, (void*)1, 0,
+    (void*)str_String, 0, 0, (void*)&kDataBlock_01044884,
+    (void*)1, 0, (void*)str_ContainerOptional, (void*)26,
+    (void*)1, (void*)str_OwnershipAddedOptional, (void*)1, (void*)1,
+    (void*)str_NoMessageFlagOptional, (void*)1, (void*)1, (void*)str_TypeOptional,
+    (void*)1, (void*)1, (void*)str_HoldoutListOptional, (void*)37,
+    (void*)1, (void*)str_Casino, 0, 0,
+    (void*)str_MinBet, (void*)1, 0, (void*)str_MaxBet,
+    (void*)1, 0, (void*)str_MinWinnings, (void*)1,
+    0, (void*)str_ObjectReference, (void*)4, 0,
+    (void*)str_Form, (void*)61, (void*)1, (void*)str_Challenge,
+    (void*)65, 0, (void*)str_Casino, (void*)63,
+    0, (void*)str_ObjectID_01044b98, (void*)21, 0,
+    (void*)str_Count, (void*)1, (void*)1, (void*)str_MinDistance,
+    (void*)2, (void*)1, (void*)str_MaxDistance, (void*)2,
+    (void*)1, (void*)str_Region, (void*)69, 0,
+    (void*)str_MinDistance, (void*)2, (void*)1, (void*)str_MaxDistance,
+    (void*)2, (void*)1, (void*)str_CaravanDeck, 0,
+    0, (void*)str_AITYPE, (void*)1, 0,
+    (void*)str_BETPERCENTAGE, (void*)2, 0, (void*)str_Casino,
+    (void*)63, 0, (void*)str_MinBet, (void*)1,
+    0, (void*)str_MaxBet, (void*)1, 0,
+    (void*)str_MaxWinnings, (void*)1, 0, (void*)str_Casino,
+    (void*)63, 0, (void*)str_WinningLevel, (void*)1,
+    0, (void*)sCaravanDeckText_default, (void*)68, 0,
+    (void*)str_AITYPE, (void*)1, 0, (void*)str_BETPERCENTAGE,
     (void*)2, 0}; // 0x0118cdd8
-const void* table_0118e2f0[380] = {
-    (void*)str_010445cc, (void*)&DAT_01011584, 0, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005c42a0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010445c0, (void*)&DAT_01011584,
-    (void*)1, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d120,
-    (void*)FUN_005c4240, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010445b4, (void*)&DAT_01011584, (void*)2, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d8d0, (void*)FUN_005ca3f0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010445ac, (void*)&DAT_01011584,
-    (void*)3, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d8c4,
-    (void*)FUN_005ca200, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010445a4, (void*)&DAT_01011584, (void*)4, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d8c4, (void*)FUN_005ca2d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044598, (void*)&DAT_01011584,
-    (void*)5, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d8c4,
-    (void*)FUN_005ca330, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044590, (void*)&DAT_01011584, (void*)6, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d8c4, (void*)FUN_005ca390, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044584, (void*)&DAT_01011584,
-    (void*)7, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118df18,
-    (void*)FUN_005ca950, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104457c, (void*)&DAT_01011584, (void*)8, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d8d0, (void*)FUN_005ca670, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044570, (void*)&DAT_01011584,
-    (void*)9, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d30c,
-    (void*)FUN_005ca6e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044568, (void*)&DAT_01011584, (void*)10, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d8d0, (void*)FUN_005ca800, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104455c, (void*)&DAT_01011584,
-    (void*)11, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d8d0,
-    (void*)FUN_005ca8d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044550, (void*)&DAT_01011584, (void*)12, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005ca930, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044548, (void*)&DAT_01011584,
-    (void*)13, (void*)&DAT_01011584, (void*)1, 0,
-    0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044540, (void*)&DAT_01011584, (void*)14, (void*)&DAT_01011584,
-    (void*)1, 0, 0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044530, (void*)&DAT_01011584,
-    (void*)15, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d9d8,
-    (void*)FUN_005ca9b0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044520, (void*)str_01044510, (void*)16, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d9d8, (void*)FUN_005caa20, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010444fc, (void*)&DAT_01011584,
-    (void*)17, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005c42e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010444e8, (void*)&DAT_01011584, (void*)18, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005c4320, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010444d4, (void*)&DAT_01011584,
-    (void*)19, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005c4360, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010444c4, (void*)&DAT_01011584, (void*)20, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d9d8, (void*)FUN_005caa90, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010444bc, (void*)&DAT_01011584,
-    (void*)21, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005cab00, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010444a8, (void*)&DAT_01011584, (void*)22, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d9f0, (void*)FUN_005cab60, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010444a0, (void*)&DAT_01011584,
-    (void*)23, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d8d0,
-    (void*)FUN_005ca260, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044494, (void*)&DAT_01011584, (void*)24, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d348, (void*)FUN_005cabd0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044484, (void*)&DAT_01011584,
-    (void*)25, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d8d0,
-    (void*)FUN_005ca860, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044474, (void*)&DAT_01011584, (void*)26, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d348, (void*)FUN_005cac40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044464, (void*)&DAT_01011584,
-    (void*)27, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d348,
-    (void*)FUN_005cacb0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044454, (void*)&DAT_01011584, (void*)28, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d324, (void*)FUN_005ca2d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044444, (void*)&DAT_01011584,
-    (void*)29, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d324,
-    (void*)FUN_005ca330, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104443c, (void*)&DAT_01011584, (void*)30, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005cab30, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044434, (void*)&DAT_01011584,
-    (void*)31, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005ca540, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104442c, (void*)&DAT_01011584, (void*)32, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005ca570, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044424, (void*)&DAT_01011584,
-    (void*)33, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005ca5a0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044418, (void*)&DAT_01011584, (void*)34, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005ca5d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010443fc, (void*)&DAT_01011584,
-    (void*)35, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d120,
-    (void*)FUN_005ca600, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010443f4, (void*)&DAT_01011584, (void*)36, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005ca510, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010443e4, (void*)&DAT_01011584,
-    (void*)37, (void*)&DAT_01011584, (void*)1, 0,
-    (void*)FUN_005ca470, (void*)FUN_005b1ba0, 0, 0}; // 0x0118e2f0
-const void* table_0118e8e0[2052] = {
-    (void*)&DAT_010443dc, (void*)data_010443d8, (void*)256, (void*)str_010443b4,
-    (void*)0x10000, (void*)&DAT_0118d27c, (void*)FUN_005c3c90, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010443a8, (void*)&data_010443a4,
-    (void*)257, (void*)str_0104437c, (void*)1, 0,
-    (void*)FUN_005c3450, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104436c, (void*)&data_01044368, (void*)258, (void*)str_01044344,
-    (void*)0x10000, (void*)&DAT_0118d6cc, (void*)FUN_005c3960, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044338, (void*)&data_01044334,
-    (void*)259, (void*)str_01044324, 0, 0,
-    (void*)FUN_005c3bf0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044310, (void*)&data_0104430c, (void*)260, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005b5b90, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010442fc, (void*)&data_010442f8,
-    (void*)261, (void*)str_010442d0, 0, 0,
-    (void*)FUN_005b9520, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010442c4, (void*)&data_010442c0, (void*)262, (void*)&DAT_01011584,
-    (void*)0x10000, (void*)&DAT_0118d8d0, (void*)FUN_005bbf70, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010442a8, (void*)&data_010442a4,
-    (void*)263, (void*)str_01044288, 0, 0,
-    (void*)FUN_005b9220, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044270, (void*)&data_0104426c, (void*)264, (void*)str_01044254,
-    0, 0, (void*)FUN_005b9240, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044244, (void*)&data_01044240,
-    (void*)265, (void*)str_0104421c, 0, 0,
-    (void*)FUN_005b9370, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044210, (void*)&data_0104420c, (void*)266, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005b9540, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010441fc, (void*)&data_010441f8,
-    (void*)267, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005b9720, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010441e8, (void*)&data_010441e4, (void*)268, (void*)str_010441c4,
-    0, 0, (void*)FUN_005b97f0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010441b4, (void*)&data_010441b0,
-    (void*)269, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005b9640, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010441a0, (void*)&data_0104419c, (void*)270, (void*)str_01044178,
-    0, 0, (void*)FUN_005ba760, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104416c, (void*)&data_01044168,
-    (void*)271, (void*)str_01044134, 0, 0,
-    (void*)FUN_005b9490, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044120, (void*)&data_0104411c, (void*)272, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005b9500, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104410c, (void*)&data_01044108,
-    (void*)273, (void*)str_010440a8, 0, 0,
-    (void*)FUN_005ba8f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104410c, (void*)str_0104409c, (void*)274, (void*)str_01044028,
-    0, 0, (void*)FUN_005bac90, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01044010, (void*)&data_0104400c,
-    (void*)275, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005b91b0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01044000, (void*)&data_01043ffc, (void*)276, (void*)str_01043fd8,
-    (void*)1, 0, (void*)FUN_005c3cf0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043fc8, (void*)str_01043fc0,
-    (void*)277, (void*)str_01043f60, 0, 0,
-    (void*)FUN_005c40d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)g_011d2580_arg1, (void*)&DAT_01011584, (void*)278, (void*)str_01043f44,
-    (void*)0x20000, (void*)&DAT_0118d00c, (void*)FUN_005bc950, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043f34, (void*)&data_01043f30,
-    (void*)279, (void*)str_01043f18, (void*)0x10000, (void*)&DAT_0118d120,
-    (void*)FUN_005bcfe0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043f08, (void*)&data_01043f04, (void*)280, (void*)str_01043eec,
-    (void*)0x10000, (void*)&DAT_0118d09c, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043ee0, (void*)str_01043ed8,
-    (void*)281, (void*)str_01043eac, (void*)0x10000, (void*)&DAT_0118d33c,
-    (void*)FUN_005bd410, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043e98, (void*)&g_011d246c_arg1, (void*)282, (void*)str_01043e68,
-    (void*)0x10000, (void*)&DAT_0118d000, (void*)FUN_005bf130, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043e58, (void*)&data_01043e54,
-    (void*)283, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005bb030, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043e3c, (void*)str_01043e34, (void*)284, (void*)&DAT_01011584,
-    (void*)0x20000, (void*)&DAT_0118dc78, (void*)FUN_005bb390, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043e20, (void*)str_01043e18,
-    (void*)285, (void*)&DAT_01011584, (void*)0x40000, (void*)&DAT_0118d2c4,
-    (void*)FUN_005bb4f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043e08, (void*)&data_01043e04, (void*)286, (void*)str_01043df0,
-    (void*)0x20000, (void*)&DAT_0118d234, (void*)FUN_005bb800, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043ddc, (void*)&data_01043dd8,
-    (void*)287, (void*)str_01043dc4, (void*)0x40001, (void*)&DAT_0118d2c4,
-    (void*)FUN_005bb570, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043da4, (void*)&data_01043da0, (void*)288, (void*)str_01043d88,
-    (void*)0x40001, (void*)&DAT_0118d2c4, (void*)FUN_005bb610, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043d70, (void*)&data_01043d6c,
-    (void*)289, (void*)str_01043d50, (void*)0x40001, (void*)&DAT_0118d2c4,
-    (void*)FUN_005bb6c0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043d3c, (void*)&data_01043d38, (void*)290, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005bf860, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043d28, (void*)&data_01043d24,
-    (void*)291, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d000,
-    (void*)FUN_005bd5e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043d14, (void*)str_01043d0c, (void*)292, (void*)&DAT_01011584,
-    (void*)0x20000, (void*)&DAT_0118d0a8, (void*)FUN_005beb00, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043cfc, (void*)str_01043cf4,
-    (void*)293, (void*)str_01043cd8, (void*)0x20000, (void*)&DAT_0118d0a8,
-    (void*)FUN_005bee90, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043cc8, (void*)str_01043cc0, (void*)294, (void*)str_01043cac,
-    (void*)0x10000, (void*)&DAT_0118d000, (void*)FUN_005becf0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043c98, (void*)&data_01043c94,
-    (void*)295, (void*)&DAT_01011584, (void*)0x20000, (void*)&DAT_0118d1bc,
-    (void*)FUN_005bd660, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043c84, (void*)&data_01043c80, (void*)296, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043c6c, (void*)str_01043c64,
-    (void*)297, (void*)str_01043c30, (void*)0x30001, (void*)&DAT_0118d1d4,
-    (void*)FUN_005c25f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043c28, (void*)&DAT_01011584, (void*)298, (void*)str_01043c08,
-    (void*)0x20000, (void*)&DAT_0118d1bc, (void*)FUN_005bf8d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043bfc, (void*)&DAT_01011584,
-    (void*)299, (void*)str_01043be0, (void*)0x10000, (void*)&DAT_0118d27c,
-    (void*)FUN_005bf9e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043bcc, (void*)&data_01043bc8, (void*)300, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005bf880, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043bb4, (void*)str_01043bac,
-    (void*)301, (void*)&DAT_01011584, (void*)0x40000, (void*)&DAT_0118d24c,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043b9c, (void*)str_01043b94, (void*)302, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005bbda0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043b80, (void*)str_01043b70,
-    (void*)303, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005bc3b0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043b5c, (void*)str_01043b50, (void*)304, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005bc430, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043b38, (void*)str_01043b28,
-    (void*)305, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005bc4a0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043b10, (void*)str_01043b00, (void*)306, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005bc510, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043aec, (void*)str_01043ae4,
-    (void*)307, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005bc580, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043ad8, (void*)&DAT_01011584, (void*)308, (void*)&DAT_01011584,
-    (void*)0x30001, (void*)&DAT_0118d8dc, (void*)FUN_005bc5f0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043acc, (void*)&data_01043ac8,
-    (void*)309, (void*)&DAT_01043a58, (void*)0x10000, (void*)&DAT_0118d000,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043a44, (void*)&data_01043a40, (void*)310, (void*)str_010439e8,
-    (void*)0x10000, (void*)&DAT_0118d108, (void*)FUN_005c5680, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010439d8, (void*)&data_010439d4,
-    (void*)311, (void*)str_010439c0, 0, 0,
-    (void*)FUN_005c57f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010439b8, (void*)str_010439b0, (void*)312, (void*)str_0104398c,
-    0, 0, (void*)FUN_005b6f10, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104397c, (void*)&data_01043978,
-    (void*)313, (void*)str_01043968, 0, 0,
-    (void*)FUN_005b6f80, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043958, (void*)&data_01043954, (void*)314, (void*)str_01043934,
-    0, 0, (void*)FUN_005c5a20, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043924, (void*)str_0104391c,
-    (void*)315, (void*)str_010438fc, 0, 0,
-    (void*)FUN_005b7070, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010438e8, (void*)str_010438e0, (void*)316, (void*)str_010438c4,
-    0, 0, (void*)FUN_005b9100, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010438b4, (void*)&data_010438b0,
-    (void*)317, (void*)str_0104389c, 0, 0,
-    (void*)FUN_005b9170, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104388c, (void*)&data_01043888, (void*)318, (void*)str_01043878,
-    (void*)0x10000, (void*)&DAT_0118d120, (void*)FUN_005cbbb0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043864, (void*)str_0104385c,
-    (void*)319, (void*)str_01043834, (void*)0x10000, (void*)&DAT_0118d6cc,
-    (void*)FUN_005cbdb0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043820, (void*)&data_0104381c, (void*)320, (void*)&DAT_010437c0,
-    (void*)0x10000, (void*)&DAT_0118d09c, (void*)FUN_005c5a70, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010437ac, (void*)&data_010437a8,
-    (void*)321, (void*)str_01043788, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005c6430, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043778, (void*)&data_01043774, (void*)322, (void*)str_0104375c,
-    (void*)0x30000, (void*)&DAT_0118d9b4, (void*)FUN_005bd780, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043750, (void*)&data_0104374c,
-    (void*)323, (void*)str_01043734, 0, 0,
-    (void*)FUN_005b70c0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043724, (void*)str_0104371c, (void*)324, (void*)&DAT_01011584,
-    (void*)0x10001, (void*)&DAT_0118d000, (void*)FUN_005cd4b0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043710, (void*)str_01043708,
-    (void*)325, (void*)str_010436e8, 0, 0,
-    (void*)FUN_005b72f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010436d8, (void*)str_010436d0, (void*)326, (void*)str_010436b4,
-    0, 0, (void*)FUN_005b7420, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010436a8, (void*)&DAT_01011584,
-    (void*)327, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005bfe90, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104369c, (void*)&DAT_01011584, (void*)328, (void*)&DAT_01011584,
-    (void*)0x10000, (void*)&DAT_0118d2a0, (void*)FUN_005b9070, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104368c, (void*)&data_01043688,
-    (void*)329, (void*)str_0104366c, 0, 0,
-    (void*)FUN_005b5bb0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043660, (void*)&data_0104365c, (void*)330, (void*)str_01043648,
-    0, 0, (void*)FUN_005b5cf0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043634, (void*)&data_01043630,
-    (void*)331, (void*)str_01043614, 0, 0,
-    (void*)FUN_005cb8e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)&DAT_01043608, (void*)&DAT_01011584, (void*)332, (void*)str_010435fc,
-    (void*)0x30000, (void*)&DAT_0118d1d4, (void*)FUN_005c0300, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010435f0, (void*)str_010435e8,
-    (void*)333, (void*)str_010435d4, (void*)0x20000, (void*)&DAT_0118d024,
-    (void*)FUN_005c5440, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010435c8, (void*)&DAT_010168f4, (void*)334, (void*)str_010435b4,
-    (void*)0x20000, (void*)&DAT_0118d024, (void*)FUN_005c54d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010435a4, (void*)&data_010435a0,
-    (void*)335, (void*)str_01043558, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005b71b0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043544, (void*)&data_01043540, (void*)336, (void*)str_0104350c,
-    0, 0, (void*)FUN_005b7250, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010434fc, (void*)&data_010434f8,
-    (void*)337, (void*)str_010434c8, 0, 0,
-    (void*)FUN_005b72a0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010434bc, (void*)&DAT_01011584, (void*)338, (void*)str_010434a4,
-    (void*)0x10000, (void*)&DAT_0118d000, (void*)FUN_005b9300, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104348c, (void*)&data_01043488,
-    (void*)339, (void*)str_01043460, 0, 0,
-    (void*)FUN_005b7490, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043448, (void*)&data_01043444, (void*)340, (void*)str_0104341c,
-    0, 0, (void*)FUN_005b7520, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104340c, (void*)&data_01043408,
-    (void*)341, (void*)str_010433e0, 0, 0,
-    (void*)FUN_005b78a0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010433d0, (void*)&data_010433cc, (void*)342, (void*)str_01043398,
-    (void*)0x10000, (void*)&DAT_0118d108, (void*)FUN_005b7b40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043384, (void*)str_01043378,
-    (void*)343, (void*)str_01043330, (void*)0x10000, (void*)&DAT_0118d120,
-    (void*)FUN_005cd330, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104331c, (void*)str_01043314, (void*)344, (void*)str_01043300,
-    0, 0, (void*)FUN_005b5d20, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010432f0, (void*)&DAT_01011584,
-    (void*)345, (void*)str_010432b4, (void*)0x10000, (void*)&DAT_0118d120,
-    (void*)FUN_005b5d40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010432a0, (void*)&data_0104329c, (void*)346, (void*)str_01043270,
-    0, 0, (void*)FUN_005b5da0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043254, (void*)&data_01043250,
-    (void*)347, (void*)str_0104321c, 0, 0,
-    (void*)FUN_005b5db0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104320c, (void*)str_01043204, (void*)348, (void*)str_010431e0,
-    0, 0, (void*)FUN_005b5dd0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010431cc, (void*)&data_010431c8,
-    (void*)349, (void*)str_010431a4, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005b5e20, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043194, (void*)&data_01043190, (void*)350, (void*)str_01043170,
-    (void*)0x10000, (void*)&DAT_0118d09c, (void*)FUN_005b5e60, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043158, (void*)&data_01043154,
-    (void*)351, (void*)str_0104311c, (void*)0x10000, (void*)&DAT_0118d8d0,
-    (void*)FUN_005b98a0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043108, (void*)&data_01043104, (void*)352, (void*)str_010430dc,
-    (void*)0x10000, (void*)&DAT_0118d27c, (void*)FUN_005b9950, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010430c4, (void*)str_010430bc,
-    (void*)353, (void*)str_0104308c, (void*)0x20000, (void*)&DAT_0118dca8,
-    (void*)FUN_005b9b40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01043074, (void*)&data_01043070, (void*)354, (void*)str_01043048,
-    0, 0, (void*)FUN_005ba690, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104302c, (void*)str_01043024,
-    (void*)355, (void*)str_01043000, 0, 0,
-    (void*)FUN_005b9260, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042fec, (void*)str_01042fe4, (void*)356, (void*)str_01042fac,
-    (void*)1, 0, (void*)FUN_005bc310, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042fa0, (void*)&data_01042f9c,
-    (void*)357, (void*)str_01042f7c, (void*)0x20000, (void*)&DAT_0118dc78,
-    (void*)FUN_005c9980, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042f70, (void*)&data_01042f6c, (void*)358, (void*)str_01042f44,
-    (void*)0x60000, (void*)&DAT_0118dc30, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042f38, (void*)&data_01042f34,
-    (void*)359, (void*)str_01042ee8, (void*)1, 0,
-    (void*)FUN_005c9cf0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042ed4, (void*)&data_01042ed0, (void*)360, (void*)str_01042eb0,
-    0, 0, (void*)FUN_005c9a00, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042ea0, (void*)&data_01042e9c,
-    (void*)361, (void*)str_01042e80, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042e74, (void*)&data_01042e70, (void*)362, (void*)str_01042e5c,
-    0, 0, (void*)FUN_005b6d20, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042e44, (void*)&data_01042e40,
-    (void*)363, (void*)str_01042e18, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005b6b50, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042e0c, (void*)&data_01042e08, (void*)364, (void*)str_01042de0,
-    0, 0, (void*)FUN_005b6c90, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042dd0, (void*)str_01042dc8,
-    (void*)365, (void*)str_01042dac, 0, 0,
-    (void*)FUN_005b6c50, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042d9c, (void*)&data_01042d98, (void*)366, (void*)str_01042d78,
-    (void*)0x20000, (void*)&DAT_0118d00c, (void*)FUN_005ba7c0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042d68, (void*)&data_01042d64,
-    (void*)367, (void*)str_01042d44, 0, 0,
-    (void*)FUN_005ba6d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042d34, (void*)&data_01042d30, (void*)368, (void*)str_01042d14,
-    (void*)0x10000, (void*)&DAT_0118d1f8, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042d00, (void*)&data_01042cfc,
-    (void*)369, (void*)str_01042ce4, 0, 0,
-    (void*)FUN_005b5e20, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042cd0, (void*)&data_01042ccc, (void*)370, (void*)str_01042cb0,
-    0, 0, (void*)FUN_005d29d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042c9c, (void*)&data_01042c98,
-    (void*)371, (void*)&DAT_01011584, 0, 0,
-    (void*)FUN_005d2a50, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042c80, (void*)str_01042c78, (void*)372, (void*)str_01042c58,
-    0, 0, (void*)FUN_005b5cc0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042c48, (void*)str_01042c40,
-    (void*)373, (void*)str_01042c28, 0, 0,
-    (void*)FUN_005bc0d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042c18, (void*)&data_01042c14, (void*)374, (void*)str_01042bec,
-    (void*)0x10000, (void*)&DAT_0118d120, (void*)FUN_005bc260, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042bdc, (void*)&data_01042bd8,
-    (void*)375, (void*)str_01042bb8, (void*)0x20000, (void*)&DAT_0118d0c0,
-    (void*)FUN_005d2a80, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042ba4, (void*)str_01042b9c, (void*)376, (void*)str_01042b7c,
-    (void*)0x30000, (void*)&DAT_0118d1d4, (void*)FUN_005d35d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042b6c, (void*)str_01042b64,
-    (void*)377, (void*)str_01042b48, (void*)0x30000, (void*)&DAT_0118d1d4,
-    (void*)FUN_005d3780, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042b30, (void*)str_01042b28, (void*)378, (void*)str_01042b08,
-    (void*)0x30000, (void*)&DAT_0118d1d4, (void*)FUN_005d3930, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042afc, (void*)&data_01042af8,
-    (void*)379, (void*)str_01042ad4, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042ac8, (void*)&data_01042ac4, (void*)380, (void*)str_01042ab0,
-    (void*)0x10000, (void*)&DAT_0118d120, (void*)FUN_005d4190, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042aa0, (void*)&data_01042a9c,
-    (void*)381, (void*)str_01042a88, 0, 0,
-    (void*)FUN_005d41f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042a70, (void*)str_01042a68, (void*)382, (void*)str_01042a50,
-    0, 0, (void*)FUN_005d4280, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042a38, (void*)str_01042a30,
-    (void*)383, (void*)str_010429f8, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005d4400, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010429e8, (void*)str_010429e0, (void*)384, (void*)str_010429c4,
-    0, 0, (void*)FUN_005d4510, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010429ac, (void*)str_010429a4,
-    (void*)385, (void*)str_01042980, 0, 0,
-    (void*)FUN_005d4580, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042974, (void*)&data_01042970, (void*)386, (void*)str_01042958,
-    (void*)0x10000, (void*)&DAT_0118d27c, (void*)FUN_005d4600, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104294c, (void*)&data_01042948,
-    (void*)387, (void*)str_01042928, (void*)0x10000, (void*)&DAT_0118d27c,
-    (void*)FUN_005d4740, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042914, (void*)&data_01042910, (void*)388, (void*)str_010428e8,
-    0, 0, (void*)FUN_005d47c0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010428d4, (void*)&data_010428d0,
-    (void*)389, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005d4870, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010428bc, (void*)str_010428b4, (void*)390, (void*)str_01042894,
-    (void*)0x40000, (void*)&DAT_0118d2c4, (void*)FUN_005bfaf0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042888, (void*)&DAT_01011584,
-    (void*)391, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d000,
-    (void*)FUN_005bfd50, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042874, (void*)str_0104286c, (void*)392, (void*)str_0104283c,
-    (void*)0x20000, (void*)&DAT_0118d2ac, (void*)FUN_005bfbf0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042824, (void*)str_0104281c,
-    (void*)393, (void*)&DAT_01011584, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005d5020, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042808, (void*)str_01042800, (void*)394, (void*)str_010427e0,
-    0, 0, (void*)FUN_005bfd40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010427d0, (void*)&DAT_01011584,
-    (void*)395, (void*)&DAT_01011584, (void*)0x10001, (void*)&DAT_0118d27c,
-    (void*)FUN_005d1290, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010427c0, (void*)&DAT_01011584, (void*)396, (void*)&DAT_01011584,
-    (void*)1, 0, (void*)FUN_005d1340, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01043194, (void*)str_010427b8,
-    (void*)397, (void*)str_01043170, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005b6a30, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010427a8, (void*)&DAT_01011584, (void*)398, (void*)str_01042784,
-    0, 0, (void*)FUN_005c12a0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042778, (void*)&DAT_01011584,
-    (void*)399, (void*)str_01042754, (void*)0x10000, (void*)&DAT_0118d27c,
-    (void*)FUN_005d4660, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104273c, (void*)str_01042734, (void*)400, (void*)str_01042718,
-    (void*)0x10000, (void*)&DAT_0118d27c, (void*)FUN_005b9ea0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042708, (void*)str_01042700,
-    (void*)401, (void*)str_010426d4, 0, 0,
-    (void*)FUN_005b9ea0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010426b8, (void*)str_010426b0, (void*)402, (void*)str_01042690,
-    0, 0, (void*)FUN_005b9ed0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042680, (void*)&data_0104267c,
-    (void*)403, (void*)str_01042660, (void*)0x10000, (void*)&DAT_0118d27c,
-    (void*)FUN_005b9ef0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042650, (void*)str_01042648, (void*)404, (void*)str_01042630,
-    0, 0, (void*)FUN_005b9fe0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042628, (void*)&DAT_01011584,
-    (void*)405, (void*)str_01042608, (void*)0x20001, (void*)&DAT_0118d528,
-    (void*)FUN_005ba5d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010425f8, (void*)&data_010425f4, (void*)406, (void*)str_010425d0,
-    (void*)1, 0, (void*)FUN_005d5720, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010425bc, (void*)&data_010425b8,
-    (void*)407, (void*)str_01042594, (void*)0x20000, (void*)&DAT_0118d0c0,
-    (void*)FUN_005d5780, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042580, (void*)&data_0104257c, (void*)408, (void*)str_01042560,
-    (void*)0x10000, (void*)&DAT_0118d09c, (void*)FUN_005d5850, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104254c, (void*)&data_01042548,
-    (void*)409, (void*)str_01042528, (void*)0x10001, (void*)&DAT_0118d09c,
-    (void*)FUN_005d67f0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_0104250c, (void*)&data_01042508, (void*)410, (void*)str_010424ec,
-    0, 0, (void*)FUN_005bd3c0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010424dc, (void*)&data_010424d8,
-    (void*)411, (void*)str_010424bc, (void*)1, 0,
-    (void*)FUN_005d6d40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010424a4, (void*)&data_010424a0, (void*)412, (void*)str_01042480,
-    0, 0, (void*)FUN_005d74d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_0104246c, (void*)&data_01042468,
-    (void*)413, (void*)str_01042408, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005d7610, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010423f0, (void*)&data_010423ec, (void*)414, (void*)str_010423d4,
-    0, 0, (void*)FUN_005d7850, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010423b4, (void*)str_010423ac,
-    (void*)415, (void*)str_0104237c, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005d78c0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042368, (void*)str_01042360, (void*)416, (void*)str_01042344,
-    (void*)0x10000, (void*)&DAT_0118d27c, (void*)FUN_005bb870, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042334, (void*)&data_01042330,
-    (void*)417, (void*)str_0104230c, (void*)1, 0,
-    (void*)FUN_005d4480, (void*)FUN_005b1ba0, 0, (void*)256,
-    (void*)str_010422fc, (void*)&data_010422f8, (void*)418, (void*)str_010422d0,
-    (void*)0x20000, (void*)&DAT_0118d2ac, (void*)FUN_005bb8c0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010422bc, (void*)&data_010422b8,
-    (void*)419, (void*)str_0104227c, (void*)0x50000, (void*)&DAT_0118dbf4,
-    (void*)FUN_005d8420, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042264, (void*)&data_01042260, (void*)420, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005d8570, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042248, (void*)&data_01042244,
-    (void*)421, (void*)str_01042218, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, (void*)256,
-    (void*)str_01042208, (void*)str_01042200, (void*)422, (void*)str_010421e8,
-    0, 0, (void*)FUN_005ba1a0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010421d8, (void*)str_010421d0,
-    (void*)423, (void*)str_010421b8, 0, 0,
-    (void*)FUN_005ba380, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010421a4, (void*)&data_010421a0, (void*)424, (void*)str_01042184,
-    0, 0, (void*)FUN_005ba560, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042170, (void*)&data_0104216c,
-    (void*)425, (void*)str_01042144, (void*)0x20000, (void*)&DAT_0118d2ac,
-    (void*)FUN_005bb9e0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042130, (void*)str_01042128, (void*)426, (void*)str_010420fc,
-    (void*)0x50000, (void*)&DAT_0118dbb8, (void*)FUN_005bbc50, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010420e8, (void*)str_010420e0,
-    (void*)427, (void*)str_010420b4, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005b6800, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010420a4, (void*)&data_010420a0, (void*)428, (void*)str_0104208c,
-    0, 0, (void*)FUN_005d8660, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042078, (void*)&data_01042074,
-    (void*)429, (void*)str_01042060, 0, 0,
-    (void*)FUN_005d8790, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01042050, (void*)str_01042048, (void*)430, (void*)str_01042028,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01042014, (void*)&data_01042010,
-    (void*)431, (void*)str_01041fe8, 0, 0,
-    (void*)FUN_005d8930, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041fd4, (void*)&data_01041fd0, (void*)432, (void*)str_01041fa4,
-    0, 0, (void*)FUN_005d8b40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041f90, (void*)str_01041f84,
-    (void*)433, (void*)str_01041f4c, (void*)0x10001, (void*)&DAT_0118d540,
-    (void*)FUN_005bd960, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041f3c, (void*)&data_01041f38, (void*)434, (void*)str_01041f20,
-    0, 0, (void*)FUN_005d9160, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041f0c, (void*)str_01041f04,
-    (void*)435, (void*)str_01041edc, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041ecc, (void*)&data_01041ec8, (void*)436, (void*)str_01041ea0,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041e8c, (void*)str_01041e84,
-    (void*)437, (void*)str_01041e50, (void*)0x10000, (void*)&DAT_0118d000,
-    (void*)FUN_005d9170, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041e3c, (void*)str_01041e34, (void*)438, (void*)str_01041e0c,
-    0, 0, (void*)FUN_005d9350, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041df8, (void*)&data_01041df4,
-    (void*)439, (void*)str_01041dd8, (void*)0x20000, (void*)&DAT_0118dcd8,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041dc8, (void*)&data_01041dc4, (void*)440, (void*)str_01041d88,
-    (void*)0x10000, (void*)&DAT_0118d000, (void*)FUN_005cb580, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041d74, (void*)str_01041d6c,
-    (void*)441, (void*)str_01041d4c, (void*)0x40000, (void*)&DAT_0118d2c4,
-    (void*)FUN_005b9c90, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041d38, (void*)&data_01041d34, (void*)442, (void*)str_01041d04,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041cf8, (void*)str_01041cf8,
-    (void*)443, (void*)str_01041cb8, (void*)0x10000, (void*)&DAT_0118d09c,
-    (void*)FUN_005c55d0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041ca8, (void*)&data_01041ca4, (void*)444, (void*)str_01041c88,
-    (void*)0x30000, (void*)&DAT_0118d1d4, (void*)FUN_005db290, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041c74, (void*)str_01041c6c,
-    (void*)445, (void*)str_01041c44, 0, 0,
-    (void*)FUN_005bbc30, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041c34, (void*)&data_01041c30, (void*)446, (void*)str_01041ea0,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041c20, (void*)&data_01041c1c,
-    (void*)447, (void*)str_01041ba8, 0, 0,
-    (void*)FUN_005db6c0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041b9c, (void*)&DAT_01011584, (void*)448, (void*)str_01041b30,
-    (void*)0x10000, (void*)&DAT_0118d108, (void*)FUN_005bc150, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041b1c, (void*)&data_01041b18,
-    (void*)449, (void*)str_01041af0, 0, 0,
-    (void*)FUN_005dc530, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041ad8, (void*)str_01041ad0, (void*)450, (void*)str_01041aa8,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041a8c, (void*)str_01041a84,
-    (void*)451, (void*)str_01041a58, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041a48, (void*)&data_01041a44, (void*)452, (void*)str_01041a24,
-    (void*)0x30000, (void*)&DAT_0118d03c, (void*)FUN_005dc9a0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041a14, (void*)str_01041a0c,
-    (void*)453, (void*)str_010419f8, 0, 0,
-    (void*)FUN_005d4a40, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_010419e0, (void*)&DAT_01011584, (void*)454, (void*)str_01041988,
-    (void*)0x10000, (void*)&DAT_0118d108, (void*)FUN_005de1d0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041974, (void*)&DAT_01011584,
-    (void*)455, (void*)str_01041920, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005de250, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041908, (void*)&DAT_01011584, (void*)456, (void*)str_010418d4,
-    (void*)0x10000, (void*)&DAT_0118d108, (void*)FUN_005de3a0, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_010418b8, (void*)&DAT_01011584,
-    (void*)457, (void*)str_0104187c, (void*)0x10000, (void*)&DAT_0118d108,
-    (void*)FUN_005de420, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041868, (void*)&data_01041864, (void*)458, (void*)&DAT_01011584,
-    0, 0, (void*)FUN_005d4a40, (void*)FUN_005b1ba0,
-    0, 0, (void*)str_01041854, (void*)&DAT_01011584,
-    (void*)459, (void*)str_0104182c, (void*)0x20001, (void*)&DAT_0118e0e0,
-    (void*)FUN_005ddae0, (void*)FUN_005b1ba0, 0, 0,
-    (void*)str_01041814, (void*)&data_01041810, (void*)460, (void*)str_010417e4,
-    0, 0, (void*)FUN_005b9400, (void*)FUN_005b1ba0,
-    0, 0, (void*)&DAT_01020770, (void*)&DAT_01011584}; // 0x0118e8e0
+const void* g_scriptBlocks[380] = {
+    (void*)str_GameMode, (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)Script_GameMode, (void*)StandardCompile,
+    0, 0, (void*)str_MenuMode, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_IntegerOptional_0118d120,
+    (void*)EvaluateParsedScriptFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnActivate, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)2, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ActorOptional_0118d8d0, (void*)EvaluateScriptCall, (void*)StandardCompile,
+    0, 0, (void*)str_OnAdd, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)3, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ContainerOptional_0118d8c4,
+    (void*)OnAddFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnEquip, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)4, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ContainerOptional_0118d8c4, (void*)OnEquipFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnUnequip, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)5, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ContainerOptional_0118d8c4,
+    (void*)OnUnequipFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnDrop, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)6, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ContainerOptional_0118d8c4, (void*)Event_OnDrop, (void*)StandardCompile,
+    0, 0, (void*)str_SayToDone, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)7, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_Topic_0118df18,
+    (void*)OnSayToDoneFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnHit, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)8, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ActorOptional_0118d8d0, (void*)OnHitFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnHitWith, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)9, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ObjectID_0118d30c,
+    (void*)OnHitWithFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnDeath, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)10, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ActorOptional_0118d8d0, (void*)OnDeathFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnMurder, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)11, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ActorOptional_0118d8d0,
+    (void*)OnMurderFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnCombatEnd, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)12, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)OnCombatEndFunction, (void*)StandardCompile,
+    0, 0, (void*)str_Unused, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)13, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    0, (void*)StandardCompile, 0, 0,
+    (void*)str_Unused2, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)14, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, 0, (void*)StandardCompile,
+    0, 0, (void*)str_OnPackageStart, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)15, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_Package_0118d9d8,
+    (void*)OnPackageStartFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnPackageDone, (void*)str_OnPackageEnd, (void*)16, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_Package_0118d9d8, (void*)OnPackageEndFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ScriptEffectStart, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)17, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)Script_ScriptEffectStart, (void*)StandardCompile, 0, 0,
+    (void*)str_ScriptEffectFinish, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)18, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)Script_ScriptEffectFinish, (void*)StandardCompile,
+    0, 0, (void*)str_ScriptEffectUpdate, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)19, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)ScriptEffectUpdateFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnPackageChange, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)20, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_Package_0118d9d8, (void*)OnPackageChangeFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnLoad, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)21, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)OnLoadFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnMagicEffectHit, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)22, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_MagicEffectOptional_0118d9f0, (void*)OnMagicEffectHitFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnSell, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)23, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ActorOptional_0118d8d0,
+    (void*)OnSellFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnTrigger, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)24, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ObjectReferenceID_0118d348, (void*)OnTriggerFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnStartCombat, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)25, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ActorOptional_0118d8d0,
+    (void*)OnStartCombatFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnTriggerEnter, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)26, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ObjectReferenceID_0118d348, (void*)OnTriggerEnterFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnTriggerLeave, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)27, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ObjectReferenceID_0118d348,
+    (void*)OnTriggerLeaveFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnActorEquip, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)28, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_ObjectID_0118d324, (void*)OnEquipFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnActorUnequip, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)29, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_ObjectID_0118d324,
+    (void*)OnUnequipFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnReset, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)30, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)OnResetFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnOpen, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)31, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)OnOpenFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnClose, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)32, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)OnCloseFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnGrab, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)33, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)OnGrabFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnRelease, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)34, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)OnReleaseFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnDestructionStageChange, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)35, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_IntegerOptional_0118d120,
+    (void*)OnDestructionStageChangeFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_OnFire, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)36, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)OnFireFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OnNPCActivate, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)37, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, 0,
+    (void*)Cmd_OnNPCActivate_Execute, (void*)StandardCompile, 0, 0}; // 0x0118e2f0
+const void* g_aConsoleCommands[2052] = {
+    (void*)&str_Show, (void*)kDataBlock_010443d8, (void*)256, (void*)str_ShowGlobalScriptsAndVariables,
+    (void*)0x10000, (void*)&table_Float_0118d27c, (void*)ShowFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ShowVars, (void*)&kDataBlock_010443a4,
+    (void*)257, (void*)str_ShowVariablesOnObjectPlayerSv, (void*)1, 0,
+    (void*)ShowVarsFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowQuestVars, (void*)&kDataBlock_01044368, (void*)258, (void*)str_ShowQuestVariablesSvqQuestID,
+    (void*)0x10000, (void*)&table_Quest_0118d6cc, (void*)ShowQuestVarsFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ShowQuests, (void*)&kDataBlock_01044334,
+    (void*)259, (void*)str_ListQuests, 0, 0,
+    (void*)ShowQuestsFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleCombatStats, (void*)&kDataBlock_0104430c, (void*)260, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)ToggleCombatStatsFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleSafeZone, (void*)&kDataBlock_010442f8,
+    (void*)261, (void*)str_DisplayTheTelevision85SafeZone, 0, 0,
+    (void*)ToggleSafeZoneFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleAI, (void*)&kDataBlock_010442c0, (void*)262, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10000, (void*)&table_ActorOptional_0118d8d0, (void*)ToggleAI, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleCollisionGeometry, (void*)&kDataBlock_010442a4,
+    (void*)263, (void*)str_ShowCollisionGeometry, 0, 0,
+    (void*)Cmd_ToggleCollisionGeometry_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleMaterialGeometry, (void*)&kDataBlock_0104426c, (void*)264, (void*)str_ShowMaterialGeometry,
+    0, 0, (void*)Cmd_ToggleMaterialGeometry_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleBorders, (void*)&kDataBlock_01044240,
+    (void*)265, (void*)str_ShowBorderLinesForEachCell, 0, 0,
+    (void*)ToggleBordersFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleSky, (void*)&kDataBlock_0104420c, (void*)266, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)ToggleSkyFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleLeaves, (void*)&kDataBlock_010441f8,
+    (void*)267, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleLeavesFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleWireframe, (void*)&kDataBlock_010441e4, (void*)268, (void*)str_ShowTheWorldAsWireframe,
+    0, 0, (void*)ToggleWireframeFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleCollision, (void*)&kDataBlock_010441b0,
+    (void*)269, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleCollisionFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleDebugText, (void*)&kDataBlock_0104419c, (void*)270, (void*)str_ShowDebugNumbersOnTheScreen,
+    0, 0, (void*)ToggleDebugTextFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleMenus, (void*)&kDataBlock_01044168,
+    (void*)271, (void*)str_HideAllTheMenusUsedForTakingScreen, 0, 0,
+    (void*)ToggleMenusFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_TogglePrimitives, (void*)&kDataBlock_0104411c, (void*)272, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)TogglePrimitivesFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ShowScenegraph, (void*)&kDataBlock_01044108,
+    (void*)273, (void*)str_CreateAWindowWithTheFullGameScene_010440a8, 0, 0,
+    (void*)Cmd_ShowScenegraph_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowScenegraph, (void*)str_SFSG, (void*)274, (void*)str_CreateAWindowWithTheFullGameScene,
+    0, 0, (void*)ExecuteShowScenegraphCommand, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleMagicStats, (void*)&kDataBlock_0104400c,
+    (void*)275, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleMagicStatsFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowAnim, (void*)&kDataBlock_01043ffc, (void*)276, (void*)str_ShowAnimationAndActorStatus,
+    (void*)1, 0, (void*)ShowAnimFunction, (void*)StandardCompile,
+    0, 0, (void*)str_Show1stPerson, (void*)str_S1ST,
+    (void*)277, (void*)str_ShowThe1stPersonModelFromThe3rd, 0, 0,
+    (void*)Show1stPersonFunction, (void*)StandardCompile, 0, 0,
+    (void*)sHelp_default, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)278, (void*)str_ShowThisHelp,
+    (void*)0x20000, (void*)&table_StringOptional_0118d00c, (void*)HelpFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleNavMesh, (void*)&kDataBlock_01043f30,
+    (void*)279, (void*)str_ToggleBlockedDisplay, (void*)0x10000, (void*)&table_IntegerOptional_0118d120,
+    (void*)Cmd_ToggleNavMesh_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_TogglePathLine, (void*)&kDataBlock_01043f04, (void*)280, (void*)str_TogglePathDisplay,
+    (void*)0x10000, (void*)&table_String_0118d09c, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_PickRefByID, (void*)str_PRID,
+    (void*)281, (void*)str_SelectAReferenceByIdForTheConsole, (void*)0x10000, (void*)&table_ObjectReferenceID_0118d33c,
+    (void*)Cmd_PickRefByID_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetLightingPasses, (void*)&sStatsSLPAbbrev_default, (void*)282, (void*)str_401ValuesAmbDiffTexSpecEx1010,
+    (void*)0x10000, (void*)&table_String_0118d000, (void*)SetLightingPassesFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleLODLand, (void*)&kDataBlock_01043e54,
+    (void*)283, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)ToggleLODLandFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_SetLODObjectDistance, (void*)str_SLOD, (void*)284, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x20000, (void*)&table_Float_0118dc78, (void*)Cmd_SetLODObjectDistance_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetTerminalMenuPos, (void*)str_STMP,
+    (void*)285, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x40000, (void*)&table_FloatOptional_0118d2c4,
+    (void*)Cmd_SetTerminalMenuPos_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_MovePipboyKnob_01043e08, (void*)&kDataBlock_01043e04, (void*)286, (void*)str_MovePipboyKnob,
+    (void*)0x20000, (void*)&table_Integer_0118d234, (void*)Cmd_MovePipboyKnob_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_HighlightBodyPart_01043ddc, (void*)&kDataBlock_01043dd8,
+    (void*)287, (void*)str_HighlightBodyPart, (void*)0x40001, (void*)&table_FloatOptional_0118d2c4,
+    (void*)Cmd_HighlightBodyPart_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_HighlightAdditionalReference, (void*)&kDataBlock_01043da0, (void*)288, (void*)str_HighlightAReference,
+    (void*)0x40001, (void*)&table_FloatOptional_0118d2c4, (void*)Cmd_HighlightAdditionalReference_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_DeactivateAllHighlights, (void*)&kDataBlock_01043d6c,
+    (void*)289, (void*)str_RemoveAllVATSHighlights, (void*)0x40001, (void*)&table_FloatOptional_0118d2c4,
+    (void*)Cmd_DeactivateAllHighlights_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleGrassUpdate, (void*)&kDataBlock_01043d38, (void*)290, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)Cmd_ToggleGrassUpdate_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_CenterOnCell, (void*)&kDataBlock_01043d24,
+    (void*)291, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_String_0118d000,
+    (void*)Cmd_CenterOnCell_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetGameSetting, (void*)str_SetGS, (void*)292, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x20000, (void*)&table_String_0118d0a8, (void*)Cmd_SetGameSetting_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetINISetting, (void*)str_SetINI,
+    (void*)293, (void*)str_SettingCategoryValue, (void*)0x20000, (void*)&table_String_0118d0a8,
+    (void*)Cmd_SetINISetting_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_GetINISetting, (void*)str_GetINI, (void*)294, (void*)str_SettingCategory,
+    (void*)0x10000, (void*)&table_String_0118d000, (void*)Cmd_GetINISetting_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_CenterOnExterior, (void*)&kDataBlock_01043c94,
+    (void*)295, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x20000, (void*)&table_Integer_0118d1bc,
+    (void*)Cmd_CenterOnExterior_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_CalcPathToPoint, (void*)&kDataBlock_01043c80, (void*)296, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_CalcLowPathToPoint, (void*)str_LP2P,
+    (void*)297, (void*)str_IgnoreLocksAllowDisabledDoorsIgnore, (void*)0x30001, (void*)&table_Integer_0118d1d4,
+    (void*)CalcLowPathToPointFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_SetFog, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)298, (void*)str_2FloatsStartAndEndDepths,
+    (void*)0x20000, (void*)&table_Integer_0118d1bc, (void*)Cmd_SetFog_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetClipDist, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)299, (void*)str_FloatNewClipDistance, (void*)0x10000, (void*)&table_Float_0118d27c,
+    (void*)Cmd_SetClipDist_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleShadowVolumes, (void*)&kDataBlock_01043bc8, (void*)300, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)Cmd_ToggleShadowVolumes_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetImageSpaceGlow, (void*)str_SISG,
+    (void*)301, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x40000, (void*)&table_Integer_0118d24c,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleDetection, (void*)str_TDETECT, (void*)302, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)ToggleAiDetection, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleHighProcess, (void*)str_THIGHPROCESS,
+    (void*)303, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleHighProcess, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleLowProcess, (void*)str_TLOWPROCESS, (void*)304, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)ToggleLowProcess, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleMiddleLowProcess, (void*)str_TMLOWPROCESS,
+    (void*)305, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleMiddleLowProcess, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleMiddleHighProcess, (void*)str_TMHIGHPROCESS, (void*)306, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)ToggleMiddleHighProcess, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleAiSchedules, (void*)str_TAIS,
+    (void*)307, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)ToggleAISchedules, (void*)StandardCompile, 0, 0,
+    (void*)str_SpeakSound, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)308, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x30001, (void*)&table_Filename_0118d8dc, (void*)SpeakSoundFunction, (void*)StandardCompile,
+    0, 0, (void*)str_BetaComment, (void*)&kDataBlock_01043ac8,
+    (void*)309, (void*)&str_AddCommentToGeneralSBetaCommentFile, (void*)0x10000, (void*)&table_String_0118d000,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleCellNode, (void*)&kDataBlock_01043a40, (void*)310, (void*)str_Toggle3DForACellChildNode0Actor1,
+    (void*)0x10000, (void*)&table_Integer_0118d108, (void*)ToggleCellNode, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleTrees, (void*)&kDataBlock_010439d4,
+    (void*)311, (void*)str_TurnTreesOnOff, 0, 0,
+    (void*)ToggleTrees, (void*)StandardCompile, 0, 0,
+    (void*)str_Verbose, (void*)str_VERBOSE, (void*)312, (void*)str_ToggleVerboseCombatAIMessages,
+    0, 0, (void*)ToggleVerboseFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleGodMode_0104397c, (void*)&kDataBlock_01043978,
+    (void*)313, (void*)str_ToggleGodMode, 0, 0,
+    (void*)ToggleGodModeFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_RefreshShaders, (void*)&kDataBlock_01043954, (void*)314, (void*)str_ReloadHLSLShadersFromDisk,
+    0, 0, (void*)Cmd_RefreshShaders_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleScripts, (void*)str_TSCR,
+    (void*)315, (void*)str_TurnScriptProcessingOnOff, 0, 0,
+    (void*)ToggleScriptsFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleConversations, (void*)str_TCONV, (void*)316, (void*)str_ToggleConversationStats,
+    0, 0, (void*)ToggleConversationStatsFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleFullHelp_010438b4, (void*)&kDataBlock_010438b0,
+    (void*)317, (void*)str_ToggleFullHelp, 0, 0,
+    (void*)ToggleFullHelp, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowQuestLog_0104388c, (void*)&kDataBlock_01043888, (void*)318, (void*)str_ShowQuestLog,
+    (void*)0x10000, (void*)&table_IntegerOptional_0118d120, (void*)ShowQuestLogFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ShowFullQuestLog, (void*)str_SFQL,
+    (void*)319, (void*)str_ShowAllLogEntriesForASingleQuest, (void*)0x10000, (void*)&table_Quest_0118d6cc,
+    (void*)ShowFullQuestLogFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_DumpTexturePalette, (void*)&kDataBlock_0104381c, (void*)320, (void*)&str_DumpTexturePaletteContentsToFile,
+    (void*)0x10000, (void*)&table_String_0118d09c, (void*)DumpTexturePalette, (void*)StandardCompile,
+    0, 0, (void*)str_DumpModelMap, (void*)&kDataBlock_010437a8,
+    (void*)321, (void*)str_DumpModelMapContentsToFile, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)DumpModelMap, (void*)StandardCompile, 0, 0,
+    (void*)str_CenterOnWorld, (void*)&kDataBlock_01043774, (void*)322, (void*)str_COWWorldname105,
+    (void*)0x30000, (void*)&table_WorldSpace_0118d9b4, (void*)Cmd_CenterOnWorld_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleGrass, (void*)&kDataBlock_0104374c,
+    (void*)323, (void*)str_ToggleGrassDisplay, 0, 0,
+    (void*)ToggleGrassFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_AddFaceAnimNote, (void*)str_AFAN, (void*)324, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10001, (void*)&table_String_0118d000, (void*)AddFaceAnimNoteFunction, (void*)StandardCompile,
+    0, 0, (void*)str_RefreshINI, (void*)str_REFINI,
+    (void*)325, (void*)str_RefreshINISettingsFromFile, 0, 0,
+    (void*)Cmd_RefreshINI_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleEmotions, (void*)str_Temo, (void*)326, (void*)str_ToggleNPCFacialEmotions,
+    0, 0, (void*)ToggleEmotionsFunction, (void*)StandardCompile,
+    0, 0, (void*)str_AddDecal, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)327, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)Cmd_AddDecal_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_TestCode, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)328, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)0x10000, (void*)&table_FloatOptional_0118d2a0, (void*)TestCode, (void*)StandardCompile,
+    0, 0, (void*)str_PlayerSpellBook, (void*)&kDataBlock_01043688,
+    (void*)329, (void*)str_AddAllSpellsToPlayer, 0, 0,
+    (void*)PlayerSpellBook, (void*)StandardCompile, 0, 0,
+    (void*)str_PrintAiList, (void*)&kDataBlock_0104365c, (void*)330, (void*)str_PrintedAiLists,
+    0, 0, (void*)PrintAILists, (void*)StandardCompile,
+    0, 0, (void*)str_ShowQuestTargets, (void*)&kDataBlock_01043630,
+    (void*)331, (void*)str_ShowCurrentQuestTargets, 0, 0,
+    (void*)ShowQuestTargetsFunction, (void*)StandardCompile, 0, 0,
+    (void*)&str_HairTint, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)332, (void*)str_3IntsRGB,
+    (void*)0x30000, (void*)&table_Integer_0118d1d4, (void*)Cmd_HairTint_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SaveGame, (void*)str_Save,
+    (void*)333, (void*)str_SaveGameFilename, (void*)0x20000, (void*)&table_String_0118d024,
+    (void*)Cmd_SaveGame_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_LoadGame, (void*)&str_Load, (void*)334, (void*)str_LoadGameFilename,
+    (void*)0x20000, (void*)&table_String_0118d024, (void*)Cmd_LoadGame_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_TestAllCells, (void*)&kDataBlock_010435a0,
+    (void*)335, (void*)str_TestAllCells0Stop1Start2Interiors3, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)TestAllCellsFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_RenderTestCell, (void*)&kDataBlock_01043540, (void*)336, (void*)str_RunsRenderTestOnPlayerSCurrentParent,
+    0, 0, (void*)Cmd_RenderTestCell_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_RenderTestHere, (void*)&kDataBlock_010434f8,
+    (void*)337, (void*)str_RunsRenderTestOnPlayerSCurrent, 0, 0,
+    (void*)Cmd_RenderTestHere_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SaveWorld, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)338, (void*)str_SaveHkWorldFilename,
+    (void*)0x10000, (void*)&table_String_0118d000, (void*)Cmd_SaveWorld_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ReloadCurrentClimate, (void*)&kDataBlock_01043488,
+    (void*)339, (void*)str_ReloadsValuesFromTheCurrentClimate, 0, 0,
+    (void*)Cmd_ReloadCurrentClimate_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ReloadCurrentWeather, (void*)&kDataBlock_01043444, (void*)340, (void*)str_ReloadsValuesFromTheCurrentWeather,
+    0, 0, (void*)Cmd_ReloadCurrentWeather_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_TestSeenData, (void*)&kDataBlock_01043408,
+    (void*)341, (void*)str_VisuallyDisplaysTheCurrentSeenData, 0, 0,
+    (void*)Cmd_TestSeenData_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_TestLocalMap, (void*)&kDataBlock_010433cc, (void*)342, (void*)str_SimulatesTheLocalMap1Or0ForFOWOnOr,
+    (void*)0x10000, (void*)&table_Integer_0118d108, (void*)Cmd_TestLocalMap_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_MoveToQuestTarget, (void*)str_Movetoqt,
+    (void*)343, (void*)str_MovePlayerToCurrentQuestTarget, (void*)0x10000, (void*)&table_IntegerOptional_0118d120,
+    (void*)MoveToQuestTargetFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_PrintNPCDialog, (void*)str_Pdialog, (void*)344, (void*)str_PrintsNPCDialog,
+    0, 0, (void*)Cmd_PrintNPCDialog_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ShowSubtitle, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)345, (void*)str_ShowAllDialogSubtitles1ShowsAlways0, (void*)0x10000, (void*)&table_IntegerOptional_0118d120,
+    (void*)ExecuteSetParsedBooleanFlag, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowRenderPasses, (void*)&kDataBlock_0104329c, (void*)346, (void*)str_DisplayRenderPassesForTheNextFrame,
+    0, 0, (void*)Cmd_ShowRenderPasses_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_FreezeRenderAccumulation, (void*)&kDataBlock_01043250,
+    (void*)347, (void*)str_OnlyReRenderGeometryVisibleDuring, 0, 0,
+    (void*)FreezeRendererAccumulation, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleOcclusion, (void*)str_Tocc, (void*)348, (void*)str_ToggleOcclusionQueryForGeometry,
+    0, 0, (void*)ToggleOcclusion, (void*)StandardCompile,
+    0, 0, (void*)str_OutputMemContexts, (void*)&kDataBlock_010431c8,
+    (void*)349, (void*)str_OutputMemContextInfoToAFile, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)OutputMemContexts, (void*)StandardCompile, 0, 0,
+    (void*)str_OutputMemStats, (void*)&kDataBlock_01043190, (void*)350, (void*)str_OutputMemStatsInfoToAFile,
+    (void*)0x10000, (void*)&table_String_0118d09c, (void*)Cmd_OutputMemStats_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleDetectionStats, (void*)&kDataBlock_01043154,
+    (void*)351, (void*)str_ShowTheDetectionStatsOfTheCurrent, (void*)0x10000, (void*)&table_ActorOptional_0118d8d0,
+    (void*)ToggleDetectionStats, (void*)StandardCompile, 0, 0,
+    (void*)str_SetTargetRefraction, (void*)&kDataBlock_01043104, (void*)352, (void*)str_SetsTheRefractiveValueOfTheTarget,
+    (void*)0x10000, (void*)&table_Float_0118d27c, (void*)SetTargetRefraction, (void*)StandardCompile,
+    0, 0, (void*)str_SetTargetRefractionFire, (void*)str_Strf,
+    (void*)353, (void*)str_SetsTheRefractiveFireValueOfThe, (void*)0x20000, (void*)&table_Float_0118dca8,
+    (void*)SetTargetRefractionFire, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleRefractionDebug, (void*)&kDataBlock_01043070, (void*)354, (void*)str_TogglesRefractionDebugRenderTexture,
+    0, 0, (void*)Cmd_ToggleRefractionDebug_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleCharControllerShape, (void*)str_TCCS,
+    (void*)355, (void*)str_ToggleCharControllerShapeType, 0, 0,
+    (void*)ExecuteToggleCharControllerShape, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowHeadTrackTarget, (void*)str_SHeadT, (void*)356, (void*)str_ShowTheHeadTrackTargetIfSetFromLook,
+    (void*)1, 0, (void*)ShowHeadTrackTarget, (void*)StandardCompile,
+    0, 0, (void*)str_SetSkyParam, (void*)&kDataBlock_01042f9c,
+    (void*)357, (void*)str_SetsVariousValuesForTheSky, (void*)0x20000, (void*)&table_Float_0118dc78,
+    (void*)SetSkyParamFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_SetHDRParam, (void*)&kDataBlock_01042f6c, (void*)358, (void*)str_SetsVariousValuesForTheHDRShader,
+    (void*)0x60000, (void*)&table_Float_0118dc30, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ShowPivot, (void*)&kDataBlock_01042f34,
+    (void*)359, (void*)str_PutsATemporaryYellowPlusAtThePivot, (void*)1, 0,
+    (void*)Cmd_ShowPivot_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_PrintHDRParam, (void*)&kDataBlock_01042ed0, (void*)360, (void*)str_PrintsCurrentHDRSettings,
+    0, 0, (void*)PrintHDRParamFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleHDRDebug, (void*)&kDataBlock_01042e9c,
+    (void*)361, (void*)str_TogglesHDRDebugTextures, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_RevertWorld, (void*)&kDataBlock_01042e70, (void*)362, (void*)str_RevertTheWorld,
+    0, 0, (void*)Cmd_RevertWorld_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_OutputArchiveProfile, (void*)&kDataBlock_01042e40,
+    (void*)363, (void*)str_OutputArchiveProfileInfoToAFile, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)OutputArchiveProfile, (void*)StandardCompile, 0, 0,
+    (void*)str_QuitGame, (void*)&kDataBlock_01042e08, (void*)364, (void*)str_ExitGameWithoutGoingThroughMenus,
+    0, 0, (void*)QuitGame, (void*)StandardCompile,
+    0, 0, (void*)str_SaveIniFiles, (void*)str_Saveini,
+    (void*)365, (void*)str_WritesAllTheIniFiles, 0, 0,
+    (void*)SaveIniFiles, (void*)StandardCompile, 0, 0,
+    (void*)str_SetDebugText, (void*)&kDataBlock_01042d98, (void*)366, (void*)str_SetsWhichDebugTextIsShown,
+    (void*)0x20000, (void*)&table_StringOptional_0118d00c, (void*)SetDebugTextFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleLiteBrite, (void*)&kDataBlock_01042d64,
+    (void*)367, (void*)str_TogglesLiteBriteRenderMode, 0, 0,
+    (void*)ToggleLiteBriteFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_RunMemoryPass, (void*)&kDataBlock_01042d30, (void*)368, (void*)str_RunsACleanupMemoryPass,
+    (void*)0x10000, (void*)&table_Integer_0118d1f8, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ResetMemContexts, (void*)&kDataBlock_01042cfc,
+    (void*)369, (void*)str_ResetMaxMemContexts, 0, 0,
+    (void*)OutputMemContexts, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleWaterSystem, (void*)&kDataBlock_01042ccc, (void*)370, (void*)str_TogglesTheWaterSystem,
+    0, 0, (void*)ToggleWaterSystem, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleWaterRadius, (void*)&kDataBlock_01042c98,
+    (void*)371, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
+    (void*)Cmd_ToggleWaterRadius_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ShowWhoDetectsPlayer, (void*)str_SWDP, (void*)372, (void*)str_ShowWhoDetectsThePlayer,
+    0, 0, (void*)ShowWhoDetectsPlayer, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleCombatAI, (void*)str_Tcai,
+    (void*)373, (void*)str_TogglesALLCombatAI, 0, 0,
+    (void*)ToggleCombatAI, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleFlyCam, (void*)&kDataBlock_01042c14, (void*)374, (void*)str_TogglesTheFreeFlyCameraUFOCam,
+    (void*)0x10000, (void*)&table_IntegerOptional_0118d120, (void*)Cmd_ToggleFlyCam_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ModWaterShader, (void*)&kDataBlock_01042bd8,
+    (void*)375, (void*)str_ModifiesWaterShaderSettings, (void*)0x20000, (void*)&table_String_0118d0c0,
+    (void*)ModifyWaterShader, (void*)StandardCompile, 0, 0,
+    (void*)str_WaterShallowColor, (void*)str_Shallow, (void*)376, (void*)str_ModifiesWaterShallowColor,
+    (void*)0x30000, (void*)&table_Integer_0118d1d4, (void*)ModifyWaterShaderShallowColor, (void*)StandardCompile,
+    0, 0, (void*)str_WaterDeepColor, (void*)str_Deep,
+    (void*)377, (void*)str_ModifiesWaterDeepColor, (void*)0x30000, (void*)&table_Integer_0118d1d4,
+    (void*)ModifyWaterShaderDeepColor, (void*)StandardCompile, 0, 0,
+    (void*)str_WaterReflectionColor, (void*)str_Refl, (void*)378, (void*)str_ModifiesWaterReflectionColor,
+    (void*)0x30000, (void*)&table_Integer_0118d1d4, (void*)ModifyWaterShaderReflectionColor, (void*)StandardCompile,
+    0, 0, (void*)str_BeginTrace, (void*)&kDataBlock_01042af8,
+    (void*)379, (void*)str_CreatesATraceFileXenonOnly, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_RunCellTest, (void*)&kDataBlock_01042ac4, (void*)380, (void*)str_RunsACellTest,
+    (void*)0x10000, (void*)&table_IntegerOptional_0118d120, (void*)RunCellTest, (void*)StandardCompile,
+    0, 0, (void*)str_StartAllQuests, (void*)&kDataBlock_01042a9c,
+    (void*)381, (void*)str_StartsAllQuests, 0, 0,
+    (void*)StartAllQuests, (void*)StandardCompile, 0, 0,
+    (void*)str_CompleteAllQuestStages, (void*)str_Caqs, (void*)382, (void*)str_SetsAllQuestStages,
+    0, 0, (void*)CompleteAllQuestStages, (void*)StandardCompile,
+    0, 0, (void*)str_FlushNonPersistActors, (void*)str_Flush,
+    (void*)383, (void*)str_DeletesAllTheActorsInHighWhoAreNot, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)FlushPersistantActors, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleFogOfWar, (void*)str_TFOW, (void*)384, (void*)str_TurnsFogOfWarOnOrOff,
+    0, 0, (void*)ToggleFogOfWar, (void*)StandardCompile,
+    0, 0, (void*)str_OutputLocalMapPictures, (void*)str_OLMP,
+    (void*)385, (void*)str_WritesOutTheCurrentLocalMap, 0, 0,
+    (void*)Cmd_OutputLocalMapPictures_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetGamma, (void*)&kDataBlock_01042970, (void*)386, (void*)str_SetsNewGammaRamp,
+    (void*)0x10000, (void*)&table_Float_0118d27c, (void*)Cmd_SetGamma_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_WasteMemory, (void*)&kDataBlock_01042948,
+    (void*)387, (void*)str_AllocatesSomeMemoryInMB, (void*)0x10000, (void*)&table_Float_0118d27c,
+    (void*)Cmd_WasteMemory_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ClearAdaptedLight, (void*)&kDataBlock_01042910, (void*)388, (void*)str_ClearsTheHDRAdaptedLightTexture,
+    0, 0, (void*)Cmd_ClearAdaptedLight_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleCastShadows, (void*)&kDataBlock_010428d0,
+    (void*)389, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)ToggleCastShadows, (void*)StandardCompile, 0, 0,
+    (void*)str_SetHudGlowConstants, (void*)str_Shgc, (void*)390, (void*)str_SetParametersForHUDGlow,
+    (void*)0x40000, (void*)&table_FloatOptional_0118d2c4, (void*)Cmd_SetHudGlowConstants_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_CloseFile, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)391, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_String_0118d000,
+    (void*)ForceCloseFile, (void*)StandardCompile, 0, 0,
+    (void*)str_SetTreeMipmapBias, (void*)str_Stmb, (void*)392, (void*)str_SetMipmapLODBiasValuesForTree,
+    (void*)0x20000, (void*)&table_FloatOptional_0118d2ac, (void*)SetTreeMipmapBias, (void*)StandardCompile,
+    0, 0, (void*)str_SendSherlockDebugText, (void*)str_Ssdt,
+    (void*)393, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)SendSherlockDebugPage, (void*)StandardCompile, 0, 0,
+    (void*)str_DumpMenuPackingInfo, (void*)str_Dpmi, (void*)394, (void*)str_DumpMenuPackingInformation,
+    0, 0, (void*)Cmd_DumpMenuPackingInfo_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_DamageWeapon, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)395, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10001, (void*)&table_Float_0118d27c,
+    (void*)Cmd_DamageWeapon_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_GetWeaponHealth, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)396, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)1, 0, (void*)GetWeaponHealthFunction, (void*)StandardCompile,
+    0, 0, (void*)str_OutputMemStats, (void*)str_Omsfw,
+    (void*)397, (void*)str_OutputMemStatsInfoToAFile, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)OutputMemStatsFullWalk, (void*)StandardCompile, 0, 0,
+    (void*)str_PlayExplosion, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)398, (void*)str_PlaysExplosionSeqInSelectedObj,
+    0, 0, (void*)PlayExplosionFunction, (void*)StandardCompile,
+    0, 0, (void*)str_SetMaxAniso, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)399, (void*)str_SetsDepthOfFieldFocalDistance, (void*)0x10000, (void*)&table_Float_0118d27c,
+    (void*)SetDepthOfField, (void*)StandardCompile, 0, 0,
+    (void*)str_SetDepthOfFieldRange, (void*)str_Sdofr, (void*)400, (void*)str_SetsDepthOfFieldRange,
+    (void*)0x10000, (void*)&table_Float_0118d27c, (void*)SetTargetDOF, (void*)StandardCompile,
+    0, 0, (void*)str_SetTargetDOF, (void*)str_Stdof,
+    (void*)401, (void*)str_SetsTheDepthOfFieldBasedOnTheTarget, 0, 0,
+    (void*)SetTargetDOF, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleFullScreenMotionBlur, (void*)str_Tfsmb, (void*)402, (void*)str_TogglesFullScreenMotionBlur,
+    0, 0, (void*)Cmd_ToggleFullScreenMotionBlur_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetMotionBlur, (void*)&kDataBlock_0104267c,
+    (void*)403, (void*)str_SetTheMotionBlurParams, (void*)0x10000, (void*)&table_Float_0118d27c,
+    (void*)Cmd_SetMotionBlur_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleFootIK, (void*)str_Tfik, (void*)404, (void*)str_TogglesFootIKSystem,
+    0, 0, (void*)ToggleFootIK, (void*)StandardCompile,
+    0, 0, (void*)str_SetVel, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)405, (void*)str_SetsVelocityOnAReference, (void*)0x20001, (void*)&table_Axis_0118d528,
+    (void*)Cmd_SetVel_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_DebugCombatPlan, (void*)&kDataBlock_010425f4, (void*)406, (void*)str_DebugsTheCombatPlanOnAnActor,
+    (void*)1, 0, (void*)DebugCombatPlanFunction, (void*)StandardCompile,
+    0, 0, (void*)str_SetCombatActionCost, (void*)&kDataBlock_010425b8,
+    (void*)407, (void*)str_SetsTheCostOnACombatAction, (void*)0x20000, (void*)&table_String_0118d0c0,
+    (void*)SetCombatActionCostFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleCombatDebug, (void*)&kDataBlock_0104257c, (void*)408, (void*)str_TogglesCombatDebugInfo,
+    (void*)0x10000, (void*)&table_String_0118d09c, (void*)ToggleCombatDebugFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ForceGroupStrategy, (void*)&kDataBlock_01042548,
+    (void*)409, (void*)str_ForcesACombatGroupStrategy, (void*)0x10001, (void*)&table_String_0118d09c,
+    (void*)ForceCombatGroupStrategyFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_TogglePathingInfoFunction, (void*)&kDataBlock_01042508, (void*)410, (void*)str_TogglePathingInformation,
+    0, 0, (void*)TogglePathingInfoFunction, (void*)StandardCompile,
+    0, 0, (void*)str_ShowInventory, (void*)&kDataBlock_010424d8,
+    (void*)411, (void*)str_ShowsReferenceInventory, (void*)1, 0,
+    (void*)ShowInventoryFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ResetPerformanceTimers, (void*)&kDataBlock_010424a0, (void*)412, (void*)str_ResetsThePerformanceTimers,
+    0, 0, (void*)Cmd_ResetPerformanceTimers_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleDebugDecal, (void*)&kDataBlock_01042468,
+    (void*)413, (void*)str_ToggleDebugDisplaysForDecalCreation0, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)ToggleDecalDebug, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleDecalRendering_010423f0, (void*)&kDataBlock_010423ec, (void*)414, (void*)str_ToggleDecalRendering,
+    0, 0, (void*)ToggleDecalRendering, (void*)StandardCompile,
+    0, 0, (void*)str_SetImageSpaceModifiersEnable, (void*)str_Sisme,
+    (void*)415, (void*)str_SetImagespaceModifiersEnable0Off1On, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)Cmd_SetImageSpaceModifiersEnable_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetUFOCamSpeedMult, (void*)str_Sucsm, (void*)416, (void*)str_SetSpeedMultForUFOCam,
+    (void*)0x10000, (void*)&table_Float_0118d27c, (void*)Cmd_SetUFOCamSpeedMult_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_DeleteReference, (void*)&kDataBlock_01042330,
+    (void*)417, (void*)str_DeletesTheSpecifiedObjectRef, (void*)1, 0,
+    (void*)DeleteReference, (void*)StandardCompile, 0, (void*)256,
+    (void*)str_ToggleTestLight, (void*)&kDataBlock_010422f8, (void*)418, (void*)str_ToggleTestLightRadiusMagnitude,
+    (void*)0x20000, (void*)&table_FloatOptional_0118d2ac, (void*)Cmd_ToggleTestLight_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_PlaceLocationMarker, (void*)&kDataBlock_010422b8,
+    (void*)419, (void*)str_PlaceLocationMarkerXYZOptionalName, (void*)0x50000, (void*)&table_Pointers_0118dbf4,
+    (void*)Cmd_PlaceLocationMarker_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ClearLocationMarkers, (void*)&kDataBlock_01042260, (void*)420, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)Cmd_ClearLocationMarkers_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleMultiboundCheck, (void*)&kDataBlock_01042244,
+    (void*)421, (void*)str_ToggleAllMultiboundCheck, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, (void*)256,
+    (void*)str_ToggleGrabIK, (void*)str_Tgik, (void*)422, (void*)str_TogglesGrabIKSystem,
+    0, 0, (void*)ToggleGrabIK, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleLookIK, (void*)str_Tlik,
+    (void*)423, (void*)str_TogglesLookIKSystem, 0, 0,
+    (void*)ToggleLookIK, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleRagdollAnim, (void*)&kDataBlock_010421a0, (void*)424, (void*)str_TogglesRagdollAnimSystem,
+    0, 0, (void*)ToggleRagdollAnim, (void*)StandardCompile,
+    0, 0, (void*)str_AddOcclusionPlane, (void*)&kDataBlock_0104216c,
+    (void*)425, (void*)str_AddOcclusionPlaneXSizeYSize, (void*)0x20000, (void*)&table_FloatOptional_0118d2ac,
+    (void*)Cmd_AddOcclusionPlane_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetGlobalRadialBlur, (void*)str_Sgrb, (void*)426, (void*)str_SetParametersForTheGlobalRadialBlur,
+    (void*)0x50000, (void*)&table_Float_0118dbb8, (void*)SetGlobalRadialBlur, (void*)StandardCompile,
+    0, 0, (void*)str_OutputTextureUseMap, (void*)str_OTUM,
+    (void*)427, (void*)str_WritesOutTextureUseMapDataToFile, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)OutputTextureUseMap, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleVATSLight_010420a4, (void*)&kDataBlock_010420a0, (void*)428, (void*)str_ToggleVATSLight,
+    0, 0, (void*)ToggleVATSLight, (void*)StandardCompile,
+    0, 0, (void*)str_ClearScreenBlood_01042078, (void*)&kDataBlock_01042074,
+    (void*)429, (void*)str_ClearScreenBlood, 0, 0,
+    (void*)Cmd_ClearScreenBlood_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ScreenBloodTest, (void*)str_TsbTEST, (void*)430, (void*)str_ToggleScreenBloodDebugging,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ResetDialogueFlags, (void*)&kDataBlock_01042010,
+    (void*)431, (void*)str_DebugResetsSayOnceTalkedToPcEtc, 0, 0,
+    (void*)Cmd_ResetDialogueFlags_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ResetAllTerminals, (void*)&kDataBlock_01041fd0, (void*)432, (void*)str_DebugResetsAllHackedLockedTerminals,
+    0, 0, (void*)Cmd_ResetAllTerminals_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_GetActorValueInfo, (void*)str_GetAVInfo,
+    (void*)433, (void*)str_GetDetailedAnActorValueInfoPlayer, (void*)0x10001, (void*)&table_ActorValue_0118d540,
+    (void*)GetActorValueInfoFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_CloseAllMenus, (void*)&kDataBlock_01041f38, (void*)434, (void*)str_ClosesAllOpenMenus,
+    0, 0, (void*)Cmd_CloseAllMenus_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleBoundVisGeom, (void*)str_Tbvg,
+    (void*)435, (void*)str_TogglesBoundVisualizationForARef, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_DebugMilesPS3, (void*)&kDataBlock_01041ec8, (void*)436, (void*)str_EnumeratesMilesSamplesAndStreams,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetConsoleOuputFile, (void*)str_Scof,
+    (void*)437, (void*)str_SetsTheGivenFileAsTargetForConsole, (void*)0x10000, (void*)&table_String_0118d000,
+    (void*)SetConsoleOutputFileFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_TestRaceSexTerimnal, (void*)str_Trst, (void*)438, (void*)str_TestRaceSexMenuRenderedTerminal,
+    0, 0, (void*)Cmd_TestRaceSexTerimnal_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_IgnoreRenderPass, (void*)&kDataBlock_01041df4,
+    (void*)439, (void*)str_IgnoreTheGivenRenderpass, (void*)0x20000, (void*)&table_IntegerOptional_0118dcd8,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_PlayVATSCameras, (void*)&kDataBlock_01041dc4, (void*)440, (void*)str_PlayThisSetOfVATSCamerasForTheNext,
+    (void*)0x10000, (void*)&table_String_0118d000, (void*)PlayVATSCamerasFunction, (void*)StandardCompile,
+    0, 0, (void*)str_SetTargetFalloff, (void*)str_Stfo,
+    (void*)441, (void*)str_SetsTheFalloffOfTheTarget, (void*)0x40000, (void*)&table_FloatOptional_0118d2c4,
+    (void*)SetTargetFalloff, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleActorMover, (void*)&kDataBlock_01041d34, (void*)442, (void*)str_TogglesActorMovementThroughPathing,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_CopySaves, (void*)str_CopySaves,
+    (void*)443, (void*)str_CopySaveGamesFromTheHostMachineOrA, (void*)0x10000, (void*)&table_String_0118d09c,
+    (void*)Cmd_CopySaves_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_DrawSkeleton, (void*)&kDataBlock_01041ca4, (void*)444, (void*)str_EnablesSkeletonDrawing,
+    (void*)0x30000, (void*)&table_Integer_0118d1d4, (void*)Cmd_DrawSkeleton_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleEOFImageSpace, (void*)str_Teofis,
+    (void*)445, (void*)str_TogglesEndOfFrameImagespaceEffects, 0, 0,
+    (void*)Cmd_ToggleEOFImageSpace_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ForceFileCache, (void*)&kDataBlock_01041c30, (void*)446, (void*)str_EnumeratesMilesSamplesAndStreams,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_DumpNiUpdates, (void*)&kDataBlock_01041c1c,
+    (void*)447, (void*)str_DumpsTheNextFrameSCallsToNiNode, 0, 0,
+    (void*)Cmd_DumpNiUpdates_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_TestDegrade, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)448, (void*)str_DegradesTheSpecifiedNumberOfMBOf,
+    (void*)0x10000, (void*)&table_Integer_0118d108, (void*)ExecuteParseParametersOnly, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleDepthBias, (void*)&kDataBlock_01041b18,
+    (void*)449, (void*)str_TogglesDepthBiasForDecalsOnOrOff, 0, 0,
+    (void*)ToggleDepthBiasFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleSPURenderBatch, (void*)str_TSPURB, (void*)450, (void*)str_TogglesTheSPURenderBatchOnOrOff,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_ToggleSPUTransformUpdate, (void*)str_TSPUTU,
+    (void*)451, (void*)str_TogglesTheSPUTransformUpdateOnOrOff, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ModifyFaceGen, (void*)&kDataBlock_01041a44, (void*)452, (void*)str_ModifyFaceGenFunctionality,
+    (void*)0x30000, (void*)&table_String_0118d03c, (void*)ModifyFaceGen, (void*)StandardCompile,
+    0, 0, (void*)str_ForceRSXCrash, (void*)str_FRSX,
+    (void*)453, (void*)str_ForcesAnRSXCrash, 0, 0,
+    (void*)Cmd_Default_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetEmitterParticleMax, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)454, (void*)str_SetsTheMaximumNumberOfParticles_01041988,
+    (void*)0x10000, (void*)&table_Integer_0118d108, (void*)Cmd_SetEmitterParticleMax_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_SetMPSParticleMax, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)455, (void*)str_SetsTheMaximumNumberOfParticles, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)Cmd_SetMPSParticleMax_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_SetTaskThreadSleep, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)456, (void*)str_SetsTheTaskThreadSleepValue1To,
+    (void*)0x10000, (void*)&table_Integer_0118d108, (void*)SetTaskThreadSleepFunction, (void*)StandardCompile,
+    0, 0, (void*)str_SetTaskThreadUpdateSleep, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)457, (void*)str_SetsTheTaskThreadUpdateSleepValue1To, (void*)0x10000, (void*)&table_Integer_0118d108,
+    (void*)SetTaskThreadUpdateSleepFunction, (void*)StandardCompile, 0, 0,
+    (void*)str_EvalActorTextures, (void*)&kDataBlock_01041864, (void*)458, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, 0, (void*)Cmd_Default_Execute, (void*)StandardCompile,
+    0, 0, (void*)str_EnableWeaponMod, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)459, (void*)str_ModsTheCurrentWeaponWithTheSlot, (void*)0x20001, (void*)&table_Weapon_0118e0e0,
+    (void*)Cmd_EnableWeaponMod_Execute, (void*)StandardCompile, 0, 0,
+    (void*)str_ToggleProjectileDebug, (void*)&kDataBlock_01041810, (void*)460, (void*)str_ShowDebugLinesShapesForProjectiles,
+    0, 0, (void*)ToggleProjectileDebugFunction, (void*)StandardCompile,
+    0, 0, (void*)&xszSpace, (void*)&g_emptyTopicInfoPrompt_01011584}; // 0x0118e8e0

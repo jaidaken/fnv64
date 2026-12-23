@@ -12,7 +12,7 @@ struct BoundsHalf
     }
 };
 
-void CopyBounds_00cf8690(void* to, const void* from)
+void CopyBounds(void* to, const void* from)
 {
     const BoundsHalf* source = (const BoundsHalf*)from;
     BoundsHalf* target = (BoundsHalf*)to;

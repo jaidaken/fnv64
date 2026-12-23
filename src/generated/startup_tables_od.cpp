@@ -1,221 +1,221 @@
 // Weight tables, vertex declarations, maps and registries of the game. The comment after each definition is the address of its start-up function.
 extern "C" __declspec(dllimport) unsigned long __stdcall GetTickCount();
 struct Vector4 { Vector4(float x_, float y_, float z_, float w_) : x(x_), y(y_), z(z_), w(w_) {} float x; float y; float z; float w; };
-extern const float g_010a578c;
-struct Timer { Timer() { FUN_00aa50f0(GetTickCount()); } void FUN_00aa50f0(unsigned long); int data[4]; };
-Timer g_011f6394; // 0xfb66d0
+extern const float kFloat_1;
+struct Timer { Timer() { BSTimer_Init(GetTickCount()); } void BSTimer_Init(unsigned long); int data[4]; };
+Timer g_timeGlobal_011f6394; // 0xfb66d0
 struct Decl
 {
     __forceinline Decl(unsigned int a, unsigned int b, unsigned int c, unsigned int d) { kind = a; high = b; mid = c; low = d; }
     unsigned int kind : 32; unsigned int low : 20; unsigned int mid : 4; unsigned int high : 8;
 };
-Decl g_011f7250(0, 0, 0, 0); // 0xfb8230
-Decl g_011f727c(0, 0, 0, 0); // 0xfb8400
-Decl g_011f7258(0, 1, 0, 0); // 0xfb82a0
-Decl g_011f7284(0, 1, 0, 0); // 0xfb8470
-Decl g_011f7260(1, 0, 0, 0); // 0xfb8310
-Decl g_011f728c(1, 0, 0, 0); // 0xfb84e0
-Decl g_011f7268(2, 0, 0, 0); // 0xfb8380
-Decl g_011f7294(2, 0, 0, 0); // 0xfb8550
+Decl g_Object_011f7250(0, 0, 0, 0); // 0xfb8230
+Decl g_Object_011f727c(0, 0, 0, 0); // 0xfb8400
+Decl g_Object_011f7258(0, 1, 0, 0); // 0xfb82a0
+Decl g_Object_011f7284(0, 1, 0, 0); // 0xfb8470
+Decl g_Object_011f7260(1, 0, 0, 0); // 0xfb8310
+Decl g_Object_011f728c(1, 0, 0, 0); // 0xfb84e0
+Decl g_Object_011f7268(2, 0, 0, 0); // 0xfb8380
+Decl g_Object_011f7294(2, 0, 0, 0); // 0xfb8550
 struct Empty { Empty() {} int data; };
-Empty g_00fb3240; // 0xfb3240
-void FUN_00aa4d50();
-struct Start { Start() { FUN_00aa4d50(); } int data; };
-Start g_00fb66c0; // 0xfb66c0
-extern "C" double FUN_00eca920(double);
-extern const double g_01011590; extern const double g_010a2f48;
-double g_011f6c80 = -FUN_00eca920(g_01011590 * g_010a2f48) / g_01011590; // 0xfb6bd0
+Empty g_kStartupEmptyObject; // 0xfb3240
+void InitPerformanceFrequency();
+struct Start { Start() { InitPerformanceFrequency(); } int data; };
+Start g_kStartupStartObject; // 0xfb66c0
+extern "C" double ComputeNaturalLog(double);
+extern const double kDouble_2_01011590; extern const double kDouble_3p14159;
+double g_Object_011f6c80 = -ComputeNaturalLog(kDouble_2_01011590 * kDouble_3p14159) / kDouble_2_01011590; // 0xfb6bd0
 struct Node { Node() {} ~Node() {} int item; int next; };
 struct Table
 {
     Table() { count = 0; head.item = 0; head.next = 0; }
-    ~Table() { int a; int b; int c; int d; int e; FUN_004ed900(); }
-    void FUN_004ed900();
+    ~Table() { int a; int b; int c; int d; int e; RemoveAll_004ed900(); }
+    void RemoveAll_004ed900();
     Node head; int count;
 };
-Table g_011f3318; // 0xfb32e0
-Table g_011f3324; // 0xfb3310
-void FUN_00aa10f0(void*);
-struct Base_00a0d710 { Base_00a0d710(int); virtual ~Base_00a0d710() { FUN_00ae91f0(); FUN_00aa10f0(table); } void FUN_00ae91f0(); int size; void* table; int count; };
-struct MapA : Base_00a0d710 { MapA(int n) : Base_00a0d710(n) { int a; int b; int c; } virtual ~MapA() { int a; int b; int c; int d; FUN_00ae91f0(); } };
-MapA g_011f3308(37); // 0xfb32b0
-struct Base_00a0d8e0 { Base_00a0d8e0(int); virtual ~Base_00a0d8e0() { FUN_00ae91f0(); FUN_00aa10f0(table); } void FUN_00ae91f0(); int size; void* table; int count; };
-struct MapB : Base_00a0d8e0 { MapB(int n) : Base_00a0d8e0(n) { int a; int b; int c; } virtual ~MapB() { int a; int b; int c; int d; FUN_00ae91f0(); } };
-MapB g_011f3358(37); // 0xfb33c0
-void FUN_00401030(void*);
-struct Slots { Slots() {} ~Slots() { int a; int b; int c; int d; int e; int f; int g; Free(p); } static void Free(int* old) { FUN_00401030(old); } int* p; };
-struct Vec : Slots { Vec() { int a[38]; FUN_00b17db0(); } ~Vec() { FUN_00b17f50(); } void FUN_00b17db0() throw(); void FUN_00b17f50(); int data[5]; };
-struct Pool { void FUN_00aa4060(void*); };
-extern Pool g_011f6238;
+Table g_kPendingTiles; // 0xfb32e0
+Table g_kRemovedTiles; // 0xfb3310
+void NiFree(void*);
+struct NiTMapBase_NiTPointerAllocator_unsigned_int_int_int_Init_Base { NiTMapBase_NiTPointerAllocator_unsigned_int_int_int_Init_Base(int); virtual ~NiTMapBase_NiTPointerAllocator_unsigned_int_int_int_Init_Base() { ClearAll(); NiFree(table); } void ClearAll(); int size; void* table; int count; };
+struct MapA : NiTMapBase_NiTPointerAllocator_unsigned_int_int_int_Init_Base { MapA(int n) : NiTMapBase_NiTPointerAllocator_unsigned_int_int_int_Init_Base(n) { int a; int b; int c; } virtual ~MapA() { int a; int b; int c; int d; ClearAll(); } };
+MapA g_kTraitToTextMap(37); // 0xfb32b0
+struct ConstructValueReactionMap_Base { ConstructValueReactionMap_Base(int); virtual ~ConstructValueReactionMap_Base() { ClearAll(); NiFree(table); } void ClearAll(); int size; void* table; int count; };
+struct MapB : ConstructValueReactionMap_Base { MapB(int n) : ConstructValueReactionMap_Base(n) { int a; int b; int c; } virtual ~MapB() { int a; int b; int c; int d; ClearAll(); } };
+MapB g_kA0A220Handlers(37); // 0xfb33c0
+void FreeDecompressedBuffer(void*);
+struct Slots { Slots() {} ~Slots() { int a; int b; int c; int d; int e; int f; int g; Free(p); } static void Free(int* old) { FreeDecompressedBuffer(old); } int* p; };
+struct Vec : Slots { Vec() { int a[38]; ConstructEmptyBuffer_Class(); } ~Vec() { Tidy_Class_00b17f50(); } void ConstructEmptyBuffer_Class() throw(); void Tidy_Class_00b17f50(); int data[5]; };
+struct Pool { void Deallocate(void*); };
+extern Pool g_memoryManager_011f6238;
 struct Allocator { ~Allocator() {} };
-struct Registry_ { Registry_() {} ~Registry_() { int a; int b; int c; int d; int e; int f; Nothing(); Free(p); } static void Nothing() {} static void Free(void* const& p_) { Allocator a; Release(p_); } static void Release(void* old) { g_011f6238.FUN_00aa4060(old); } void* p; };
-struct Registry : Registry_ { Registry() { int a[38]; FUN_00b0dce0(); } ~Registry() { FUN_00b0e7f0(); } void FUN_00b0dce0() throw(); void FUN_00b0e7f0(); int data[5]; };
-Registry g_011f8bdc; // 0xfb8740
-Vec g_011f8c68; // 0xfb88c0
-Vec g_011f8c18; // 0xfb88f0
-Vec g_011f8c50; // 0xfb8920
-Vec g_011f8c80; // 0xfb8950
-Vector4 g_012030c8[] = {Vector4(0.400000006f, 0.400000006f, 0.400000006f, 0.100000001f), Vector4(0.0f, 0.800000012f, 0.0f, 0.100000001f), Vector4(0.0f, 0.0f, 0.699999988f, 0.100000001f), Vector4(0.5f, 0.0f, 0.0f, 0.100000001f)}; // 0xfbbcb0
-Vector4 g_01203258[] = {Vector4(1.0f, 1.0f, 1.0f, 1.0f), Vector4(1.0f, 0.0f, 0.0f, 1.0f), Vector4(1.0f, 0.620000005f, 0.159999996f, 1.0f), Vector4(1.0f, 1.0f, 0.0f, 1.0f), Vector4(0.0f, 1.0f, 0.0f, 1.0f), Vector4(0.0f, 0.0f, 1.0f, 1.0f), Vector4(1.0f, 0.0f, 1.0f, 1.0f), Vector4(0.800000012f, 0.300000012f, 0.5f, 1.0f), Vector4(0.5f, 0.5f, 0.5f, 1.0f), Vector4(0.0f, 0.0f, 0.0f, 1.0f)}; // 0xfbc5c0
+struct Registry_ { Registry_() {} ~Registry_() { int a; int b; int c; int d; int e; int f; Nothing(); Free(p); } static void Nothing() {} static void Free(void* const& p_) { Allocator a; Release(p_); } static void Release(void* old) { g_memoryManager_011f6238.Deallocate(old); } void* p; };
+struct Registry : Registry_ { Registry() { int a[38]; ConstructEmptyVector_Class(); } ~Registry() { Clear(); } void ConstructEmptyVector_Class() throw(); void Clear(); int data[5]; };
+Registry g_kTreeRegistry; // 0xfb8740
+Vec g_kBlossomIndexVectorA; // 0xfb88c0
+Vec g_kBlossomIndexVectorB; // 0xfb88f0
+Vec g_kBranchLevelSettingsVector; // 0xfb8920
+Vec g_kPlacedLeafVector; // 0xfb8950
+Vector4 g_Object_012030c8[] = {Vector4(0.400000006f, 0.400000006f, 0.400000006f, 0.100000001f), Vector4(0.0f, 0.800000012f, 0.0f, 0.100000001f), Vector4(0.0f, 0.0f, 0.699999988f, 0.100000001f), Vector4(0.5f, 0.0f, 0.0f, 0.100000001f)}; // 0xfbbcb0
+Vector4 g_akTestObjectColors[] = {Vector4(1.0f, 1.0f, 1.0f, 1.0f), Vector4(1.0f, 0.0f, 0.0f, 1.0f), Vector4(1.0f, 0.620000005f, 0.159999996f, 1.0f), Vector4(1.0f, 1.0f, 0.0f, 1.0f), Vector4(0.0f, 1.0f, 0.0f, 1.0f), Vector4(0.0f, 0.0f, 1.0f, 1.0f), Vector4(1.0f, 0.0f, 1.0f, 1.0f), Vector4(0.800000012f, 0.300000012f, 0.5f, 1.0f), Vector4(0.5f, 0.5f, 0.5f, 1.0f), Vector4(0.0f, 0.0f, 0.0f, 1.0f)}; // 0xfbc5c0
 static const float Unit = 1.0f;
-float g_011f8d98[] = {g_010a578c * 6.0, g_010a578c * -10.0, g_010a578c * 16.0, g_010a578c * -8.0, g_010a578c * 2.0, g_010a578c * -18.0, g_010a578c * -14.0, g_010a578c * 0.0, g_010a578c * -4.0, g_010a578c * 10.0, g_010a578c * -6.0, g_010a578c * 8.0, g_010a578c * 4.0, g_010a578c * -2.0, g_010a578c * 14.0, g_010a578c * -12.0, g_010a578c * 14.0, g_010a578c * -16.0, g_010a578c * 4.0, g_010a578c * -18.0, g_010a578c * 13.0, g_010a578c * 9.0, g_010a578c * 17.0, g_010a578c * -9.0, g_010a578c * 3.0, g_010a578c * -7.0, g_010a578c * -15.0, g_010a578c * 7.0, g_010a578c * -5.0, g_010a578c * 15.0}; // 0xfb8d00
+float g_Object_011f8d98[] = {kFloat_1 * 6.0, kFloat_1 * -10.0, kFloat_1 * 16.0, kFloat_1 * -8.0, kFloat_1 * 2.0, kFloat_1 * -18.0, kFloat_1 * -14.0, kFloat_1 * 0.0, kFloat_1 * -4.0, kFloat_1 * 10.0, kFloat_1 * -6.0, kFloat_1 * 8.0, kFloat_1 * 4.0, kFloat_1 * -2.0, kFloat_1 * 14.0, kFloat_1 * -12.0, kFloat_1 * 14.0, kFloat_1 * -16.0, kFloat_1 * 4.0, kFloat_1 * -18.0, kFloat_1 * 13.0, kFloat_1 * 9.0, kFloat_1 * 17.0, kFloat_1 * -9.0, kFloat_1 * 3.0, kFloat_1 * -7.0, kFloat_1 * -15.0, kFloat_1 * 7.0, kFloat_1 * -5.0, kFloat_1 * 15.0}; // 0xfb8d00
 struct Value { int a; int b; };
 struct Row { const char* name; Value value; unsigned char flag; };
-extern const char s_01041730[];
-extern const char s_01045828[];
-extern const char s_010458fc[];
-extern const char s_01045918[];
-extern const char s_01045930[];
-extern const char s_0104594c[];
-extern const char s_01045964[];
-extern const char s_0104597c[];
-extern const char s_01045990[];
-extern const char s_010459a4[];
-extern const char s_010459c4[];
-extern const char s_010459e4[];
-extern const char s_01045a00[];
-extern const char s_01045a24[];
-extern const char s_01045a44[];
-extern const char s_01045a68[];
-extern const char s_01045a80[];
-extern const char s_01045a9c[];
-extern const char s_01045ac0[];
-extern const char s_01045adc[];
-extern const char s_01045b00[];
-extern const char s_01045b14[];
-extern const char s_01045b30[];
-extern const char s_01045b4c[];
-extern const char s_01045b60[];
-extern const char s_01045b78[];
-extern const char s_01045b88[];
-extern const char s_01045b9c[];
-extern const char s_01045bb0[];
-extern const char s_01045bc4[];
-extern const char s_01045bd4[];
-extern const char s_01045be4[];
-extern const char s_01045c00[];
-extern const char s_01045c14[];
-extern const char s_01045c28[];
-extern const char s_01045c38[];
-extern const char s_01045c4c[];
-extern const char s_01045c60[];
-extern const char s_01045c6c[];
-extern const char s_01045c7c[];
-extern const char s_01045ca0[];
-extern const char s_01045cb8[];
-extern const char s_01045cd0[];
-extern const char s_01045ce8[];
-extern const char s_01045cfc[];
-extern const char s_01045d1c[];
-extern const char s_01045d34[];
-extern const char s_01045d48[];
-extern const char s_01045d5c[];
-extern const char s_01045d78[];
-extern const char s_01045d98[];
-extern const char s_01045db4[];
-extern const char s_01045dcc[];
-extern const char s_01045de4[];
-extern const char s_01045e00[];
-extern const char s_01045e18[];
-extern const char s_01045e28[];
-extern const char s_01045e38[];
-extern const char s_01045e4c[];
-extern const char s_01045e60[];
-extern const char s_01045e74[];
-extern const char s_01045e84[];
-extern const char s_01045ea0[];
-extern const char s_01045eb8[];
-extern const char s_01045ed4[];
-extern const char s_01045ef0[];
-extern const char s_01045f0c[];
-extern const char s_01045f24[];
-extern const char s_01045f3c[];
-extern const char s_01045f50[];
-extern const char s_01045f68[];
-extern const char s_01045f88[];
-extern const char s_01045fa8[];
-extern const char s_01045fcc[];
-extern Value g_01196e94;
-extern Value g_01196e9c;
-extern Value g_01196ea4;
-extern Value g_01196eac;
-extern Value g_01196eb4;
-extern Value g_01196ebc;
-extern Value g_01196ec4;
-extern Value g_01196ecc;
-extern Value g_01196ed4;
-Row g_01196ee0[] = { // 0xf4fa60
-    {s_01045828, g_01196ea4, 0},
-    {s_01045fcc, g_01196ea4, 0},
-    {s_01045fa8, g_01196ea4, 0},
-    {s_01045f88, g_01196e9c, 0},
-    {s_01045f68, g_01196ed4, 0},
-    {s_01045f50, g_01196e9c, 0},
-    {s_01045f3c, g_01196ebc, 0},
-    {s_01045f24, g_01196e9c, 0},
-    {s_01045f0c, g_01196ea4, 0},
-    {s_01045ef0, g_01196e94, 0},
-    {s_01045ed4, g_01196e94, 0},
-    {s_01045eb8, g_01196e94, 0},
-    {s_01045ea0, g_01196e94, 0},
-    {s_01045e84, g_01196e94, 0},
-    {s_01045e74, g_01196eac, 0},
-    {s_01045e60, g_01196eb4, 0},
-    {s_01045e4c, g_01196ec4, 0},
-    {s_01045e38, g_01196ecc, 0},
-    {s_01045e28, g_01196e94, 0},
-    {s_01045e18, g_01196e94, 0},
-    {s_01045e00, g_01196e94, 0},
-    {s_01045de4, g_01196eac, 1},
-    {s_01045dcc, g_01196e94, 0},
-    {s_01045db4, g_01196e94, 0},
-    {s_01045d98, g_01196e94, 0},
-    {s_01045d78, g_01196e94, 0},
-    {s_01045d5c, g_01196e94, 0},
-    {s_01041730, g_01196eac, 2},
-    {s_01045d48, g_01196e94, 0},
-    {s_01045d34, g_01196e94, 0},
-    {s_01045d1c, g_01196e94, 0},
-    {s_01045cfc, g_01196e94, 0},
-    {s_01045ce8, g_01196e94, 0},
-    {s_01045cd0, g_01196e94, 0},
-    {s_01045cb8, g_01196e9c, 0},
-    {s_01045ca0, g_01196ea4, 0},
-    {s_01045c7c, g_01196ea4, 0},
-    {s_01045c6c, g_01196e9c, 0},
-    {s_01045c60, g_01196e9c, 0},
-    {s_01045c4c, g_01196e9c, 0},
-    {s_01045c38, g_01196e9c, 0},
-    {s_01045c28, g_01196e94, 0},
-    {s_01045c14, g_01196e94, 0},
-    {s_01045c00, g_01196e9c, 0},
-    {s_01045be4, g_01196e94, 0},
-    {s_01045bd4, g_01196e94, 0},
-    {s_01045bc4, g_01196e94, 0},
-    {s_01045bb0, g_01196e94, 0},
-    {s_01045b9c, g_01196e94, 0},
-    {s_01045b88, g_01196e9c, 0},
-    {s_01045b78, g_01196e9c, 0},
-    {s_01045b60, g_01196e94, 0},
-    {s_01045b4c, g_01196e9c, 0},
-    {s_01045b30, g_01196e9c, 0},
-    {s_01045b14, g_01196e9c, 0},
-    {s_01045b00, g_01196e94, 0},
-    {s_01045adc, g_01196ebc, 0},
-    {s_01045ac0, g_01196e9c, 0},
-    {s_01045a9c, g_01196ea4, 0},
-    {s_01045a80, g_01196e9c, 0},
-    {s_01045a68, g_01196e9c, 0},
-    {s_01045a44, g_01196e94, 0},
-    {s_01045a24, g_01196e94, 0},
-    {s_01045a00, g_01196e94, 0},
-    {s_010459e4, g_01196e94, 0},
-    {s_010459c4, g_01196e94, 0},
-    {s_010459a4, g_01196e94, 0},
-    {s_01045990, g_01196e94, 0},
-    {s_0104597c, g_01196e94, 0},
-    {s_01045964, g_01196e94, 0},
-    {s_0104594c, g_01196e94, 0},
-    {s_01045930, g_01196e94, 0},
-    {s_01045918, g_01196e9c, 0},
-    {s_010458fc, g_01196e94, 0}};
+extern const char str_Activate[];
+extern const char str_CalculateWeaponDamage[];
+extern const char str_AdjustHeavyWeaponWeight[];
+extern const char str_AdjustExplosionRadius[];
+extern const char str_HasImprovedItemDetection[];
+extern const char str_HasImprovedSpotting[];
+extern const char str_HasImprovedDetection[];
+extern const char str_ModifyItemDamage[];
+extern const char str_VATSHelperChance[];
+extern const char str_HasUnarmedRightPowerAttack[];
+extern const char str_HasUnarmedLeftPowerAttack[];
+extern const char str_HasUnarmedCounterAttack[];
+extern const char str_HasUnarmedCrouchedPowerAttack[];
+extern const char str_HasUnarmedBackPowerAttack[];
+extern const char str_HasUnarmedForwardPowerAttack[];
+extern const char str_ChanceForItemOnFire[];
+extern const char str_ModifyThrowingVelocity[];
+extern const char str_ModifyDamageThresholdAttacker[];
+extern const char str_ModifyChanceForAmmoItem[];
+extern const char str_ModifyDamageThresholdDefender[];
+extern const char str_ModifyLightItems[];
+extern const char str_ModifyAimingMoveSpeed[];
+extern const char str_ModifyWeaponStrengthReq[];
+extern const char str_KnockdownChance[];
+extern const char str_HasFastTravelAlways[];
+extern const char str_ModifyThreat[];
+extern const char str_ModifyThreatRange[];
+extern const char str_HasJuryRigging[];
+extern const char str_SeeEnemyHealth[];
+extern const char str_HasMeltdown[];
+extern const char str_HasPipHacker[];
+extern const char str_ModifyRadiationConsumed[];
+extern const char str_ModifyAttackSpeed[];
+extern const char str_ModifyRunSpeed[];
+extern const char str_MissFortune[];
+extern const char str_ActionPointCost[];
+extern const char str_ActionPointRegen[];
+extern const char str_EquipSpeed[];
+extern const char str_ReloadSpeed[];
+extern const char str_ModifyEnemyCriticalHitChance[];
+extern const char str_PlayerKillAPReward[];
+extern const char str_CalculateGunSpread[];
+extern const char str_HasConcentratedFire[];
+extern const char str_IgnoreBrokenLock[];
+extern const char str_IgnoreRunningDuringDetection[];
+extern const char str_HackingScienceBonus[];
+extern const char str_HasParalyzingPalm[];
+extern const char str_MysteriousStranger[];
+extern const char str_AdjustDrinkingRadiation[];
+extern const char str_ModifyPositiveChemDuration[];
+extern const char str_ModifyAddictionDuration[];
+extern const char str_ModifyAddictionChance[];
+extern const char str_GetMaxCarryWeight[];
+extern const char str_AddLeveledListOnDeath[];
+extern const char str_IgnoreLockedTerminal[];
+extern const char str_GetGoodKarma[];
+extern const char str_GetBadKarma[];
+extern const char str_CalculateBuyPrice[];
+extern const char str_GetShouldAssist[];
+extern const char str_GetShouldAttack[];
+extern const char str_GetDisposition[];
+extern const char str_CalculateInventoryAPCost[];
+extern const char str_ModifyRecoveredHealth[];
+extern const char str_AdjustBookSkillPoints[];
+extern const char str_AdjustGainedSkillPoints[];
+extern const char str_AdjustExperiencePoints[];
+extern const char str_CalculateToHitChance[];
+extern const char str_CalculateWeaponRange[];
+extern const char str_AdjustLimbDamage[];
+extern const char str_AdjustRangePenalty[];
+extern const char str_CalculateMineExplodeChance[];
+extern const char str_CalculateWeaponAttackAPCost[];
+extern const char str_CalculateMyCriticalHitDamage[];
+extern const char str_CalculateMyCriticalHitChance[];
+extern Value kDataBlock_01196e94;
+extern Value kDataBlock_01196e9c;
+extern Value kDataBlock_01196ea4;
+extern Value kDataBlock_01196eac;
+extern Value kDataBlock_01196eb4;
+extern Value kDataBlock_01196ebc;
+extern Value kDataBlock_01196ec4;
+extern Value kDataBlock_01196ecc;
+extern Value table_CalculateWeaponDamage_01196ed4;
+Row ms_kEntryPointTable[] = { // 0xf4fa60
+    {str_CalculateWeaponDamage, kDataBlock_01196ea4, 0},
+    {str_CalculateMyCriticalHitChance, kDataBlock_01196ea4, 0},
+    {str_CalculateMyCriticalHitDamage, kDataBlock_01196ea4, 0},
+    {str_CalculateWeaponAttackAPCost, kDataBlock_01196e9c, 0},
+    {str_CalculateMineExplodeChance, table_CalculateWeaponDamage_01196ed4, 0},
+    {str_AdjustRangePenalty, kDataBlock_01196e9c, 0},
+    {str_AdjustLimbDamage, kDataBlock_01196ebc, 0},
+    {str_CalculateWeaponRange, kDataBlock_01196e9c, 0},
+    {str_CalculateToHitChance, kDataBlock_01196ea4, 0},
+    {str_AdjustExperiencePoints, kDataBlock_01196e94, 0},
+    {str_AdjustGainedSkillPoints, kDataBlock_01196e94, 0},
+    {str_AdjustBookSkillPoints, kDataBlock_01196e94, 0},
+    {str_ModifyRecoveredHealth, kDataBlock_01196e94, 0},
+    {str_CalculateInventoryAPCost, kDataBlock_01196e94, 0},
+    {str_GetDisposition, kDataBlock_01196eac, 0},
+    {str_GetShouldAttack, kDataBlock_01196eb4, 0},
+    {str_GetShouldAssist, kDataBlock_01196ec4, 0},
+    {str_CalculateBuyPrice, kDataBlock_01196ecc, 0},
+    {str_GetBadKarma, kDataBlock_01196e94, 0},
+    {str_GetGoodKarma, kDataBlock_01196e94, 0},
+    {str_IgnoreLockedTerminal, kDataBlock_01196e94, 0},
+    {str_AddLeveledListOnDeath, kDataBlock_01196eac, 1},
+    {str_GetMaxCarryWeight, kDataBlock_01196e94, 0},
+    {str_ModifyAddictionChance, kDataBlock_01196e94, 0},
+    {str_ModifyAddictionDuration, kDataBlock_01196e94, 0},
+    {str_ModifyPositiveChemDuration, kDataBlock_01196e94, 0},
+    {str_AdjustDrinkingRadiation, kDataBlock_01196e94, 0},
+    {str_Activate, kDataBlock_01196eac, 2},
+    {str_MysteriousStranger, kDataBlock_01196e94, 0},
+    {str_HasParalyzingPalm, kDataBlock_01196e94, 0},
+    {str_HackingScienceBonus, kDataBlock_01196e94, 0},
+    {str_IgnoreRunningDuringDetection, kDataBlock_01196e94, 0},
+    {str_IgnoreBrokenLock, kDataBlock_01196e94, 0},
+    {str_HasConcentratedFire, kDataBlock_01196e94, 0},
+    {str_CalculateGunSpread, kDataBlock_01196e9c, 0},
+    {str_PlayerKillAPReward, kDataBlock_01196ea4, 0},
+    {str_ModifyEnemyCriticalHitChance, kDataBlock_01196ea4, 0},
+    {str_ReloadSpeed, kDataBlock_01196e9c, 0},
+    {str_EquipSpeed, kDataBlock_01196e9c, 0},
+    {str_ActionPointRegen, kDataBlock_01196e9c, 0},
+    {str_ActionPointCost, kDataBlock_01196e9c, 0},
+    {str_MissFortune, kDataBlock_01196e94, 0},
+    {str_ModifyRunSpeed, kDataBlock_01196e94, 0},
+    {str_ModifyAttackSpeed, kDataBlock_01196e9c, 0},
+    {str_ModifyRadiationConsumed, kDataBlock_01196e94, 0},
+    {str_HasPipHacker, kDataBlock_01196e94, 0},
+    {str_HasMeltdown, kDataBlock_01196e94, 0},
+    {str_SeeEnemyHealth, kDataBlock_01196e94, 0},
+    {str_HasJuryRigging, kDataBlock_01196e94, 0},
+    {str_ModifyThreatRange, kDataBlock_01196e9c, 0},
+    {str_ModifyThreat, kDataBlock_01196e9c, 0},
+    {str_HasFastTravelAlways, kDataBlock_01196e94, 0},
+    {str_KnockdownChance, kDataBlock_01196e9c, 0},
+    {str_ModifyWeaponStrengthReq, kDataBlock_01196e9c, 0},
+    {str_ModifyAimingMoveSpeed, kDataBlock_01196e9c, 0},
+    {str_ModifyLightItems, kDataBlock_01196e94, 0},
+    {str_ModifyDamageThresholdDefender, kDataBlock_01196ebc, 0},
+    {str_ModifyChanceForAmmoItem, kDataBlock_01196e9c, 0},
+    {str_ModifyDamageThresholdAttacker, kDataBlock_01196ea4, 0},
+    {str_ModifyThrowingVelocity, kDataBlock_01196e9c, 0},
+    {str_ChanceForItemOnFire, kDataBlock_01196e9c, 0},
+    {str_HasUnarmedForwardPowerAttack, kDataBlock_01196e94, 0},
+    {str_HasUnarmedBackPowerAttack, kDataBlock_01196e94, 0},
+    {str_HasUnarmedCrouchedPowerAttack, kDataBlock_01196e94, 0},
+    {str_HasUnarmedCounterAttack, kDataBlock_01196e94, 0},
+    {str_HasUnarmedLeftPowerAttack, kDataBlock_01196e94, 0},
+    {str_HasUnarmedRightPowerAttack, kDataBlock_01196e94, 0},
+    {str_VATSHelperChance, kDataBlock_01196e94, 0},
+    {str_ModifyItemDamage, kDataBlock_01196e94, 0},
+    {str_HasImprovedDetection, kDataBlock_01196e94, 0},
+    {str_HasImprovedSpotting, kDataBlock_01196e94, 0},
+    {str_HasImprovedItemDetection, kDataBlock_01196e94, 0},
+    {str_AdjustExplosionRadius, kDataBlock_01196e9c, 0},
+    {str_AdjustHeavyWeaponWeight, kDataBlock_01196e94, 0}};

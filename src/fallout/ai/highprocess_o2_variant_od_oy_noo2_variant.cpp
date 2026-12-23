@@ -12,7 +12,7 @@ struct xPoint3
 };
 struct xHeaderOwner
 {
-    xPoint3* FUN_00500940();
+    xPoint3* GetHeader_00500940();
 };
 struct xProcess
 {
@@ -64,13 +64,13 @@ struct xBody : xNiAlloc
     xBody(xCinfo*);
     int m_auiShapeKeys[6];
 };
-int __fastcall xFUN_004ae750(void*);
+int __fastcall Bipedanim_GetReferenceFlagsOrZero(void*);
 struct xBodyV;
 struct xPtr
 {
     unsigned int Modelloader_GetReferencedThis();
     xBodyV* operator->();
-    void FUN_0066b0d0(void*);
+    void Reset_Class_0066b0d0(void*);
 };
 struct xWorldUser
 {
@@ -121,12 +121,12 @@ struct xBodyV
 };
 struct xCell
 {
-    void* FUN_008d6f30();
+    void* GetParentCell_008d6f30_2();
 };
-void* __fastcall xFUN_004543c0(void*);
+void* __fastcall GetbhkWorld(void*);
 struct xSetting
 {
-    float* Setting_Float_00403e20();
+    float* Float_00403e20();
 };
 extern xSetting xg_setting_11e029c;
 struct xMiddle
@@ -643,8 +643,8 @@ struct xActor
     virtual xPoint3* FUN_1f4();
     char m_pad04[0x64];
     xMiddle* m_68;
-    xCell* FUN_008d6f30();
-    float TESObjectREFR_GetScale_00567400();
+    xCell* GetParentCell_008d6f30_2();
+    float GetScale_00567400();
 };
 struct xController
 {
@@ -819,7 +819,7 @@ struct xController
 };
 
 // @fnv 0x008e4e50
-// src: XBOX_PDB 0x008e4e50
+// src: XBOX_RETAIL_PDB 0x008e4e50
 // pdb: HighProcess::SetupPhantom | HighProcess.obj | retail, upstream name already matches, high
 // pdb params: apActor
 // pdb locals: pw, pplayerShape, actorScale, playerextents, ifilter, csi, pcon
@@ -829,8 +829,8 @@ void xController::HighProcess_SetupPhantom(xActor* apActor)
     {
         if (!m_434.Modelloader_GetReferencedThis())
         {
-            xPoint3 HALF = *apActor->m_68->FUN_5f0()->FUN_00500940();
-            float fActorScale = apActor->TESObjectREFR_GetScale_00567400();
+            xPoint3 HALF = *apActor->m_68->FUN_5f0()->GetHeader_00500940();
+            float fActorScale = apActor->GetScale_00567400();
             if (HALF.y > HALF.z)
                 HALF.y = HALF.y * fActorScale;
             else
@@ -845,17 +845,17 @@ void xController::HighProcess_SetupPhantom(xActor* apActor)
                 FILTER.CFilter_SetGroup(OWNER->bhkCharacterController_GetCollisionFilter().CFilter_GetGroup());
             xCinfo CINFO;
             CINFO.m_uiFilterInfo = FILTER.Modelloader_GetReferencedThis();
-            CINFO.m_pCollisionShape = xFUN_004ae750(SHAPE);
+            CINFO.m_pCollisionShape = Bipedanim_GetReferenceFlagsOrZero(SHAPE);
             CINFO.m_vContactPosition.SetFromScaledVector3(apActor->FUN_1f4());
-            m_434.FUN_0066b0d0(new xBody(&CINFO));
-            m_438 = *xg_setting_11e029c.Setting_Float_00403e20();
+            m_434.Reset_Class_0066b0d0(new xBody(&CINFO));
+            m_438 = *xg_setting_11e029c.Float_00403e20();
         }
-        void* WORLD = xFUN_004543c0(apActor->FUN_008d6f30());
+        void* WORLD = GetbhkWorld(apActor->GetParentCell_008d6f30_2());
         m_434->FUN_9c(WORLD);
     }
 }
 
-namespace fnv_008e5100 {
+namespace fnv_bhkBoxShape {
 struct xP3
 {
     float x, y, z;
@@ -870,7 +870,7 @@ struct __declspec(align(16)) xVec4
     xM128 m_vComponents;
     xVec4();
 };
-xVec4* xFUN_004a3e00(xVec4*, const xP3&);
+xVec4* NI2HK_004a3e00(xVec4*, const xP3&);
 extern int xg_126825c;
 struct xConvexShape
 {
@@ -886,6 +886,7 @@ struct xBoxShape : xConvexShape
     int m_10;
 };
 // @fnv 0x008e5100
+// src: XBOX_DEBUG_PDB 0x008e5100
 // pdb: bhkBoxShape::bhkBoxShape | HighProcess.obj | debug, object-file gap fill, medium
 // pdb params: arExt
 // pdb locals: hkext
@@ -893,6 +894,6 @@ xBoxShape::xBoxShape(const xP3& akHalfExtents)
 {
     ++xg_126825c;
     xVec4 HALF;
-    bhkBoxShape_Init(xFUN_004a3e00(&HALF, akHalfExtents));
+    bhkBoxShape_Init(NI2HK_004a3e00(&HALF, akHalfExtents));
 }
-}  // namespace fnv_008e5100
+}  // namespace fnv_bhkBoxShape

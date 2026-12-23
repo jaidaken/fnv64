@@ -1111,17 +1111,17 @@ class BaseProcess
 
     PROCESS_TYPE GetProcessLevel() const;
     PROCESS_TYPE GetProcessLevel();
-    int FUN_0045cd60();
+    int GetNext_0045cd60();
     void LoadGame(BGSLoadFormBuffer*);
     void InitLoadGame(BGSLoadFormBuffer*);
     void Revert(BGSLoadFormBuffer*);
     void ProcessNode(PlayerCharacter*);
     void SetPlaybackTime(Actor*, unsigned int, unsigned int);
     void SetPlaybackTime(Actor*, TESObjectREFR*, bool);
-    void FUN_007037c0(unsigned int);
-    float FUN_007df1f0();
+    void BGSMenuPacker_RecomputePacking(unsigned int);
+    float GetDuration_007df1f0();
     void BaseProcess_SetLastTimeProcessed(float);
-    unsigned int FUN_0059bb30();
+    unsigned int GetThreadID_0059bb30();
     double GetField43C();
     float GetField440();
     void HighProcess_SetRadiationLevel(float);

@@ -3,1116 +3,1116 @@
 #include "original_callback_initializers.h"
 
 // @fnv 0x00f35290
-float runtimeInitializationFloat2088 = kRuntimeInitializerUnit / runtimeInitializationFloat592;
+float GAME_TO_HAVOK_SCALE_011c321c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3270;
 // @fnv 0x00f35850
-float runtimeInitializationFloat2089 = kRuntimeInitializerUnit / runtimeInitializationFloat596;
+float GAME_TO_HAVOK_SCALE_011c3354 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c336c;
 // @fnv 0x00f35e40
-float runtimeInitializationFloat2090 = kRuntimeInitializerUnit / runtimeInitializationFloat608;
+float GAME_TO_HAVOK_SCALE_011c346c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c349c;
 // @fnv 0x00f36360
-float runtimeInitializationFloat2091 = kRuntimeInitializerUnit / runtimeInitializationFloat616;
+float GAME_TO_HAVOK_SCALE_011c3614 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3698;
 // @fnv 0x00f36e30
-float runtimeInitializationFloat2092 = kRuntimeInitializerUnit / runtimeInitializationFloat620;
+float GAME_TO_HAVOK_SCALE_011c383c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3854;
 // @fnv 0x00f37130
-float runtimeInitializationFloat2093 = kRuntimeInitializerUnit / runtimeInitializationFloat626;
+float GAME_TO_HAVOK_SCALE_011c38b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c38b8;
 // @fnv 0x00f37230
-float runtimeInitializationFloat2094 = kRuntimeInitializerUnit / runtimeInitializationFloat630;
+float GAME_TO_HAVOK_SCALE_011c3900 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3918;
 // @fnv 0x00f373d0
-float runtimeInitializationFloat2095 = kRuntimeInitializerUnit / runtimeInitializationFloat27;
+float GAME_TO_HAVOK_SCALE_011c3940 = kRuntimeInitializerUnit / kFloat_16_010142f4;
 // @fnv 0x00f37500
-float runtimeInitializationFloat2096 = kRuntimeInitializerUnit / runtimeInitializationFloat636;
+float GAME_TO_HAVOK_SCALE_011c39d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3a1c;
 // @fnv 0x00f37b30
-float runtimeInitializationFloat2097 = kRuntimeInitializerUnit / runtimeInitializationFloat642;
+float GAME_TO_HAVOK_SCALE_011c3af4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3af8;
 // @fnv 0x00f37c90
-float runtimeInitializationFloat2098 = kRuntimeInitializerUnit / runtimeInitializationFloat646;
+float GAME_TO_HAVOK_SCALE_011c3b24 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3b28;
 // @fnv 0x00f37ef0
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | ModelLoader.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2099 = kRuntimeInitializerUnit / runtimeInitializationFloat650;
+float GAME_TO_HAVOK_SCALE_011c3b58 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3ba0;
 // @fnv 0x00f38090
-float runtimeInitializationFloat2100 = kRuntimeInitializerUnit / runtimeInitializationFloat654;
+float GAME_TO_HAVOK_SCALE_011c3c70 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3d18;
 // @fnv 0x00f38240
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | TES.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2101 = kRuntimeInitializerUnit / runtimeInitializationFloat40;
+float GAME_TO_HAVOK_SCALE_011c3d5c = kRuntimeInitializerUnit / kFloat_16_01017828;
 // @fnv 0x00f38c70
-float runtimeInitializationFloat2102 = kRuntimeInitializerUnit / runtimeInitializationFloat660;
+float GAME_TO_HAVOK_SCALE_011c3f6c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c3fb4;
 // @fnv 0x00f38e10
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | TESDataHandler.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2103 = kRuntimeInitializerUnit / runtimeInitializationFloat44;
+float GAME_TO_HAVOK_SCALE_011c3fbc = kRuntimeInitializerUnit / kFloat_16_010185d4;
 // @fnv 0x00f393a0
-float runtimeInitializationFloat2104 = kRuntimeInitializerUnit / runtimeInitializationFloat674;
+float GAME_TO_HAVOK_SCALE_011c4118 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c4130;
 // @fnv 0x00f39540
-float runtimeInitializationFloat2105 = kRuntimeInitializerUnit / runtimeInitializationFloat52;
+float GAME_TO_HAVOK_SCALE_011c4138 = kRuntimeInitializerUnit / kFloat_16_0101a694;
 // @fnv 0x00f80bf0
-float runtimeInitializationFloat2749 = kRuntimeInitializerUnit / runtimeInitializationFloat977;
+float GAME_TO_HAVOK_SCALE_011d57b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d584c;
 // @fnv 0x00f39720
-float runtimeInitializationFloat2106 = kRuntimeInitializerUnit / runtimeInitializationFloat682;
+float GAME_TO_HAVOK_SCALE_011c4bc0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c4bd8;
 // @fnv 0x00f39a20
-float runtimeInitializationFloat2107 = kRuntimeInitializerUnit / runtimeInitializationFloat688;
+float GAME_TO_HAVOK_SCALE_011c4c48 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c4c60;
 // @fnv 0x00f39a60
-float runtimeInitializationFloat2108 = kRuntimeInitializerUnit / runtimeInitializationFloat60;
+float GAME_TO_HAVOK_SCALE_011c4c74 = kRuntimeInitializerUnit / kFloat_16_0101aba4;
 // @fnv 0x00f39d50
-float runtimeInitializationFloat2109 = kRuntimeInitializerUnit / runtimeInitializationFloat696;
+float GAME_TO_HAVOK_SCALE_011c4ce0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c4cf8;
 // @fnv 0x00f815c0
-float runtimeInitializationFloat2750 = kRuntimeInitializerUnit / runtimeInitializationFloat981;
+float GAME_TO_HAVOK_SCALE_011d59a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d59b8;
 // @fnv 0x00f81790
-float runtimeInitializationFloat2751 = kRuntimeInitializerUnit / runtimeInitializationFloat987;
+float GAME_TO_HAVOK_SCALE_011d5a3c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5ac0;
 // @fnv 0x00f3a0f0
-float runtimeInitializationFloat2110 = kRuntimeInitializerUnit / runtimeInitializationFloat706;
+float GAME_TO_HAVOK_SCALE_011c4e50 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c4f94;
 // @fnv 0x00f81cf0
-float runtimeInitializationFloat2752 = kRuntimeInitializerUnit / runtimeInitializationFloat991;
+float GAME_TO_HAVOK_SCALE_011d5b64 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5b68;
 // @fnv 0x00f81fd0
-float runtimeInitializationFloat2753 = kRuntimeInitializerUnit / runtimeInitializationFloat999;
+float GAME_TO_HAVOK_SCALE_011d5bdc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5bf4;
 // @fnv 0x00f82250
-float runtimeInitializationFloat2754 = kRuntimeInitializerUnit / runtimeInitializationFloat1003;
+float GAME_TO_HAVOK_SCALE_011d5c94 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5cf4;
 // @fnv 0x00f3b610
-float runtimeInitializationFloat2111 = kRuntimeInitializerUnit / runtimeInitializationFloat710;
+float GAME_TO_HAVOK_SCALE_011c52dc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5318;
 // @fnv 0x00f828c0
-float runtimeInitializationFloat2755 = kRuntimeInitializerUnit / runtimeInitializationFloat1008;
+float GAME_TO_HAVOK_SCALE_011d5e14 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5e1c;
 // @fnv 0x00f82a60
-float runtimeInitializationFloat2756 = kRuntimeInitializerUnit / runtimeInitializationFloat1014;
+float GAME_TO_HAVOK_SCALE_011d5e54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5e78;
 // @fnv 0x00f3bab0
-float runtimeInitializationFloat2112 = kRuntimeInitializerUnit / runtimeInitializationFloat720;
+float GAME_TO_HAVOK_SCALE_011c53bc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c53d4;
 // @fnv 0x00f82ca0
-float runtimeInitializationFloat2757 = kRuntimeInitializerUnit / runtimeInitializationFloat1018;
+float GAME_TO_HAVOK_SCALE_011d5f1c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d5fa0;
 // @fnv 0x00f3bd10
-float runtimeInitializationFloat2113 = kRuntimeInitializerUnit / runtimeInitializationFloat724;
+float GAME_TO_HAVOK_SCALE_011c5434 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c544c;
 // @fnv 0x00f83590
-float runtimeInitializationFloat2758 = kRuntimeInitializerUnit / runtimeInitializationFloat1022;
+float GAME_TO_HAVOK_SCALE_011d60e8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6100;
 // @fnv 0x00f3c070
-float runtimeInitializationFloat2114 = kRuntimeInitializerUnit / runtimeInitializationFloat732;
+float GAME_TO_HAVOK_SCALE_011c54dc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c54e0;
 // @fnv 0x00f3c2d0
-float runtimeInitializationFloat2115 = kRuntimeInitializerUnit / runtimeInitializationFloat746;
+float GAME_TO_HAVOK_SCALE_011c5538 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c553c;
 // @fnv 0x00f3c3d0
-float runtimeInitializationFloat2116 = kRuntimeInitializerUnit / runtimeInitializationFloat750;
+float GAME_TO_HAVOK_SCALE_011c5558 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5568;
 // @fnv 0x00f83810
-float runtimeInitializationFloat2759 = kRuntimeInitializerUnit / runtimeInitializationFloat1026;
+float GAME_TO_HAVOK_SCALE_011d6170 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6188;
 // @fnv 0x00f3c690
-float runtimeInitializationFloat2117 = kRuntimeInitializerUnit / runtimeInitializationFloat762;
+float GAME_TO_HAVOK_SCALE_011c55bc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c55c0;
 // @fnv 0x00f83a90
-float runtimeInitializationFloat2760 = kRuntimeInitializerUnit / runtimeInitializationFloat1030;
+float GAME_TO_HAVOK_SCALE_011d6364 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d63f8;
 // @fnv 0x00f3ca10
-float runtimeInitializationFloat2118 = kRuntimeInitializerUnit / runtimeInitializationFloat780;
+float GAME_TO_HAVOK_SCALE_011c5638 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5650;
 // @fnv 0x00f3cc70
-float runtimeInitializationFloat2119 = kRuntimeInitializerUnit / runtimeInitializationFloat784;
+float GAME_TO_HAVOK_SCALE_011c56a0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c56a4;
 // @fnv 0x00f84520
-float runtimeInitializationFloat2761 = kRuntimeInitializerUnit / runtimeInitializationFloat1034;
+float GAME_TO_HAVOK_SCALE_011d65cc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d65e4;
 // @fnv 0x00f3d050
-float runtimeInitializationFloat2120 = kRuntimeInitializerUnit / runtimeInitializationFloat794;
+float GAME_TO_HAVOK_SCALE_011c5710 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c574c;
 // @fnv 0x00f3d270
-float runtimeInitializationFloat2121 = kRuntimeInitializerUnit / runtimeInitializationFloat798;
+float GAME_TO_HAVOK_SCALE_011c57bc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c57c0;
 // @fnv 0x00f3d2b0
-float runtimeInitializationFloat2122 = kRuntimeInitializerUnit / runtimeInitializationFloat116;
+float GAME_TO_HAVOK_SCALE_011c57c8 = kRuntimeInitializerUnit / kFloat_16_0101e010;
 // @fnv 0x00f849e0
-float runtimeInitializationFloat2762 = kRuntimeInitializerUnit / runtimeInitializationFloat1048;
+float GAME_TO_HAVOK_SCALE_011d6670 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6674;
 // @fnv 0x00f3d3d0
-float runtimeInitializationFloat2123 = kRuntimeInitializerUnit / runtimeInitializationFloat804;
+float GAME_TO_HAVOK_SCALE_011c582c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5880;
 // @fnv 0x00f84b20
-float runtimeInitializationFloat2763 = kRuntimeInitializerUnit / runtimeInitializationFloat1054;
+float GAME_TO_HAVOK_SCALE_011d6698 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d669c;
 // @fnv 0x00f84c60
-float runtimeInitializationFloat2764 = kRuntimeInitializerUnit / runtimeInitializationFloat1060;
+float GAME_TO_HAVOK_SCALE_011d66d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d66ec;
 // @fnv 0x00f84ec0
-float runtimeInitializationFloat2765 = kRuntimeInitializerUnit / runtimeInitializationFloat1064;
+float GAME_TO_HAVOK_SCALE_011d674c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6764;
 // @fnv 0x00f3d9c0
-float runtimeInitializationFloat2124 = kRuntimeInitializerUnit / runtimeInitializationFloat810;
+float GAME_TO_HAVOK_SCALE_011c59d8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5aec;
 // @fnv 0x00f85160
-float runtimeInitializationFloat2766 = kRuntimeInitializerUnit / runtimeInitializationFloat1070;
+float GAME_TO_HAVOK_SCALE_011d67bc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d67c0;
 // @fnv 0x00f85410
-float runtimeInitializationFloat2767 = kRuntimeInitializerUnit / runtimeInitializationFloat1074;
+float GAME_TO_HAVOK_SCALE_011d6858 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6870;
 // @fnv 0x00f85670
-float runtimeInitializationFloat2768 = kRuntimeInitializerUnit / runtimeInitializationFloat1078;
+float GAME_TO_HAVOK_SCALE_011d68d0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d68e8;
 // @fnv 0x00f3e6b0
-float runtimeInitializationFloat2125 = kRuntimeInitializerUnit / runtimeInitializationFloat814;
+float GAME_TO_HAVOK_SCALE_011c5c98 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5c9c;
 // @fnv 0x00f858d0
-float runtimeInitializationFloat2769 = kRuntimeInitializerUnit / runtimeInitializationFloat1082;
+float GAME_TO_HAVOK_SCALE_011d6938 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d693c;
 // @fnv 0x00f85a30
-float runtimeInitializationFloat2770 = kRuntimeInitializerUnit / runtimeInitializationFloat1086;
+float GAME_TO_HAVOK_SCALE_011d6a2c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6a38;
 // @fnv 0x00f85b70
-float runtimeInitializationFloat2771 = kRuntimeInitializerUnit / runtimeInitializationFloat1090;
+float GAME_TO_HAVOK_SCALE_011d6a6c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6a9c;
 // @fnv 0x00f3e910
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | BipedAnim.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2126 = kRuntimeInitializerUnit / runtimeInitializationFloat818;
+float GAME_TO_HAVOK_SCALE_011c5cdc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c5d0c;
 // @fnv 0x00f3ec30
-float runtimeInitializationFloat2127 = kRuntimeInitializerUnit / runtimeInitializationFloat826;
+float GAME_TO_HAVOK_SCALE_011c6294 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c62d0;
 // @fnv 0x00f85e10
-float runtimeInitializationFloat2772 = kRuntimeInitializerUnit / runtimeInitializationFloat1094;
+float GAME_TO_HAVOK_SCALE_011d6b00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6b20;
 // @fnv 0x00f86090
-float runtimeInitializationFloat2773 = kRuntimeInitializerUnit / runtimeInitializationFloat1098;
+float GAME_TO_HAVOK_SCALE_011d6b7c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6b9c;
 // @fnv 0x00f3eff0
-float runtimeInitializationFloat2128 = kRuntimeInitializerUnit / runtimeInitializationFloat832;
+float GAME_TO_HAVOK_SCALE_011c63c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c63e8;
 // @fnv 0x00f86310
-float runtimeInitializationFloat2774 = kRuntimeInitializerUnit / runtimeInitializationFloat1102;
+float GAME_TO_HAVOK_SCALE_011d6c08 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6c20;
 // @fnv 0x00f3f280
-float runtimeInitializationFloat2129 = kRuntimeInitializerUnit / runtimeInitializationFloat836;
+float GAME_TO_HAVOK_SCALE_011c6464 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c6488;
 // @fnv 0x00f86530
 // pdb: `dynamic initializer for 'std::numpunct<char>::id'' | BSTempEffectSimpleDecal.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2776 = kRuntimeInitializerUnit / runtimeInitializationFloat330;
+float GAME_TO_HAVOK_SCALE_011d6c80 = kRuntimeInitializerUnit / kFloat_16_0106a064;
 // @fnv 0x00f86610
-float runtimeInitializationFloat2775 = kRuntimeInitializerUnit / runtimeInitializationFloat1106;
+float GAME_TO_HAVOK_SCALE_011d6c74 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6c78;
 // @fnv 0x00f86690
-float runtimeInitializationFloat2778 = kRuntimeInitializerUnit / runtimeInitializationFloat334;
+float GAME_TO_HAVOK_SCALE_011d6cb8 = kRuntimeInitializerUnit / kFloat_16_0106acc4;
 // @fnv 0x00f86770
-float runtimeInitializationFloat2777 = kRuntimeInitializerUnit / runtimeInitializationFloat1112;
+float GAME_TO_HAVOK_SCALE_011d6ca0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6ca4;
 // @fnv 0x00f86820
-float runtimeInitializationFloat2780 = kRuntimeInitializerUnit / runtimeInitializationFloat338;
+float GAME_TO_HAVOK_SCALE_011d6ce4 = kRuntimeInitializerUnit / kFloat_16_0106b124;
 // @fnv 0x00f86900
-float runtimeInitializationFloat2779 = kRuntimeInitializerUnit / runtimeInitializationFloat1118;
+float GAME_TO_HAVOK_SCALE_011d6cd8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6cdc;
 // @fnv 0x00f869e0
-float runtimeInitializationFloat2782 = kRuntimeInitializerUnit / runtimeInitializationFloat342;
+float GAME_TO_HAVOK_SCALE_011d6d0c = kRuntimeInitializerUnit / kFloat_16_0106b21c;
 // @fnv 0x00f3f740
-float runtimeInitializationFloat2130 = kRuntimeInitializerUnit / runtimeInitializationFloat844;
+float GAME_TO_HAVOK_SCALE_011c6f34 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c6f4c;
 // @fnv 0x00f86a60
-float runtimeInitializationFloat2781 = kRuntimeInitializerUnit / runtimeInitializationFloat1124;
+float GAME_TO_HAVOK_SCALE_011d6d00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6d04;
 // @fnv 0x00f86ac0
-float runtimeInitializationFloat2784 = kRuntimeInitializerUnit / runtimeInitializationFloat346;
+float GAME_TO_HAVOK_SCALE_011d6d34 = kRuntimeInitializerUnit / kFloat_16_0106b254;
 // @fnv 0x00f86ba0
-float runtimeInitializationFloat2783 = kRuntimeInitializerUnit / runtimeInitializationFloat1129;
+float GAME_TO_HAVOK_SCALE_011d6d28 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6d2c;
 // @fnv 0x00f86c80
-float runtimeInitializationFloat2785 = kRuntimeInitializerUnit / runtimeInitializationFloat1134;
+float GAME_TO_HAVOK_SCALE_011d6d50 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6d54;
 // @fnv 0x00f86da0
-float runtimeInitializationFloat2787 = kRuntimeInitializerUnit / runtimeInitializationFloat353;
+float GAME_TO_HAVOK_SCALE_011d6d88 = kRuntimeInitializerUnit / kFloat_16_0106b2e4;
 // @fnv 0x00f3f9a0
-float runtimeInitializationFloat2131 = kRuntimeInitializerUnit / runtimeInitializationFloat848;
+float GAME_TO_HAVOK_SCALE_011c6f9c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c6fa0;
 // @fnv 0x00f86e80
-float runtimeInitializationFloat2786 = kRuntimeInitializerUnit / runtimeInitializationFloat1140;
+float GAME_TO_HAVOK_SCALE_011d6d7c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6d80;
 // @fnv 0x00f3faa0
-float runtimeInitializationFloat2132 = kRuntimeInitializerUnit / runtimeInitializationFloat852;
+float GAME_TO_HAVOK_SCALE_011c7198 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7424;
 // @fnv 0x00f86f80
-float runtimeInitializationFloat2788 = kRuntimeInitializerUnit / runtimeInitializationFloat1146;
+float GAME_TO_HAVOK_SCALE_011d6da8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6dac;
 // @fnv 0x00f86fc0
-float runtimeInitializationFloat2789 = kRuntimeInitializerUnit / runtimeInitializationFloat358;
+float GAME_TO_HAVOK_SCALE_011d6db4 = kRuntimeInitializerUnit / kFloat_16_0106b350;
 // @fnv 0x00f87060
-float runtimeInitializationFloat2791 = kRuntimeInitializerUnit / runtimeInitializationFloat361;
+float GAME_TO_HAVOK_SCALE_011d6de8 = kRuntimeInitializerUnit / kFloat_16_0106b364;
 // @fnv 0x00f87140
-float runtimeInitializationFloat2790 = kRuntimeInitializerUnit / runtimeInitializationFloat1152;
+float GAME_TO_HAVOK_SCALE_011d6dd8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6de0;
 // @fnv 0x00f871e0
-float runtimeInitializationFloat2793 = kRuntimeInitializerUnit / runtimeInitializationFloat365;
+float GAME_TO_HAVOK_SCALE_011d6e10 = kRuntimeInitializerUnit / kFloat_16_0106b474;
 // @fnv 0x00f872c0
-float runtimeInitializationFloat2792 = kRuntimeInitializerUnit / runtimeInitializationFloat1158;
+float GAME_TO_HAVOK_SCALE_011d6e04 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6e08;
 // @fnv 0x00f87320
-float runtimeInitializationFloat2795 = kRuntimeInitializerUnit / runtimeInitializationFloat369;
+float GAME_TO_HAVOK_SCALE_011d6e78 = kRuntimeInitializerUnit / kFloat_16_0106b4b8;
 // @fnv 0x00f87400
-float runtimeInitializationFloat2794 = kRuntimeInitializerUnit / runtimeInitializationFloat1163;
+float GAME_TO_HAVOK_SCALE_011d6e54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6e70;
 // @fnv 0x00f87630
-float runtimeInitializationFloat2797 = kRuntimeInitializerUnit / runtimeInitializationFloat373;
+float GAME_TO_HAVOK_SCALE_011d6edc = kRuntimeInitializerUnit / kFloat_16_0106b604;
 // @fnv 0x00f87710
-float runtimeInitializationFloat2796 = kRuntimeInitializerUnit / runtimeInitializationFloat1169;
+float GAME_TO_HAVOK_SCALE_011d6ed0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6ed4;
 // @fnv 0x00f877c0
-float runtimeInitializationFloat2799 = kRuntimeInitializerUnit / runtimeInitializationFloat377;
+float GAME_TO_HAVOK_SCALE_011d6f14 = kRuntimeInitializerUnit / kFloat_16_0106b6c4;
 // @fnv 0x00f878a0
-float runtimeInitializationFloat2798 = kRuntimeInitializerUnit / runtimeInitializationFloat1175;
+float GAME_TO_HAVOK_SCALE_011d6f08 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6f0c;
 // @fnv 0x00f87920
-float runtimeInitializationFloat2802 = kRuntimeInitializerUnit / runtimeInitializationFloat1575;
+float GAME_TO_HAVOK_SCALE_011d6f3c = kRuntimeInitializerUnit / kFloat_16_0106b714;
 // @fnv 0x00f87a00
-float runtimeInitializationFloat2801 = kRuntimeInitializerUnit / runtimeInitializationFloat1180;
+float GAME_TO_HAVOK_SCALE_011d6f30 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6f34;
 // @fnv 0x00f87a60
-float runtimeInitializationFloat2808 = kRuntimeInitializerUnit / runtimeInitializationFloat1578;
+float GAME_TO_HAVOK_SCALE_011d6f64 = kRuntimeInitializerUnit / kFloat_16_0106b754;
 // @fnv 0x00f87b40
-float runtimeInitializationFloat2807 = kRuntimeInitializerUnit / runtimeInitializationFloat1181;
+float GAME_TO_HAVOK_SCALE_011d6f58 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6f5c;
 // @fnv 0x00f87bc0
-float runtimeInitializationFloat2815 = kRuntimeInitializerUnit / runtimeInitializationFloat1581;
+float GAME_TO_HAVOK_SCALE_011d6f90 = kRuntimeInitializerUnit / kFloat_16_0106b7a4;
 // @fnv 0x00f87ca0
-float runtimeInitializationFloat2814 = kRuntimeInitializerUnit / runtimeInitializationFloat1182;
+float GAME_TO_HAVOK_SCALE_011d6f84 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6f88;
 // @fnv 0x00f87d20
-float runtimeInitializationFloat2822 = kRuntimeInitializerUnit / runtimeInitializationFloat1584;
+float GAME_TO_HAVOK_SCALE_011d6fbc = kRuntimeInitializerUnit / kFloat_16_0106b7f8;
 // @fnv 0x00f87e00
-float runtimeInitializationFloat2821 = kRuntimeInitializerUnit / runtimeInitializationFloat1183;
+float GAME_TO_HAVOK_SCALE_011d6fb0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6fb4;
 // @fnv 0x00f87e80
-float runtimeInitializationFloat2829 = kRuntimeInitializerUnit / runtimeInitializationFloat1587;
+float GAME_TO_HAVOK_SCALE_011d6fe8 = kRuntimeInitializerUnit / kFloat_16_0106b844;
 // @fnv 0x00f87f60
-float runtimeInitializationFloat2828 = kRuntimeInitializerUnit / runtimeInitializationFloat1184;
+float GAME_TO_HAVOK_SCALE_011d6fdc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d6fe0;
 // @fnv 0x00f87fe0
-float runtimeInitializationFloat2836 = kRuntimeInitializerUnit / runtimeInitializationFloat1590;
+float GAME_TO_HAVOK_SCALE_011d7010 = kRuntimeInitializerUnit / kFloat_16_0106b8e4;
 // @fnv 0x00f880c0
-float runtimeInitializationFloat2835 = kRuntimeInitializerUnit / runtimeInitializationFloat1185;
+float GAME_TO_HAVOK_SCALE_011d7004 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7008;
 // @fnv 0x00f88120
-float runtimeInitializationFloat2842 = kRuntimeInitializerUnit / runtimeInitializationFloat1593;
+float GAME_TO_HAVOK_SCALE_011d7034 = kRuntimeInitializerUnit / kFloat_16_0106b934;
 // @fnv 0x00f88200
-float runtimeInitializationFloat2841 = kRuntimeInitializerUnit / runtimeInitializationFloat1186;
+float GAME_TO_HAVOK_SCALE_011d7028 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d702c;
 // @fnv 0x00f88240
-float runtimeInitializationFloat2848 = kRuntimeInitializerUnit / runtimeInitializationFloat1595;
+float GAME_TO_HAVOK_SCALE_011d7054 = kRuntimeInitializerUnit / kFloat_16_0106b978;
 // @fnv 0x00f883c0
-float runtimeInitializationFloat2856 = kRuntimeInitializerUnit / runtimeInitializationFloat1600;
+float GAME_TO_HAVOK_SCALE_011d7094 = kRuntimeInitializerUnit / kFloat_16_0106b994;
 // @fnv 0x00f884a0
-float runtimeInitializationFloat2855 = kRuntimeInitializerUnit / runtimeInitializationFloat1187;
+float GAME_TO_HAVOK_SCALE_011d7078 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7080;
 // @fnv 0x00f88570
-float runtimeInitializationFloat2863 = kRuntimeInitializerUnit / runtimeInitializationFloat1603;
+float GAME_TO_HAVOK_SCALE_011d70c0 = kRuntimeInitializerUnit / kFloat_16_0106bad4;
 // @fnv 0x00f88650
-float runtimeInitializationFloat2862 = kRuntimeInitializerUnit / runtimeInitializationFloat1188;
+float GAME_TO_HAVOK_SCALE_011d70b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d70b8;
 // @fnv 0x00f88750
-float runtimeInitializationFloat2869 = kRuntimeInitializerUnit / runtimeInitializationFloat1189;
+float GAME_TO_HAVOK_SCALE_011d70e0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d70e4;
 // @fnv 0x00f88790
-float runtimeInitializationFloat2870 = kRuntimeInitializerUnit / runtimeInitializationFloat1606;
+float GAME_TO_HAVOK_SCALE_011d70ec = kRuntimeInitializerUnit / kFloat_16_0106bb80;
 // @fnv 0x00f88830
-float runtimeInitializationFloat2877 = kRuntimeInitializerUnit / runtimeInitializationFloat1609;
+float GAME_TO_HAVOK_SCALE_011d7118 = kRuntimeInitializerUnit / kFloat_16_0106c1f4;
 // @fnv 0x00f88910
-float runtimeInitializationFloat2876 = kRuntimeInitializerUnit / runtimeInitializationFloat1190;
+float GAME_TO_HAVOK_SCALE_011d710c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7110;
 // @fnv 0x00f88b30
-float runtimeInitializationFloat2889 = kRuntimeInitializerUnit / runtimeInitializationFloat1191;
+float GAME_TO_HAVOK_SCALE_011d7154 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7158;
 // @fnv 0x00f88b50
-float runtimeInitializationFloat2890 = kRuntimeInitializerUnit / runtimeInitializationFloat1615;
+float GAME_TO_HAVOK_SCALE_011d7160 = kRuntimeInitializerUnit / kFloat_16_0106c2c0;
 // @fnv 0x00f88c30
-float runtimeInitializationFloat2897 = kRuntimeInitializerUnit / runtimeInitializationFloat1618;
+float GAME_TO_HAVOK_SCALE_011d71c0 = kRuntimeInitializerUnit / kFloat_16_0106c364;
 // @fnv 0x00f88d10
-float runtimeInitializationFloat2896 = kRuntimeInitializerUnit / runtimeInitializationFloat1192;
+float GAME_TO_HAVOK_SCALE_011d7184 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d71ac;
 // @fnv 0x00f420a0
-float runtimeInitializationFloat2138 = kRuntimeInitializerUnit / runtimeInitializationFloat855;
+float GAME_TO_HAVOK_SCALE_011c7af4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7b7c;
 // @fnv 0x00f88e50
 // pdb: `dynamic initializer for 'NiRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2904 = kRuntimeInitializerUnit / runtimeInitializationFloat1621;
+float GAME_TO_HAVOK_SCALE_011d73b8 = kRuntimeInitializerUnit / kFloat_16_0106c7b4;
 // @fnv 0x00f88f30
 // pdb: `dynamic initializer for 'NiLinFloatKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2903 = kRuntimeInitializerUnit / runtimeInitializationFloat1193;
+float GAME_TO_HAVOK_SCALE_011d73ac = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d73b0;
 // @fnv 0x00f88fb0
 // pdb: `dynamic initializer for 'NiTCBRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2911 = kRuntimeInitializerUnit / runtimeInitializationFloat1624;
+float GAME_TO_HAVOK_SCALE_011d7418 = kRuntimeInitializerUnit / kFloat_16_0106c8f4;
 // @fnv 0x00f89090
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | PathBuilder.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2910 = kRuntimeInitializerUnit / runtimeInitializationFloat1194;
+float GAME_TO_HAVOK_SCALE_011d7400 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7410;
 // @fnv 0x00f89290
-float runtimeInitializationFloat2918 = kRuntimeInitializerUnit / runtimeInitializationFloat1627;
+float GAME_TO_HAVOK_SCALE_011d7498 = kRuntimeInitializerUnit / kFloat_16_0106cb38;
 // @fnv 0x00f89370
-float runtimeInitializationFloat2917 = kRuntimeInitializerUnit / runtimeInitializationFloat1195;
+float GAME_TO_HAVOK_SCALE_011d7478 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7490;
 // @fnv 0x00f895c0
-float runtimeInitializationFloat2927 = kRuntimeInitializerUnit / runtimeInitializationFloat1631;
+float GAME_TO_HAVOK_SCALE_011d7510 = kRuntimeInitializerUnit / kFloat_16_0106cce4;
 // @fnv 0x00f896a0
-float runtimeInitializationFloat2926 = kRuntimeInitializerUnit / runtimeInitializationFloat1196;
+float GAME_TO_HAVOK_SCALE_011d7504 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7508;
 // @fnv 0x00f897a0
-float runtimeInitializationFloat2933 = kRuntimeInitializerUnit / runtimeInitializationFloat1197;
+float GAME_TO_HAVOK_SCALE_011d7540 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7558;
 // @fnv 0x00f897e0
-float runtimeInitializationFloat2934 = kRuntimeInitializerUnit / runtimeInitializationFloat1634;
+float GAME_TO_HAVOK_SCALE_011d7560 = kRuntimeInitializerUnit / kFloat_16_0106cd54;
 // @fnv 0x00f42c80
-float runtimeInitializationFloat2144 = kRuntimeInitializerUnit / runtimeInitializationFloat856;
+float GAME_TO_HAVOK_SCALE_011c7d5c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7d7c;
 // @fnv 0x00f899e0
-float runtimeInitializationFloat2941 = kRuntimeInitializerUnit / runtimeInitializationFloat1637;
+float GAME_TO_HAVOK_SCALE_011d75c0 = kRuntimeInitializerUnit / kFloat_16_0106ce74;
 // @fnv 0x00f89ac0
-float runtimeInitializationFloat2940 = kRuntimeInitializerUnit / runtimeInitializationFloat1198;
+float GAME_TO_HAVOK_SCALE_011d75b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d75b8;
 // @fnv 0x00f89b40
-float runtimeInitializationFloat2948 = kRuntimeInitializerUnit / runtimeInitializationFloat1640;
+float GAME_TO_HAVOK_SCALE_011d75ec = kRuntimeInitializerUnit / kFloat_16_0106cf24;
 // @fnv 0x00f42f20
-float runtimeInitializationFloat2148 = kRuntimeInitializerUnit / runtimeInitializationFloat857;
+float GAME_TO_HAVOK_SCALE_011c7dd0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7dd4;
 // @fnv 0x00f89c20
-float runtimeInitializationFloat2947 = kRuntimeInitializerUnit / runtimeInitializationFloat1199;
+float GAME_TO_HAVOK_SCALE_011d75e0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d75e4;
 // @fnv 0x00f43020
-float runtimeInitializationFloat2151 = kRuntimeInitializerUnit / runtimeInitializationFloat858;
+float GAME_TO_HAVOK_SCALE_011c7e00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7e18;
 // @fnv 0x00f89d20
-float runtimeInitializationFloat2954 = kRuntimeInitializerUnit / runtimeInitializationFloat1200;
+float GAME_TO_HAVOK_SCALE_011d760c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7610;
 // @fnv 0x00f89d60
-float runtimeInitializationFloat2955 = kRuntimeInitializerUnit / runtimeInitializationFloat1643;
+float GAME_TO_HAVOK_SCALE_011d7618 = kRuntimeInitializerUnit / kFloat_16_0106cfe0;
 // @fnv 0x00f89e00
-float runtimeInitializationFloat2962 = kRuntimeInitializerUnit / runtimeInitializationFloat1646;
+float GAME_TO_HAVOK_SCALE_011d7668 = kRuntimeInitializerUnit / kFloat_16_0106cff8;
 // @fnv 0x00f89ee0
-float runtimeInitializationFloat2961 = kRuntimeInitializerUnit / runtimeInitializationFloat1201;
+float GAME_TO_HAVOK_SCALE_011d7648 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7660;
 // @fnv 0x00f432e0
-float runtimeInitializationFloat2159 = kRuntimeInitializerUnit / runtimeInitializationFloat859;
+float GAME_TO_HAVOK_SCALE_011c7e8c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7ea4;
 // @fnv 0x00f8a180
-float runtimeInitializationFloat2970 = kRuntimeInitializerUnit / runtimeInitializationFloat1202;
+float GAME_TO_HAVOK_SCALE_011d76c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d76c8;
 // @fnv 0x00f8a1a0
-float runtimeInitializationFloat2971 = kRuntimeInitializerUnit / runtimeInitializationFloat1650;
+float GAME_TO_HAVOK_SCALE_011d76d0 = kRuntimeInitializerUnit / kFloat_16_0106d290;
 // @fnv 0x00f43540
-float runtimeInitializationFloat2163 = kRuntimeInitializerUnit / runtimeInitializationFloat860;
+float GAME_TO_HAVOK_SCALE_011c7ef4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7efc;
 // @fnv 0x00f8a380
-float runtimeInitializationFloat2984 = kRuntimeInitializerUnit / runtimeInitializationFloat1656;
+float GAME_TO_HAVOK_SCALE_011d7718 = kRuntimeInitializerUnit / kFloat_16_0106d354;
 // @fnv 0x00f8a460
-float runtimeInitializationFloat2983 = kRuntimeInitializerUnit / runtimeInitializationFloat1203;
+float GAME_TO_HAVOK_SCALE_011d770c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7710;
 // @fnv 0x00f8a5a0
-float runtimeInitializationFloat2992 = kRuntimeInitializerUnit / runtimeInitializationFloat1204;
+float GAME_TO_HAVOK_SCALE_011d7740 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7744;
 // @fnv 0x00f43880
-float runtimeInitializationFloat2177 = kRuntimeInitializerUnit / runtimeInitializationFloat861;
+float GAME_TO_HAVOK_SCALE_011c7f5c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7f60;
 // @fnv 0x00f8a6a0
-float runtimeInitializationFloat2996 = kRuntimeInitializerUnit / runtimeInitializationFloat1205;
+float GAME_TO_HAVOK_SCALE_011d7760 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7768;
 // @fnv 0x00f8a6e0
-float runtimeInitializationFloat2997 = kRuntimeInitializerUnit / runtimeInitializationFloat1661;
+float GAME_TO_HAVOK_SCALE_011d7770 = kRuntimeInitializerUnit / kFloat_16_0106d470;
 // @fnv 0x00f8a820
-float runtimeInitializationFloat3003 = kRuntimeInitializerUnit / runtimeInitializationFloat1206;
+float GAME_TO_HAVOK_SCALE_011d7790 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d7794;
 // @fnv 0x00f8a860
-float runtimeInitializationFloat3004 = kRuntimeInitializerUnit / runtimeInitializationFloat1664;
+float GAME_TO_HAVOK_SCALE_011d779c = kRuntimeInitializerUnit / kFloat_16_0106d4b0;
 // @fnv 0x00f43aa0
-float runtimeInitializationFloat2187 = kRuntimeInitializerUnit / runtimeInitializationFloat862;
+float GAME_TO_HAVOK_SCALE_011c7ff0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c7ff4;
 // @fnv 0x00f8aa20
-float runtimeInitializationFloat3012 = kRuntimeInitializerUnit / runtimeInitializationFloat1207;
+float GAME_TO_HAVOK_SCALE_011d77e8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d840c;
 // @fnv 0x00f8aa60
-float runtimeInitializationFloat3013 = kRuntimeInitializerUnit / runtimeInitializationFloat1668;
+float GAME_TO_HAVOK_SCALE_011d8414 = kRuntimeInitializerUnit / kFloat_16_0106d544;
 // @fnv 0x00f43ce0
-float runtimeInitializationFloat2195 = kRuntimeInitializerUnit / runtimeInitializationFloat863;
+float GAME_TO_HAVOK_SCALE_011c8034 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8038;
 // @fnv 0x00f43ee0
-float runtimeInitializationFloat2203 = kRuntimeInitializerUnit / runtimeInitializationFloat864;
+float GAME_TO_HAVOK_SCALE_011c8080 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8084;
 // @fnv 0x00f43fe0
-float runtimeInitializationFloat2207 = kRuntimeInitializerUnit / runtimeInitializationFloat865;
+float GAME_TO_HAVOK_SCALE_011c80b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c80c8;
 // @fnv 0x00f8acb0
-float runtimeInitializationFloat3020 = kRuntimeInitializerUnit / runtimeInitializationFloat1671;
+float GAME_TO_HAVOK_SCALE_011d8480 = kRuntimeInitializerUnit / kFloat_16_0106d7b4;
 // @fnv 0x00f8ad90
-float runtimeInitializationFloat3019 = kRuntimeInitializerUnit / runtimeInitializationFloat1208;
+float GAME_TO_HAVOK_SCALE_011d8468 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8478;
 // @fnv 0x00f8ae40
-float runtimeInitializationFloat3027 = kRuntimeInitializerUnit / runtimeInitializationFloat1674;
+float GAME_TO_HAVOK_SCALE_011d84ac = kRuntimeInitializerUnit / kFloat_16_0106d8c4;
 // @fnv 0x00f8af20
-float runtimeInitializationFloat3026 = kRuntimeInitializerUnit / runtimeInitializationFloat1209;
+float GAME_TO_HAVOK_SCALE_011d84a0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d84a4;
 // @fnv 0x00f44260
-float runtimeInitializationFloat2211 = kRuntimeInitializerUnit / runtimeInitializationFloat866;
+float GAME_TO_HAVOK_SCALE_011c8118 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c811c;
 // @fnv 0x00f8b020
-float runtimeInitializationFloat3033 = kRuntimeInitializerUnit / runtimeInitializationFloat1210;
+float GAME_TO_HAVOK_SCALE_011d84cc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d84d0;
 // @fnv 0x00f443a0
-float runtimeInitializationFloat2217 = kRuntimeInitializerUnit / runtimeInitializationFloat867;
+float GAME_TO_HAVOK_SCALE_011c8158 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8170;
 // @fnv 0x00f8b0a0
-float runtimeInitializationFloat3038 = kRuntimeInitializerUnit / runtimeInitializationFloat1678;
+float GAME_TO_HAVOK_SCALE_011d84f8 = kRuntimeInitializerUnit / kFloat_16_0106d9a4;
 // @fnv 0x00f8b180
-float runtimeInitializationFloat3037 = kRuntimeInitializerUnit / runtimeInitializationFloat1211;
+float GAME_TO_HAVOK_SCALE_011d84ec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d84f0;
 // @fnv 0x00f8b280
-float runtimeInitializationFloat3044 = kRuntimeInitializerUnit / runtimeInitializationFloat1212;
+float GAME_TO_HAVOK_SCALE_011d8538 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8550;
 // @fnv 0x00f44600
-float runtimeInitializationFloat2221 = kRuntimeInitializerUnit / runtimeInitializationFloat868;
+float GAME_TO_HAVOK_SCALE_011c81d0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c81e8;
 // @fnv 0x00f8b500
-float runtimeInitializationFloat3048 = kRuntimeInitializerUnit / runtimeInitializationFloat1213;
+float GAME_TO_HAVOK_SCALE_011d85b8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d85c0;
 // @fnv 0x00f8b6b0
-float runtimeInitializationFloat3052 = kRuntimeInitializerUnit / runtimeInitializationFloat1214;
+float GAME_TO_HAVOK_SCALE_011d8608 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8620;
 // @fnv 0x00f448a0
-float runtimeInitializationFloat2227 = kRuntimeInitializerUnit / runtimeInitializationFloat869;
+float GAME_TO_HAVOK_SCALE_011c8250 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8270;
 // @fnv 0x00f44a40
-float runtimeInitializationFloat2228 = kRuntimeInitializerUnit / runtimeInitializationFloat1415;
+float GAME_TO_HAVOK_SCALE_011c8278 = kRuntimeInitializerUnit / kFloat_16_01025514;
 // @fnv 0x00f8b930
-float runtimeInitializationFloat3056 = kRuntimeInitializerUnit / runtimeInitializationFloat1215;
+float GAME_TO_HAVOK_SCALE_011d867c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d868c;
 // @fnv 0x00f44b80
-float runtimeInitializationFloat2234 = kRuntimeInitializerUnit / runtimeInitializationFloat870;
+float GAME_TO_HAVOK_SCALE_011c82dc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8330;
 // @fnv 0x00f8bb20
-float runtimeInitializationFloat3060 = kRuntimeInitializerUnit / runtimeInitializationFloat1216;
+float GAME_TO_HAVOK_SCALE_011d8708 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8730;
 // @fnv 0x00f45050
-float runtimeInitializationFloat2238 = kRuntimeInitializerUnit / runtimeInitializationFloat871;
+float GAME_TO_HAVOK_SCALE_011c83f4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c840c;
 // @fnv 0x00f8c140
-float runtimeInitializationFloat3068 = kRuntimeInitializerUnit / runtimeInitializationFloat1217;
+float GAME_TO_HAVOK_SCALE_011d8814 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8818;
 // @fnv 0x00f8c340
-float runtimeInitializationFloat3072 = kRuntimeInitializerUnit / runtimeInitializationFloat1218;
+float GAME_TO_HAVOK_SCALE_011d8898 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d88b0;
 // @fnv 0x00f452b0
-float runtimeInitializationFloat2242 = kRuntimeInitializerUnit / runtimeInitializationFloat872;
+float GAME_TO_HAVOK_SCALE_011c845c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8460;
 // @fnv 0x00f453e0
-float runtimeInitializationFloat2246 = kRuntimeInitializerUnit / runtimeInitializationFloat873;
+float GAME_TO_HAVOK_SCALE_011c8488 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c848c;
 // @fnv 0x00f454e0
-float runtimeInitializationFloat2250 = kRuntimeInitializerUnit / runtimeInitializationFloat874;
+float GAME_TO_HAVOK_SCALE_011c84a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c84ac;
 // @fnv 0x00f8c5a0
-float runtimeInitializationFloat3076 = kRuntimeInitializerUnit / runtimeInitializationFloat1219;
+float GAME_TO_HAVOK_SCALE_011d8948 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d89b4;
 // @fnv 0x00f455e0
-float runtimeInitializationFloat2254 = kRuntimeInitializerUnit / runtimeInitializationFloat875;
+float GAME_TO_HAVOK_SCALE_011c84d8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c84f0;
 // @fnv 0x00f45840
-float runtimeInitializationFloat2258 = kRuntimeInitializerUnit / runtimeInitializationFloat876;
+float GAME_TO_HAVOK_SCALE_011c8550 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8568;
 // @fnv 0x00f8c9e0
-float runtimeInitializationFloat3080 = kRuntimeInitializerUnit / runtimeInitializationFloat1220;
+float GAME_TO_HAVOK_SCALE_011d8af4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8b84;
 // @fnv 0x00f45b00
-float runtimeInitializationFloat2262 = kRuntimeInitializerUnit / runtimeInitializationFloat877;
+float GAME_TO_HAVOK_SCALE_011c86e8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c894c;
 // @fnv 0x00f8d170
-float runtimeInitializationFloat3084 = kRuntimeInitializerUnit / runtimeInitializationFloat1221;
+float GAME_TO_HAVOK_SCALE_011d8c98 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8c9c;
 // @fnv 0x00f8d270
-float runtimeInitializationFloat3088 = kRuntimeInitializerUnit / runtimeInitializationFloat1222;
+float GAME_TO_HAVOK_SCALE_011d8cb8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8cbc;
 // @fnv 0x00f8d370
-float runtimeInitializationFloat3092 = kRuntimeInitializerUnit / runtimeInitializationFloat1223;
+float GAME_TO_HAVOK_SCALE_011d8d18 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8d28;
 // @fnv 0x00f8d590
-float runtimeInitializationFloat3096 = kRuntimeInitializerUnit / runtimeInitializationFloat1224;
+float GAME_TO_HAVOK_SCALE_011d8d70 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8d88;
 // @fnv 0x00f8d8d0
-float runtimeInitializationFloat3104 = kRuntimeInitializerUnit / runtimeInitializationFloat1225;
+float GAME_TO_HAVOK_SCALE_011d8ed8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8ef0;
 // @fnv 0x00f8db50
-float runtimeInitializationFloat3108 = kRuntimeInitializerUnit / runtimeInitializationFloat1226;
+float GAME_TO_HAVOK_SCALE_011d8fdc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d8ff4;
 // @fnv 0x00f8ddb0
-float runtimeInitializationFloat3112 = kRuntimeInitializerUnit / runtimeInitializationFloat1227;
+float GAME_TO_HAVOK_SCALE_011d9074 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d908c;
 // @fnv 0x00f47c70
-float runtimeInitializationFloat2270 = kRuntimeInitializerUnit / runtimeInitializationFloat878;
+float GAME_TO_HAVOK_SCALE_011c8dfc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8e14;
 // @fnv 0x00f8e050
-float runtimeInitializationFloat3116 = kRuntimeInitializerUnit / runtimeInitializationFloat1228;
+float GAME_TO_HAVOK_SCALE_011d9110 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9128;
 // @fnv 0x00f47f00
-float runtimeInitializationFloat2274 = kRuntimeInitializerUnit / runtimeInitializationFloat879;
+float GAME_TO_HAVOK_SCALE_011c8e84 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8e9c;
 // @fnv 0x00f8e2b0
-float runtimeInitializationFloat3120 = kRuntimeInitializerUnit / runtimeInitializationFloat1229;
+float GAME_TO_HAVOK_SCALE_011d91a0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d91bc;
 // @fnv 0x00f48190
-float runtimeInitializationFloat2278 = kRuntimeInitializerUnit / runtimeInitializationFloat880;
+float GAME_TO_HAVOK_SCALE_011c8efc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8f0c;
 // @fnv 0x00f8e550
-float runtimeInitializationFloat3124 = kRuntimeInitializerUnit / runtimeInitializationFloat1230;
+float GAME_TO_HAVOK_SCALE_011d9244 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d925c;
 // @fnv 0x00f482c0
-float runtimeInitializationFloat2282 = kRuntimeInitializerUnit / runtimeInitializationFloat881;
+float GAME_TO_HAVOK_SCALE_011c8f3c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c8f54;
 // @fnv 0x00f8e7b0
-float runtimeInitializationFloat3128 = kRuntimeInitializerUnit / runtimeInitializationFloat1231;
+float GAME_TO_HAVOK_SCALE_011d92d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d92ec;
 // @fnv 0x00f48520
-float runtimeInitializationFloat2286 = kRuntimeInitializerUnit / runtimeInitializationFloat882;
+float GAME_TO_HAVOK_SCALE_011c8fe0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9010;
 // @fnv 0x00f8ea10
-float runtimeInitializationFloat3132 = kRuntimeInitializerUnit / runtimeInitializationFloat1232;
+float GAME_TO_HAVOK_SCALE_011d9364 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d937c;
 // @fnv 0x00f489d0
-float runtimeInitializationFloat2290 = kRuntimeInitializerUnit / runtimeInitializationFloat883;
+float GAME_TO_HAVOK_SCALE_011c90c8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c90e0;
 // @fnv 0x00f8eca0
-float runtimeInitializationFloat3136 = kRuntimeInitializerUnit / runtimeInitializationFloat1233;
+float GAME_TO_HAVOK_SCALE_011d9418 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9430;
 // @fnv 0x00f48c30
-float runtimeInitializationFloat2294 = kRuntimeInitializerUnit / runtimeInitializationFloat884;
+float GAME_TO_HAVOK_SCALE_011c914c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9164;
 // @fnv 0x00f8ef00
-float runtimeInitializationFloat3140 = kRuntimeInitializerUnit / runtimeInitializationFloat1234;
+float GAME_TO_HAVOK_SCALE_011d9498 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d94b0;
 // @fnv 0x00f8f190
-float runtimeInitializationFloat3144 = kRuntimeInitializerUnit / runtimeInitializationFloat1235;
+float GAME_TO_HAVOK_SCALE_011d9538 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9550;
 // @fnv 0x00f49160
-float runtimeInitializationFloat2304 = kRuntimeInitializerUnit / runtimeInitializationFloat885;
+float GAME_TO_HAVOK_SCALE_011c9258 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9270;
 // @fnv 0x00f8f3f0
-float runtimeInitializationFloat3148 = kRuntimeInitializerUnit / runtimeInitializationFloat1236;
+float GAME_TO_HAVOK_SCALE_011d95e8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9600;
 // @fnv 0x00f49430
-float runtimeInitializationFloat2310 = kRuntimeInitializerUnit / runtimeInitializationFloat886;
+float GAME_TO_HAVOK_SCALE_011c92ec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9304;
 // @fnv 0x00f8f790
-float runtimeInitializationFloat3152 = kRuntimeInitializerUnit / runtimeInitializationFloat1237;
+float GAME_TO_HAVOK_SCALE_011d9718 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9754;
 // @fnv 0x00f49690
-float runtimeInitializationFloat2314 = kRuntimeInitializerUnit / runtimeInitializationFloat887;
+float GAME_TO_HAVOK_SCALE_011c9370 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9394;
 // @fnv 0x00f49980
-float runtimeInitializationFloat2318 = kRuntimeInitializerUnit / runtimeInitializationFloat888;
+float GAME_TO_HAVOK_SCALE_011c93f8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c93fc;
 // @fnv 0x00f49a80
-float runtimeInitializationFloat2322 = kRuntimeInitializerUnit / runtimeInitializationFloat889;
+float GAME_TO_HAVOK_SCALE_011c9418 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c941c;
 // @fnv 0x00f49b80
-float runtimeInitializationFloat2326 = kRuntimeInitializerUnit / runtimeInitializationFloat890;
+float GAME_TO_HAVOK_SCALE_011c9438 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c943c;
 // @fnv 0x00f49c80
-float runtimeInitializationFloat2330 = kRuntimeInitializerUnit / runtimeInitializationFloat891;
+float GAME_TO_HAVOK_SCALE_011c9458 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c945c;
 // @fnv 0x00f8fcc0
-float runtimeInitializationFloat3156 = kRuntimeInitializerUnit / runtimeInitializationFloat1238;
+float GAME_TO_HAVOK_SCALE_011d9ed8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9ef0;
 // @fnv 0x00f49da0
-float runtimeInitializationFloat2334 = kRuntimeInitializerUnit / runtimeInitializationFloat892;
+float GAME_TO_HAVOK_SCALE_011c9488 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c94ac;
 // @fnv 0x00f8fdc0
-float runtimeInitializationFloat3160 = kRuntimeInitializerUnit / runtimeInitializationFloat1239;
+float GAME_TO_HAVOK_SCALE_011d9f74 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011d9f8c;
 // @fnv 0x00f4a070
-float runtimeInitializationFloat2338 = kRuntimeInitializerUnit / runtimeInitializationFloat893;
+float GAME_TO_HAVOK_SCALE_011c953c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9560;
 // @fnv 0x00f90020
-float runtimeInitializationFloat3164 = kRuntimeInitializerUnit / runtimeInitializationFloat1240;
+float GAME_TO_HAVOK_SCALE_011da018 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da030;
 // @fnv 0x00f4a300
-float runtimeInitializationFloat2342 = kRuntimeInitializerUnit / runtimeInitializationFloat894;
+float GAME_TO_HAVOK_SCALE_011c95b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c95b4;
 // @fnv 0x00f4a400
-float runtimeInitializationFloat2346 = kRuntimeInitializerUnit / runtimeInitializationFloat895;
+float GAME_TO_HAVOK_SCALE_011c95d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c95d8;
 // @fnv 0x00f902d0
-float runtimeInitializationFloat3168 = kRuntimeInitializerUnit / runtimeInitializationFloat1241;
+float GAME_TO_HAVOK_SCALE_011da0e4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da114;
 // @fnv 0x00f4a440
-float runtimeInitializationFloat2347 = kRuntimeInitializerUnit / runtimeInitializationFloat1449;
+float GAME_TO_HAVOK_SCALE_011c95e0 = kRuntimeInitializerUnit / kFloat_16_0102cf00;
 // @fnv 0x00f4a560
-float runtimeInitializationFloat2353 = kRuntimeInitializerUnit / runtimeInitializationFloat896;
+float GAME_TO_HAVOK_SCALE_011c9600 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9604;
 // @fnv 0x00f4a660
-float runtimeInitializationFloat2357 = kRuntimeInitializerUnit / runtimeInitializationFloat897;
+float GAME_TO_HAVOK_SCALE_011c9634 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c964c;
 // @fnv 0x00f907b0
-float runtimeInitializationFloat3172 = kRuntimeInitializerUnit / runtimeInitializationFloat1242;
+float GAME_TO_HAVOK_SCALE_011da22c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da244;
 // @fnv 0x00f4a910
-float runtimeInitializationFloat2361 = kRuntimeInitializerUnit / runtimeInitializationFloat898;
+float GAME_TO_HAVOK_SCALE_011c96a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c96ac;
 // @fnv 0x00f4ab90
-float runtimeInitializationFloat2369 = kRuntimeInitializerUnit / runtimeInitializationFloat899;
+float GAME_TO_HAVOK_SCALE_011c9728 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9740;
 // @fnv 0x00f90ab0
-float runtimeInitializationFloat3176 = kRuntimeInitializerUnit / runtimeInitializationFloat1243;
+float GAME_TO_HAVOK_SCALE_011da2e4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da300;
 // @fnv 0x00f90d30
-float runtimeInitializationFloat3180 = kRuntimeInitializerUnit / runtimeInitializationFloat1244;
+float GAME_TO_HAVOK_SCALE_011da38c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da3a4;
 // @fnv 0x00f90ed0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | MapMenu.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3181 = kRuntimeInitializerUnit / runtimeInitializationFloat1717;
+float GAME_TO_HAVOK_SCALE_011da3ac = kRuntimeInitializerUnit / kFloat_16_01074d24;
 // @fnv 0x00f91020
-float runtimeInitializationFloat3187 = kRuntimeInitializerUnit / runtimeInitializationFloat1245;
+float GAME_TO_HAVOK_SCALE_011da510 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da538;
 // @fnv 0x00f4adf0
-float runtimeInitializationFloat2373 = kRuntimeInitializerUnit / runtimeInitializationFloat900;
+float GAME_TO_HAVOK_SCALE_011c9f4c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011c9f98;
 // @fnv 0x00f912c0
-float runtimeInitializationFloat3191 = kRuntimeInitializerUnit / runtimeInitializationFloat1246;
+float GAME_TO_HAVOK_SCALE_011da5b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da5cc;
 // @fnv 0x00f4b330
-float runtimeInitializationFloat2377 = kRuntimeInitializerUnit / runtimeInitializationFloat901;
+float GAME_TO_HAVOK_SCALE_011ca040 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca044;
 // @fnv 0x00f4b430
-float runtimeInitializationFloat2381 = kRuntimeInitializerUnit / runtimeInitializationFloat902;
+float GAME_TO_HAVOK_SCALE_011ca060 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca064;
 // @fnv 0x00f4b530
-float runtimeInitializationFloat2385 = kRuntimeInitializerUnit / runtimeInitializationFloat903;
+float GAME_TO_HAVOK_SCALE_011ca0c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca0f0;
 // @fnv 0x00f915c0
-float runtimeInitializationFloat3197 = kRuntimeInitializerUnit / runtimeInitializationFloat1247;
+float GAME_TO_HAVOK_SCALE_011da6b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da6c8;
 // @fnv 0x00f4b6d0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | TESObjectCELL.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2386 = kRuntimeInitializerUnit / runtimeInitializationFloat1461;
+float GAME_TO_HAVOK_SCALE_011ca108 = kRuntimeInitializerUnit / kFloat_16_0102e994;
 // @fnv 0x00f91910
-float runtimeInitializationFloat3201 = kRuntimeInitializerUnit / runtimeInitializationFloat1248;
+float GAME_TO_HAVOK_SCALE_011da77c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da794;
 // @fnv 0x00f4b9b0
-float runtimeInitializationFloat2392 = kRuntimeInitializerUnit / runtimeInitializationFloat904;
+float GAME_TO_HAVOK_SCALE_011ca2d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca318;
 // @fnv 0x00f91b70
-float runtimeInitializationFloat3205 = kRuntimeInitializerUnit / runtimeInitializationFloat1249;
+float GAME_TO_HAVOK_SCALE_011da810 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da828;
 // @fnv 0x00f4bb50
-float runtimeInitializationFloat2393 = kRuntimeInitializerUnit / runtimeInitializationFloat1464;
+float GAME_TO_HAVOK_SCALE_011ca34c = kRuntimeInitializerUnit / kFloat_16_0102f544;
 // @fnv 0x00f91dd0
-float runtimeInitializationFloat3209 = kRuntimeInitializerUnit / runtimeInitializationFloat1250;
+float GAME_TO_HAVOK_SCALE_011da89c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da8b8;
 // @fnv 0x00f4c020
-float runtimeInitializationFloat2399 = kRuntimeInitializerUnit / runtimeInitializationFloat905;
+float GAME_TO_HAVOK_SCALE_011ca46c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca4a8;
 // @fnv 0x00f92070
-float runtimeInitializationFloat3213 = kRuntimeInitializerUnit / runtimeInitializationFloat1251;
+float GAME_TO_HAVOK_SCALE_011da93c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da954;
 // @fnv 0x00f4c470
-float runtimeInitializationFloat2403 = kRuntimeInitializerUnit / runtimeInitializationFloat906;
+float GAME_TO_HAVOK_SCALE_011ca558 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca57c;
 // @fnv 0x00f922d0
-float runtimeInitializationFloat3217 = kRuntimeInitializerUnit / runtimeInitializationFloat1252;
+float GAME_TO_HAVOK_SCALE_011da9c8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011da9e4;
 // @fnv 0x00f4c880
-float runtimeInitializationFloat2411 = kRuntimeInitializerUnit / runtimeInitializationFloat907;
+float GAME_TO_HAVOK_SCALE_011ca604 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca608;
 // @fnv 0x00f92570
-float runtimeInitializationFloat3221 = kRuntimeInitializerUnit / runtimeInitializationFloat1253;
+float GAME_TO_HAVOK_SCALE_011daa54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011daa6c;
 // @fnv 0x00f4ca00
-float runtimeInitializationFloat2415 = kRuntimeInitializerUnit / runtimeInitializationFloat908;
+float GAME_TO_HAVOK_SCALE_011ca680 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca698;
 // @fnv 0x00f927f0
-float runtimeInitializationFloat3225 = kRuntimeInitializerUnit / runtimeInitializationFloat1254;
+float GAME_TO_HAVOK_SCALE_011dab14 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011daba4;
 // @fnv 0x00f4cda0
-float runtimeInitializationFloat2423 = kRuntimeInitializerUnit / runtimeInitializationFloat909;
+float GAME_TO_HAVOK_SCALE_011ca710 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca714;
 // @fnv 0x00f4cea0
-float runtimeInitializationFloat2427 = kRuntimeInitializerUnit / runtimeInitializationFloat910;
+float GAME_TO_HAVOK_SCALE_011ca768 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca798;
 // @fnv 0x00f92e90
-float runtimeInitializationFloat3229 = kRuntimeInitializerUnit / runtimeInitializationFloat1255;
+float GAME_TO_HAVOK_SCALE_011dad00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dad18;
 // @fnv 0x00f4d700
-float runtimeInitializationFloat2451 = kRuntimeInitializerUnit / runtimeInitializationFloat911;
+float GAME_TO_HAVOK_SCALE_011ca8e4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca8e8;
 // @fnv 0x00f930f0
-float runtimeInitializationFloat3233 = kRuntimeInitializerUnit / runtimeInitializationFloat1256;
+float GAME_TO_HAVOK_SCALE_011dadd0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dadec;
 // @fnv 0x00f4d800
-float runtimeInitializationFloat2455 = kRuntimeInitializerUnit / runtimeInitializationFloat912;
+float GAME_TO_HAVOK_SCALE_011ca914 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca92c;
 // @fnv 0x00f4da60
-float runtimeInitializationFloat2459 = kRuntimeInitializerUnit / runtimeInitializationFloat913;
+float GAME_TO_HAVOK_SCALE_011ca98c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ca9a4;
 // @fnv 0x00f93610
-float runtimeInitializationFloat3239 = kRuntimeInitializerUnit / runtimeInitializationFloat1257;
+float GAME_TO_HAVOK_SCALE_011daefc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011daf14;
 // @fnv 0x00f4dcc0
-float runtimeInitializationFloat2463 = kRuntimeInitializerUnit / runtimeInitializationFloat914;
+float GAME_TO_HAVOK_SCALE_011caa18 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011caa30;
 // @fnv 0x00f93870
-float runtimeInitializationFloat3243 = kRuntimeInitializerUnit / runtimeInitializationFloat1258;
+float GAME_TO_HAVOK_SCALE_011daf98 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dafb0;
 // @fnv 0x00f4e080
-float runtimeInitializationFloat2469 = kRuntimeInitializerUnit / runtimeInitializationFloat915;
+float GAME_TO_HAVOK_SCALE_011caad0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011caad4;
 // @fnv 0x00f93af0
-float runtimeInitializationFloat3247 = kRuntimeInitializerUnit / runtimeInitializationFloat1259;
+float GAME_TO_HAVOK_SCALE_011db028 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db040;
 // @fnv 0x00f4e180
-float runtimeInitializationFloat2473 = kRuntimeInitializerUnit / runtimeInitializationFloat916;
+float GAME_TO_HAVOK_SCALE_011cab40 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cab58;
 // @fnv 0x00f4e320
-float runtimeInitializationFloat2474 = kRuntimeInitializerUnit / runtimeInitializationFloat1493;
+float GAME_TO_HAVOK_SCALE_011cab60 = kRuntimeInitializerUnit / kFloat_16_01034d04;
 // @fnv 0x00f93e20
-float runtimeInitializationFloat3253 = kRuntimeInitializerUnit / runtimeInitializationFloat1260;
+float GAME_TO_HAVOK_SCALE_011db0f8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db110;
 // @fnv 0x00f4e4c0
-float runtimeInitializationFloat2484 = kRuntimeInitializerUnit / runtimeInitializationFloat917;
+float GAME_TO_HAVOK_SCALE_011cabc4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cabc8;
 // @fnv 0x00f4e600
-float runtimeInitializationFloat2490 = kRuntimeInitializerUnit / runtimeInitializationFloat918;
+float GAME_TO_HAVOK_SCALE_011cac04 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cac1c;
 // @fnv 0x00f93fc0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | VATSMenu.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3254 = kRuntimeInitializerUnit / runtimeInitializationFloat1738;
+float GAME_TO_HAVOK_SCALE_011db12c = kRuntimeInitializerUnit / kFloat_16_01077c64;
 // @fnv 0x00f4e860
-float runtimeInitializationFloat2494 = kRuntimeInitializerUnit / runtimeInitializationFloat919;
+float GAME_TO_HAVOK_SCALE_011cac8c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cacb4;
 // @fnv 0x00f94400
-float runtimeInitializationFloat3262 = kRuntimeInitializerUnit / runtimeInitializationFloat1261;
+float GAME_TO_HAVOK_SCALE_011db29c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db2d8;
 // @fnv 0x00f4eb90
-float runtimeInitializationFloat2498 = kRuntimeInitializerUnit / runtimeInitializationFloat920;
+float GAME_TO_HAVOK_SCALE_011cad60 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cad78;
 // @fnv 0x00f948a0
-float runtimeInitializationFloat3266 = kRuntimeInitializerUnit / runtimeInitializationFloat1262;
+float GAME_TO_HAVOK_SCALE_011db3d0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db448;
 // @fnv 0x00f4edf0
-float runtimeInitializationFloat2502 = kRuntimeInitializerUnit / runtimeInitializationFloat921;
+float GAME_TO_HAVOK_SCALE_011caddc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cadf4;
 // @fnv 0x00f4ef90
-float runtimeInitializationFloat2503 = kRuntimeInitializerUnit / runtimeInitializationFloat1503;
+float GAME_TO_HAVOK_SCALE_011cadfc = kRuntimeInitializerUnit / kFloat_16_01039344;
 // @fnv 0x00f4f0b0
-float runtimeInitializationFloat2509 = kRuntimeInitializerUnit / runtimeInitializationFloat922;
+float GAME_TO_HAVOK_SCALE_011cae6c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cae84;
 // @fnv 0x00f95010
-float runtimeInitializationFloat3270 = kRuntimeInitializerUnit / runtimeInitializationFloat1263;
+float GAME_TO_HAVOK_SCALE_011db558 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db57c;
 // @fnv 0x00f4f310
-float runtimeInitializationFloat2513 = kRuntimeInitializerUnit / runtimeInitializationFloat923;
+float GAME_TO_HAVOK_SCALE_011caeec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011caef0;
 // @fnv 0x00f4f410
-float runtimeInitializationFloat2517 = kRuntimeInitializerUnit / runtimeInitializationFloat924;
+float GAME_TO_HAVOK_SCALE_011caf5c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011caf8c;
 // @fnv 0x00f4f700
-float runtimeInitializationFloat2521 = kRuntimeInitializerUnit / runtimeInitializationFloat925;
+float GAME_TO_HAVOK_SCALE_011cafd8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cafdc;
 // @fnv 0x00f4f7e0
-float runtimeInitializationFloat2524 = kRuntimeInitializerUnit / runtimeInitializationFloat926;
+float GAME_TO_HAVOK_SCALE_011caffc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb000;
 // @fnv 0x00f4f8c0
-float runtimeInitializationFloat2527 = kRuntimeInitializerUnit / runtimeInitializationFloat927;
+float GAME_TO_HAVOK_SCALE_011cb028 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb040;
 // @fnv 0x00f95790
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | FOVATSEffectManager.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3276 = kRuntimeInitializerUnit / runtimeInitializationFloat1264;
+float GAME_TO_HAVOK_SCALE_011db6a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db6f0;
 // @fnv 0x00f95c50
-float runtimeInitializationFloat3280 = kRuntimeInitializerUnit / runtimeInitializationFloat1265;
+float GAME_TO_HAVOK_SCALE_011db7f0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db7f4;
 // @fnv 0x00f506a0
-float runtimeInitializationFloat2531 = kRuntimeInitializerUnit / runtimeInitializationFloat928;
+float GAME_TO_HAVOK_SCALE_011cb0a0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb0b8;
 // @fnv 0x00f95dd0
-float runtimeInitializationFloat3285 = kRuntimeInitializerUnit / runtimeInitializationFloat1266;
+float GAME_TO_HAVOK_SCALE_011db830 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db848;
 // @fnv 0x00f509e0
-float runtimeInitializationFloat2539 = kRuntimeInitializerUnit / runtimeInitializationFloat929;
+float GAME_TO_HAVOK_SCALE_011cb134 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb14c;
 // @fnv 0x00f96030
-float runtimeInitializationFloat3289 = kRuntimeInitializerUnit / runtimeInitializationFloat1267;
+float GAME_TO_HAVOK_SCALE_011db8a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db8c0;
 // @fnv 0x00f50c40
-float runtimeInitializationFloat2543 = kRuntimeInitializerUnit / runtimeInitializationFloat930;
+float GAME_TO_HAVOK_SCALE_011cb1ac = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb1c4;
 // @fnv 0x00f96290
-float runtimeInitializationFloat3293 = kRuntimeInitializerUnit / runtimeInitializationFloat1268;
+float GAME_TO_HAVOK_SCALE_011db920 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db938;
 // @fnv 0x00f50ea0
-float runtimeInitializationFloat2547 = kRuntimeInitializerUnit / runtimeInitializationFloat931;
+float GAME_TO_HAVOK_SCALE_011cb224 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb23c;
 // @fnv 0x00f964f0
-float runtimeInitializationFloat3297 = kRuntimeInitializerUnit / runtimeInitializationFloat1269;
+float GAME_TO_HAVOK_SCALE_011db998 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011db9b0;
 // @fnv 0x00f51100
-float runtimeInitializationFloat2551 = kRuntimeInitializerUnit / runtimeInitializationFloat932;
+float GAME_TO_HAVOK_SCALE_011cb288 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb28c;
 // @fnv 0x00f96770
-float runtimeInitializationFloat3301 = kRuntimeInitializerUnit / runtimeInitializationFloat1270;
+float GAME_TO_HAVOK_SCALE_011dba14 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dba2c;
 // @fnv 0x00f512c0
-float runtimeInitializationFloat2558 = kRuntimeInitializerUnit / runtimeInitializationFloat933;
+float GAME_TO_HAVOK_SCALE_011cb2d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb2ec;
 // @fnv 0x00f96a70
-float runtimeInitializationFloat3307 = kRuntimeInitializerUnit / runtimeInitializationFloat1271;
+float GAME_TO_HAVOK_SCALE_011dba9c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbac0;
 // @fnv 0x00f51520
-float runtimeInitializationFloat2562 = kRuntimeInitializerUnit / runtimeInitializationFloat934;
+float GAME_TO_HAVOK_SCALE_011cb34c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb364;
 // @fnv 0x00f96d00
-float runtimeInitializationFloat3311 = kRuntimeInitializerUnit / runtimeInitializationFloat1272;
+float GAME_TO_HAVOK_SCALE_011dbb20 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbb38;
 // @fnv 0x00f517c0
-float runtimeInitializationFloat2568 = kRuntimeInitializerUnit / runtimeInitializationFloat935;
+float GAME_TO_HAVOK_SCALE_011cb3cc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb4d0;
 // @fnv 0x00f96f60
-float runtimeInitializationFloat3315 = kRuntimeInitializerUnit / runtimeInitializationFloat1273;
+float GAME_TO_HAVOK_SCALE_011dbb98 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbbb0;
 // @fnv 0x00f51b10
-float runtimeInitializationFloat2572 = kRuntimeInitializerUnit / runtimeInitializationFloat936;
+float GAME_TO_HAVOK_SCALE_011cb538 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb53c;
 // @fnv 0x00f51c10
-float runtimeInitializationFloat2576 = kRuntimeInitializerUnit / runtimeInitializationFloat937;
+float GAME_TO_HAVOK_SCALE_011cb56c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb59c;
 // @fnv 0x00f971e0
-float runtimeInitializationFloat3319 = kRuntimeInitializerUnit / runtimeInitializationFloat1274;
+float GAME_TO_HAVOK_SCALE_011dbc10 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbc28;
 // @fnv 0x00f97460
-float runtimeInitializationFloat3323 = kRuntimeInitializerUnit / runtimeInitializationFloat1275;
+float GAME_TO_HAVOK_SCALE_011dbc88 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbca4;
 // @fnv 0x00f522b0
-float runtimeInitializationFloat2588 = kRuntimeInitializerUnit / runtimeInitializationFloat938;
+float GAME_TO_HAVOK_SCALE_011cb6c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb6dc;
 // @fnv 0x00f976e0
-float runtimeInitializationFloat3327 = kRuntimeInitializerUnit / runtimeInitializationFloat1276;
+float GAME_TO_HAVOK_SCALE_011dbd00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbd1c;
 // @fnv 0x00f52510
-float runtimeInitializationFloat2592 = kRuntimeInitializerUnit / runtimeInitializationFloat939;
+float GAME_TO_HAVOK_SCALE_011cb744 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb770;
 // @fnv 0x00f97960
-float runtimeInitializationFloat3331 = kRuntimeInitializerUnit / runtimeInitializationFloat1277;
+float GAME_TO_HAVOK_SCALE_011dbd78 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbd90;
 // @fnv 0x00f52850
-float runtimeInitializationFloat2596 = kRuntimeInitializerUnit / runtimeInitializationFloat940;
+float GAME_TO_HAVOK_SCALE_011cb800 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb818;
 // @fnv 0x00f97bc0
-float runtimeInitializationFloat3335 = kRuntimeInitializerUnit / runtimeInitializationFloat1278;
+float GAME_TO_HAVOK_SCALE_011dbdf0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbe08;
 // @fnv 0x00f52ae0
-float runtimeInitializationFloat2600 = kRuntimeInitializerUnit / runtimeInitializationFloat941;
+float GAME_TO_HAVOK_SCALE_011cb888 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb8a8;
 // @fnv 0x00f97e40
-float runtimeInitializationFloat3339 = kRuntimeInitializerUnit / runtimeInitializationFloat1279;
+float GAME_TO_HAVOK_SCALE_011dbe6c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbe84;
 // @fnv 0x00f52d60
-float runtimeInitializationFloat2604 = kRuntimeInitializerUnit / runtimeInitializationFloat942;
+float GAME_TO_HAVOK_SCALE_011cb90c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb924;
 // @fnv 0x00f980c0
-float runtimeInitializationFloat3343 = kRuntimeInitializerUnit / runtimeInitializationFloat1280;
+float GAME_TO_HAVOK_SCALE_011dbee4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbefc;
 // @fnv 0x00f52fd0
-float runtimeInitializationFloat2608 = kRuntimeInitializerUnit / runtimeInitializationFloat943;
+float GAME_TO_HAVOK_SCALE_011cb988 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cb9b8;
 // @fnv 0x00f983a0
-float runtimeInitializationFloat3347 = kRuntimeInitializerUnit / runtimeInitializationFloat1281;
+float GAME_TO_HAVOK_SCALE_011dbf5c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbf74;
 // @fnv 0x00f53290
-float runtimeInitializationFloat2612 = kRuntimeInitializerUnit / runtimeInitializationFloat944;
+float GAME_TO_HAVOK_SCALE_011cbacc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cbbc8;
 // @fnv 0x00f98620
-float runtimeInitializationFloat3351 = kRuntimeInitializerUnit / runtimeInitializationFloat1282;
+float GAME_TO_HAVOK_SCALE_011dbfd4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dbfec;
 // @fnv 0x00f988a0
-float runtimeInitializationFloat3355 = kRuntimeInitializerUnit / runtimeInitializationFloat1283;
+float GAME_TO_HAVOK_SCALE_011dc050 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc068;
 // @fnv 0x00f98b20
-float runtimeInitializationFloat3359 = kRuntimeInitializerUnit / runtimeInitializationFloat1284;
+float GAME_TO_HAVOK_SCALE_011dc0c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc0dc;
 // @fnv 0x00f98da0
-float runtimeInitializationFloat3363 = kRuntimeInitializerUnit / runtimeInitializationFloat1285;
+float GAME_TO_HAVOK_SCALE_011dc13c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc158;
 // @fnv 0x00f541b0
-float runtimeInitializationFloat2616 = kRuntimeInitializerUnit / runtimeInitializationFloat945;
+float GAME_TO_HAVOK_SCALE_011cbdcc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cbdf0;
 // @fnv 0x00f99020
-float runtimeInitializationFloat3367 = kRuntimeInitializerUnit / runtimeInitializationFloat1286;
+float GAME_TO_HAVOK_SCALE_011dc1b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc1cc;
 // @fnv 0x00f54500
-float runtimeInitializationFloat2620 = kRuntimeInitializerUnit / runtimeInitializationFloat946;
+float GAME_TO_HAVOK_SCALE_011cbe7c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cbe80;
 // @fnv 0x00f546c0
-float runtimeInitializationFloat2624 = kRuntimeInitializerUnit / runtimeInitializationFloat947;
+float GAME_TO_HAVOK_SCALE_011cbecc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cbee4;
 // @fnv 0x00f992a0
-float runtimeInitializationFloat3371 = kRuntimeInitializerUnit / runtimeInitializationFloat1287;
+float GAME_TO_HAVOK_SCALE_011dc230 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc248;
 // @fnv 0x00f54960
-float runtimeInitializationFloat2628 = kRuntimeInitializerUnit / runtimeInitializationFloat948;
+float GAME_TO_HAVOK_SCALE_011cc010 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc034;
 // @fnv 0x00f99520
-float runtimeInitializationFloat3375 = kRuntimeInitializerUnit / runtimeInitializationFloat1288;
+float GAME_TO_HAVOK_SCALE_011dc2a4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc2bc;
 // @fnv 0x00f997a0
-float runtimeInitializationFloat3379 = kRuntimeInitializerUnit / runtimeInitializationFloat1289;
+float GAME_TO_HAVOK_SCALE_011dc320 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc338;
 // @fnv 0x00f54d00
-float runtimeInitializationFloat2632 = kRuntimeInitializerUnit / runtimeInitializationFloat949;
+float GAME_TO_HAVOK_SCALE_011cc0c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc0dc;
 // @fnv 0x00f54f60
-float runtimeInitializationFloat2636 = kRuntimeInitializerUnit / runtimeInitializationFloat950;
+float GAME_TO_HAVOK_SCALE_011cc12c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc130;
 // @fnv 0x00f99a20
-float runtimeInitializationFloat3383 = kRuntimeInitializerUnit / runtimeInitializationFloat1290;
+float GAME_TO_HAVOK_SCALE_011dc398 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc3b0;
 // @fnv 0x00f55060
-float runtimeInitializationFloat2640 = kRuntimeInitializerUnit / runtimeInitializationFloat951;
+float GAME_TO_HAVOK_SCALE_011cc15c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc174;
 // @fnv 0x00f99ca0
-float runtimeInitializationFloat3387 = kRuntimeInitializerUnit / runtimeInitializationFloat1291;
+float GAME_TO_HAVOK_SCALE_011dc410 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc428;
 // @fnv 0x00f552f0
-float runtimeInitializationFloat2644 = kRuntimeInitializerUnit / runtimeInitializationFloat952;
+float GAME_TO_HAVOK_SCALE_011cc1d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc1e4;
 // @fnv 0x00f55420
-float runtimeInitializationFloat2648 = kRuntimeInitializerUnit / runtimeInitializationFloat953;
+float GAME_TO_HAVOK_SCALE_011cc20c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc210;
 // @fnv 0x00f55520
-float runtimeInitializationFloat2652 = kRuntimeInitializerUnit / runtimeInitializationFloat954;
+float GAME_TO_HAVOK_SCALE_011cc240 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc258;
 // @fnv 0x00f99f20
-float runtimeInitializationFloat3391 = kRuntimeInitializerUnit / runtimeInitializationFloat1292;
+float GAME_TO_HAVOK_SCALE_011dc488 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc4a0;
 // @fnv 0x00f557b0
-float runtimeInitializationFloat2656 = kRuntimeInitializerUnit / runtimeInitializationFloat955;
+float GAME_TO_HAVOK_SCALE_011cc2b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc2b8;
 // @fnv 0x00f558b0
-float runtimeInitializationFloat2660 = kRuntimeInitializerUnit / runtimeInitializationFloat956;
+float GAME_TO_HAVOK_SCALE_011cc2d4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc2d8;
 // @fnv 0x00f9a180
-float runtimeInitializationFloat3395 = kRuntimeInitializerUnit / runtimeInitializationFloat1293;
+float GAME_TO_HAVOK_SCALE_011dc500 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc518;
 // @fnv 0x00f559e0
-float runtimeInitializationFloat2664 = kRuntimeInitializerUnit / runtimeInitializationFloat957;
+float GAME_TO_HAVOK_SCALE_011cc308 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc318;
 // @fnv 0x00f55b40
-float runtimeInitializationFloat2668 = kRuntimeInitializerUnit / runtimeInitializationFloat958;
+float GAME_TO_HAVOK_SCALE_011cc350 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc368;
 // @fnv 0x00f55b80
-float runtimeInitializationFloat2669 = kRuntimeInitializerUnit / runtimeInitializationFloat1551;
+float GAME_TO_HAVOK_SCALE_011cc370 = kRuntimeInitializerUnit / kFloat_16_0104e124;
 // @fnv 0x00f9a3e0
-float runtimeInitializationFloat3399 = kRuntimeInitializerUnit / runtimeInitializationFloat1294;
+float GAME_TO_HAVOK_SCALE_011dc57c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc594;
 // @fnv 0x00f55e00
-float runtimeInitializationFloat2675 = kRuntimeInitializerUnit / runtimeInitializationFloat959;
+float GAME_TO_HAVOK_SCALE_011cc3c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc3c8;
 // @fnv 0x00f55f00
-float runtimeInitializationFloat2679 = kRuntimeInitializerUnit / runtimeInitializationFloat960;
+float GAME_TO_HAVOK_SCALE_011cc3f4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc414;
 // @fnv 0x00f9a640
-float runtimeInitializationFloat3403 = kRuntimeInitializerUnit / runtimeInitializationFloat1295;
+float GAME_TO_HAVOK_SCALE_011dc5f4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc610;
 // @fnv 0x00f56180
-float runtimeInitializationFloat2683 = kRuntimeInitializerUnit / runtimeInitializationFloat961;
+float GAME_TO_HAVOK_SCALE_011cc474 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc48c;
 // @fnv 0x00f9a8b0
-float runtimeInitializationFloat3407 = kRuntimeInitializerUnit / runtimeInitializationFloat1296;
+float GAME_TO_HAVOK_SCALE_011dc66c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc684;
 // @fnv 0x00f563e0
-float runtimeInitializationFloat2687 = kRuntimeInitializerUnit / runtimeInitializationFloat962;
+float GAME_TO_HAVOK_SCALE_011cc4ec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc504;
 // @fnv 0x00f9ab30
-float runtimeInitializationFloat3411 = kRuntimeInitializerUnit / runtimeInitializationFloat1297;
+float GAME_TO_HAVOK_SCALE_011dc6dc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc6e0;
 // @fnv 0x00f9ac30
-float runtimeInitializationFloat3415 = kRuntimeInitializerUnit / runtimeInitializationFloat1298;
+float GAME_TO_HAVOK_SCALE_011dc70c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc72c;
 // @fnv 0x00f56640
-float runtimeInitializationFloat2691 = kRuntimeInitializerUnit / runtimeInitializationFloat963;
+float GAME_TO_HAVOK_SCALE_011cc568 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc580;
 // @fnv 0x00f9aeb0
-float runtimeInitializationFloat3419 = kRuntimeInitializerUnit / runtimeInitializationFloat1299;
+float GAME_TO_HAVOK_SCALE_011dc794 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc7ac;
 // @fnv 0x00f568f0
-float runtimeInitializationFloat2695 = kRuntimeInitializerUnit / runtimeInitializationFloat964;
+float GAME_TO_HAVOK_SCALE_011cc608 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc638;
 // @fnv 0x00f9b110
-float runtimeInitializationFloat3423 = kRuntimeInitializerUnit / runtimeInitializationFloat1300;
+float GAME_TO_HAVOK_SCALE_011dc814 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc82c;
 // @fnv 0x00f56c10
-float runtimeInitializationFloat2699 = kRuntimeInitializerUnit / runtimeInitializationFloat965;
+float GAME_TO_HAVOK_SCALE_011cc6f4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc7ac;
 // @fnv 0x00f9b390
-float runtimeInitializationFloat3427 = kRuntimeInitializerUnit / runtimeInitializationFloat1301;
+float GAME_TO_HAVOK_SCALE_011dc88c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc8a4;
 // @fnv 0x00f9b5f0
-float runtimeInitializationFloat3431 = kRuntimeInitializerUnit / runtimeInitializationFloat1302;
+float GAME_TO_HAVOK_SCALE_011dc904 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc91c;
 // @fnv 0x00f9b850
-float runtimeInitializationFloat3435 = kRuntimeInitializerUnit / runtimeInitializationFloat1303;
+float GAME_TO_HAVOK_SCALE_011dc97c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dc994;
 // @fnv 0x00f57850
-float runtimeInitializationFloat2702 = kRuntimeInitializerUnit / runtimeInitializationFloat966;
+float GAME_TO_HAVOK_SCALE_011cc99c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cc9b4;
 // @fnv 0x00f9bad0
-float runtimeInitializationFloat3439 = kRuntimeInitializerUnit / runtimeInitializationFloat1304;
+float GAME_TO_HAVOK_SCALE_011dc9f4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dca0c;
 // @fnv 0x00f57ab0
-float runtimeInitializationFloat2706 = kRuntimeInitializerUnit / runtimeInitializationFloat967;
+float GAME_TO_HAVOK_SCALE_011cca14 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cca2c;
 // @fnv 0x00f9bdd0
-float runtimeInitializationFloat3445 = kRuntimeInitializerUnit / runtimeInitializationFloat1305;
+float GAME_TO_HAVOK_SCALE_011dca7c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dca94;
 // @fnv 0x00f57d40
-float runtimeInitializationFloat2710 = kRuntimeInitializerUnit / runtimeInitializationFloat968;
+float GAME_TO_HAVOK_SCALE_011cca9c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ccab4;
 // @fnv 0x00f9c050
-float runtimeInitializationFloat3449 = kRuntimeInitializerUnit / runtimeInitializationFloat1306;
+float GAME_TO_HAVOK_SCALE_011dcaf4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcb10;
 // @fnv 0x00f57fa0
-float runtimeInitializationFloat2714 = kRuntimeInitializerUnit / runtimeInitializationFloat969;
+float GAME_TO_HAVOK_SCALE_011ccb14 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ccb2c;
 // @fnv 0x00f9c2d0
-float runtimeInitializationFloat3453 = kRuntimeInitializerUnit / runtimeInitializationFloat1307;
+float GAME_TO_HAVOK_SCALE_011dcb6c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcb84;
 // @fnv 0x00f58200
-float runtimeInitializationFloat2718 = kRuntimeInitializerUnit / runtimeInitializationFloat970;
+float GAME_TO_HAVOK_SCALE_011ccbb8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ccc24;
 // @fnv 0x00f9c610
-float runtimeInitializationFloat3459 = kRuntimeInitializerUnit / runtimeInitializationFloat1308;
+float GAME_TO_HAVOK_SCALE_011dcbf8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcc10;
 // @fnv 0x00f588a0
-float runtimeInitializationFloat2722 = kRuntimeInitializerUnit / runtimeInitializationFloat971;
+float GAME_TO_HAVOK_SCALE_011ccd24 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ccd3c;
 // @fnv 0x00f9c890
-float runtimeInitializationFloat3463 = kRuntimeInitializerUnit / runtimeInitializationFloat1309;
+float GAME_TO_HAVOK_SCALE_011dcc74 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcc8c;
 // @fnv 0x00f58ba0
-float runtimeInitializationFloat2728 = kRuntimeInitializerUnit / runtimeInitializationFloat972;
+float GAME_TO_HAVOK_SCALE_011ccdb0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ccdd4;
 // @fnv 0x00f9cb10
-float runtimeInitializationFloat3467 = kRuntimeInitializerUnit / runtimeInitializationFloat1310;
+float GAME_TO_HAVOK_SCALE_011dccec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcd08;
 // @fnv 0x00f58ec0
-float runtimeInitializationFloat2732 = kRuntimeInitializerUnit / runtimeInitializationFloat973;
+float GAME_TO_HAVOK_SCALE_011cce74 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cceb0;
 // @fnv 0x00f9cd90
-float runtimeInitializationFloat3471 = kRuntimeInitializerUnit / runtimeInitializationFloat1311;
+float GAME_TO_HAVOK_SCALE_011dcd64 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcd7c;
 // @fnv 0x00f9d010
-float runtimeInitializationFloat3475 = kRuntimeInitializerUnit / runtimeInitializationFloat1312;
+float GAME_TO_HAVOK_SCALE_011dcddc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcdf4;
 // @fnv 0x00f59280
-float runtimeInitializationFloat2736 = kRuntimeInitializerUnit / runtimeInitializationFloat974;
+float GAME_TO_HAVOK_SCALE_011cd154 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011cd5ec;
 // @fnv 0x00f9d290
-float runtimeInitializationFloat3479 = kRuntimeInitializerUnit / runtimeInitializationFloat1313;
+float GAME_TO_HAVOK_SCALE_011dce58 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dce70;
 // @fnv 0x00f9d510
-float runtimeInitializationFloat3483 = kRuntimeInitializerUnit / runtimeInitializationFloat1314;
+float GAME_TO_HAVOK_SCALE_011dcecc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcee8;
 // @fnv 0x00f9d790
-float runtimeInitializationFloat3487 = kRuntimeInitializerUnit / runtimeInitializationFloat1315;
+float GAME_TO_HAVOK_SCALE_011dcf44 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dcf5c;
 // @fnv 0x00f9db70
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | FalloutAudio.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3491 = kRuntimeInitializerUnit / runtimeInitializationFloat1316;
+float GAME_TO_HAVOK_SCALE_011dd000 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dd040;
 // @fnv 0x00f9df10
-float runtimeInitializationFloat3495 = kRuntimeInitializerUnit / runtimeInitializationFloat1317;
+float GAME_TO_HAVOK_SCALE_011dd39c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dd3b8;
 // @fnv 0x00f9e1c0
-float runtimeInitializationFloat3499 = kRuntimeInitializerUnit / runtimeInitializationFloat1318;
+float GAME_TO_HAVOK_SCALE_011dd56c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dd598;
 // @fnv 0x00f9e760
-float runtimeInitializationFloat3503 = kRuntimeInitializerUnit / runtimeInitializationFloat1319;
+float GAME_TO_HAVOK_SCALE_011dd8e0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dd974;
 // @fnv 0x00f9ed10
-float runtimeInitializationFloat3507 = kRuntimeInitializerUnit / runtimeInitializationFloat1320;
+float GAME_TO_HAVOK_SCALE_011ddd4c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddd50;
 // @fnv 0x00f9ee10
-float runtimeInitializationFloat3511 = kRuntimeInitializerUnit / runtimeInitializationFloat1321;
+float GAME_TO_HAVOK_SCALE_011ddd7c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddd94;
 // @fnv 0x00f9f0b0
-float runtimeInitializationFloat3517 = kRuntimeInitializerUnit / runtimeInitializationFloat1322;
+float GAME_TO_HAVOK_SCALE_011dde00 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dde18;
 // @fnv 0x00f9f310
-float runtimeInitializationFloat3521 = kRuntimeInitializerUnit / runtimeInitializationFloat1323;
+float GAME_TO_HAVOK_SCALE_011dde68 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dde6c;
 // @fnv 0x00f9f410
-float runtimeInitializationFloat3525 = kRuntimeInitializerUnit / runtimeInitializationFloat1324;
+float GAME_TO_HAVOK_SCALE_011dde98 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddeb0;
 // @fnv 0x00f9f5b0
-float runtimeInitializationFloat3526 = kRuntimeInitializerUnit / runtimeInitializationFloat1811;
+float GAME_TO_HAVOK_SCALE_011ddeb8 = kRuntimeInitializerUnit / kFloat_16_0107e924;
 // @fnv 0x00f5d800
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | CombatFormulas.obj | debug, object-file run extension, low
-float runtimeInitializationFloat2740 = kRuntimeInitializerUnit / runtimeInitializationFloat975;
+float GAME_TO_HAVOK_SCALE_011ce490 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ced18;
 // @fnv 0x00f9f710
-float runtimeInitializationFloat3534 = kRuntimeInitializerUnit / runtimeInitializationFloat1325;
+float GAME_TO_HAVOK_SCALE_011ddf10 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddf14;
 // @fnv 0x00f9f890
-float runtimeInitializationFloat3542 = kRuntimeInitializerUnit / runtimeInitializationFloat1326;
+float GAME_TO_HAVOK_SCALE_011ddf54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddf6c;
 // @fnv 0x00f9faf0
-float runtimeInitializationFloat3546 = kRuntimeInitializerUnit / runtimeInitializationFloat1327;
+float GAME_TO_HAVOK_SCALE_011ddfcc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011ddfe4;
 // @fnv 0x00f9fd50
-float runtimeInitializationFloat3550 = kRuntimeInitializerUnit / runtimeInitializationFloat1328;
+float GAME_TO_HAVOK_SCALE_011de044 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de05c;
 // @fnv 0x00fa0020
-float runtimeInitializationFloat3556 = kRuntimeInitializerUnit / runtimeInitializationFloat1329;
+float GAME_TO_HAVOK_SCALE_011de0d0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de0e8;
 // @fnv 0x00fa0280
-float runtimeInitializationFloat3560 = kRuntimeInitializerUnit / runtimeInitializationFloat1330;
+float GAME_TO_HAVOK_SCALE_011de278 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de2c4;
 // @fnv 0x00fa04b0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | BGSSaveLoadManager.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3561 = kRuntimeInitializerUnit / runtimeInitializationFloat1823;
+float GAME_TO_HAVOK_SCALE_011de2e0 = kRuntimeInitializerUnit / kFloat_16_0107fab4;
 // @fnv 0x00fa0750
-float runtimeInitializationFloat3567 = kRuntimeInitializerUnit / runtimeInitializationFloat1331;
+float GAME_TO_HAVOK_SCALE_011de34c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de350;
 // @fnv 0x00fa0850
-float runtimeInitializationFloat3571 = kRuntimeInitializerUnit / runtimeInitializationFloat1332;
+float GAME_TO_HAVOK_SCALE_011de3fc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de414;
 // @fnv 0x00fa0ab0
-float runtimeInitializationFloat3575 = kRuntimeInitializerUnit / runtimeInitializationFloat1333;
+float GAME_TO_HAVOK_SCALE_011de480 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de4b0;
 // @fnv 0x00fa0d60
-float runtimeInitializationFloat3579 = kRuntimeInitializerUnit / runtimeInitializationFloat1334;
+float GAME_TO_HAVOK_SCALE_011de520 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de538;
 // @fnv 0x00fa1060
-float runtimeInitializationFloat3585 = kRuntimeInitializerUnit / runtimeInitializationFloat1335;
+float GAME_TO_HAVOK_SCALE_011de5a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de5c0;
 // @fnv 0x00fa12c0
-float runtimeInitializationFloat3589 = kRuntimeInitializerUnit / runtimeInitializationFloat1336;
+float GAME_TO_HAVOK_SCALE_011de620 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de638;
 // @fnv 0x00fa1600
-float runtimeInitializationFloat3597 = kRuntimeInitializerUnit / runtimeInitializationFloat1337;
+float GAME_TO_HAVOK_SCALE_011de6b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de6c8;
 // @fnv 0x00fa1990
-float runtimeInitializationFloat3603 = kRuntimeInitializerUnit / runtimeInitializationFloat1338;
+float GAME_TO_HAVOK_SCALE_011de768 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de780;
 // @fnv 0x00fa1d70
-float runtimeInitializationFloat3607 = kRuntimeInitializerUnit / runtimeInitializationFloat1339;
+float GAME_TO_HAVOK_SCALE_011de870 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011de8b8;
 // @fnv 0x00fa1db0
-float runtimeInitializationFloat3608 = kRuntimeInitializerUnit / runtimeInitializationFloat1838;
+float GAME_TO_HAVOK_SCALE_011de8d0 = kRuntimeInitializerUnit / kFloat_16_01082674;
 // @fnv 0x00fa20d0
-float runtimeInitializationFloat3614 = kRuntimeInitializerUnit / runtimeInitializationFloat1340;
+float GAME_TO_HAVOK_SCALE_011dead8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dec30;
 // @fnv 0x00fa2270
-float runtimeInitializationFloat3617 = kRuntimeInitializerUnit / runtimeInitializationFloat1841;
+float GAME_TO_HAVOK_SCALE_011decd4 = kRuntimeInitializerUnit / kFloat_16_010828b4;
 // @fnv 0x00fa3480
-float runtimeInitializationFloat3624 = kRuntimeInitializerUnit / runtimeInitializationFloat1341;
+float GAME_TO_HAVOK_SCALE_011defd4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011deff8;
 // @fnv 0x00fa3730
-float runtimeInitializationFloat3628 = kRuntimeInitializerUnit / runtimeInitializationFloat1342;
+float GAME_TO_HAVOK_SCALE_011df084 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df09c;
 // @fnv 0x00fa39b0
-float runtimeInitializationFloat3632 = kRuntimeInitializerUnit / runtimeInitializationFloat1343;
+float GAME_TO_HAVOK_SCALE_011df110 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df134;
 // @fnv 0x00fa3c70
-float runtimeInitializationFloat3636 = kRuntimeInitializerUnit / runtimeInitializationFloat1344;
+float GAME_TO_HAVOK_SCALE_011df184 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df188;
 // @fnv 0x00fa3da0
-float runtimeInitializationFloat3640 = kRuntimeInitializerUnit / runtimeInitializationFloat1345;
+float GAME_TO_HAVOK_SCALE_011df1e0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df1f8;
 // @fnv 0x00fa3f40
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | TaskQueueInterface.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3641 = kRuntimeInitializerUnit / runtimeInitializationFloat1849;
+float GAME_TO_HAVOK_SCALE_011df200 = kRuntimeInitializerUnit / kFloat_16_01084054;
 // @fnv 0x00fa4100
-float runtimeInitializationFloat3647 = kRuntimeInitializerUnit / runtimeInitializationFloat1346;
+float GAME_TO_HAVOK_SCALE_011df6bc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df738;
 // @fnv 0x00fa42a0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | Actor.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3648 = kRuntimeInitializerUnit / runtimeInitializationFloat1852;
+float GAME_TO_HAVOK_SCALE_011df770 = kRuntimeInitializerUnit / kFloat_16_01084134;
 // @fnv 0x00fa4940
-float runtimeInitializationFloat3654 = kRuntimeInitializerUnit / runtimeInitializationFloat1347;
+float GAME_TO_HAVOK_SCALE_011df8a0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df8b8;
 // @fnv 0x00fa4ba0
-float runtimeInitializationFloat3658 = kRuntimeInitializerUnit / runtimeInitializationFloat1348;
+float GAME_TO_HAVOK_SCALE_011df918 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df930;
 // @fnv 0x00fa4e30
-float runtimeInitializationFloat3662 = kRuntimeInitializerUnit / runtimeInitializationFloat1349;
+float GAME_TO_HAVOK_SCALE_011df99c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011df9b4;
 // @fnv 0x00fa5150
-float runtimeInitializationFloat3672 = kRuntimeInitializerUnit / runtimeInitializationFloat1350;
+float GAME_TO_HAVOK_SCALE_011dfa34 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfa4c;
 // @fnv 0x00fa52f0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | AILinearTaskThreadManager.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3673 = kRuntimeInitializerUnit / runtimeInitializationFloat1861;
+float GAME_TO_HAVOK_SCALE_011dfaec = kRuntimeInitializerUnit / kFloat_16_01085614;
 // @fnv 0x00fa54b0
-float runtimeInitializationFloat3679 = kRuntimeInitializerUnit / runtimeInitializationFloat1351;
+float GAME_TO_HAVOK_SCALE_011dfb80 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfc1c;
 // @fnv 0x00fa5830
-float runtimeInitializationFloat3683 = kRuntimeInitializerUnit / runtimeInitializationFloat1352;
+float GAME_TO_HAVOK_SCALE_011dfcb8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfcd0;
 // @fnv 0x00fa5bf0
-float runtimeInitializationFloat3687 = kRuntimeInitializerUnit / runtimeInitializationFloat1353;
+float GAME_TO_HAVOK_SCALE_011dfd30 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfd48;
 // @fnv 0x00fa5cf0
-float runtimeInitializationFloat3691 = kRuntimeInitializerUnit / runtimeInitializationFloat1354;
+float GAME_TO_HAVOK_SCALE_011dfda8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfdc0;
 // @fnv 0x00fa5f50
-float runtimeInitializationFloat3695 = kRuntimeInitializerUnit / runtimeInitializationFloat1355;
+float GAME_TO_HAVOK_SCALE_011dfe10 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfe1c;
 // @fnv 0x00fa60b0
-float runtimeInitializationFloat3699 = kRuntimeInitializerUnit / runtimeInitializationFloat1356;
+float GAME_TO_HAVOK_SCALE_011dfe68 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dfe80;
 // @fnv 0x00fa63d0
-float runtimeInitializationFloat3705 = kRuntimeInitializerUnit / runtimeInitializationFloat1357;
+float GAME_TO_HAVOK_SCALE_011dff08 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dff20;
 // @fnv 0x00fa6670
-float runtimeInitializationFloat3711 = kRuntimeInitializerUnit / runtimeInitializationFloat1358;
+float GAME_TO_HAVOK_SCALE_011dff88 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011dffa0;
 // @fnv 0x00fa68d0
-float runtimeInitializationFloat3715 = kRuntimeInitializerUnit / runtimeInitializationFloat1359;
+float GAME_TO_HAVOK_SCALE_011e0004 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e001c;
 // @fnv 0x00fa6b30
-float runtimeInitializationFloat3719 = kRuntimeInitializerUnit / runtimeInitializationFloat1360;
+float GAME_TO_HAVOK_SCALE_011e007c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0094;
 // @fnv 0x00fa6db0
-float runtimeInitializationFloat3723 = kRuntimeInitializerUnit / runtimeInitializationFloat1361;
+float GAME_TO_HAVOK_SCALE_011e014c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0150;
 // @fnv 0x00fa6e90
-float runtimeInitializationFloat3726 = kRuntimeInitializerUnit / runtimeInitializationFloat1362;
+float GAME_TO_HAVOK_SCALE_011e0178 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0190;
 // @fnv 0x00fa7250
-float runtimeInitializationFloat3730 = kRuntimeInitializerUnit / runtimeInitializationFloat1363;
+float GAME_TO_HAVOK_SCALE_011e0214 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0248;
 // @fnv 0x00fa7290
-float runtimeInitializationFloat3731 = kRuntimeInitializerUnit / runtimeInitializationFloat1878;
+float GAME_TO_HAVOK_SCALE_011e0264 = kRuntimeInitializerUnit / kFloat_16_01087854;
 // @fnv 0x00fa7710
-float runtimeInitializationFloat3737 = kRuntimeInitializerUnit / runtimeInitializationFloat1364;
+float GAME_TO_HAVOK_SCALE_011e02f0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0308;
 // @fnv 0x00fa7970
 // pdb: `dynamic initializer for 'NiStepColorKeyregisterloaderreturn'' | LowProcess.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3741 = kRuntimeInitializerUnit / runtimeInitializationFloat1365;
+float GAME_TO_HAVOK_SCALE_011e037c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0394;
 // @fnv 0x00fa79b0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | LowProcess.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3742 = kRuntimeInitializerUnit / runtimeInitializationFloat1882;
+float GAME_TO_HAVOK_SCALE_011e03c4 = kRuntimeInitializerUnit / kFloat_16_010886d4;
 // @fnv 0x00fa7c90
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | MiddleHighProcess.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3748 = kRuntimeInitializerUnit / runtimeInitializationFloat1366;
+float GAME_TO_HAVOK_SCALE_011e0434 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0468;
 // @fnv 0x00fa7fe0
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | MiddleLowProcess.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3752 = kRuntimeInitializerUnit / runtimeInitializationFloat1367;
+float GAME_TO_HAVOK_SCALE_011e04e8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0500;
 // @fnv 0x00fa8100
-float runtimeInitializationFloat3756 = kRuntimeInitializerUnit / runtimeInitializationFloat1368;
+float GAME_TO_HAVOK_SCALE_011e056c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0590;
 // @fnv 0x00fa82a0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | MobileObject.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3757 = kRuntimeInitializerUnit / runtimeInitializationFloat1887;
+float GAME_TO_HAVOK_SCALE_011e0598 = kRuntimeInitializerUnit / kFloat_16_0108a484;
 // @fnv 0x00fa84e0
-float runtimeInitializationFloat3765 = kRuntimeInitializerUnit / runtimeInitializationFloat1369;
+float GAME_TO_HAVOK_SCALE_011e0874 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e09a0;
 // @fnv 0x00fa8680
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | PlayerCharacter.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3766 = kRuntimeInitializerUnit / runtimeInitializationFloat1891;
+float GAME_TO_HAVOK_SCALE_011e0a2c = kRuntimeInitializerUnit / kFloat_16_0108a8d4;
 // @fnv 0x00fa9340
-float runtimeInitializationFloat3772 = kRuntimeInitializerUnit / runtimeInitializationFloat1370;
+float GAME_TO_HAVOK_SCALE_011e0da8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011e0dc0;
 // @fnv 0x00fa95a0
-float runtimeInitializationFloat3776 = kRuntimeInitializerUnit / runtimeInitializationFloat1371;
+float GAME_TO_HAVOK_SCALE_011e0e60 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1288;
 // @fnv 0x00fa9740
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | ProcessLists.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3777 = kRuntimeInitializerUnit / runtimeInitializationFloat1895;
+float GAME_TO_HAVOK_SCALE_011f1290 = kRuntimeInitializerUnit / kFloat_16_0108c114;
 // @fnv 0x00fa9970
-float runtimeInitializationFloat3783 = kRuntimeInitializerUnit / runtimeInitializationFloat1372;
+float GAME_TO_HAVOK_SCALE_011f12f8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1310;
 // @fnv 0x00fa9bd0
-float runtimeInitializationFloat3787 = kRuntimeInitializerUnit / runtimeInitializationFloat1373;
+float GAME_TO_HAVOK_SCALE_011f1370 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f138c;
 // @fnv 0x00fa9e40
-float runtimeInitializationFloat3791 = kRuntimeInitializerUnit / runtimeInitializationFloat1374;
+float GAME_TO_HAVOK_SCALE_011f14a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f14c0;
 // @fnv 0x00faa0a0
-float runtimeInitializationFloat3795 = kRuntimeInitializerUnit / runtimeInitializationFloat1375;
+float GAME_TO_HAVOK_SCALE_011f1520 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1538;
 // @fnv 0x00faa240
-float runtimeInitializationFloat3796 = kRuntimeInitializerUnit / runtimeInitializationFloat1901;
+float GAME_TO_HAVOK_SCALE_011f1540 = kRuntimeInitializerUnit / kFloat_16_0108cb44;
 // @fnv 0x00faa360
-float runtimeInitializationFloat3802 = kRuntimeInitializerUnit / runtimeInitializationFloat1376;
+float GAME_TO_HAVOK_SCALE_011f15c4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f15f8;
 // @fnv 0x00faa500
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | CombatController.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3803 = kRuntimeInitializerUnit / runtimeInitializationFloat1904;
+float GAME_TO_HAVOK_SCALE_011f1600 = kRuntimeInitializerUnit / kFloat_16_0108ce64;
 // @fnv 0x00faa6e0
-float runtimeInitializationFloat3810 = kRuntimeInitializerUnit / runtimeInitializationFloat1907;
+float GAME_TO_HAVOK_SCALE_011f16a4 = kRuntimeInitializerUnit / kFloat_16_0108d0b0;
 // @fnv 0x00faa760
-float runtimeInitializationFloat3809 = kRuntimeInitializerUnit / runtimeInitializationFloat1377;
+float GAME_TO_HAVOK_SCALE_011f1660 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f169c;
 // @fnv 0x00faaab0
-float runtimeInitializationFloat3816 = kRuntimeInitializerUnit / runtimeInitializationFloat1378;
+float GAME_TO_HAVOK_SCALE_011f1728 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1740;
 // @fnv 0x00faac50
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | CombatDialogueManager.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3817 = kRuntimeInitializerUnit / runtimeInitializationFloat1910;
+float GAME_TO_HAVOK_SCALE_011f1748 = kRuntimeInitializerUnit / kFloat_16_0108d244;
 // @fnv 0x00faadc0
-float runtimeInitializationFloat3826 = kRuntimeInitializerUnit / runtimeInitializationFloat1914;
+float GAME_TO_HAVOK_SCALE_011f1850 = kRuntimeInitializerUnit / kFloat_16_0108d548;
 // @fnv 0x00faaea0
-float runtimeInitializationFloat3825 = kRuntimeInitializerUnit / runtimeInitializationFloat1379;
+float GAME_TO_HAVOK_SCALE_011f180c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f183c;
 // @fnv 0x00fab1f0
-float runtimeInitializationFloat3832 = kRuntimeInitializerUnit / runtimeInitializationFloat1380;
+float GAME_TO_HAVOK_SCALE_011f18ec = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1904;
 // @fnv 0x00fab390
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | CombatGroupStrategy.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3833 = kRuntimeInitializerUnit / runtimeInitializationFloat1917;
+float GAME_TO_HAVOK_SCALE_011f190c = kRuntimeInitializerUnit / kFloat_16_0108d8f4;
 // @fnv 0x00fab4e0
-float runtimeInitializationFloat3839 = kRuntimeInitializerUnit / runtimeInitializationFloat3840;
+float GAME_TO_HAVOK_SCALE_011f1974 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1998;
 // @fnv 0x00fab680
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | CombatManager.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3841 = kRuntimeInitializerUnit / runtimeInitializationFloat1921;
+float GAME_TO_HAVOK_SCALE_011f19a0 = kRuntimeInitializerUnit / kFloat_16_0108d9e4;
 // @fnv 0x00fab990
-float runtimeInitializationFloat3855 = kRuntimeInitializerUnit / runtimeInitializationFloat1927;
+float GAME_TO_HAVOK_SCALE_011f1a88 = kRuntimeInitializerUnit / kFloat_16_0108dfa0;
 // @fnv 0x00faba10
-float runtimeInitializationFloat3853 = kRuntimeInitializerUnit / runtimeInitializationFloat3854;
+float GAME_TO_HAVOK_SCALE_011f1a58 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1a74;
 // @fnv 0x00fabdf0
-float runtimeInitializationFloat3861 = kRuntimeInitializerUnit / runtimeInitializationFloat3862;
+float GAME_TO_HAVOK_SCALE_011f1b04 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1b1c;
 // @fnv 0x00fac080
-float runtimeInitializationFloat3866 = kRuntimeInitializerUnit / runtimeInitializationFloat3867;
+float GAME_TO_HAVOK_SCALE_011f1b88 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1bac;
 // @fnv 0x00fac350
-float runtimeInitializationFloat3873 = kRuntimeInitializerUnit / runtimeInitializationFloat3874;
+float GAME_TO_HAVOK_SCALE_011f1c1c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1c58;
 // @fnv 0x00fac6c0
-float runtimeInitializationFloat3878 = kRuntimeInitializerUnit / runtimeInitializationFloat3879;
+float GAME_TO_HAVOK_SCALE_011f1cd0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1ce8;
 // @fnv 0x00fac860
-float runtimeInitializationFloat3880 = kRuntimeInitializerUnit / runtimeInitializationFloat1939;
+float GAME_TO_HAVOK_SCALE_011f1cf0 = kRuntimeInitializerUnit / kFloat_16_0108e9b4;
 // @fnv 0x00fac980
-float runtimeInitializationFloat3886 = kRuntimeInitializerUnit / runtimeInitializationFloat3887;
+float GAME_TO_HAVOK_SCALE_011f1d54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1d70;
 // @fnv 0x00facbf0
-float runtimeInitializationFloat3891 = kRuntimeInitializerUnit / runtimeInitializationFloat3892;
+float GAME_TO_HAVOK_SCALE_011f1ddc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1df4;
 // @fnv 0x00face50
-float runtimeInitializationFloat3896 = kRuntimeInitializerUnit / runtimeInitializationFloat3897;
+float GAME_TO_HAVOK_SCALE_011f1e54 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1e6c;
 // @fnv 0x00fad0b0
-float runtimeInitializationFloat3901 = kRuntimeInitializerUnit / runtimeInitializationFloat3902;
+float GAME_TO_HAVOK_SCALE_011f1ecc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1ee4;
 // @fnv 0x00fad310
-float runtimeInitializationFloat3906 = kRuntimeInitializerUnit / runtimeInitializationFloat3907;
+float GAME_TO_HAVOK_SCALE_011f1f44 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1f5c;
 // @fnv 0x00fad570
-float runtimeInitializationFloat3911 = kRuntimeInitializerUnit / runtimeInitializationFloat3912;
+float GAME_TO_HAVOK_SCALE_011f1fbc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f1fd4;
 // @fnv 0x00fad7d0
-float runtimeInitializationFloat3916 = kRuntimeInitializerUnit / runtimeInitializationFloat3917;
+float GAME_TO_HAVOK_SCALE_011f2044 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f205c;
 // @fnv 0x00fadb90
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | Projectile.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3921 = kRuntimeInitializerUnit / runtimeInitializationFloat3922;
+float GAME_TO_HAVOK_SCALE_011f20cc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f20e4;
 // @fnv 0x00fadd20
-float runtimeInitializationFloat3926 = kRuntimeInitializerUnit / runtimeInitializationFloat3927;
+float GAME_TO_HAVOK_SCALE_011f2158 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2170;
 // @fnv 0x00fadf80
-float runtimeInitializationFloat3931 = kRuntimeInitializerUnit / runtimeInitializationFloat3932;
+float GAME_TO_HAVOK_SCALE_011f223c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f22b4;
 // @fnv 0x00fae120
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | VATS.obj | debug, object-file run extension, low
-float runtimeInitializationFloat3933 = kRuntimeInitializerUnit / runtimeInitializationFloat1961;
+float GAME_TO_HAVOK_SCALE_011f22bc = kRuntimeInitializerUnit / kFloat_16_010906a4;
 // @fnv 0x00fae540
-float runtimeInitializationFloat3939 = kRuntimeInitializerUnit / runtimeInitializationFloat3940;
+float GAME_TO_HAVOK_SCALE_011f2340 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2358;
 // @fnv 0x00fae640
-float runtimeInitializationFloat3944 = kRuntimeInitializerUnit / runtimeInitializationFloat3945;
+float GAME_TO_HAVOK_SCALE_011f23b8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f23d0;
 // @fnv 0x00fae8a0
-float runtimeInitializationFloat3949 = kRuntimeInitializerUnit / runtimeInitializationFloat3950;
+float GAME_TO_HAVOK_SCALE_011f2430 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2448;
 // @fnv 0x00faec60
-float runtimeInitializationFloat3954 = kRuntimeInitializerUnit / runtimeInitializationFloat3955;
+float GAME_TO_HAVOK_SCALE_011f24a8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f24c0;
 // @fnv 0x00faeca0
-float runtimeInitializationFloat3956 = kRuntimeInitializerUnit / runtimeInitializationFloat1971;
+float GAME_TO_HAVOK_SCALE_011f24c8 = kRuntimeInitializerUnit / kFloat_16_01090bf4;
 // @fnv 0x00faef20
-float runtimeInitializationFloat3964 = kRuntimeInitializerUnit / runtimeInitializationFloat1974;
+float GAME_TO_HAVOK_SCALE_011f254c = kRuntimeInitializerUnit / kFloat_16_01090ec0;
 // @fnv 0x00faefa0
-float runtimeInitializationFloat3962 = kRuntimeInitializerUnit / runtimeInitializationFloat3963;
+float GAME_TO_HAVOK_SCALE_011f252c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2544;
 // @fnv 0x00faf0a0
-float runtimeInitializationFloat3970 = kRuntimeInitializerUnit / runtimeInitializationFloat3971;
+float GAME_TO_HAVOK_SCALE_011f25b0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f25c8;
 // @fnv 0x00faf240
-float runtimeInitializationFloat3972 = kRuntimeInitializerUnit / runtimeInitializationFloat1979;
+float GAME_TO_HAVOK_SCALE_011f25d0 = kRuntimeInitializerUnit / kFloat_16_010910e4;
 // @fnv 0x00faf360
-float runtimeInitializationFloat3978 = kRuntimeInitializerUnit / runtimeInitializationFloat3979;
+float GAME_TO_HAVOK_SCALE_011f2634 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f264c;
 // @fnv 0x00faf500
-float runtimeInitializationFloat3980 = kRuntimeInitializerUnit / runtimeInitializationFloat1983;
+float GAME_TO_HAVOK_SCALE_011f2654 = kRuntimeInitializerUnit / kFloat_16_01091504;
 // @fnv 0x00faf600
-float runtimeInitializationFloat3988 = kRuntimeInitializerUnit / runtimeInitializationFloat1986;
+float GAME_TO_HAVOK_SCALE_011f26d8 = kRuntimeInitializerUnit / kFloat_16_01091950;
 // @fnv 0x00faf680
-float runtimeInitializationFloat3986 = kRuntimeInitializerUnit / runtimeInitializationFloat3987;
+float GAME_TO_HAVOK_SCALE_011f26b8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f26d0;
 // @fnv 0x00faf8e0
-float runtimeInitializationFloat3994 = kRuntimeInitializerUnit / runtimeInitializationFloat3995;
+float GAME_TO_HAVOK_SCALE_011f273c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2754;
 // @fnv 0x00fafa80
-float runtimeInitializationFloat3996 = kRuntimeInitializerUnit / runtimeInitializationFloat1991;
+float GAME_TO_HAVOK_SCALE_011f275c = kRuntimeInitializerUnit / kFloat_16_01091a54;
 // @fnv 0x00fafb80
-float runtimeInitializationFloat4004 = kRuntimeInitializerUnit / runtimeInitializationFloat1994;
+float GAME_TO_HAVOK_SCALE_011f27e0 = kRuntimeInitializerUnit / kFloat_16_01091b80;
 // @fnv 0x00fafc00
-float runtimeInitializationFloat4002 = kRuntimeInitializerUnit / runtimeInitializationFloat4003;
+float GAME_TO_HAVOK_SCALE_011f27c0 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f27d8;
 // @fnv 0x00fafde0
-float runtimeInitializationFloat4012 = kRuntimeInitializerUnit / runtimeInitializationFloat1998;
+float GAME_TO_HAVOK_SCALE_011f2864 = kRuntimeInitializerUnit / kFloat_16_01091d78;
 // @fnv 0x00fafec0
-float runtimeInitializationFloat4010 = kRuntimeInitializerUnit / runtimeInitializationFloat4011;
+float GAME_TO_HAVOK_SCALE_011f2844 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f285c;
 // @fnv 0x00fb0280
-float runtimeInitializationFloat4018 = kRuntimeInitializerUnit / runtimeInitializationFloat4019;
+float GAME_TO_HAVOK_SCALE_011f28c8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f28e0;
 // @fnv 0x00fb04e0
-float runtimeInitializationFloat4023 = kRuntimeInitializerUnit / runtimeInitializationFloat4024;
+float GAME_TO_HAVOK_SCALE_011f2940 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2958;
 // @fnv 0x00fb05e0
-float runtimeInitializationFloat4028 = kRuntimeInitializerUnit / runtimeInitializationFloat4029;
+float GAME_TO_HAVOK_SCALE_011f29b8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f29d0;
 // @fnv 0x00fb0620
-float runtimeInitializationFloat4030 = kRuntimeInitializerUnit / runtimeInitializationFloat2007;
+float GAME_TO_HAVOK_SCALE_011f29d8 = kRuntimeInitializerUnit / kFloat_16_01092224;
 // @fnv 0x00fb08a0
-float runtimeInitializationFloat4036 = kRuntimeInitializerUnit / runtimeInitializationFloat4037;
+float GAME_TO_HAVOK_SCALE_011f2a3c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2a54;
 // @fnv 0x00fb0b00
-float runtimeInitializationFloat4041 = kRuntimeInitializerUnit / runtimeInitializationFloat4042;
+float GAME_TO_HAVOK_SCALE_011f2ae4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2b38;
 // @fnv 0x00fb0ca0
 // pdb: `dynamic initializer for 'NiStepPosKeyregisterloaderreturn'' | DetailedActorPathHandler.obj | debug, object-file run extension, low
-float runtimeInitializationFloat4043 = kRuntimeInitializerUnit / runtimeInitializationFloat2013;
+float GAME_TO_HAVOK_SCALE_011f2b4c = kRuntimeInitializerUnit / kFloat_16_010923d4;
 // @fnv 0x00fb11a0
-float runtimeInitializationFloat4049 = kRuntimeInitializerUnit / runtimeInitializationFloat4050;
+float GAME_TO_HAVOK_SCALE_011f2c44 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2c5c;
 // @fnv 0x00fb1400
-float runtimeInitializationFloat4054 = kRuntimeInitializerUnit / runtimeInitializationFloat4055;
+float GAME_TO_HAVOK_SCALE_011f2cbc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2cd4;
 // @fnv 0x00fb1660
-float runtimeInitializationFloat4059 = kRuntimeInitializerUnit / runtimeInitializationFloat4060;
+float GAME_TO_HAVOK_SCALE_011f2d40 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2d58;
 // @fnv 0x00fb18c0
-float runtimeInitializationFloat4064 = kRuntimeInitializerUnit / runtimeInitializationFloat4065;
+float GAME_TO_HAVOK_SCALE_011f2db8 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2dd0;
 // @fnv 0x00fb1a60
-float runtimeInitializationFloat4066 = kRuntimeInitializerUnit / runtimeInitializationFloat2023;
+float GAME_TO_HAVOK_SCALE_011f2dd8 = kRuntimeInitializerUnit / kFloat_16_01092d74;
 // @fnv 0x00fb1b80
-float runtimeInitializationFloat4072 = kRuntimeInitializerUnit / runtimeInitializationFloat4073;
+float GAME_TO_HAVOK_SCALE_011f2e3c = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2e54;
 // @fnv 0x00fb1de0
-float runtimeInitializationFloat4077 = kRuntimeInitializerUnit / runtimeInitializationFloat4078;
+float GAME_TO_HAVOK_SCALE_011f2eb4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2ecc;
 // @fnv 0x00fb2040
-float runtimeInitializationFloat4082 = kRuntimeInitializerUnit / runtimeInitializationFloat4083;
+float GAME_TO_HAVOK_SCALE_011f2f38 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2f50;
 // @fnv 0x00fb21e0
-float runtimeInitializationFloat4084 = kRuntimeInitializerUnit / runtimeInitializationFloat2031;
+float GAME_TO_HAVOK_SCALE_011f2f58 = kRuntimeInitializerUnit / kFloat_16_010931d4;
 // @fnv 0x00fb2300
-float runtimeInitializationFloat4090 = kRuntimeInitializerUnit / runtimeInitializationFloat4091;
+float GAME_TO_HAVOK_SCALE_011f2fbc = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f2fd4;
 // @fnv 0x00fb2560
-float runtimeInitializationFloat4095 = kRuntimeInitializerUnit / runtimeInitializationFloat4096;
+float GAME_TO_HAVOK_SCALE_011f3034 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f304c;
 // @fnv 0x00fb27c0
-float runtimeInitializationFloat4100 = kRuntimeInitializerUnit / runtimeInitializationFloat4101;
+float GAME_TO_HAVOK_SCALE_011f30ac = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f30c4;
 // @fnv 0x00fb2960
-float runtimeInitializationFloat4102 = kRuntimeInitializerUnit / runtimeInitializationFloat2039;
+float GAME_TO_HAVOK_SCALE_011f30cc = kRuntimeInitializerUnit / kFloat_16_010935d4;
 // @fnv 0x00fb2a80
-float runtimeInitializationFloat4108 = kRuntimeInitializerUnit / runtimeInitializationFloat4109;
+float GAME_TO_HAVOK_SCALE_011f3130 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f3148;
 // @fnv 0x00fb2c20
-float runtimeInitializationFloat4110 = kRuntimeInitializerUnit / runtimeInitializationFloat2043;
+float GAME_TO_HAVOK_SCALE_011f3150 = kRuntimeInitializerUnit / kFloat_16_01093664;
 // @fnv 0x00fb2ea0
 // pdb: `dynamic initializer for 'NiStepRotKeyregisterloaderreturn'' | SpectatorPackage.obj | debug, object-file run extension, low
-float runtimeInitializationFloat4116 = kRuntimeInitializerUnit / runtimeInitializationFloat4117;
+float GAME_TO_HAVOK_SCALE_011f31b4 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f31d8;
 // @fnv 0x00fb2fd0
-float runtimeInitializationFloat4121 = kRuntimeInitializerUnit / runtimeInitializationFloat4122;
+float GAME_TO_HAVOK_SCALE_011f3238 = kRuntimeInitializerUnit / HAVOK_TO_GAME_SCALE_011f3250;
 
 // ---- data these initializers set at startup: zero until they run, as in the original's .bss ----

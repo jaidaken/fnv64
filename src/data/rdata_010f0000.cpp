@@ -1,140 +1,140 @@
 // Constant data of the executable from 0x010f0000: text and numbers the code refers to, in address order.
 
-extern "C" void FUN_00ec5eec();
-extern "C" void FUN_00ec5f4d();
-extern "C" void FUN_00ece4f0();
-extern "C" char DAT_01011584;
-extern "C" char DAT_01012320;
-extern "C" char DAT_0101ffbc;
-extern "C" char DAT_010345e0;
-extern "C" char DAT_010345e8;
-extern "C" char DAT_01047008;
-extern const int g_011d3390_arg1;
-extern const int DAT_01063ab4;
-extern "C" char DAT_01063cbc;
-extern "C" char DAT_01063cd8;
-extern const int data_01063d54;
-extern "C" char DAT_01063ec8;
-extern const int data_010692c8[];
-extern "C" char DAT_010692cc;
-extern "C" char DAT_010692d0;
-extern const int data_010692d4[];
-extern "C" char DAT_010692d8;
-extern "C" char DAT_0106fd64;
-extern const char str_010fe8f8[];
-extern const char str_010fe914[];
-extern const char str_010fe934[];
-extern const char str_010fe948[];
-extern const char str_010fe964[];
-extern const char str_010fe978[];
-extern const char str_010fe994[];
-extern const char str_010fe9c0[];
-extern const char str_010fe9ec[];
-extern const char str_010fea10[];
-extern const char str_010fea34[];
-extern const char str_010fea50[];
-extern const char str_010fea7c[];
-extern const char str_010feaa4[];
-extern const char str_010feacc[];
-extern const char str_010feaf4[];
-extern const char str_010feb14[];
-extern const char str_010feb30[];
-extern const char str_010feb40[];
-extern const char str_010feb4c[];
-extern const char str_010feb54[];
-extern const char str_010feb78[];
-extern const char str_010feb88[];
-extern const void* const table_010feb90[];
-extern const char str_010feb94[];
-extern const char str_010feba4[];
-extern const char str_010febc0[];
-extern const char str_010febe8[];
-extern const char str_010fec08[];
-extern const char str_010fec2c[];
-extern const char str_010fec48[];
-extern const char str_010fec6c[];
-extern const char str_010fec8c[];
-extern const char str_010fecac[];
-extern const char str_010feccc[];
-extern const char str_010fecec[];
-extern const char str_010fed0c[];
-extern const char str_010fed20[];
-extern const char str_010fed2c[];
-extern const char str_010fed44[];
-extern const char str_010fed50[];
-extern const char str_010fed58[];
-extern const char str_010fed64[];
-extern const void* const table_010fed70[];
-extern "C" char DAT_010fed74;
-extern "C" char DAT_010fed78;
-extern "C" char DAT_010fed7c;
-extern "C" char DAT_010fed80;
-extern "C" char DAT_010fed84;
-extern "C" char DAT_010fed88;
-extern "C" char DAT_010fed8c;
-extern "C" char DAT_010fed90;
-extern "C" char DAT_010fed94;
-extern "C" char DAT_010fed98;
-extern "C" char DAT_010fed9c;
-extern "C" char DAT_010feda0;
-extern "C" char DAT_010feda4;
-extern "C" char DAT_010feda8;
-extern "C" char DAT_010fedac;
-extern "C" char DAT_010fedb0;
-extern const char str_010fedb4[];
-extern const void* const table_010fedc0[];
-extern "C" char DAT_010fedc4;
-extern "C" char DAT_010fedc8;
-extern "C" char DAT_010fedcc;
-extern const char str_010fedd0[];
-extern const char str_010fedd8[];
-extern const char str_010fede0[];
-extern const char str_010fedec[];
-extern const char str_010fedf8[];
-extern const char str_010fee00[];
-extern const char str_010fee0c[];
-extern const char str_010fee18[];
-extern const char str_010fee24[];
-extern const char str_010fee30[];
-extern const char str_010fee3c[];
-extern const char str_010fee44[];
+extern "C" void TripleTableSharedSlot();
+extern "C" void TripleTableFirstSlot();
+extern "C" void SingleTableSlot();
+extern "C" char g_emptyTopicInfoPrompt_01011584;
+extern "C" char kDataBlock_01012320;
+extern "C" char kDirectorySearchSuffix;
+extern "C" char kSaveNameFieldSeparator;
+extern "C" char kDataBlock_010345e8;
+extern "C" char kBlankStatText;
+extern const int sXPProgressMarker_default;
+extern const int kRaceMenuTrait1005Text;
+extern "C" char kPathSeparator;
+extern "C" char g_movieDelims;
+extern const int kDataBlock_01063d54;
+extern "C" char kShaderTextSeparator;
+extern const int kDataBlock_010692c8[];
+extern "C" char kDataBlock_010692cc;
+extern "C" char kAnimatingTextCursor;
+extern const int kDataBlock_010692d4[];
+extern "C" char kDataBlock_010692d8;
+extern "C" char kDataBlock_0106fd64;
+extern const char str_CompleteObjectLocator[];
+extern const char str_ClassHierarchyDescriptor[];
+extern const char str_BaseClassArray[];
+extern const char str_BaseClassDescriptorAt[];
+extern const char str_TypeDescriptor[];
+extern const char str_LocalStaticThreadGuard[];
+extern const char str_ManagedVectorCopyConstructorIterator[];
+extern const char str_VectorVbaseCopyConstructorIterator[];
+extern const char str_VectorCopyConstructorIterator[];
+extern const char str_DynamicAtexitDestructorFor[];
+extern const char str_DynamicInitializerFor[];
+extern const char str_EhVectorVbaseCopyConstructorIterator[];
+extern const char str_EhVectorCopyConstructorIterator[];
+extern const char str_ManagedVectorDestructorIterator[];
+extern const char str_ManagedVectorConstructorIterator[];
+extern const char str_PlacementDeleteClosure[];
+extern const char str_PlacementDeleteClosure_010feb14[];
+extern const char str_OmniCallsig[];
+extern const char str_Delete[];
+extern const char str_New[];
+extern const char str_LocalVftableConstructorClosure[];
+extern const char str_LocalVftable[];
+extern const char str_RTTI[];
+extern const void* const kDataBlock_010feb90[];
+extern const char str_UdtReturning[];
+extern const char str_CopyConstructorClosure[];
+extern const char str_EhVectorVbaseConstructorIterator[];
+extern const char str_EhVectorDestructorIterator[];
+extern const char str_EhVectorConstructorIterator[];
+extern const char str_VirtualDisplacementMap[];
+extern const char str_VectorVbaseConstructorIterator[];
+extern const char str_VectorDestructorIterator[];
+extern const char str_VectorConstructorIterator[];
+extern const char str_ScalarDeletingDestructor[];
+extern const char str_DefaultConstructorClosure[];
+extern const char str_VectorDeletingDestructor[];
+extern const char str_VbaseDestructor[];
+extern const char str_String[];
+extern const char str_LocalStaticGuard[];
+extern const char str_Typeof[];
+extern const char str_Vcall[];
+extern const char str_Vbtable[];
+extern const char str_Vftable[];
+extern const void* const kDataBlock_010fed70[];
+extern "C" char kDataBlock_010fed74;
+extern "C" char kDataBlock_010fed78;
+extern "C" char kDataBlock_010fed7c;
+extern "C" char kDataBlock_010fed80;
+extern "C" char kDataBlock_010fed84;
+extern "C" char kDataBlock_010fed88;
+extern "C" char kDataBlock_010fed8c;
+extern "C" char kDataBlock_010fed90;
+extern "C" char kDataBlock_010fed94;
+extern "C" char kDataBlock_010fed98;
+extern "C" char kDataBlock_010fed9c;
+extern "C" char kDataBlock_010feda0;
+extern "C" char kDataBlock_010feda4;
+extern "C" char kDataBlock_010feda8;
+extern "C" char kDataBlock_010fedac;
+extern "C" char kDataBlock_010fedb0;
+extern const char str_Operator[];
+extern const void* const kDataBlock_010fedc0[];
+extern "C" char kDataBlock_010fedc4;
+extern "C" char kDataBlock_010fedc8;
+extern "C" char kDataBlock_010fedcc;
+extern const char str_Delete_010fedd0[];
+extern const char str_New_010fedd8[];
+extern const char str_Unaligned[];
+extern const char str_Restrict[];
+extern const char str_Ptr64[];
+extern const char str_Clrcall[];
+extern const char str_Fastcall[];
+extern const char str_Thiscall[];
+extern const char str_Stdcall[];
+extern const char str_Pascal[];
+extern const char str_Cdecl[];
+extern const char str_Based[];
 
-extern const char g_0126f9d8_arg0[] = "NiDX9FragmentShader"; // 0x010f0040
-extern const char str_010f0200[] = "NiDX9IndexBufferManager::ResizeTempPointConnectivity> Failed to create index buffer\n"; // 0x010f0200
-extern const char g_0126f9e8_arg0[] = "NiDX9Direct3DTexture"; // 0x010f0744
-extern const char g_0126f9f8_arg0[] = "NiDX9PersistentSrcTextureRendererData"; // 0x010f0a3c
-extern const char str_010f0b20[] = "Attempting to RetrieveShader w/out a valid name!\n"; // 0x010f0b20
-extern const char str_010f0b54[] = "Failed to find shader %s, Implementation %d\n"; // 0x010f0b54
-extern const char str_010f0b84[] = "Attempting to RetrieveShader w/out a valid renderer!\n"; // 0x010f0b84
-extern const char str_010f13f0[] = "NiD3DHLSLPixelShader::SetShaderConstant - %s - variable %s not found\n"; // 0x010f13f0
-extern const char g_0126fa40_arg0[] = "NiD3DHLSLPixelShader"; // 0x010f1484
-extern const char str_010f14a0[] = "NiD3DHLSLVertexShader::SetShaderConstant - %s - variable %s not found\n"; // 0x010f14a0
-extern const char str_010f14e8[] = "NiD3DHLSLVertexShader::SetShaderConstantArray - %s - variable %s not found\n"; // 0x010f14e8
-extern const char g_0126fa48_arg0[] = "NiD3DHLSLVertexShader"; // 0x010f1534
-extern const char str_010f1628[] = "Invalid shader file %s\n"; // 0x010f1628
-extern const char DAT_010f1844[] = "%s = BOX_BV"; // 0x010f1844
-extern const char str_010f1884[] = "     radius = %g"; // 0x010f1884
-extern const char str_010f1898[] = "     center"; // 0x010f1898
-extern const char str_010f18a4[] = "%s = SPHERE_BV"; // 0x010f18a4
-extern const char str_010f19b0[] = "%s = PROPAGATE_NEVER"; // 0x010f19b0
-extern const char str_010f19c8[] = "%s = PROPAGATE_ALWAYS"; // 0x010f19c8
-extern const char str_010f19e0[] = "%s = PROPAGATE_ON_FAILURE"; // 0x010f19e0
-extern const char str_010f19fc[] = "%s = PROPAGATE_ON_SUCCESS"; // 0x010f19fc
-extern const float DAT_010f1a98 = 3.402823466e+38f; // 0x010f1a98
-extern const float data_010f1b08 = 3.402823466e+38f; // 0x010f1b08
-extern const int data_010f1b84 = 0x33d6bf95; // 0x010f1b84
-extern const char str_010f1be4[] = "Bink playback: Skipped frame #%i.  Total skipped: %i"; // 0x010f1be4
+extern const char NiDX9FragmentShader_ms_RTTI_name[] = "NiDX9FragmentShader"; // 0x010f0040
+extern const char str_NiDX9IndexBufferManager_010f0200[] = "NiDX9IndexBufferManager::ResizeTempPointConnectivity> Failed to create index buffer\n"; // 0x010f0200
+extern const char NiDX9Direct3DTexture_ms_RTTI_name[] = "NiDX9Direct3DTexture"; // 0x010f0744
+extern const char NiDX9PersistentSrcTextureRendererData_ms_RTTI_name[] = "NiDX9PersistentSrcTextureRendererData"; // 0x010f0a3c
+extern const char str_AttemptingToRetrieveShaderWOutAValid[] = "Attempting to RetrieveShader w/out a valid name!\n"; // 0x010f0b20
+extern const char str_FailedToFindShaderImplementation[] = "Failed to find shader %s, Implementation %d\n"; // 0x010f0b54
+extern const char str_AttemptingToRetrieveShaderWOutAValid_010f0b84[] = "Attempting to RetrieveShader w/out a valid renderer!\n"; // 0x010f0b84
+extern const char str_NiD3DHLSLPixelShader[] = "NiD3DHLSLPixelShader::SetShaderConstant - %s - variable %s not found\n"; // 0x010f13f0
+extern const char NiD3DHLSLPixelShader_ms_RTTI_name[] = "NiD3DHLSLPixelShader"; // 0x010f1484
+extern const char str_NiD3DHLSLVertexShader[] = "NiD3DHLSLVertexShader::SetShaderConstant - %s - variable %s not found\n"; // 0x010f14a0
+extern const char str_NiD3DHLSLVertexShader_010f14e8[] = "NiD3DHLSLVertexShader::SetShaderConstantArray - %s - variable %s not found\n"; // 0x010f14e8
+extern const char NiD3DHLSLVertexShader_ms_RTTI_name[] = "NiD3DHLSLVertexShader"; // 0x010f1534
+extern const char str_InvalidShaderFile[] = "Invalid shader file %s\n"; // 0x010f1628
+extern const char str_BOXBV[] = "%s = BOX_BV"; // 0x010f1844
+extern const char str_Radius[] = "     radius = %g"; // 0x010f1884
+extern const char str_Center[] = "     center"; // 0x010f1898
+extern const char str_SPHEREBV[] = "%s = SPHERE_BV"; // 0x010f18a4
+extern const char str_PROPAGATENEVER[] = "%s = PROPAGATE_NEVER"; // 0x010f19b0
+extern const char str_PROPAGATEALWAYS[] = "%s = PROPAGATE_ALWAYS"; // 0x010f19c8
+extern const char str_PROPAGATEONFAILURE[] = "%s = PROPAGATE_ON_FAILURE"; // 0x010f19e0
+extern const char str_PROPAGATEONSUCCESS[] = "%s = PROPAGATE_ON_SUCCESS"; // 0x010f19fc
+extern const float kFloat_3p40282e38 = 3.402823466e+38f; // 0x010f1a98
+extern const float kFloat_3p40282e38_010f1b08 = 3.402823466e+38f; // 0x010f1b08
+extern const int kDataBlock_010f1b84 = 0x33d6bf95; // 0x010f1b84
+extern const char str_BinkPlaybackSkippedFrameTotalSkipped[] = "Bink playback: Skipped frame #%i.  Total skipped: %i"; // 0x010f1be4
 extern const char g_movieWarnFmt[] = "DEFAULT: Unknown file type on file %s"; // 0x010f1d20
 extern const char g_movieExt[] = "bik"; // 0x010f1d48
-extern const char s_010f1dbc[] = "bPreloadIntroSequence:General"; // 0x010f1dbc
-extern const char s_010f1ddc[] = "iPreloadSizeLimit:General"; // 0x010f1ddc
-extern const char s_010f1df8[] = "iIntroSequencePriority:General"; // 0x010f1df8
+extern const char str_BPreloadIntroSequenceGeneral[] = "bPreloadIntroSequence:General"; // 0x010f1dbc
+extern const char str_IPreloadSizeLimitGeneral[] = "iPreloadSizeLimit:General"; // 0x010f1ddc
+extern const char str_IIntroSequencePriorityGeneral[] = "iIntroSequencePriority:General"; // 0x010f1df8
 extern const int _BADOFF = -1; // 0x010f1e40
-extern const void* const table_010f1f1c[5] = {
-    (void*)FUN_00ec5f4d, (void*)FUN_00ec5eec, (void*)FUN_00ec5eec, 0,
+extern const void* const table_Functions_010f1f1c[5] = {
+    (void*)TripleTableFirstSlot, (void*)TripleTableSharedSlot, (void*)TripleTableSharedSlot, 0,
     0}; // 0x010f1f1c
-extern const void* const table_010f20a0[1] = {(void*)FUN_00ece4f0}; // 0x010f20a0
-extern const unsigned int data_010f21d0[514] = {
+extern const void* const kDataBlock_010f20a0[1] = {(void*)SingleTableSlot}; // 0x010f20a0
+extern const unsigned int kDataBlock_010f21d0[514] = {
     0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0,
@@ -200,179 +200,179 @@ extern const unsigned int data_010f21d0[514] = {
     0xbbbab9b8, 0xbfbebdbc, 0xc3c2c1c0, 0xc7c6c5c4, 0xcbcac9c8, 0xcfcecdcc, 0xd3d2d1d0, 0xd7d6d5d4,
     0xdbdad9d8, 0xdfdedddc, 0xe3e2e1e0, 0xe7e6e5e4, 0xebeae9e8, 0xefeeedec, 0xf3f2f1f0, 0xf7f6f5f4,
     0xfbfaf9f8, 0xfffefdfc}; // 0x010f21d0
-extern const char str_010f2a60[] = "IsProcessorFeaturePresent"; // 0x010f2a60
-extern const char str_010f2a7c[] = "KERNEL32"; // 0x010f2a7c
-extern const unsigned int data_010f2a98[3] = {0xc235027f, 0xdaa22168, 0x403ec90f}; // 0x010f2a98
-extern const unsigned int data_010f30fc[27] = {
+extern const char str_IsProcessorFeaturePresent[] = "IsProcessorFeaturePresent"; // 0x010f2a60
+extern const char str_KERNEL32[] = "KERNEL32"; // 0x010f2a7c
+extern const unsigned int kDataBlock_010f2a98[3] = {0xc235027f, 0xdaa22168, 0x403ec90f}; // 0x010f2a98
+extern const unsigned int kDataBlock_010f30fc[27] = {
     0, 0, 0x7ff00000, 0, 0xfff00000, 0, 0x7fe00000, 0,
     0x200000, 0, 0, 0, 0x80000000, 0x7f800000, 0xff800000, 0x7fc00000,
     0xffc00000, 0, 0x80000000, 0x7149f2ca, 0xf149f2ca, 0xda24260, 0x8da24260, 0xc2f8f359,
     0x1a56e1f, 0xc2f8f359, 0x81a56e1f}; // 0x010f30fc
-extern const float data_010f3430[4] = {0.0f, 184.0f, 0.0f, 184.0f}; // 0x010f3430
-extern const unsigned int data_010f4b50[4] = {0, 0x80000000, 0, 0}; // 0x010f4b50
-extern const unsigned int data_010f4be8[10] = {
+extern const float kDataBlock_010f3430[4] = {0.0f, 184.0f, 0.0f, 184.0f}; // 0x010f3430
+extern const unsigned int kDataBlock_010f4b50[4] = {0, 0x80000000, 0, 0}; // 0x010f4b50
+extern const unsigned int kDataBlock_010f4be8[10] = {
     0, 0x100000, 0xfefa39ef, 0x40862e42, 0xbdd70000, 0xc086232, 0, 0x7ff00000,
     0, 0}; // 0x010f4be8
-extern const unsigned int data_010f8de0[8] = {0, 0x43600000, 0, 0x3c800000, 0xffffffff, 0x3fefffff, 0, 0x80000000}; // 0x010f8de0
-extern const int data_010f8e10[4] = {-1, 0x7fffffff, 0, 0}; // 0x010f8e10
-extern const unsigned int data_010f96a8[10] = {
+extern const unsigned int kDataBlock_010f8de0[8] = {0, 0x43600000, 0, 0x3c800000, 0xffffffff, 0x3fefffff, 0, 0x80000000}; // 0x010f8de0
+extern const int kDataBlock_010f8e10[4] = {-1, 0x7fffffff, 0, 0}; // 0x010f8e10
+extern const unsigned int kDataBlock_010f96a8[10] = {
     0, 0x80000000, 0, 0x3ff00000, 0, 0xbff00000, 0, 0x43380000,
     0, 0x43380000}; // 0x010f96a8
-extern const unsigned int data_010fae00[4] = {0, 0x80000000, 0, 0}; // 0x010fae00
-extern const int data_010fae20[4] = {0, 0x7fffffc0, 0, 0}; // 0x010fae20
-extern const unsigned int data_010faeb0[12] = {
+extern const unsigned int kDataBlock_010fae00[4] = {0, 0x80000000, 0, 0}; // 0x010fae00
+extern const int kDataBlock_010fae20[4] = {0, 0x7fffffc0, 0, 0}; // 0x010fae20
+extern const unsigned int kDataBlock_010faeb0[12] = {
     0, 0x100000, 0xfefa39ef, 0x40862e42, 0xbdd70000, 0xc086232, 0, 0x7ff00000,
     0, 0, 0, 0x37f00000}; // 0x010faeb0
-extern const unsigned int data_010fc550[2] = {0, 0x80000000}; // 0x010fc550
-extern const int data_010fc568[6] = {0, 0x3ca00000, 0, 0x7ff00000, 0, 0}; // 0x010fc568
-extern const int data_010fc620[4] = {1, 0x7ff00000, 1, 0x7ff00000}; // 0x010fc620
-extern const unsigned int data_010fce80[4] = {0, 0x80000000, 0, 0x80000000}; // 0x010fce80
-extern const float data_010fced0[4] = {0.0f, 0.0107421875f, 0.0f, 0.0107421875f}; // 0x010fced0
-extern const unsigned int data_010fd338[6] = {0, 0x100000, 0xfefa39ef, 0x40862e42, 0xbdd70000, 0xc086232}; // 0x010fd338
-extern const int data_010fd370[4] = {0x3c300000, 0x3c300000, 0x45764ca, 0x45764ca}; // 0x010fd370
-extern const int data_010fd430[4] = {1, 0x7ff00000, 1, 0x7ff00000}; // 0x010fd430
-extern const unsigned int data_010fdca0[30] = {
+extern const unsigned int kDataBlock_010fc550[2] = {0, 0x80000000}; // 0x010fc550
+extern const int kDataBlock_010fc568[6] = {0, 0x3ca00000, 0, 0x7ff00000, 0, 0}; // 0x010fc568
+extern const int kDataBlock_010fc620[4] = {1, 0x7ff00000, 1, 0x7ff00000}; // 0x010fc620
+extern const unsigned int kDataBlock_010fce80[4] = {0, 0x80000000, 0, 0x80000000}; // 0x010fce80
+extern const float kDataBlock_010fced0[4] = {0.0f, 0.0107421875f, 0.0f, 0.0107421875f}; // 0x010fced0
+extern const unsigned int kDataBlock_010fd338[6] = {0, 0x100000, 0xfefa39ef, 0x40862e42, 0xbdd70000, 0xc086232}; // 0x010fd338
+extern const int kDataBlock_010fd370[4] = {0x3c300000, 0x3c300000, 0x45764ca, 0x45764ca}; // 0x010fd370
+extern const int kDataBlock_010fd430[4] = {1, 0x7ff00000, 1, 0x7ff00000}; // 0x010fd430
+extern const unsigned int kDataBlock_010fdca0[30] = {
     0xc0000005, 11, 0, 0xc000001d, 4, 0, 0xc0000096, 4,
     0, 0xc000008d, 8, 0, 0xc000008e, 8, 0, 0xc000008f,
     8, 0, 0xc0000090, 8, 0, 0xc0000091, 8, 0,
     0xc0000092, 8, 0, 0xc0000093, 8, 0}; // 0x010fdca0
-extern const char str_010fdd18[] = "Illegal byte sequence"; // 0x010fdd18
-extern const char str_010fdd30[] = "Directory not empty"; // 0x010fdd30
-extern const char str_010fdd44[] = "Function not implemented"; // 0x010fdd44
-extern const char str_010fdd60[] = "No locks available"; // 0x010fdd60
-extern const char str_010fdd74[] = "Filename too long"; // 0x010fdd74
-extern const char str_010fdd88[] = "Resource deadlock avoided"; // 0x010fdd88
-extern const char str_010fdda4[] = "Result too large"; // 0x010fdda4
-extern const char str_010fddb8[] = "Domain error"; // 0x010fddb8
-extern const char str_010fddc8[] = "Broken pipe"; // 0x010fddc8
-extern const char str_010fddd4[] = "Too many links"; // 0x010fddd4
-extern const char str_010fdde4[] = "Read-only file system"; // 0x010fdde4
-extern const char str_010fddfc[] = "Invalid seek"; // 0x010fddfc
-extern const char str_010fde0c[] = "No space left on device"; // 0x010fde0c
-extern const char str_010fde24[] = "File too large"; // 0x010fde24
-extern const char str_010fde34[] = "Inappropriate I/O control operation"; // 0x010fde34
-extern const char str_010fde58[] = "Too many open files"; // 0x010fde58
-extern const char str_010fde6c[] = "Too many open files in system"; // 0x010fde6c
-extern const char str_010fde8c[] = "Invalid argument"; // 0x010fde8c
-extern const char str_010fdea0[] = "Is a directory"; // 0x010fdea0
-extern const char str_010fdeb0[] = "Not a directory"; // 0x010fdeb0
-extern const char str_010fdec0[] = "No such device"; // 0x010fdec0
-extern const char str_010fded0[] = "Improper link"; // 0x010fded0
-extern const char str_010fdee0[] = "File exists"; // 0x010fdee0
-extern const char str_010fdeec[] = "Resource device"; // 0x010fdeec
-extern const char str_010fdefc[] = "Unknown error"; // 0x010fdefc
-extern const char str_010fdf0c[] = "Bad address"; // 0x010fdf0c
-extern const char str_010fdf18[] = "Permission denied"; // 0x010fdf18
-extern const char str_010fdf2c[] = "Not enough space"; // 0x010fdf2c
-extern const char str_010fdf40[] = "Resource temporarily unavailable"; // 0x010fdf40
-extern const char str_010fdf64[] = "No child processes"; // 0x010fdf64
-extern const char str_010fdf78[] = "Bad file descriptor"; // 0x010fdf78
-extern const char str_010fdf8c[] = "Exec format error"; // 0x010fdf8c
-extern const char str_010fdfa0[] = "Arg list too long"; // 0x010fdfa0
-extern const char str_010fdfb4[] = "No such device or address"; // 0x010fdfb4
-extern const char str_010fdfd0[] = "Input/output error"; // 0x010fdfd0
-extern const char str_010fdfe4[] = "Interrupted function call"; // 0x010fdfe4
-extern const char str_010fe000[] = "No such process"; // 0x010fe000
-extern const char str_010fe010[] = "No such file or directory"; // 0x010fe010
-extern const char str_010fe02c[] = "Operation not permitted"; // 0x010fe02c
-extern const char str_010fe044[] = "No error"; // 0x010fe044
-extern const char str_010fe088[] = "HH:mm:ss"; // 0x010fe088
-extern const char str_010fe094[] = "dddd, MMMM dd, yyyy"; // 0x010fe094
-extern const char str_010fe0a8[] = "MM/dd/yy"; // 0x010fe0a8
-extern const int data_010fe0b4[18] = {
+extern const char str_IllegalByteSequence[] = "Illegal byte sequence"; // 0x010fdd18
+extern const char str_DirectoryNotEmpty[] = "Directory not empty"; // 0x010fdd30
+extern const char str_FunctionNotImplemented[] = "Function not implemented"; // 0x010fdd44
+extern const char str_NoLocksAvailable[] = "No locks available"; // 0x010fdd60
+extern const char str_FilenameTooLong[] = "Filename too long"; // 0x010fdd74
+extern const char str_ResourceDeadlockAvoided[] = "Resource deadlock avoided"; // 0x010fdd88
+extern const char str_ResultTooLarge[] = "Result too large"; // 0x010fdda4
+extern const char str_DomainError[] = "Domain error"; // 0x010fddb8
+extern const char str_BrokenPipe[] = "Broken pipe"; // 0x010fddc8
+extern const char str_TooManyLinks[] = "Too many links"; // 0x010fddd4
+extern const char str_ReadOnlyFileSystem[] = "Read-only file system"; // 0x010fdde4
+extern const char str_InvalidSeek[] = "Invalid seek"; // 0x010fddfc
+extern const char str_NoSpaceLeftOnDevice[] = "No space left on device"; // 0x010fde0c
+extern const char str_FileTooLarge[] = "File too large"; // 0x010fde24
+extern const char str_InappropriateIOControlOperation[] = "Inappropriate I/O control operation"; // 0x010fde34
+extern const char str_TooManyOpenFiles[] = "Too many open files"; // 0x010fde58
+extern const char str_TooManyOpenFilesInSystem[] = "Too many open files in system"; // 0x010fde6c
+extern const char str_InvalidArgument[] = "Invalid argument"; // 0x010fde8c
+extern const char str_IsADirectory[] = "Is a directory"; // 0x010fdea0
+extern const char str_NotADirectory[] = "Not a directory"; // 0x010fdeb0
+extern const char str_NoSuchDevice[] = "No such device"; // 0x010fdec0
+extern const char str_ImproperLink[] = "Improper link"; // 0x010fded0
+extern const char str_FileExists[] = "File exists"; // 0x010fdee0
+extern const char str_ResourceDevice[] = "Resource device"; // 0x010fdeec
+extern const char str_UnknownError[] = "Unknown error"; // 0x010fdefc
+extern const char str_BadAddress[] = "Bad address"; // 0x010fdf0c
+extern const char str_PermissionDenied[] = "Permission denied"; // 0x010fdf18
+extern const char str_NotEnoughSpace[] = "Not enough space"; // 0x010fdf2c
+extern const char str_ResourceTemporarilyUnavailable[] = "Resource temporarily unavailable"; // 0x010fdf40
+extern const char str_NoChildProcesses[] = "No child processes"; // 0x010fdf64
+extern const char str_BadFileDescriptor[] = "Bad file descriptor"; // 0x010fdf78
+extern const char str_ExecFormatError[] = "Exec format error"; // 0x010fdf8c
+extern const char str_ArgListTooLong[] = "Arg list too long"; // 0x010fdfa0
+extern const char str_NoSuchDeviceOrAddress[] = "No such device or address"; // 0x010fdfb4
+extern const char str_InputOutputError[] = "Input/output error"; // 0x010fdfd0
+extern const char str_InterruptedFunctionCall[] = "Interrupted function call"; // 0x010fdfe4
+extern const char str_NoSuchProcess[] = "No such process"; // 0x010fe000
+extern const char str_NoSuchFileOrDirectory[] = "No such file or directory"; // 0x010fe010
+extern const char str_OperationNotPermitted[] = "Operation not permitted"; // 0x010fe02c
+extern const char str_NoError[] = "No error"; // 0x010fe044
+extern const char str_HHMmSs[] = "HH:mm:ss"; // 0x010fe088
+extern const char str_DdddMMMMDdYyyy[] = "dddd, MMMM dd, yyyy"; // 0x010fe094
+extern const char str_MMDdYy[] = "MM/dd/yy"; // 0x010fe0a8
+extern const int table_Functions_010fe0b4[18] = {
     0x636544, 0x766f4e, 0x74634f, 0x706553, 0x677541, 0x6c754a, 0x6e754a, 0x727041,
     0x72614d, 0x626546, 0x6e614a, 0x746153, 0x697246, 0x756854, 0x646557, 0x657554,
     0x6e6f4d, 0x6e7553}; // 0x010fe0b4
-extern const char str_010fe8f8[] = " Complete Object Locator'"; // 0x010fe8f8
-extern const char str_010fe914[] = " Class Hierarchy Descriptor'"; // 0x010fe914
-extern const char str_010fe934[] = " Base Class Array'"; // 0x010fe934
-extern const char str_010fe948[] = " Base Class Descriptor at ("; // 0x010fe948
-extern const char str_010fe964[] = " Type Descriptor'"; // 0x010fe964
-extern const char str_010fe978[] = "`local static thread guard'"; // 0x010fe978
-extern const char str_010fe994[] = "`managed vector copy constructor iterator'"; // 0x010fe994
-extern const char str_010fe9c0[] = "`vector vbase copy constructor iterator'"; // 0x010fe9c0
-extern const char str_010fe9ec[] = "`vector copy constructor iterator'"; // 0x010fe9ec
-extern const char str_010fea10[] = "`dynamic atexit destructor for '"; // 0x010fea10
-extern const char str_010fea34[] = "`dynamic initializer for '"; // 0x010fea34
-extern const char str_010fea50[] = "`eh vector vbase copy constructor iterator'"; // 0x010fea50
-extern const char str_010fea7c[] = "`eh vector copy constructor iterator'"; // 0x010fea7c
-extern const char str_010feaa4[] = "`managed vector destructor iterator'"; // 0x010feaa4
-extern const char str_010feacc[] = "`managed vector constructor iterator'"; // 0x010feacc
-extern const char str_010feaf4[] = "`placement delete[] closure'"; // 0x010feaf4
-extern const char str_010feb14[] = "`placement delete closure'"; // 0x010feb14
-extern const char str_010feb30[] = "`omni callsig'"; // 0x010feb30
-extern const char str_010feb40[] = " delete[]"; // 0x010feb40
-extern const char str_010feb4c[] = " new[]"; // 0x010feb4c
-extern const char str_010feb54[] = "`local vftable constructor closure'"; // 0x010feb54
-extern const char str_010feb78[] = "`local vftable'"; // 0x010feb78
-extern const char str_010feb88[] = "`RTTI"; // 0x010feb88
-extern const void* const table_010feb90[1] = {(void*)0x484560}; // 0x010feb90
-extern const char str_010feb94[] = "`udt returning'"; // 0x010feb94
-extern const char str_010feba4[] = "`copy constructor closure'"; // 0x010feba4
-extern const char str_010febc0[] = "`eh vector vbase constructor iterator'"; // 0x010febc0
-extern const char str_010febe8[] = "`eh vector destructor iterator'"; // 0x010febe8
-extern const char str_010fec08[] = "`eh vector constructor iterator'"; // 0x010fec08
-extern const char str_010fec2c[] = "`virtual displacement map'"; // 0x010fec2c
-extern const char str_010fec48[] = "`vector vbase constructor iterator'"; // 0x010fec48
-extern const char str_010fec6c[] = "`vector destructor iterator'"; // 0x010fec6c
-extern const char str_010fec8c[] = "`vector constructor iterator'"; // 0x010fec8c
-extern const char str_010fecac[] = "`scalar deleting destructor'"; // 0x010fecac
-extern const char str_010feccc[] = "`default constructor closure'"; // 0x010feccc
-extern const char str_010fecec[] = "`vector deleting destructor'"; // 0x010fecec
-extern const char str_010fed0c[] = "`vbase destructor'"; // 0x010fed0c
-extern const char str_010fed20[] = "`string'"; // 0x010fed20
-extern const char str_010fed2c[] = "`local static guard'"; // 0x010fed2c
-extern const char str_010fed44[] = "`typeof'"; // 0x010fed44
-extern const char str_010fed50[] = "`vcall'"; // 0x010fed50
-extern const char str_010fed58[] = "`vbtable'"; // 0x010fed58
-extern const char str_010fed64[] = "`vftable'"; // 0x010fed64
-extern const void* const table_010fed70[17] = {
+extern const char str_CompleteObjectLocator[] = " Complete Object Locator'"; // 0x010fe8f8
+extern const char str_ClassHierarchyDescriptor[] = " Class Hierarchy Descriptor'"; // 0x010fe914
+extern const char str_BaseClassArray[] = " Base Class Array'"; // 0x010fe934
+extern const char str_BaseClassDescriptorAt[] = " Base Class Descriptor at ("; // 0x010fe948
+extern const char str_TypeDescriptor[] = " Type Descriptor'"; // 0x010fe964
+extern const char str_LocalStaticThreadGuard[] = "`local static thread guard'"; // 0x010fe978
+extern const char str_ManagedVectorCopyConstructorIterator[] = "`managed vector copy constructor iterator'"; // 0x010fe994
+extern const char str_VectorVbaseCopyConstructorIterator[] = "`vector vbase copy constructor iterator'"; // 0x010fe9c0
+extern const char str_VectorCopyConstructorIterator[] = "`vector copy constructor iterator'"; // 0x010fe9ec
+extern const char str_DynamicAtexitDestructorFor[] = "`dynamic atexit destructor for '"; // 0x010fea10
+extern const char str_DynamicInitializerFor[] = "`dynamic initializer for '"; // 0x010fea34
+extern const char str_EhVectorVbaseCopyConstructorIterator[] = "`eh vector vbase copy constructor iterator'"; // 0x010fea50
+extern const char str_EhVectorCopyConstructorIterator[] = "`eh vector copy constructor iterator'"; // 0x010fea7c
+extern const char str_ManagedVectorDestructorIterator[] = "`managed vector destructor iterator'"; // 0x010feaa4
+extern const char str_ManagedVectorConstructorIterator[] = "`managed vector constructor iterator'"; // 0x010feacc
+extern const char str_PlacementDeleteClosure[] = "`placement delete[] closure'"; // 0x010feaf4
+extern const char str_PlacementDeleteClosure_010feb14[] = "`placement delete closure'"; // 0x010feb14
+extern const char str_OmniCallsig[] = "`omni callsig'"; // 0x010feb30
+extern const char str_Delete[] = " delete[]"; // 0x010feb40
+extern const char str_New[] = " new[]"; // 0x010feb4c
+extern const char str_LocalVftableConstructorClosure[] = "`local vftable constructor closure'"; // 0x010feb54
+extern const char str_LocalVftable[] = "`local vftable'"; // 0x010feb78
+extern const char str_RTTI[] = "`RTTI"; // 0x010feb88
+extern const void* const kDataBlock_010feb90[1] = {(void*)0x484560}; // 0x010feb90
+extern const char str_UdtReturning[] = "`udt returning'"; // 0x010feb94
+extern const char str_CopyConstructorClosure[] = "`copy constructor closure'"; // 0x010feba4
+extern const char str_EhVectorVbaseConstructorIterator[] = "`eh vector vbase constructor iterator'"; // 0x010febc0
+extern const char str_EhVectorDestructorIterator[] = "`eh vector destructor iterator'"; // 0x010febe8
+extern const char str_EhVectorConstructorIterator[] = "`eh vector constructor iterator'"; // 0x010fec08
+extern const char str_VirtualDisplacementMap[] = "`virtual displacement map'"; // 0x010fec2c
+extern const char str_VectorVbaseConstructorIterator[] = "`vector vbase constructor iterator'"; // 0x010fec48
+extern const char str_VectorDestructorIterator[] = "`vector destructor iterator'"; // 0x010fec6c
+extern const char str_VectorConstructorIterator[] = "`vector constructor iterator'"; // 0x010fec8c
+extern const char str_ScalarDeletingDestructor[] = "`scalar deleting destructor'"; // 0x010fecac
+extern const char str_DefaultConstructorClosure[] = "`default constructor closure'"; // 0x010feccc
+extern const char str_VectorDeletingDestructor[] = "`vector deleting destructor'"; // 0x010fecec
+extern const char str_VbaseDestructor[] = "`vbase destructor'"; // 0x010fed0c
+extern const char str_String[] = "`string'"; // 0x010fed20
+extern const char str_LocalStaticGuard[] = "`local static guard'"; // 0x010fed2c
+extern const char str_Typeof[] = "`typeof'"; // 0x010fed44
+extern const char str_Vcall[] = "`vcall'"; // 0x010fed50
+extern const char str_Vbtable[] = "`vbtable'"; // 0x010fed58
+extern const char str_Vftable[] = "`vftable'"; // 0x010fed64
+extern const void* const kDataBlock_010fed70[17] = {
     (void*)15710, (void*)15740, (void*)15654, (void*)0x3d3c3c,
     (void*)0x3d3e3e, (void*)15653, (void*)15663, (void*)15661,
     (void*)15659, (void*)15658, (void*)31868, (void*)9766,
     (void*)10536, (void*)0x2a3e2d, (void*)38, (void*)11051,
     (void*)15917}; // 0x010fed70
-extern const char str_010fedb4[] = "operator"; // 0x010fedb4
-extern const void* const table_010fedc0[4] = {
+extern const char str_Operator[] = "operator"; // 0x010fedb4
+extern const void* const kDataBlock_010fedc0[4] = {
     (void*)23899, (void*)33, (void*)15420, (void*)15934}; // 0x010fedc0
-extern const char str_010fedd0[] = " delete"; // 0x010fedd0
-extern const char str_010fedd8[] = " new"; // 0x010fedd8
-extern const char str_010fede0[] = "__unaligned"; // 0x010fede0
-extern const char str_010fedec[] = "__restrict"; // 0x010fedec
-extern const char str_010fedf8[] = "__ptr64"; // 0x010fedf8
-extern const char str_010fee00[] = "__clrcall"; // 0x010fee00
-extern const char str_010fee0c[] = "__fastcall"; // 0x010fee0c
-extern const char str_010fee18[] = "__thiscall"; // 0x010fee18
-extern const char str_010fee24[] = "__stdcall"; // 0x010fee24
-extern const char str_010fee30[] = "__pascal"; // 0x010fee30
-extern const char str_010fee3c[] = "__cdecl"; // 0x010fee3c
-extern const char str_010fee44[] = "__based("; // 0x010fee44
-extern const void* const table_010fee50[96] = {
-    (void*)str_010fee44, (void*)str_010fee3c, (void*)str_010fee30, (void*)str_010fee24,
-    (void*)str_010fee18, (void*)str_010fee0c, (void*)str_010fee00, (void*)str_010fedf8,
-    (void*)str_010fedec, (void*)str_010fede0, (void*)&DAT_01011584, (void*)str_010fe964,
-    (void*)str_010fe948, (void*)str_010fe934, (void*)str_010fe914, (void*)str_010fe8f8,
-    (void*)str_010fedd8, (void*)str_010fedd0, (void*)&DAT_01063ec8, (void*)&DAT_010fedcc,
-    (void*)&DAT_010fedc8, (void*)&DAT_010fedc4, (void*)&DAT_010692d8, (void*)data_010692d4,
-    (void*)&table_010fedc0, (void*)str_010fedb4, (void*)&DAT_010fedb0, (void*)&DAT_0101ffbc,
-    (void*)&DAT_010fedac, (void*)&DAT_01047008, (void*)&DAT_010345e0, (void*)&DAT_010345e8,
-    (void*)&DAT_010feda8, (void*)&DAT_010feda4, (void*)&DAT_01063cbc, (void*)&DAT_01012320,
-    (void*)&DAT_01063ab4, (void*)data_010692c8, (void*)&DAT_010692d0, (void*)&DAT_010692cc,
-    (void*)&DAT_01063cd8, (void*)&DAT_010feda0, (void*)&data_01063d54, (void*)&g_011d3390_arg1,
-    (void*)&DAT_0106fd64, (void*)&DAT_010fed9c, (void*)&DAT_010fed98, (void*)&DAT_010fed94,
-    (void*)&DAT_010fed90, (void*)&DAT_010fed8c, (void*)&DAT_010fed88, (void*)&DAT_010fed84,
-    (void*)&DAT_010fed80, (void*)&DAT_010fed7c, (void*)&DAT_010fed78, (void*)&DAT_010fed74,
-    (void*)&table_010fed70, (void*)str_010fed64, (void*)str_010fed58, (void*)str_010fed50,
-    (void*)str_010fed44, (void*)str_010fed2c, (void*)str_010fed20, (void*)str_010fed0c,
-    (void*)str_010fecec, (void*)str_010feccc, (void*)str_010fecac, (void*)str_010fec8c,
-    (void*)str_010fec6c, (void*)str_010fec48, (void*)str_010fec2c, (void*)str_010fec08,
-    (void*)str_010febe8, (void*)str_010febc0, (void*)str_010feba4, (void*)str_010feb94,
-    (void*)&table_010feb90, (void*)str_010feb88, (void*)str_010feb78, (void*)str_010feb54,
-    (void*)str_010feb4c, (void*)str_010feb40, (void*)str_010feb30, (void*)str_010feb14,
-    (void*)str_010feaf4, (void*)str_010feacc, (void*)str_010feaa4, (void*)str_010fea7c,
-    (void*)str_010fea50, (void*)str_010fea34, (void*)str_010fea10, (void*)str_010fe9ec,
-    (void*)str_010fe9c0, (void*)str_010fe994, (void*)str_010fe978, (void*)&DAT_01011584}; // 0x010fee50
-extern const unsigned int data_010ff040[1540] = {
+extern const char str_Delete_010fedd0[] = " delete"; // 0x010fedd0
+extern const char str_New_010fedd8[] = " new"; // 0x010fedd8
+extern const char str_Unaligned[] = "__unaligned"; // 0x010fede0
+extern const char str_Restrict[] = "__restrict"; // 0x010fedec
+extern const char str_Ptr64[] = "__ptr64"; // 0x010fedf8
+extern const char str_Clrcall[] = "__clrcall"; // 0x010fee00
+extern const char str_Fastcall[] = "__fastcall"; // 0x010fee0c
+extern const char str_Thiscall[] = "__thiscall"; // 0x010fee18
+extern const char str_Stdcall[] = "__stdcall"; // 0x010fee24
+extern const char str_Pascal[] = "__pascal"; // 0x010fee30
+extern const char str_Cdecl[] = "__cdecl"; // 0x010fee3c
+extern const char str_Based[] = "__based("; // 0x010fee44
+extern const void* const table_Based_010fee50[96] = {
+    (void*)str_Based, (void*)str_Cdecl, (void*)str_Pascal, (void*)str_Stdcall,
+    (void*)str_Thiscall, (void*)str_Fastcall, (void*)str_Clrcall, (void*)str_Ptr64,
+    (void*)str_Restrict, (void*)str_Unaligned, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)str_TypeDescriptor,
+    (void*)str_BaseClassDescriptorAt, (void*)str_BaseClassArray, (void*)str_ClassHierarchyDescriptor, (void*)str_CompleteObjectLocator,
+    (void*)str_New_010fedd8, (void*)str_Delete_010fedd0, (void*)&kShaderTextSeparator, (void*)&kDataBlock_010fedcc,
+    (void*)&kDataBlock_010fedc8, (void*)&kDataBlock_010fedc4, (void*)&kDataBlock_010692d8, (void*)kDataBlock_010692d4,
+    (void*)&kDataBlock_010fedc0, (void*)str_Operator, (void*)&kDataBlock_010fedb0, (void*)&kDirectorySearchSuffix,
+    (void*)&kDataBlock_010fedac, (void*)&kBlankStatText, (void*)&kSaveNameFieldSeparator, (void*)&kDataBlock_010345e8,
+    (void*)&kDataBlock_010feda8, (void*)&kDataBlock_010feda4, (void*)&kPathSeparator, (void*)&kDataBlock_01012320,
+    (void*)&kRaceMenuTrait1005Text, (void*)kDataBlock_010692c8, (void*)&kAnimatingTextCursor, (void*)&kDataBlock_010692cc,
+    (void*)&g_movieDelims, (void*)&kDataBlock_010feda0, (void*)&kDataBlock_01063d54, (void*)&sXPProgressMarker_default,
+    (void*)&kDataBlock_0106fd64, (void*)&kDataBlock_010fed9c, (void*)&kDataBlock_010fed98, (void*)&kDataBlock_010fed94,
+    (void*)&kDataBlock_010fed90, (void*)&kDataBlock_010fed8c, (void*)&kDataBlock_010fed88, (void*)&kDataBlock_010fed84,
+    (void*)&kDataBlock_010fed80, (void*)&kDataBlock_010fed7c, (void*)&kDataBlock_010fed78, (void*)&kDataBlock_010fed74,
+    (void*)&kDataBlock_010fed70, (void*)str_Vftable, (void*)str_Vbtable, (void*)str_Vcall,
+    (void*)str_Typeof, (void*)str_LocalStaticGuard, (void*)str_String, (void*)str_VbaseDestructor,
+    (void*)str_VectorDeletingDestructor, (void*)str_DefaultConstructorClosure, (void*)str_ScalarDeletingDestructor, (void*)str_VectorConstructorIterator,
+    (void*)str_VectorDestructorIterator, (void*)str_VectorVbaseConstructorIterator, (void*)str_VirtualDisplacementMap, (void*)str_EhVectorConstructorIterator,
+    (void*)str_EhVectorDestructorIterator, (void*)str_EhVectorVbaseConstructorIterator, (void*)str_CopyConstructorClosure, (void*)str_UdtReturning,
+    (void*)&kDataBlock_010feb90, (void*)str_RTTI, (void*)str_LocalVftable, (void*)str_LocalVftableConstructorClosure,
+    (void*)str_New, (void*)str_Delete, (void*)str_OmniCallsig, (void*)str_PlacementDeleteClosure_010feb14,
+    (void*)str_PlacementDeleteClosure, (void*)str_ManagedVectorConstructorIterator, (void*)str_ManagedVectorDestructorIterator, (void*)str_EhVectorCopyConstructorIterator,
+    (void*)str_EhVectorVbaseCopyConstructorIterator, (void*)str_DynamicInitializerFor, (void*)str_DynamicAtexitDestructorFor, (void*)str_VectorCopyConstructorIterator,
+    (void*)str_VectorVbaseCopyConstructorIterator, (void*)str_ManagedVectorCopyConstructorIterator, (void*)str_LocalStaticThreadGuard, (void*)&g_emptyTopicInfoPrompt_01011584}; // 0x010fee50
+extern const unsigned int kDataBlock_010ff040[1540] = {
     0xb8000000, 0x3f9ffd55, 0x2542779d, 0x3ded4bb1, 0, 0x3fa00000, 0xb4000000, 0x3faff55b,
     0x4e36cb28, 0x3df967ef, 0, 0x3fb00000, 0x24000000, 0x3fb7ee18, 0x74609356, 0x3e001788,
     0, 0x3fb80000, 0x98000000, 0x3fbfd5ba, 0x6e32c898, 0x3e05617b, 0, 0x3fc00000,

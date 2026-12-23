@@ -1,1329 +1,1329 @@
 // Initialised variables of the executable from 0x011b0000: text and numbers the code refers to, in address order.
 
-extern "C" void FUN_00c90330();
-extern "C" void FUN_00c90340();
-extern "C" void FUN_00c903e0();
-extern "C" void FUN_00c99f80();
-extern "C" void FUN_00cbb9c0();
-extern "C" void FUN_00d182a0();
-extern "C" void FUN_00d1f100();
-extern "C" void FUN_00d1f120();
-extern "C" void FUN_00d1f170();
-extern "C" void FUN_00d1f1c0();
-extern "C" void FUN_00d2b330();
-extern "C" void FUN_00d2b360();
-extern "C" void FUN_00d2b820();
-extern "C" void FUN_00d47820();
-extern "C" void FUN_00d47f40();
-extern "C" void FUN_00d47f70();
-extern "C" void FUN_00d47fa0();
-extern "C" void FUN_00d47fd0();
-extern "C" void FUN_00d4b150();
-extern "C" void FUN_00d4b290();
-extern "C" void FUN_00d4b2b0();
-extern "C" void FUN_00d4b2d0();
-extern "C" void FUN_00d4b360();
-extern "C" void FUN_00d4b370();
-extern "C" void FUN_00d4b380();
-extern "C" void FUN_00d4bef0();
-extern "C" void FUN_00d66730();
-extern "C" void FUN_00d6add0();
-extern "C" void FUN_00d87b90();
-extern "C" void FUN_00da0600();
-extern "C" void FUN_00da0620();
-extern "C" void FUN_00da0640();
-extern "C" void FUN_00da0650();
-extern "C" void FUN_00da0680();
-extern "C" void FUN_00da06d0();
-extern "C" void FUN_00da0960();
-extern "C" void FUN_00da0980();
-extern "C" void FUN_00da0990();
-extern "C" void FUN_00da09b0();
-extern "C" void FUN_00da09d0();
-extern "C" void FUN_00da09f0();
-extern "C" void FUN_00da0a10();
-extern "C" void FUN_00da0a30();
-extern "C" void FUN_00da0a50();
-extern "C" void FUN_00da0a70();
-extern "C" void FUN_00da0a90();
-extern "C" void FUN_00da0ab0();
-extern "C" void FUN_00da0ad0();
-extern "C" void FUN_00da25a0();
-extern "C" void FUN_00da2da0();
-extern "C" void FUN_00da2ff0();
-extern "C" void FUN_00db7960();
-extern "C" void FUN_00db79c0();
-extern "C" void FUN_00db7a20();
-extern "C" void FUN_00dba1e0();
-extern "C" void FUN_00dba610();
-extern "C" void FUN_00dccae0();
-extern "C" void FUN_00dccb10();
-extern "C" void FUN_00dccb20();
-extern "C" void FUN_00dccb40();
-extern "C" void FUN_00dd8fa0();
-extern "C" void FUN_00dd9550();
-extern "C" void FUN_00ddfcd0();
-extern "C" void FUN_00de43e0();
-extern "C" void FUN_00de8140();
-extern "C" void FUN_00de8160();
-extern "C" void FUN_00de8180();
-extern "C" void FUN_00de81a0();
-extern "C" void FUN_00de81c0();
-extern "C" void FUN_00de81e0();
-extern "C" void FUN_00de8200();
-extern "C" void FUN_00de8220();
-extern "C" void FUN_00de8240();
-extern "C" void FUN_00de8260();
-extern "C" void FUN_00de8280();
-extern "C" void FUN_00de82a0();
-extern "C" void FUN_00de82c0();
-extern "C" void FUN_00de82e0();
-extern "C" void FUN_00de8300();
-extern "C" void FUN_00de8320();
-extern "C" void FUN_00de8340();
-extern "C" void FUN_00de8360();
-extern "C" void FUN_00de8380();
-extern "C" void FUN_00de83a0();
-extern "C" void FUN_00de83c0();
-extern "C" void FUN_00de83e0();
-extern "C" void FUN_00de8400();
-extern "C" void FUN_00de8420();
-extern "C" void FUN_00de8440();
-extern "C" void FUN_00de8460();
-extern "C" void FUN_00de8480();
-extern "C" void FUN_00de84a0();
-extern "C" void FUN_00de84c0();
-extern "C" void FUN_00de84e0();
-extern "C" void FUN_00de8500();
-extern "C" void FUN_00de8520();
-extern "C" void FUN_00de8540();
-extern "C" void FUN_00de8550();
-extern "C" void FUN_00de8570();
-extern "C" void FUN_00de8590();
-extern "C" void FUN_00de85a0();
-extern "C" void FUN_00de85b0();
-extern "C" void FUN_00de85c0();
-extern "C" void FUN_00de85d0();
-extern "C" void FUN_00de85e0();
-extern "C" void FUN_00de85f0();
-extern "C" void FUN_00de8600();
-extern "C" void FUN_00de8610();
-extern "C" void FUN_00de8620();
-extern "C" void FUN_00de8630();
-extern "C" void FUN_00de8640();
-extern "C" void FUN_00de8650();
-extern "C" void FUN_00de8660();
-extern "C" void FUN_00de8670();
-extern "C" void FUN_00de8680();
-extern "C" void FUN_00de8690();
-extern "C" void FUN_00de86a0();
-extern "C" void FUN_00de86b0();
-extern "C" void FUN_00de86c0();
-extern "C" void FUN_00de86d0();
-extern "C" void FUN_00de86e0();
-extern "C" void FUN_00de86f0();
-extern "C" void FUN_00de8700();
-extern "C" void FUN_00de8710();
-extern "C" void FUN_00de8720();
-extern "C" void FUN_00de8730();
-extern "C" void FUN_00de8740();
-extern "C" void FUN_00de8760();
-extern "C" void FUN_00df64a0();
-extern "C" void FUN_00df64d0();
-extern "C" void FUN_00df6500();
-extern "C" void FUN_00df6540();
-extern "C" void FUN_00dfb250();
-extern "C" void FUN_00dfb350();
-extern "C" void FUN_00dfb370();
-extern "C" void FUN_00dfb390();
-extern "C" void FUN_00dfb490();
-extern "C" void FUN_00dfb4b0();
-extern "C" void FUN_00dfb4c0();
-extern "C" void FUN_00dfb4e0();
-extern "C" void FUN_00dfb500();
-extern "C" void FUN_00dfb520();
-extern "C" void FUN_00dfb530();
-extern "C" void FUN_00dfb850();
-extern "C" void FUN_00dfb870();
-extern "C" void FUN_00dfb910();
-extern "C" void FUN_00dfb930();
-extern "C" void FUN_00dfb950();
-extern "C" void FUN_00dfb980();
-extern "C" void FUN_00dfb9c0();
-extern "C" void FUN_00dfb9d0();
-extern "C" void FUN_00dfbab0();
-extern "C" void FUN_00dfbac0();
-extern "C" void FUN_00dfbb00();
-extern "C" void FUN_00dfbb10();
-extern "C" void FUN_00dfbbf0();
-extern "C" void FUN_00dfbc20();
-extern "C" void FUN_00dfbc30();
-extern "C" void FUN_00dfbc70();
-extern "C" void FUN_00dfbc80();
-extern "C" void FUN_00dfbca0();
-extern "C" void FUN_00dfbcb0();
-extern "C" void FUN_00dfbdb0();
-extern "C" void FUN_00dfbe80();
-extern "C" void FUN_00dfbea0();
-extern "C" void FUN_00dfbec0();
-extern "C" void FUN_00dfbee0();
-extern "C" void FUN_00dfbf00();
-extern "C" void FUN_00dfbf10();
-extern "C" void FUN_00dfc020();
-extern "C" void FUN_00dfc0f0();
-extern "C" void FUN_00dfc210();
-extern "C" void FUN_00dfc270();
-extern "C" void FUN_00dfc3a0();
-extern "C" void FUN_00dfc3b0();
-extern "C" void FUN_00dfc3c0();
-extern "C" void FUN_00dfc3d0();
-extern "C" void FUN_00dfc430();
-extern "C" void FUN_00dfc4c0();
-extern "C" void FUN_00dfc4e0();
-extern "C" void FUN_00dfc570();
-extern "C" void FUN_00dfc580();
-extern "C" void FUN_00dfc5a0();
-extern "C" void FUN_00dfc5c0();
-extern "C" void FUN_00dfc5e0();
-extern "C" void FUN_00dfc640();
-extern "C" void FUN_00dfc650();
-extern "C" void FUN_00dfc670();
-extern "C" void FUN_00dfc6b0();
-extern "C" void FUN_00dfc6e0();
-extern "C" void FUN_00dfc720();
-extern "C" void FUN_00dfc750();
-extern "C" void FUN_00dfc7d0();
-extern "C" void FUN_00dfc8b0();
-extern "C" void FUN_00dfc8f0();
-extern "C" void FUN_00dfc920();
-extern "C" void FUN_00dfc960();
-extern "C" void FUN_00dfc9b0();
-extern "C" void FUN_00dfc9f0();
-extern "C" void FUN_00dfca40();
-extern "C" void FUN_00dfca80();
-extern "C" void FUN_00dfcab0();
-extern "C" void FUN_00dfcaf0();
-extern "C" void FUN_00dfcb20();
-extern "C" void FUN_00dfcba0();
-extern "C" void FUN_00dfcbe0();
-extern "C" void FUN_00dfcc10();
-extern "C" void FUN_00dfcc50();
-extern "C" void FUN_00dfcc80();
-extern "C" void FUN_00dfccc0();
-extern "C" void FUN_00dfccf0();
-extern "C" void FUN_00dfcd30();
-extern "C" void FUN_00dfcd60();
-extern "C" void FUN_00dfcd80();
-extern "C" void FUN_00dfcdb0();
-extern "C" void FUN_00dfcdc0();
-extern "C" void FUN_00dfce40();
-extern "C" void FUN_00dfce80();
-extern "C" void FUN_00dfceb0();
-extern "C" void FUN_00dfced0();
-extern "C" void FUN_00dfcee0();
-extern "C" void FUN_00dfd0b0();
-extern "C" void FUN_00dfd1a0();
-extern "C" void FUN_00dfd220();
-extern "C" void FUN_00dfd2b0();
-extern "C" void FUN_00dfd340();
-extern "C" void FUN_00dfd350();
-extern "C" void FUN_00dfd360();
-extern "C" void FUN_00dfd370();
-extern "C" void FUN_00dfd4d0();
-extern "C" void FUN_00dfd4f0();
-extern "C" void FUN_00dfd510();
-extern "C" void FUN_00dfd520();
-extern "C" void FUN_00dfd530();
-extern "C" void FUN_00dfd550();
-extern "C" void FUN_00dfd570();
-extern "C" void FUN_00dfd5a0();
-extern "C" void FUN_00dfd660();
-extern "C" void FUN_00dfd670();
-extern "C" void FUN_00dfd770();
-extern "C" void FUN_00dfd7c0();
-extern "C" void FUN_00dfd960();
-extern "C" void FUN_00dfd970();
-extern "C" void FUN_00dfda10();
-extern "C" void FUN_00dfdab0();
-extern "C" void FUN_00dfdad0();
-extern "C" void FUN_00dfdb40();
-extern "C" void FUN_00dfdd30();
-extern "C" void FUN_00dfdd50();
-extern "C" void FUN_00dfdd60();
-extern "C" void FUN_00dfdd90();
-extern "C" void FUN_00dfddb0();
-extern "C" void FUN_00dfddd0();
-extern "C" void FUN_00dfddf0();
-extern "C" void FUN_00dfde60();
-extern "C" void FUN_00dfde80();
-extern "C" void FUN_00dfdea0();
-extern "C" void FUN_00dfdec0();
-extern "C" void FUN_00dfdef0();
-extern "C" void FUN_00dfdf20();
-extern "C" void FUN_00dfdf70();
-extern "C" void FUN_00dfdf90();
-extern "C" void FUN_00dfdfa0();
-extern "C" void FUN_00dfdfd0();
-extern "C" void FUN_00dfe080();
-extern "C" void FUN_00dfe0b0();
-extern "C" void FUN_00dfe0c0();
-extern "C" void FUN_00dfe0d0();
-extern "C" void FUN_00dfe0f0();
-extern "C" void FUN_00dfe110();
-extern "C" void FUN_00dfe130();
-extern "C" void FUN_00dfe150();
-extern "C" void FUN_00dfe170();
-extern "C" void FUN_00dfe190();
-extern "C" void FUN_00dfe1b0();
-extern "C" void FUN_00dfe1d0();
-extern "C" void FUN_00dfe200();
-extern "C" void FUN_00dfe210();
-extern "C" void FUN_00e33610();
-extern "C" void FUN_00e33670();
-extern "C" void FUN_00e33760();
-extern "C" void FUN_00e520b0();
-extern "C" void FUN_00e52190();
-extern "C" void FUN_00e52320();
-extern "C" void FUN_00e52590();
-extern "C" void FUN_00e526f0();
-extern "C" void FUN_00e52860();
-extern "C" void FUN_00e52880();
-extern "C" void FUN_00e52920();
-extern "C" void FUN_00e52a70();
-extern "C" void FUN_00e52c30();
-extern "C" void FUN_00e52d90();
-extern "C" void FUN_00e52ef0();
-extern "C" void FUN_00e52f10();
-extern "C" void FUN_00e52f20();
-extern "C" void FUN_00e52f30();
-extern "C" void FUN_00e52fe0();
-extern "C" void FUN_00e53000();
-extern "C" void FUN_00e53030();
-extern const char str_0101142c[];
-extern "C" char DAT_01011584;
-extern "C" char DAT_01015a9c;
-extern "C" char DAT_01016884;
-extern const char str_0101c424[];
-extern "C" char DAT_01023014;
-extern "C" char DAT_0103c350;
-extern const char DAT_0103c808[];
-extern const int data_01044c84;
-extern "C" char DAT_0106edc4;
-extern "C" char DAT_0106fc9c;
-extern const char str_01093fa0[];
-extern const char str_01094344[];
-extern const char str_01094378[];
-extern "C" char DAT_01094398;
-extern "C" char DAT_0109cf88;
-extern const char str_010a1464[];
-extern "C" char DAT_010a9470;
-extern "C" char DAT_010aec10;
-extern "C" char DAT_010b8220;
-extern "C" char DAT_010c4c64;
-extern "C" char DAT_010c4ca4;
-extern const char str_010c54ec[];
-extern const char str_010c54f8[];
-extern const char str_010c5504[];
-extern const char str_010c5510[];
-extern const char str_010c551c[];
-extern const char str_010c5524[];
-extern const char str_010c552c[];
-extern const char str_010c5538[];
-extern const char str_010c5540[];
-extern const char str_010c5548[];
-extern const char str_010c5550[];
-extern const char str_010c5558[];
-extern const char str_010c5560[];
-extern const char str_010c5568[];
-extern const char str_010c5570[];
-extern const char str_010c557c[];
-extern const char str_010c5588[];
-extern const char str_010c5590[];
-extern const char str_010c5598[];
-extern const char str_010c55a0[];
-extern const char str_010c55a8[];
-extern const char str_010c55b4[];
-extern const char str_010c55c0[];
-extern const char str_010c55c8[];
-extern const char str_010c55d0[];
-extern const char str_010c55d8[];
-extern const char str_010c55e0[];
-extern const char str_010c55e8[];
-extern const char str_010c55f8[];
-extern const char str_010c5608[];
-extern const char str_010c5614[];
-extern const char str_010c5620[];
-extern const char str_010c562c[];
-extern const char str_010c5638[];
-extern const char str_010c5644[];
-extern const char str_010c5650[];
-extern const char str_010c5660[];
-extern const char str_010c5670[];
-extern const char str_010c5680[];
-extern const char str_010c568c[];
-extern const char str_010c569c[];
-extern const char str_010c56a4[];
-extern const char str_010c56bc[];
-extern const char str_010c56cc[];
-extern const char str_010c56e0[];
-extern const char str_010c56ec[];
-extern const char str_010c56f4[];
-extern const char str_010c5704[];
-extern const char str_010c5710[];
-extern const char str_010c5720[];
-extern const char str_010c5730[];
-extern const char str_010c5740[];
-extern const char str_010c5748[];
-extern const char str_010c5750[];
-extern const char str_010c575c[];
-extern const char str_010c576c[];
-extern const char str_010c5774[];
-extern const char str_010c577c[];
-extern const char str_010c5784[];
-extern const char str_010c578c[];
-extern const char str_010c5794[];
-extern const char str_010c579c[];
-extern const char str_010c57a4[];
-extern const char str_010c57b0[];
-extern const char str_010c57b8[];
-extern const char str_010c57c0[];
-extern const char str_010c57cc[];
-extern const char str_010c57d8[];
-extern const char str_010c5860[];
-extern const char str_010c586c[];
-extern const char str_010c5874[];
-extern const char str_010c5880[];
-extern const char str_010c588c[];
-extern const char str_010c5898[];
-extern const char str_010c58a4[];
-extern const char str_010c58b4[];
-extern const char str_010c58bc[];
-extern const char str_010c58c4[];
-extern const char str_010c58d0[];
-extern const char str_010c58d8[];
-extern const char str_010c58e0[];
-extern const char str_010c58f4[];
-extern const char str_010c5908[];
-extern const char str_010c5918[];
-extern const char str_010c5928[];
-extern const char str_010c5930[];
-extern const char str_010c593c[];
-extern const char str_010c594c[];
-extern const char str_010c5958[];
-extern const char str_010c5964[];
-extern const char str_010c5970[];
-extern const char str_010c597c[];
-extern const char str_010c5988[];
-extern const char str_010c5990[];
-extern const char str_010c5998[];
-extern const char str_010c59a0[];
-extern const char str_010c59a8[];
-extern const char str_010c59b0[];
-extern const char str_010c59b8[];
-extern const char str_010c59c0[];
-extern const char DAT_010c6064[];
-extern const char g_012691c8_arg0[];
-extern const char str_010c6350[];
-extern const char str_010c6564[];
-extern const char str_010c69d8[];
-extern const char str_010c8738[];
-extern const char str_010c8740[];
-extern const char str_010c8ee4[];
-extern "C" char DAT_010c91a8;
-extern const char str_010cd6d8[];
-extern const char str_010cd6e4[];
-extern "C" char DAT_010cd7d0;
-extern const void* const g_01268808_arg5[];
-extern "C" char DAT_010cd830;
-extern const int data_010cd974;
-extern "C" char DAT_010cda78;
-extern "C" char DAT_010cda84;
-extern const void* const g_012688c8_arg5[];
-extern const char g_01268838_arg0[];
-extern const char g_01268868_arg0[];
-extern const char g_01268898_arg0[];
-extern const char str_010cdfb8[];
-extern const char str_010ce018[];
-extern const void* const g_01268940_arg5[];
-extern const char str_010cf85c[];
-extern const char g_01268b24_arg0[];
-extern const char g_01268b54_arg0[];
-extern "C" char DAT_010cfa34;
-extern const char str_010cfb94[];
-extern const char str_010cfba4[];
-extern const char str_010cfbc0[];
-extern const char str_010cfbd0[];
-extern const char str_010cfbd8[];
-extern const void* const g_01268c5c_arg5[];
-extern const char str_010cfca0[];
-extern const char str_010cfca8[];
-extern const char str_010cfcc8[];
-extern const char str_010cfcd8[];
-extern const char str_010cfdc0[];
-extern const char str_010cfdd0[];
-extern const char str_010cfddc[];
-extern "C" char DAT_010cfdec;
-extern "C" char DAT_010cfdf8;
-extern const char str_010cfe10[];
-extern const char str_010cfe1c[];
-extern const char str_010cfe28[];
-extern const char g_01268c8c_arg0[];
-extern const char str_010d0058[];
-extern const char str_010d0064[];
-extern const char str_010d0070[];
-extern const char str_010d0080[];
-extern const char str_010d0094[];
-extern const char str_010d00ac[];
-extern const char str_010d00b8[];
-extern const char str_010d00c8[];
-extern const char str_010d00d0[];
-extern const char str_010d0110[];
-extern const char str_010d0120[];
-extern const char str_010d0130[];
-extern const char str_010d013c[];
-extern const char str_010d0148[];
-extern const char str_010d0154[];
-extern const char str_010d0164[];
-extern const char str_010d0170[];
-extern const void* const g_01268e24_arg5[];
-extern "C" char DAT_010d0304;
-extern "C" char DAT_010d0318;
-extern const char str_010d03a8[];
-extern const char str_010d03b8[];
-extern const char str_010d03c8[];
-extern const char str_010d03d8[];
-extern const char str_010d03f0[];
-extern const char str_010d0404[];
-extern const char str_010d0418[];
-extern const char g_01268d94_arg0[];
-extern const char str_010d0450[];
-extern const char str_010d0460[];
-extern const char g_01268dc4_arg0[];
-extern const char g_01268df4_arg0[];
-extern const char str_010d04c4[];
-extern const char str_010d04cc[];
-extern const char str_010d04dc[];
-extern const char str_010d04f4[];
-extern const char str_010d0678[];
-extern const void* const g_01268f2c_arg5[];
-extern "C" char DAT_010d071c;
-extern const char str_010d0790[];
-extern const char g_01268efc_arg0[];
-extern const char str_010d07b4[];
-extern const char str_010d0d18[];
-extern const char str_010d1c54[];
-extern const char str_010d243c[];
-extern const char str_010d2448[];
-extern const char str_010d2454[];
-extern const char str_010d2468[];
-extern const void* const g_0126908c_arg5[];
-extern "C" char DAT_010d26ac;
-extern "C" char DAT_010d26c0;
-extern "C" char DAT_010d26d4;
-extern "C" char DAT_010d26e8;
-extern const char g_0126905c_arg0[];
-extern const char str_010d2780[];
-extern const char str_010d278c[];
-extern const char str_010d2798[];
-extern const char str_010d27b0[];
-extern const char str_010d2874[];
-extern const char str_010d2890[];
-extern const char str_010d28a8[];
-extern const char str_010d28bc[];
-extern const void* const g_01269104_arg5[];
-extern "C" char DAT_010d2c64;
-extern "C" char DAT_010d2c78;
-extern "C" char DAT_010d2c8c;
-extern "C" char DAT_010d2ca0;
-extern const char str_010d2e14[];
-extern const char str_010d2e2c[];
-extern const char str_010d2e40[];
-extern const char str_010d2e7c[];
-extern const char str_010d2e9c[];
-extern const char str_010d2eb4[];
-extern const char str_010d2ecc[];
-extern const char str_010d2edc[];
-extern const char str_010d2ef0[];
-extern const char str_010d2f18[];
-extern const char str_010d2f40[];
-extern const char str_010d2f64[];
-extern const char str_010d2f90[];
-extern const char str_010d2fb8[];
-extern const char str_010d2fd4[];
-extern const char str_010d2ff0[];
-extern const char str_010d300c[];
-extern const char str_010d3030[];
-extern const char str_010d3050[];
-extern const char str_010d307c[];
-extern const char str_010d309c[];
-extern const char str_010d30c8[];
-extern const char str_010d30f4[];
-extern const char str_010d3118[];
-extern const char str_010d313c[];
-extern const char str_010d3154[];
-extern const char str_010d316c[];
-extern const char str_010d3190[];
-extern const char str_010d31b4[];
-extern const char str_010d31dc[];
-extern const char str_010d31f4[];
-extern const char str_010d3208[];
-extern const char str_010d321c[];
-extern const char str_010d3228[];
-extern const char str_010d3234[];
-extern const char str_010d3254[];
-extern const char str_010d326c[];
-extern const char str_010d3284[];
-extern const char str_010d3294[];
-extern const char str_010d32ac[];
-extern const char str_010d32c0[];
-extern const char str_010d32dc[];
-extern const char str_010d32ec[];
-extern const char str_010d3300[];
-extern const char str_010d3314[];
-extern const char str_010d3324[];
-extern const char str_010d3334[];
-extern const char str_010d3340[];
-extern const char str_010d3354[];
-extern const char str_010d38ec[];
-extern const char str_010d38f8[];
-extern const char str_010d3914[];
-extern const char str_010d3924[];
-extern const void* const g_01269198_arg5[];
-extern "C" char DAT_010d3a7c;
-extern "C" char DAT_010d3a88;
-extern const char str_010d3b00[];
-extern const char str_010d3b10[];
-extern const char str_010d3b5c[];
-extern const char str_010d3b64[];
-extern const char str_010d3b6c[];
-extern const char str_010d3b74[];
-extern const char str_010d3b7c[];
-extern const char str_010d3b84[];
-extern const char str_010d3b8c[];
-extern const char str_010d3b98[];
-extern const char str_010d3ba0[];
-extern const char str_010d3bac[];
-extern const char str_010d3bb4[];
-extern const char str_010d3bc0[];
-extern const char str_010d3bc8[];
-extern const char str_010d3bd4[];
-extern const char str_010d3be4[];
-extern const char str_010d3bf0[];
-extern const char str_010d3bfc[];
-extern const char str_010d3c0c[];
-extern const char str_010d3c18[];
-extern const char str_010d3c24[];
-extern const char str_010d3c2c[];
-extern const char str_010d3c38[];
-extern const char str_010d3c4c[];
-extern const char str_010d3c5c[];
-extern const char str_010d3c64[];
-extern const char str_010d3c70[];
-extern const char str_010d3c84[];
-extern const char str_010d3c90[];
-extern const char str_010d3c98[];
-extern const char str_010d3ca0[];
-extern const char str_010d3ca8[];
-extern const char d_010d3ccc[];
-extern const char str_010d40fc[];
-extern const char str_010d4110[];
-extern const void* const g_01269514_arg5[];
-extern "C" char DAT_010d4234;
-extern "C" char DAT_010d4248;
-extern const char str_010d425c[];
-extern const char str_010d4270[];
-extern const char str_010d4284[];
-extern const char str_010d4298[];
-extern const char str_010d42a8[];
-extern const char g_0126958c_arg0[];
-extern const char g_012695bc_arg0[];
-extern const char str_010d43e4[];
-extern const void* const g_012695ec_arg5[];
-extern "C" char DAT_010d449c;
-extern const char g_012695ec_arg0[];
-extern const char g_0126961c_arg0[];
-extern const char str_010d454c[];
-extern const char str_010d46b8[];
-extern const void* const g_0126979c_arg5[];
-extern const char g_0126979c_arg0[];
-extern const char str_010d4824[];
-extern const char str_010d4848[];
-extern const void* const g_0126982c_arg5[];
-extern const void* const g_0126985c_arg5[];
-extern const void* const g_0126988c_arg5[];
-extern const void* const g_012698bc_arg5[];
-extern const void* const g_012698ec_arg5[];
-extern const void* const g_0126994c_arg5[];
-extern const char g_012697cc_arg0[];
-extern const char g_012697fc_arg0[];
-extern const char str_010d4af0[];
-extern const char str_010d4afc[];
-extern const char str_010d4b08[];
-extern const char str_010d4b14[];
-extern const char g_0126982c_arg0[];
-extern const char g_0126985c_arg0[];
-extern const char g_0126988c_arg0[];
-extern const char g_012698bc_arg0[];
-extern const char g_012698ec_arg0[];
-extern const char g_0126991c_arg0[];
-extern const char g_0126994c_arg0[];
-extern const char g_0126997c_arg0[];
-extern const char g_012699ac_arg0[];
-extern const char str_010d4c54[];
-extern const char str_010d4fcc[];
-extern const char str_010d53b0[];
-extern const char str_010d53c8[];
-extern const char str_010d53e4[];
-extern const char str_010d6244[];
-extern const char str_010d62d8[];
-extern const char str_010d65a8[];
-extern const char str_010d6610[];
-extern const char str_010d661c[];
-extern "C" char DAT_010d6640;
-extern "C" char DAT_010d66fc;
-extern const char str_010d6c9c[];
-extern const char str_010d6ca4[];
-extern const char str_010d6cac[];
-extern const char str_010d6cb4[];
-extern const char str_010d6cbc[];
-extern const char str_010d6cc4[];
-extern const char str_010d6ccc[];
-extern const char str_010d6cd4[];
-extern const char str_010d6cdc[];
-extern "C" char DAT_010d6da0;
-extern const char g_01269bb4_arg0[];
-extern const char g_01269be4_arg0[];
-extern const void* const g_01269c14_arg5[];
-extern "C" char DAT_010d76e8;
-extern "C" char DAT_010d76fc;
-extern const char g_01269c14_arg0[];
-extern const char str_010d7890[];
-extern const char str_010d7a50[];
-extern const void* const g_01269c8c_arg5[];
-extern const char str_010d7c6c[];
-extern const char str_010d7c9c[];
-extern const char str_010d80b0[];
-extern const char str_010d8230[];
-extern const char str_010d8534[];
-extern const char str_010d8638[];
-extern const char str_010d8650[];
-extern const char str_010d865c[];
-extern const char str_010d86cc[];
-extern const char str_010d86e4[];
-extern const char str_010d86f0[];
-extern const char str_010d8708[];
-extern const char str_010d87d4[];
-extern const char str_010d880c[];
-extern const void* const g_01269ce8_arg5[];
-extern "C" char DAT_010d8d34;
-extern const void* const g_0126a018_arg5[];
-extern const char g_01269ce8_arg0[];
-extern const char g_01269d18_arg0[];
-extern const char g_01269d48_arg0[];
-extern const char g_01269d78_arg0[];
-extern const char g_01269da8_arg0[];
-extern const char g_01269dd8_arg0[];
-extern const char g_01269e08_arg0[];
-extern const char g_01269e38_arg0[];
-extern const char g_01269e68_arg0[];
-extern const char g_01269e98_arg0[];
-extern const char g_01269ec8_arg0[];
-extern const char g_01269ef8_arg0[];
-extern const char g_01269f28_arg0[];
-extern const char g_01269f58_arg0[];
-extern const char g_01269f88_arg0[];
-extern const char g_01269fb8_arg0[];
-extern const char g_01269fe8_arg0[];
-extern const char str_010d9770[];
-extern const char g_0126a018_arg0[];
-extern const char g_0126a048_arg0[];
-extern const char g_0126a078_arg0[];
-extern const char g_0126a0a8_arg0[];
-extern const char g_0126a0d8_arg0[];
-extern const char g_0126a108_arg0[];
-extern const char g_0126a138_arg0[];
-extern const char g_0126a168_arg0[];
-extern const char g_0126a198_arg0[];
-extern const char g_0126a1c8_arg0[];
-extern const char g_0126a1f8_arg0[];
-extern const char g_0126a228_arg0[];
-extern const char g_0126a258_arg0[];
-extern const char g_0126a288_arg0[];
-extern const void* const g_0126a2b8_arg5[];
-extern const void* const g_0126a318_arg5[];
-extern const char str_010d9da4[];
-extern const void* const g_0126a348_arg5[];
-extern const char str_010d9e88[];
-extern const char g_0126a378_arg0[];
-extern const char g_0126a3a8_arg0[];
-extern "C" char DAT_010dab58;
-extern "C" char DAT_010dab6c;
-extern "C" char DAT_010dab80;
-extern "C" char DAT_010dab94;
-extern "C" char DAT_010daba8;
-extern const void* const g_0126a430_arg5[];
-extern "C" char DAT_010dac10;
-extern "C" char DAT_010dac24;
-extern const void* const g_0126a4a8_arg5[];
-extern const char g_0126a478_arg0[];
-extern const char g_0126a4a8_arg0[];
-extern const void* const g_0126a4d8_arg5[];
-extern "C" char DAT_010db834;
-extern const char str_010db83c[];
-extern const char str_010db84c[];
-extern const char str_010db864[];
-extern const char str_010db870[];
-extern const char str_010db88c[];
-extern const char str_010db8a4[];
-extern const char str_010db8b4[];
-extern const char str_010db8c4[];
-extern const char str_010db8d8[];
-extern const char str_010db8e4[];
-extern const void* const g_0126a508_arg5[];
-extern const char str_010dbc5c[];
-extern const char str_010dbc70[];
-extern const char str_010dbc80[];
-extern const char str_010dbc94[];
-extern const char str_010dbcac[];
-extern const void* const g_0126a568_arg5[];
-extern const char g_0126a5f8_arg0[];
-extern const void* const g_0126a838_arg5[];
-extern const void* const g_0126aa60_arg5[];
-extern "C" char DAT_010dc444;
-extern "C" char DAT_010dc4a0;
-extern const char str_010dc4b0[];
-extern const void* const g_0126aac0_arg5[];
-extern "C" char DAT_010dc604;
-extern const void* const g_0126ab20_arg5[];
-extern const char str_010dc64c[];
-extern const char str_010dc65c[];
-extern const char str_010dc664[];
-extern const char str_010dc670[];
-extern const char str_010dc680[];
-extern const char str_010dc694[];
-extern const char str_010dc6a0[];
-extern const char g_0126aac0_arg0[];
-extern const char g_0126aaf0_arg0[];
-extern const void* const g_0126ab50_arg5[];
-extern const char g_0126abe0_arg0[];
-extern const void* const g_0126aca0_arg5[];
-extern const char g_0126acd0_arg0[];
-extern const char g_0126ad00_arg0[];
-extern const char str_010dd7e8[];
-extern const char str_010dd7f8[];
-extern const char g_0126ad30_arg0[];
-extern const char g_0126ad60_arg0[];
-extern const char str_010dde08[];
-extern const char str_010dde24[];
-extern const char str_010dde34[];
-extern const char str_010dde40[];
-extern const char str_010dde54[];
-extern const char str_010dde64[];
-extern const char str_010dde78[];
-extern const void* const g_0126add8_arg5[];
-extern "C" char DAT_010ddf6c;
-extern const char str_010de12c[];
-extern const char str_010de144[];
-extern const char str_010de15c[];
-extern const char g_0126add8_arg0[];
-extern const char g_0126ae08_arg0[];
-extern const char str_010de204[];
-extern const char str_010de210[];
-extern const char str_010de224[];
-extern const char str_010de23c[];
-extern const char str_010de24c[];
-extern const char str_010de25c[];
-extern const char str_010de26c[];
-extern const char str_010de278[];
-extern const void* const g_0126aee0_arg5[];
-extern const char g_0126ae80_arg0[];
-extern const char g_0126aeb0_arg0[];
-extern const char g_0126aee0_arg0[];
-extern const char g_0126af10_arg0[];
-extern const char str_010de604[];
-extern const char g_0126af88_arg0[];
-extern const char g_0126b000_arg0[];
-extern const char g_0126b078_arg0[];
-extern const char g_0126b0a8_arg0[];
-extern const char g_0126b0d8_arg0[];
-extern const char g_0126b108_arg0[];
-extern const char g_0126b180_arg0[];
-extern const char g_0126b1f8_arg0[];
-extern const char g_0126b228_arg0[];
-extern const char g_0126b258_arg0[];
-extern const char g_0126b288_arg0[];
-extern const char g_0126b2b8_arg0[];
-extern const char g_0126b330_arg0[];
-extern const char g_0126b3a8_arg0[];
-extern const char g_0126b420_arg0[];
-extern const char str_010e012c[];
-extern const char str_010e0138[];
-extern const char str_010e0148[];
-extern const char str_010e0150[];
-extern const char str_010e0158[];
-extern const char str_010e0160[];
-extern const void* const g_0126b558_arg5[];
-extern const char g_0126b528_arg0[];
-extern const char g_0126b4e0_arg0[];
-extern const char str_010e039c[];
-extern const char str_010e03a4[];
-extern const char str_010e03b8[];
-extern const char str_010e03c4[];
-extern const char str_010e03d0[];
-extern const char str_010e03d8[];
-extern const char str_010e03e8[];
-extern const char str_010e03fc[];
-extern const char str_010e0420[];
-extern const char g_0126b5d0_arg0[];
-extern const char g_0126b678_arg0[];
-extern const char g_0126b648_arg0[];
-extern const char g_0126b6a8_arg0[];
-extern const char str_010e08c0[];
-extern const char g_0126b6d8_arg0[];
-extern const char str_010e0b24[];
-extern const char str_010e0b30[];
-extern const char g_0126b708_arg0[];
-extern const char g_0126b738_arg0[];
-extern const char str_010e0c84[];
-extern const char g_0126b7b0_arg0[];
-extern const void* const g_0126b7e0_arg5[];
-extern const char g_0126b7e0_arg0[];
-extern const char g_0126b858_arg0[];
-extern const char g_0126b8d0_arg0[];
-extern const char g_0126b948_arg0[];
-extern const char g_0126b9c0_arg0[];
-extern const void* const g_0126ba38_arg5[];
-extern const char g_0126ba38_arg0[];
-extern const void* const g_0126bae0_arg5[];
-extern const void* const g_0126bab0_arg5[];
-extern const char g_0126bab0_arg0[];
-extern const char g_0126bb28_arg0[];
-extern const void* const g_0126bba0_arg5[];
-extern const char g_0126bba0_arg0[];
-extern const char g_0126bc18_arg0[];
-extern const char g_0126bc90_arg0[];
-extern const void* const g_0126bd08_arg5[];
-extern const char g_0126bd08_arg0[];
-extern const void* const g_0126bd80_arg5[];
-extern const char g_0126bd80_arg0[];
-extern const void* const g_0126bdf8_arg5[];
-extern const char g_0126bdf8_arg0[];
-extern const char g_0126be70_arg0[];
-extern const char g_0126bea0_arg0[];
-extern const char g_0126bed0_arg0[];
-extern const char g_0126bf48_arg0[];
-extern const char g_0126bfc0_arg0[];
-extern const char str_010e2094[];
-extern const char g_0126bff0_arg0[];
-extern const char g_0126c068_arg0[];
-extern const void* const g_0126c110_arg5[];
-extern const char g_0126c0e0_arg0[];
-extern const char g_0126c158_arg0[];
-extern const char str_010e25c4[];
-extern const char str_010e25d0[];
-extern const char str_010e25dc[];
-extern const char str_010e25ec[];
-extern const void* const g_0126c260_arg5[];
-extern const char g_0126c1d0_arg0[];
-extern const char g_0126c200_arg0[];
-extern const char g_0126c230_arg0[];
-extern const char str_010e29ac[];
-extern const char str_010e29bc[];
-extern const char str_010e29c4[];
-extern "C" char DAT_010e29d4;
-extern const char str_010e29dc[];
-extern const char str_010e29ec[];
-extern const char str_010e29f8[];
-extern const char str_010e2a04[];
-extern const char str_010e2a10[];
-extern const char g_0126c2a8_arg0[];
-extern const char g_0126c2d8_arg0[];
-extern const char g_0126c308_arg0[];
-extern const char str_010e2b9c[];
-extern const void* const g_0126c368_arg5[];
-extern "C" char DAT_010e2d84;
-extern const char str_010e2db0[];
-extern const char str_010e2dbc[];
-extern const char g_0126c338_arg0[];
-extern const char g_0126c368_arg0[];
-extern const char g_0126c398_arg0[];
-extern const char g_0126c410_arg0[];
-extern const char str_010e31ac[];
-extern const void* const g_0126c4b8_arg5[];
-extern const char str_010e33e8[];
-extern const char g_0126c488_arg0[];
-extern const char g_0126c500_arg0[];
-extern const char str_010e3498[];
-extern const char str_010e34a0[];
-extern const char g_0126c578_arg0[];
-extern const char str_010e3564[];
-extern const char g_0126c638_arg0[];
-extern const void* const g_0126c668_arg5[];
-extern const char g_0126c668_arg0[];
-extern const char g_0126c698_arg0[];
-extern const char g_0126c6c8_arg0[];
-extern const char g_0126c6f8_arg0[];
-extern const char g_0126c770_arg0[];
-extern const char g_0126c7a0_arg0[];
-extern const char g_0126c7d0_arg0[];
-extern const char str_010e3d0c[];
-extern const char str_010e3d18[];
-extern const char str_010e3d2c[];
-extern const char str_010e3d3c[];
-extern const char str_010e3d4c[];
-extern const void* const g_0126c860_arg5[];
-extern const char g_0126c800_arg0[];
-extern const char g_0126c830_arg0[];
-extern const char str_010e3ea8[];
-extern const char str_010e3eb8[];
-extern const char str_010e3ecc[];
-extern const char str_010e3edc[];
-extern const char g_0126c860_arg0[];
-extern const char g_0126c890_arg0[];
-extern const char g_0126c908_arg0[];
-extern const char g_0126c938_arg0[];
-extern const char g_0126c968_arg0[];
-extern const char g_0126c998_arg0[];
-extern const void* const g_0126c9c8_arg5[];
-extern const char g_0126c9c8_arg0[];
-extern const char g_0126c9f8_arg0[];
-extern const void* const g_0126ca28_arg5[];
-extern const char g_0126ca28_arg0[];
-extern const void* const g_0126ca58_arg5[];
-extern "C" char DAT_010e513c;
-extern "C" char DAT_010e5150;
-extern const char str_010e5164[];
-extern const char str_010e5170[];
-extern const char g_0126ca58_arg0[];
-extern const void* const g_0126cab8_arg5[];
-extern const char g_0126ca88_arg0[];
-extern const char str_010e51e4[];
-extern const char str_010e51f0[];
-extern const char str_010e5200[];
-extern const char str_010e5210[];
-extern const char str_010e522c[];
-extern const void* const g_0126cae8_arg5[];
-extern "C" char DAT_010e529c;
-extern const char str_010e52b0[];
-extern const char g_0126cb18_arg0[];
-extern const void* const g_0126cb90_arg5[];
-extern const char str_010e5438[];
-extern const char str_010e59d0[];
-extern const char str_010e59dc[];
-extern const char str_010e59fc[];
-extern const void* const g_0126cdd0_arg5[];
-extern const char str_010e6670[];
-extern const char str_010e6678[];
-extern const char str_010e668c[];
-extern const char str_010e669c[];
-extern const char str_010e69c0[];
-extern const char str_010e69dc[];
-extern const char str_010e6c68[];
-extern const char str_010e710c[];
-extern const char str_010e7120[];
-extern const char str_010e7134[];
-extern const char str_010e7144[];
-extern const char str_010e7158[];
-extern const char str_010e7168[];
-extern const char str_010e7184[];
-extern const char str_010e71b0[];
-extern const void* const g_0126d490_arg5[];
-extern "C" char DAT_010e741c;
-extern "C" char DAT_010e743c;
-extern "C" char DAT_010e7450;
-extern "C" char DAT_010e7ae0;
-extern const char str_010e7ae8[];
-extern const char str_010e7e2c[];
-extern const char str_010e7e44[];
-extern const void* const g_0126d8c8_arg5[];
-extern const char str_010e7f44[];
-extern const char str_010e82a4[];
-extern const char str_010e82b4[];
-extern const void* const g_0126db50_arg5[];
-extern const char str_010e83c4[];
-extern const char str_010e83d0[];
-extern const char str_010e83dc[];
-extern const char str_010e84f8[];
-extern const char str_010e8500[];
-extern const char str_010e8508[];
-extern const char str_010e8510[];
-extern const void* const g_0126e018_arg5[];
-extern const void* const g_0126e258_arg5[];
-extern const char str_010e93d0[];
-extern const char str_010e93dc[];
-extern const void* const g_0126e450_arg5[];
-extern const void* const g_0126e840_arg5[];
-extern const char str_010e9cd8[];
-extern const char str_010e9ce8[];
-extern const char str_010e9cf8[];
-extern const void* const g_0126e888_arg5[];
-extern const void* const g_0126e8d0_arg5[];
-extern const char str_010e9e80[];
-extern const void* const g_0126e918_arg5[];
-extern const char str_010e9f54[];
-extern const char str_010ea0f8[];
-extern const char str_010ea178[];
-extern const int data_010ea658[];
-extern "C" char DAT_010ea65c;
-extern "C" char DAT_010eadec;
-extern const void* const g_0126edf0_arg5[];
-extern "C" char DAT_010ec564;
-extern "C" char DAT_010ec578;
-extern "C" char DAT_0118acbc;
-extern "C" char DAT_011b3a1c;
-extern "C" char DAT_011b3a54;
-extern "C" char DAT_011b3a84;
-extern "C" char DAT_011b4e34;
-extern "C" char DAT_011b4e64;
-extern "C" char DAT_011b5188;
-extern "C" char DAT_011b5550;
-extern "C" char DAT_011b557c;
-extern "C" char DAT_011b55b0;
-extern "C" char DAT_011b5888;
-extern "C" char DAT_011b6388;
-extern "C" char DAT_011b70f8;
-extern "C" char DAT_011b7118;
-extern "C" char DAT_011b7154;
-extern "C" char DAT_011b7190;
-extern "C" char DAT_011b7280;
-extern "C" char DAT_011b7528;
-extern "C" char DAT_011b754c;
-extern "C" char DAT_011b7570;
-extern "C" char DAT_011b758c;
-extern "C" char DAT_011b75ac;
-extern "C" char DAT_011b75d8;
-extern "C" char DAT_011b75f8;
-extern "C" char DAT_011b761c;
-extern "C" char DAT_011b7644;
-extern "C" char DAT_011b7668;
-extern "C" char DAT_011b7690;
-extern "C" char DAT_011b7f84;
-extern "C" char DAT_011b7fc0;
-extern "C" char DAT_011b8004;
-extern "C" char DAT_011b8c00;
-extern "C" char DAT_011b8c20;
-extern "C" char DAT_011b8c48;
-extern "C" char DAT_011b8c68;
-extern "C" char DAT_011b8c98;
-extern "C" char DAT_011b8cc4;
-extern "C" char DAT_011b8cf0;
-extern "C" char DAT_011b8d24;
-extern "C" char DAT_011b8d58;
-extern "C" char DAT_011b8d8c;
-extern "C" char DAT_011b8dbc;
-extern "C" char DAT_011b8de0;
-extern "C" char DAT_011b8e08;
-extern "C" char DAT_011b8e30;
-extern "C" char DAT_011b8e58;
-extern "C" char DAT_011b8e7c;
-extern "C" char DAT_011b8ea4;
-extern "C" char DAT_011b8ed0;
-extern "C" char DAT_011b8efc;
-extern "C" char DAT_011b8f28;
-extern "C" char DAT_011b8f50;
-extern "C" char DAT_011b8f7c;
-extern "C" char DAT_011b8fa8;
-extern "C" char DAT_011b8fd0;
-extern "C" char DAT_011b8ff8;
-extern "C" char DAT_011b9020;
-extern "C" char DAT_011b9054;
-extern "C" char DAT_011b9088;
-extern "C" char DAT_011b90c4;
-extern "C" char DAT_011b90fc;
-extern "C" char DAT_011b9134;
-extern "C" char DAT_011b91f0;
-extern "C" char DAT_011b9208;
-extern "C" char DAT_011b9514;
-extern "C" char DAT_011b9544;
-extern "C" char DAT_011b98f4;
-extern "C" char DAT_011b9b48;
-extern "C" char DAT_011b9b64;
-extern "C" char DAT_011b9ba4;
-extern "C" char DAT_011b9d1c;
-extern "C" char DAT_011b9d54;
-extern "C" char DAT_011b9df8;
-extern "C" char DAT_011b9e38;
-extern "C" char DAT_011ba000;
-extern "C" char DAT_011ba048;
-extern "C" char DAT_011ba1a0;
-extern "C" char DAT_011ba1d4;
-extern "C" char DAT_011ba208;
-extern "C" char DAT_011ba244;
-extern "C" char DAT_011ba288;
-extern "C" char DAT_011ba314;
-extern "C" char DAT_011ba36c;
-extern "C" char DAT_011ba3b4;
-extern "C" char DAT_011ba3e0;
-extern "C" char DAT_011ba49c;
-extern "C" char DAT_011ba514;
-extern "C" char DAT_011ba5a0;
-extern "C" char DAT_011ba5dc;
-extern "C" char DAT_011ba608;
-extern "C" char DAT_011ba63c;
-extern "C" char DAT_011ba6d0;
-extern "C" char DAT_011ba77c;
-extern "C" char DAT_011ba7f0;
-extern "C" char DAT_011ba87c;
-extern "C" char DAT_011baa28;
-extern "C" char DAT_011baa50;
-extern "C" char DAT_011baac8;
-extern "C" char DAT_011bab64;
-extern "C" char DAT_011bab90;
-extern "C" char DAT_011babdc;
-extern "C" char DAT_011bac18;
-extern "C" char DAT_011bacc0;
-extern "C" char DAT_011bacec;
-extern "C" char DAT_011bad28;
-extern "C" char DAT_011bad78;
-extern "C" char DAT_011badbc;
-extern "C" char DAT_011bae08;
-extern "C" char DAT_011bae80;
-extern "C" char DAT_011baef8;
-extern "C" char DAT_011baf44;
-extern "C" char DAT_011baf90;
-extern "C" char DAT_011bafd8;
-extern "C" char DAT_011bb020;
-extern "C" char DAT_011bb068;
-extern "C" char DAT_011bb0d8;
-extern "C" char DAT_011bb128;
-extern "C" char DAT_011bb178;
-extern "C" char DAT_011bb1bc;
-extern "C" char DAT_011bb218;
-extern "C" char DAT_011bb254;
-extern "C" char DAT_011bb29c;
-extern "C" char DAT_011bb2e8;
-extern "C" char DAT_011bb334;
-extern "C" char DAT_011bb410;
-extern "C" char DAT_011bb474;
-extern "C" char DAT_011bb4b4;
-extern "C" char DAT_011bb4f4;
-extern "C" char DAT_011bb770;
-extern "C" char DAT_011bb79c;
-extern "C" char DAT_011bb7d0;
-extern "C" char DAT_011bb844;
-extern "C" char DAT_011bb874;
-extern "C" char DAT_011bb8b0;
-extern "C" char DAT_011bb968;
-extern "C" char DAT_011bb998;
-extern "C" char DAT_011bb9d4;
-extern "C" char DAT_011bba74;
-extern "C" char DAT_011bbb24;
-extern "C" char DAT_011bbb64;
-extern "C" char DAT_011bbc2c;
-extern "C" char DAT_011bbc60;
-extern "C" char DAT_011bbc9c;
-extern "C" char DAT_011bbcd0;
-extern "C" char DAT_011bbd10;
-extern "C" char DAT_011bbd48;
-extern "C" char DAT_011bbd84;
-extern "C" char DAT_011bbdbc;
-extern "C" char DAT_011bbdec;
-extern "C" char DAT_011bbfa0;
-extern "C" char DAT_011bbfd4;
-extern "C" char DAT_011bbffc;
-extern "C" char DAT_011bc024;
-extern "C" char DAT_011bc088;
-extern "C" char DAT_011bc0ac;
-extern "C" char DAT_011bc0f8;
-extern "C" char DAT_011bc124;
-extern "C" char DAT_011bc164;
-extern "C" char DAT_011bc1a4;
-extern "C" char DAT_011bc1e0;
-extern "C" char DAT_011bc2f8;
-extern "C" char DAT_011bc3b0;
-extern "C" char DAT_011bc3d0;
-extern "C" char DAT_011bc500;
-extern "C" char DAT_011bc530;
-extern "C" char DAT_011bdd88;
-extern "C" char DAT_011bdda4;
-extern "C" char DAT_011bddc0;
-extern "C" char DAT_011bdddc;
-extern "C" char DAT_011bddf8;
-extern "C" char DAT_011bde14;
-extern "C" char DAT_011bde30;
-extern "C" char DAT_011bde4c;
-extern "C" char DAT_011bde68;
-extern "C" char DAT_011bde84;
-extern "C" char DAT_012681d4;
-extern "C" char DAT_012681e0;
-extern "C" char DAT_01268360;
-extern "C" char DAT_01268364;
-extern "C" char DAT_01268410;
-extern "C" char DAT_01268748;
-extern "C" char DAT_012688c8;
-extern "C" char DAT_01268b08;
-extern "C" char DAT_01268dc4;
-extern "C" char DAT_01268df4;
-extern "C" char DAT_01268efc;
-extern "C" char DAT_01268fec;
-extern "C" char DAT_0126905c;
-extern "C" char DAT_012691f8;
-extern "C" char DAT_01269754;
-extern "C" char DAT_01269a84;
-extern "C" char DAT_01269b10;
-extern "C" char DAT_01269b14;
-extern "C" char DAT_01269b18;
-extern "C" char DAT_01269b70;
-extern "C" char DAT_01269b74;
-extern "C" char DAT_01269bb4;
-extern "C" char DAT_01269cc0;
-extern "C" char DAT_01269cd0;
-extern "C" char DAT_01269ce0;
-extern "C" char DAT_01269ce4;
-extern "C" char DAT_01269d48;
-extern "C" char DAT_01269d78;
-extern "C" char DAT_0126a168;
-extern "C" char DAT_0126a2b8;
-extern "C" char DAT_0126a2e8;
-extern "C" char DAT_0126a318;
-extern "C" char DAT_0126a348;
-extern "C" char DAT_0126a378;
-extern "C" char DAT_0126a430;
-extern "C" char DAT_0126a508;
-extern "C" char DAT_0126a538;
-extern "C" char DAT_0126a7d8;
-extern "C" char DAT_0126aa60;
-extern "C" char DAT_0126aa90;
-extern "C" char DAT_0126ae80;
-extern "C" char DAT_0126aeb0;
-extern "C" char DAT_0126af40;
-extern "C" char DAT_0126b0d8;
-extern "C" char DAT_0126b528;
-extern "C" char DAT_0126b738;
-extern "C" char DAT_0126bff0;
-extern "C" char DAT_0126c1d0;
-extern "C" char DAT_0126c200;
-extern "C" char DAT_0126c230;
-extern "C" char DAT_0126c7d0;
-extern "C" char DAT_0126c998;
-extern "C" char DAT_0126c9f8;
-extern "C" char DAT_0126ca58;
-extern "C" char DAT_0126ca88;
-extern "C" char DAT_0126cab8;
-extern "C" char DAT_0126cae8;
-extern "C" char DAT_0126ed90;
-extern "C" char DAT_0126ee50;
+extern "C" void FinishLoadedBaseObject();
+extern "C" void CleanupLoadedBaseObject();
+extern "C" void CreateAndInitObj();
+extern "C" void hkDebugDisplaycreate();
+extern "C" void hkDummySingletoncreate();
+extern "C" void hk3AxisSweep16CreateBroadPhase();
+extern "C" void CleanupLoadedEntitySmallArrayOverride();
+extern "C" void CleanupLoadedSpuCollisionCallback();
+extern "C" void FinishLoadedSpuCollisionCallback();
+extern "C" void CallTargetRun();
+extern "C" void ConvertToBackslashPath();
+extern "C" void nativePlatformToHavokConvertPath();
+extern "C" void CreateAllocatedValue();
+extern "C" void hkDefaultBuiltinTypeRegistry_AllocateStorage();
+extern "C" void ForwardValueIfObjectValid();
+extern "C" void ForwardFinishIfTargetValid();
+extern "C" void ReleaseHeldReferences();
+extern "C" void cleanupLoadedObjecthkRootLevelContainer();
+extern "C" void CleanupLoadedStorageMeshMaterial();
+extern "C" void CleanupLoadedExtendedMeshSubpart();
+extern "C" void CleanupLoadedTrianglesSubpart();
+extern "C" void ConstructShapesSubpartIfPresent();
+extern "C" void FinishLoadedExtendedMeshSubpart();
+extern "C" void FinishLoadedTrianglesSubpart();
+extern "C" void CallTailTargetRun();
+extern "C" void CleanupLoadedMeshShapeSubpart();
+extern "C" void hkpUserShapePhantomTypeIdentifiercreate();
+extern "C" void CleanupLoadedConstraintArrayOverride();
+extern "C" void CreateD85660Object();
+extern "C" void CleanupLoadedPropertyValue();
+extern "C" void CleanupLoadedProperty();
+extern "C" void FinishLoadedProperty();
+extern "C" void CleanupLoadedMultiThreadCheck();
+extern "C" void finishLoadedObjecthkpLinkedCollidable();
+extern "C" void cleanupLoadedObjecthkpLinkedCollidable();
+extern "C" void CleanupLoadedMaterial();
+extern "C" void FinishLoadedMaterial();
+extern "C" void CleanupLoadedRangeRealAttribute();
+extern "C" void CleanupLoadedRangeInt32Attribute();
+extern "C" void CleanupLoadedUiAttribute();
+extern "C" void CleanupLoadedGizmoAttribute();
+extern "C" void CleanupLoadedModelerNodeTypeAttribute();
+extern "C" void CleanupLoadedLinkAttribute();
+extern "C" void CleanupLoadedSemanticsAttribute();
+extern "C" void CleanupLoadedDescriptionAttribute();
+extern "C" void CleanupLoadedArrayTypeAttribute();
+extern "C" void CleanupLoadedDataObjectTypeAttribute();
+extern "C" void CleanupLoadedDocumentationAttribute();
+extern "C" void hkWin32ListDirectory();
+extern "C" void ShutdownNetworkNoOp();
+extern "C" void hkBsdNetworkInit();
+extern "C" void CreateAudioResult();
+extern "C" void hkDefaultClassNameRegistrycreate();
+extern "C" void CreateThing();
+extern "C" void CreateDBA1E0Object();
+extern "C" void hkLogger_nullLogger();
+extern "C" void ForwardToEmbeddedMember();
+extern "C" void DestroyEmbeddedLock();
+extern "C" void CleanupLoadedMeshMaterial();
+extern "C" void CleanupLoadedWeldingUtility();
+extern "C" void S__Vtable();
+extern "C" void hkProcessFactorycreate();
+extern "C" void hkpUserShapeDisplayBuildercreate();
+extern "C" void CreateShape();
+extern "C" void CleanupLoadedConstraintAtom();
+extern "C" void CleanupLoadedBridgeConstraintAtom();
+extern "C" void CleanupLoadedBridgeAtoms();
+extern "C" void ConstructSimpleContactAtomIfPresent();
+extern "C" void CleanupLoadedSimpleContactAtom();
+extern "C" void CleanupLoadedBallSocketAtom();
+extern "C" void CleanupLoadedStiffSpringAtom();
+extern "C" void CleanupLoadedSetLocalTransformsAtom();
+extern "C" void CleanupLoadedSetLocalTranslationsAtom();
+extern "C" void CleanupLoadedSetLocalRotationsAtom();
+extern "C" void CleanupLoadedOverwritePivotAtom();
+extern "C" void CleanupLoadedLinAtom();
+extern "C" void CleanupLoadedLinSoftAtom();
+extern "C" void CleanupLoadedLinLimitAtom();
+extern "C" void CleanupLoaded2dAngAtom();
+extern "C" void CleanupLoadedAngAtom();
+extern "C" void CleanupLoadedAngLimitAtom();
+extern "C" void CleanupLoadedTwistLimitAtom();
+extern "C" void CleanupLoadedConeLimitAtom();
+extern "C" void CleanupLoadedAngFrictionAtom();
+extern "C" void CleanupLoadedAngMotorAtom();
+extern "C" void CleanupLoadedRagdollMotorAtom();
+extern "C" void CleanupLoadedLinFrictionAtom();
+extern "C" void CleanupLoadedLinMotorAtom();
+extern "C" void CleanupLoadedPulleyAtom();
+extern "C" void CleanupLoadedModifierAtom();
+extern "C" void CleanupLoadedSoftContactAtom();
+extern "C" void CleanupLoadedMassChangerAtom();
+extern "C" void CleanupLoadedCenterOfMassAtom();
+extern "C" void CleanupLoadedViscousSurfaceAtom();
+extern "C" void CleanupLoadedMovingSurfaceAtom();
+extern "C" void CleanupLoadedIgnoreModifierAtom();
+extern "C" void FinishLoadedConstraintAtom();
+extern "C" void InitBridgeAtomIfBothSet();
+extern "C" void InitBridgeAtomIfRequested();
+extern "C" void FinishLoadedBallSocketAtom();
+extern "C" void FinishLoadedStiffSpringAtom();
+extern "C" void FinishLoadedSetLocalTranslationsAtom();
+extern "C" void FinishLoadedSetLocalRotationsAtom();
+extern "C" void FinishLoadedOverwritePivotAtom();
+extern "C" void FinishLoadedLinAtom();
+extern "C" void FinishLoadedLinSoftAtom();
+extern "C" void FinishLoadedLinLimitAtom();
+extern "C" void FinishLoadedAng2dAtom();
+extern "C" void FinishLoadedAngAtom();
+extern "C" void FinishLoadedAngLimitAtom();
+extern "C" void FinishLoadedTwistLimitAtom();
+extern "C" void FinishLoadedConeLimitAtom();
+extern "C" void FinishLoadedAngFrictionAtom();
+extern "C" void FinishLoadedAngMotorAtom();
+extern "C" void FinishLoadedRagdollMotorAtom();
+extern "C" void FinishLoadedLinFrictionAtom();
+extern "C" void FinishLoadedLinMotorAtom();
+extern "C" void FinishLoadedPulleyAtom();
+extern "C" void FinishLoadedModifierAtom();
+extern "C" void FinishLoadedSoftContactAtom();
+extern "C" void FinishLoadedMassChangerAtom();
+extern "C" void FinishLoadedCenterOfMassAtom();
+extern "C" void FinishLoadedViscousSurfaceAtom();
+extern "C" void FinishLoadedMovingSurfaceAtom();
+extern "C" void FinishLoadedIgnoreModifierAtom();
+extern "C" void FinishLoadedSetLocalTransformsAtom();
+extern "C" void CleanupLoadedAabb();
+extern "C" void CleanupLoadedAabbUint32();
+extern "C" void CleanupLoadedBoundingVolumeData();
+extern "C" void finishLoadedObjecthkpCollidableBoundingVolumeData();
+extern "C" void finishLoadedObjecthkpCollidable();
+extern "C" void CleanupLoadedCollidable();
+extern "C" void CleanupLoadedSuspensionWheelParams();
+extern "C" void CleanupLoadedMeshSection();
+extern "C" void CleanupLoadedMeshSectionCinfo();
+extern "C" void FinishMemoryResourceObject();
+extern "C" void CleanupMemoryResourceObject();
+extern "C" void FinishLoadedKeyFrameControlData();
+extern "C" void CleanupLoadedKeyFrameControlData();
+extern "C" void CleanupLoadedKeyFrameHierarchyUtility();
+extern "C" void CleanupLoadedWaveletCompressionParams();
+extern "C" void FinishLoadedWaveletQuantizationFormat();
+extern "C" void CleanupLoadedWaveletQuantizationFormat();
+extern "C" void CleanupLoadedSplineTrackParams();
+extern "C" void CleanupLoadedSplineAnimationParams();
+extern "C" void CleanupLoadedMapperSimpleMapping();
+extern "C" void CleanupLoadedMapperChainMapping();
+extern "C" void ForwardArgumentIfObjectPresent();
+extern "C" void CallObjectCleanupMethod();
+extern "C" void FinishLoadedLocalFrameOnBone();
+extern "C" void cleanupLoadedObjecthkaSkeletonLocalFrameOnBone();
+extern "C" void FinishLoadedMeshBindingMapping();
+extern "C" void cleanupLoadedObjecthkaMeshBindingMapping();
+extern "C" void FinishLoadedDeltaQuantizationFormat();
+extern "C" void CleanupLoadedDeltaQuantizationFormat();
+extern "C" void FinishObjectIfPresentWithFlag();
+extern "C" void Object_DestroyFields();
+extern "C" void FinishSubObjectAt4IfPresent();
+extern "C" void ReleaseSubObjectAt4();
+extern "C" void DispatchToHelper();
+extern "C" void DestroyAnimationElement();
+extern "C" void CleanupLoadedLinearCastWheelState();
+extern "C" void CleanupLoadedVehicleWheelInfo();
+extern "C" void CleanupLoadedFrictionAxisDescription();
+extern "C" void CleanupLoadedFrictionDescription();
+extern "C" void CleanupLoadedFrictionAxisStatus();
+extern "C" void CleanupLoadedFrictionStatus();
+extern "C" void FinishLoadedFrictionStatus();
+extern "C" void CleanupLoadedWheelSpringParams();
+extern "C" void CleanupLoadedBrakeWheelProperties();
+extern "C" void CleanupLoadedWheelComponentParams();
+extern "C" void CleanupLoadedTyremarkPoint();
+extern "C" void FinishLoadedTyremarkPoint();
+extern "C" void CallReleaseSectorAndSubtrackArrays();
+extern "C" void RunTargetObject();
+extern "C" void FinishLoadedSerializedTrack1nInfo();
+extern "C" void FinishLoadedSerializedSubTrack1nInfo();
+extern "C" void CleanupLoadedDisplayTransformPair();
+extern "C" void CleanupLoadedPoweredChainTarget();
+extern "C" void CleanupLoadedPoweredChainLinkInfo();
+extern "C" void FinishLoadedMassProperties();
+extern "C" void CleanupLoadedMassProperties();
+extern "C" void CleanupLoadedCharacterProxyCinfo();
+extern "C" void CleanupLoadedMoppReindexedTerminal();
+extern "C" void CleanupLoadedMoppCodeInfo();
+extern "C" void FinishLoadedSimpleContactDataInfo();
+extern "C" void CleanupLoadedSimpleContactDataInfo();
+extern "C" void CleanupLoadedWheelDataAtoms();
+extern "C" void FinishLoadedWheelDataAtoms();
+extern "C" void CleanupLoadedStiffSpringDataAtoms();
+extern "C" void FinishLoadedStiffSpringDataAtoms();
+extern "C" void CleanupLoadedStiffSpringChainInfo();
+extern "C" void CleanupLoadedPhantomCollisionDetail();
+extern "C" void CleanupLoadedRotationalDataAtoms();
+extern "C" void FinishLoadedRotationalDataAtoms();
+extern "C" void CleanupLoadedRagdollLimitsDataAtoms();
+extern "C" void FinishLoadedRagdollLimitsDataAtoms();
+extern "C" void CleanupLoadedRagdollDataAtoms();
+extern "C" void FinishLoadedRagdollDataAtoms();
+extern "C" void CleanupLoadedPulleyDataAtoms();
+extern "C" void FinishLoadedPulleyDataAtoms();
+extern "C" void CleanupLoadedPrismaticDataAtoms();
+extern "C" void FinishLoadedPrismaticDataAtoms();
+extern "C" void CleanupLoadedPoweredChainInfo();
+extern "C" void CleanupLoadedPointToPlaneDataAtoms();
+extern "C" void FinishLoadedPointToPlaneDataAtoms();
+extern "C" void CleanupLoadedLimitedHingeDataAtoms();
+extern "C" void FinishLoadedLimitedHingeDataAtoms();
+extern "C" void CleanupLoadedHingeLimitsDataAtoms();
+extern "C" void FinishLoadedHingeLimitsDataAtoms();
+extern "C" void CleanupLoadedHingeDataAtoms();
+extern "C" void FinishLoadedHingeDataAtoms();
+extern "C" void CleanupLoadedGenericSchemeInfo();
+extern "C" void FinishGenericConstraintDataScheme();
+extern "C" void CleanupGenericConstraintDataScheme();
+extern "C" void CleanupLoadedBallSocketChainInfo();
+extern "C" void CleanupLoadedBallAndSocketDataAtoms();
+extern "C" void FinishLoadedBallAndSocketDataAtoms();
+extern "C" void CleanupLoadedTypedBroadPhaseHandle();
+extern "C" void FinishLoadedTypedBroadPhaseHandle();
+extern "C" void CleanupLoadedSimpleMeshTriangle();
+extern "C" void CleanupLoadedMultiRayShapeRay();
+extern "C" void CleanupLoadedListShapeChildInfo();
+extern "C" void CleanupLoadedConvexFourVectors();
+extern "C" void CleanupLoadedBigTriangle();
+extern "C" void FinishLoadedCompressedMeshChunk();
+extern "C" void FinishLoadedCompressedConvexPiece();
+extern "C" void CallReleaseFourArrays();
+extern "C" void CallReleaseThreeArrays();
+extern "C" void CleanupLoadedCdBody();
+extern "C" void CleanupLoadedBroadPhaseHandle();
+extern "C" void FinishLoadedBroadPhaseHandle();
+extern "C" void FinishLoadedAgent1nSector();
+extern "C" void CleanupLoadedAgent1nSector();
+extern "C" void CleanupLoadedVertexElementDecl();
+extern "C" void FinishObjectIfPresent();
+extern "C" void ClearAndFreeData();
+extern "C" void FinishLoadedVertexBufferData();
+extern "C" void CallReleaseMeshArrays();
+extern "C" void FinishOffsetMemberIfObjectPresent();
+extern "C" void ReleaseMemberAtOffset4();
+extern "C" void FinishLoadedMaterialTextureStage();
+extern "C" void cleanupLoadedObjecthkaSkeletonLocalFrameOnBone_00dfd970();
+extern "C" void FinishObjectAndMemberAt4();
+extern "C" void ReleaseAdjacentObjectPair();
+extern "C" void FinishSecondIntMemberIfPresent();
+extern "C" void ReleaseSecondWordMember();
+extern "C" void FinishAttributeGroup();
+extern "C" void DestroyAttributeHolderElement();
+extern "C" void ForwardFlagIfObjectPresent();
+extern "C" void Runtime_ReleaseSubobjectAndClear();
+extern "C" void EmptyFunction();
+extern "C" void CleanupLoadedPackfileHeader();
+extern "C" void CleanupLoadedTraceStreamTitle();
+extern "C" void CleanupLoadedSweptTransform();
+extern "C" void CleanupLoadedSphere();
+extern "C" void CleanupLoadedMotionState();
+extern "C" void FinishMonitorStreamStringMapEntry();
+extern "C" void FinishMonitorStreamStringMap();
+extern "C" void CleanupLoadedMonitorFrameInfo();
+extern "C" void FinishTableEntryIfPresent();
+extern "C" void ReleaseMemberAtOffset8();
+extern "C" void DestroyFormatDetectLock();
+extern "C" void CallEntryCleanupOnObject();
+extern "C" void CleanupLoadedGeometryTriangle();
+extern "C" void FinishLoadedGeometry();
+extern "C" void DestroyArrayPair();
+extern "C" void CleanupLoadedCustomAttribute();
+extern "C" void CleanupLoadedCustomAttributes();
+extern "C" void CleanupLoadedContactPointMaterial();
+extern "C" void CleanupLoadedContactPoint();
+extern "C" void CleanupLoadedColor();
+extern "C" void CleanupLoadedClassMember();
+extern "C" void CleanupLoadedClassEnumItem();
+extern "C" void CleanupLoadedClassEnum();
+extern "C" void CleanupLoadedClass();
+extern "C" void FinishLoadedBitField();
+extern "C" void ClearArray();
+extern "C" void EvaluateLinearSpline();
+extern "C" void EvaluateQuadraticSpline();
+extern "C" void EvaluateCubicSpline();
+extern "C" void PackFourFloatsToNibbles();
+extern "C" void PackQuaternionTo24Bits();
+extern "C" void PackQuaternionPolar32();
+extern "C" void PackQuaternion40();
+extern "C" void PackQuaternionTo48Bits();
+extern "C" void CopyFourFloats();
+extern "C" void Object_UnpackFourSignedNibbles();
+extern "C" void UnpackQuaternion24();
+extern "C" void UnpackQuaternion();
+extern "C" void UnpackQuaternion40();
+extern "C" void UnpackQuaternionFrom48Bits();
+extern "C" void CopyVector4();
+extern "C" void SkipQuaternionEndianSwap_1();
+extern "C" void SkipQuaternionEndianSwap_2();
+extern "C" void SkipQuaternionEndianSwap_0();
+extern "C" void SwapBytes();
+extern "C" void _handleEndianSignedQuaternion48();
+extern "C" void _handleEndianSignedQuaternion128();
+extern const char str_BadAllocation[];
+extern "C" char g_emptyTopicInfoPrompt_01011584;
+extern "C" char str_Radius;
+extern "C" char str_Texture;
+extern const char str_PACK[];
+extern "C" char str_WATER;
+extern "C" char str_Direction;
+extern const char str_Color[];
+extern const int kDataBlock_01044c84;
+extern "C" char str_TILE;
+extern "C" char str_Visible;
+extern const char str_Parent[];
+extern const char str_Class[];
+extern const char str_Animation[];
+extern "C" char str_Name;
+extern "C" char str_STATIC;
+extern const char str_NDLUpdateTime[];
+extern "C" char str_Data;
+extern "C" char shader_SKIN;
+extern "C" char str_Velocity;
+extern "C" char MapBase_StandIn_vtable;
+extern "C" char NiTMapBase_V_DFALL_V_NiTMapItem_PBDV_NiPointer_VbhkRagdollShareData_vtable;
+extern const char str_ADDONLEG[];
+extern const char str_ADDONARM[];
+extern const char str_ADDONCHEST[];
+extern const char str_ADDONHEAD[];
+extern const char str_CHAIN[];
+extern const char str_WING[];
+extern const char str_PONYTAIL[];
+extern const char str_QUIVER[];
+extern const char str_SHIELD[];
+extern const char str_TAIL[];
+extern const char str_RFOOT[];
+extern const char str_RCALF[];
+extern const char str_RTHIGH[];
+extern const char str_RHAND[];
+extern const char str_RFOREARM[];
+extern const char str_RUPPERARM[];
+extern const char str_LFOOT[];
+extern const char str_LCALF[];
+extern const char str_LTHIGH[];
+extern const char str_LHAND[];
+extern const char str_LFOREARM[];
+extern const char str_LUPPERARM[];
+extern const char str_SPINE2[];
+extern const char str_SPINE1[];
+extern const char str_BODY[];
+extern const char str_HEAD[];
+extern const char str_OTHER[];
+extern const char str_DROPPINGPICK[];
+extern const char str_SPELLEXPLOSION[];
+extern const char str_CUSTOMPICK2[];
+extern const char str_CUSTOMPICK1[];
+extern const char str_PATHPICK[];
+extern const char str_LINEOFSIGHT[];
+extern const char str_ITEMPICK[];
+extern const char str_CAMERAPICK[];
+extern const char str_DOORDETECTION[];
+extern const char str_CAMERASPHERE[];
+extern const char str_COLLISIONBOX[];
+extern const char str_AVOIDBOX[];
+extern const char str_CHARCONTROLLER[];
+extern const char str_DEADBIP[];
+extern const char str_TRANSPARENTSMALLANIM[];
+extern const char str_INVISIBLEWALL[];
+extern const char str_TRANSPARENTSMALL[];
+extern const char str_SHELLCASING[];
+extern const char str_GASTRAP[];
+extern const char str_PROJECTILEZONE[];
+extern const char str_ACTORZONE[];
+extern const char str_ACOUSTICSPACE[];
+extern const char str_DEBRISLARGE[];
+extern const char str_DEBRISSMALL[];
+extern const char str_PORTAL[];
+extern const char str_GROUND[];
+extern const char str_CLOUDTRAP[];
+extern const char str_NONCOLLIDABLE[];
+extern const char str_TRAP[];
+extern const char str_TERRAIN[];
+extern const char str_TRIGGER[];
+extern const char str_PROPS[];
+extern const char str_TREES[];
+extern const char str_BIPED[];
+extern const char str_SPELL[];
+extern const char str_PROJECTILE[];
+extern const char str_WEAPON[];
+extern const char str_CLUTTER[];
+extern const char str_TRANSPARENT[];
+extern const char str_ANIMSTATIC[];
+extern const char str_UNIDENTIFIED[];
+extern const char str_TUMBLEWEED[];
+extern const char str_CARPET[];
+extern const char str_CHAINLINK[];
+extern const char str_RUBBERBALL[];
+extern const char str_BABYRATTLE[];
+extern const char str_LUNCHBOX[];
+extern const char str_SHOPPINGCART[];
+extern const char str_RIFLE[];
+extern const char str_PISTOL[];
+extern const char str_SODACAN[];
+extern const char str_BOTTLE[];
+extern const char str_BARREL[];
+extern const char str_VEHICLEPARTHOLLOW[];
+extern const char str_VEHICLEPARTSOLID[];
+extern const char str_VEHICLEBODY[];
+extern const char str_BROKENCONCRETE[];
+extern const char str_SAND[];
+extern const char str_SHEETMETAL[];
+extern const char str_HOLLOWMETAL[];
+extern const char str_ELEVATOR[];
+extern const char str_BOTTLECAP[];
+extern const char str_HEAVYWOOD[];
+extern const char str_HEAVYMETAL[];
+extern const char str_HEAVYSTONE[];
+extern const char str_WOOD[];
+extern const char str_ORGANIC[];
+extern const char str_METAL[];
+extern const char str_GRASS[];
+extern const char str_GLASS[];
+extern const char str_DIRT[];
+extern const char str_CLOTH[];
+extern const char str_STONE[];
+extern const char str_Bullet[];
+extern const char hkBaseObjectClass_arg0[];
+extern const char str_HkReferencedObjectLock[];
+extern const char str_ConvexListFilter[];
+extern const char str_HkDebugDisplay[];
+extern const char str_HkError[];
+extern const char str_HkFileSystem[];
+extern const char str_HkDummySingleton[];
+extern "C" char NiTMapBase_V_DFALL_V_NiTMapItem_PAVNiAVObject_vtable;
+extern const char str_UserData[];
+extern const char str_World[];
+extern "C" char table_Result_010cd7d0;
+extern const void* const hkpWorldObjectClass_arg5[];
+extern "C" char table_BroadPhaseType_010cd830;
+extern const int kDataBlock_010cd974;
+extern "C" char str_Material;
+extern "C" char str_HkDataObjectType;
+extern const void* const g_kEntitiesClass_arg5[];
+extern const char hkpEntitySmallArraySerializeOverrideTypeClass_arg0[];
+extern const char hkpEntitySpuCollisionCallbackClass_arg0[];
+extern const char hkpEntityExtendedListenersClass_arg0[];
+extern const char str_Type_010cdfb8[];
+extern const char str_Radius_010ce018[];
+extern const void* const hkpConvexShapeClass_arg5[];
+extern const char str_HkBuiltinTypeRegistry[];
+extern const char hkRootLevelContainerNamedVariantClass_arg0[];
+extern const char hkRootLevelContainerClass_arg0[];
+extern "C" char str_Error;
+extern const char str_HeightfieldType[];
+extern const char str_UseProjectionBasedHeight[];
+extern const char str_HeightCenter[];
+extern const char str_ZRes[];
+extern const char str_XRes[];
+extern const void* const hkpSampledHeightFieldShapeClass_arg5[];
+extern const char str_Extents_010cfca0[];
+extern const char str_FloatToIntOffsetFloorCorrected[];
+extern const char str_FloatToIntScale[];
+extern const char str_IntToFloatScale[];
+extern const char str_NamedMaterials[];
+extern const char str_Materials[];
+extern const char str_MaterialIndices[];
+extern "C" char str_Indices32;
+extern "C" char str_Indices16;
+extern const char str_Vertices_010cfe10[];
+extern const char str_Friction[];
+extern const char str_Restitution[];
+extern const char hkpStorageExtendedMeshShapeMaterialClass_arg0[];
+extern const char str_WeldingType[];
+extern const char str_WeldingInfo[];
+extern const char str_ShapesSubparts[];
+extern const char str_TrianglesSubparts[];
+extern const char str_NumBitsForSubpartIndex[];
+extern const char str_AabbCenter[];
+extern const char str_AabbHalfExtents[];
+extern const char str_Scaling[];
+extern const char str_EmbeddedTrianglesSubpart[];
+extern const char str_StridingType[];
+extern const char str_IndexStriding[];
+extern const char str_IndexBase[];
+extern const char str_Extrusion[];
+extern const char str_NumVertices[];
+extern const char str_VertexStriding[];
+extern const char str_VertexBase[];
+extern const char str_NumTriangleShapes[];
+extern const void* const g_kSuperClassCheckClass_1_arg5[];
+extern "C" char table_MaterialIndexStridingType_010d0304;
+extern "C" char table_SubpartType_010d0318;
+extern const char str_MaterialClass[];
+extern const char str_MaterialBase[];
+extern const char str_NumMaterials[];
+extern const char str_MaterialIndexStriding[];
+extern const char str_MaterialIndexBase[];
+extern const char str_MaterialStriding[];
+extern const char str_MaterialIndexStridingType_010d0418[];
+extern const char hkpExtendedMeshShapeSubpartClass_arg0[];
+extern const char str_TriangleOffset[];
+extern const char str_FlipAlternateTriangles[];
+extern const char hkpExtendedMeshShapeTrianglesSubpartClass_arg0[];
+extern const char hkpExtendedMeshShapeShapesSubpartClass_arg0[];
+extern const char str_Padding[];
+extern const char str_TriangleRadius[];
+extern const char str_CachedNumChildShapes[];
+extern const char str_DefaultCollisionFilterInfo[];
+extern const char str_Subparts[];
+extern const void* const g_kSnapshotSuperClass_arg5[];
+extern "C" char table_MeshShapeMaterialIndexStridingTy_010d071c;
+extern const char str_NumTriangles[];
+extern const char hkpMeshShapeSubpartClass_arg0[];
+extern const char str_Pad[];
+extern const char str_YouCanNotSupplyANullMoppCodeWasThe[];
+extern const char str_HkpUserShapePhantomTypeIdentifier[];
+extern const char str_Priority[];
+extern const char str_Entities[];
+extern const char str_ConstraintModifiers[];
+extern const char str_Owner[];
+extern const void* const g_CD1FB0Parent_arg5[];
+extern "C" char table_InstanceType_010d26ac;
+extern "C" char table_AddReferences_010d26c0;
+extern "C" char table_CloningMode_010d26d4;
+extern "C" char table_OnDestructionRemapInfo_010d26e8;
+extern const char hkpConstraintInstanceSmallArraySerializeOverrideTypeClass_arg0[];
+extern const char str_Internal[];
+extern const char str_Listeners[];
+extern const char str_DestructionRemapInfo[];
+extern const char str_WantRuntime[];
+extern const char str_BroadPhaseBorderBehaviour[];
+extern const char str_ContactRestingVelocity[];
+extern const char str_BroadPhaseQuerySize[];
+extern const char str_Gravity[];
+extern const void* const hkpWorldCinfoClass_arg5[];
+extern "C" char table_SimulationType_010d2c64;
+extern "C" char table_ContactPointGeneration_010d2c78;
+extern "C" char table_BroadPhaseBorderBehaviour_010d2c8c;
+extern "C" char table_TreeUpdateType_010d2ca0;
+extern const char str_FireCollisionCallbacks[];
+extern const char str_FrameMarkerPsiSnap[];
+extern const char str_allowIntegrationOfIslandsWithoutCons[];
+extern const char str_ProcessActionsInSingleThread[];
+extern const char str_MinDesiredIslandSize[];
+extern const char str_EnableSimulationIslands[];
+extern const char str_SimulationType_010d2ecc[];
+extern const char str_EnableDeactivation[];
+extern const char str_numToisTillAllowedPenetrationToiForc[];
+extern const char str_numToisTillAllowedPenetrationToiHigh[];
+extern const char str_NumToisTillAllowedPenetrationToi[];
+extern const char str_numToisTillAllowedPenetrationSimplif[];
+extern const char str_maxNumToiCollisionPairsSinglethreade[];
+extern const char str_MaxEntriesPerToiCollideTask[];
+extern const char str_ProcessToisMultithreaded[];
+extern const char str_MaxSectorsPerCollideTask[];
+extern const char str_ToiCollisionResponseRotateNormal[];
+extern const char str_DeactivationReferenceDistance[];
+extern const char str_shouldActivateOnRigidBodyTransformCh[];
+extern const char str_DeactivationIntegrateCounter[];
+extern const char str_deactivationNumInactiveFramesSelectF[];
+extern const char str_deactivationNumInactiveFramesSelectF_010d30c8[];
+extern const char str_IterativeLinearCastMaxIterations[];
+extern const char str_IterativeLinearCastEarlyOutDistance[];
+extern const char str_EnableDeprecatedWelding[];
+extern const char str_EnableToiWeldRejection[];
+extern const char str_SnapCollisionToConcaveEdgeThreshold[];
+extern const char str_SnapCollisionToConvexEdgeThreshold[];
+extern const char str_forceCoherentConstraintOrderingInSol[];
+extern const char str_MaxConstraintViolation[];
+extern const char str_SolverMicrosteps[];
+extern const char str_SolverIterations[];
+extern const char str_SolverDamp[];
+extern const char str_SolverTau[];
+extern const char str_AllowToSkipConfirmedCallbacks[];
+extern const char str_ContactPointGeneration_010d3254[];
+extern const char str_BroadPhaseNumMarkers[];
+extern const char str_MemoryWatchDog[];
+extern const char str_ExpectedMinPsiDeltaTime[];
+extern const char str_SizeOfToiEventQueue[];
+extern const char str_ExpectedMaxLinearVelocity[];
+extern const char str_CollisionFilter[];
+extern const char str_CollisionTolerance[];
+extern const char str_AutoUpdateKdTree[];
+extern const char str_TreeUpdateType_010d3314[];
+extern const char str_UseMultipleTree[];
+extern const char str_UseKdTree[];
+extern const char str_BroadPhaseWorldAabb[];
+extern const char str_mtPostponeAndSortBroadPhaseBorderCal[];
+extern const char str_AttachTo[];
+extern const char str_OtherBody[];
+extern const char str_CollectionType[];
+extern const char str_DisableWelding[];
+extern const void* const hkpShapeCollectionClass_arg5[];
+extern "C" char str_HkStringPtr;
+extern "C" char str_Char;
+extern const char str_HkSimpleArray_010d3b00[];
+extern const char str_HkArray_010d3b10[];
+extern const char str_Void_010d3b5c[];
+extern const char str_HkBool[];
+extern const char str_HkChar[];
+extern const char str_HkInt8[];
+extern const char str_HkUint8[];
+extern const char str_HkInt16[];
+extern const char str_HkUint16[];
+extern const char str_HkInt32[];
+extern const char str_HkUint32[];
+extern const char str_HkInt64[];
+extern const char str_HkUint64[];
+extern const char str_HkReal[];
+extern const char str_HkVector4[];
+extern const char str_HkQuaternion[];
+extern const char str_HkMatrix3[];
+extern const char str_HkRotation[];
+extern const char str_HkQsTransform[];
+extern const char str_HkMatrix4[];
+extern const char str_HkTransform[];
+extern const char str_HkZero[];
+extern const char str_HkPointer[];
+extern const char str_HkFunctionPointer[];
+extern const char str_HkInplaceArray[];
+extern const char str_HkEnum[];
+extern const char str_HkStruct[];
+extern const char str_HkHomogeneousArray[];
+extern const char str_HkVariant[];
+extern const char str_HkUlong[];
+extern const char str_HkFlags[];
+extern const char str_HkHalf[];
+extern const char str_HkTypeMax[];
+extern const char str_hkTraceStream[];
+extern const char str_LastProcessingStep[];
+extern const char str_DeterminismCheckFrameCounter[];
+extern const void* const hkpSimulationClass_arg5[];
+extern "C" char table_ResetCollisionInformation_010d4234;
+extern "C" char table_LastProcessingStep_010d4248;
+extern const char str_PreviousStepResult[];
+extern const char str_SimulateUntilTime[];
+extern const char str_PhysicsDeltaTime[];
+extern const char str_CurrentPsiTime[];
+extern const char str_CurrentTime[];
+extern const char hkpPropertyValueClass_arg0[];
+extern const char hkpPropertyClass_arg0[];
+extern const char str_ThreadId[];
+extern const void* const hkMultiThreadCheckClass_arg5[];
+extern "C" char table_ReadMode_010d449c;
+extern const char hkMultiThreadCheckClass_arg0[];
+extern const char hkpLinkedCollidableClass_arg0[];
+extern const char str_Group[];
+extern const char str_ResponseType[];
+extern const void* const hkpMaterialClass_arg5[];
+extern const char hkpMaterialClass_arg0[];
+extern const char str_Label[];
+extern const char str_HideInModeler[];
+extern const void* const hkUiAttributeClass_arg5[];
+extern const void* const hkGizmoAttributeClass_arg5[];
+extern const void* const hkModelerNodeTypeAttributeClass_arg5[];
+extern const void* const hkLinkAttributeClass_arg5[];
+extern const void* const hkSemanticsAttributeClass_arg5[];
+extern const void* const hkArrayTypeAttributeClass_arg5[];
+extern const char hkRangeRealAttributeClass_arg0[];
+extern const char hkRangeInt32AttributeClass_arg0[];
+extern const char str_Advanced[];
+extern const char str_EndGroup2[];
+extern const char str_EndGroup[];
+extern const char str_HideBaseClassMembers[];
+extern const char hkUiAttributeClass_arg0[];
+extern const char hkGizmoAttributeClass_arg0[];
+extern const char hkModelerNodeTypeAttributeClass_arg0[];
+extern const char hkLinkAttributeClass_arg0[];
+extern const char hkSemanticsAttributeClass_arg0[];
+extern const char hkDescriptionAttributeClass_arg0[];
+extern const char hkArrayTypeAttributeClass_arg0[];
+extern const char hkDataObjectTypeAttributeClass_arg0[];
+extern const char hkDocumentationAttributeClass_arg0[];
+extern const char str_DbghelpDll[];
+extern const char str_HkStackTracer[];
+extern const char str_HkVtableClassRegistry[];
+extern const char str_HkDefaultClassNameRegistry[];
+extern const char str_HkTypeInfoRegistry[];
+extern const char str_HkVersionPatchManager[];
+extern const char str_HkSerializeDeprecated[];
+extern const char str_Classnames[];
+extern const char str_Types[];
+extern const char str_Data_010d661c[];
+extern "C" char str_HkClassEnum;
+extern "C" char str_HkClass;
+extern const char str_Cstring[];
+extern const char str_Struct_010d6ca4[];
+extern const char str_Object[];
+extern const char str_Vec16[];
+extern const char str_Vec12[];
+extern const char str_Vec8[];
+extern const char str_Vec4[];
+extern const char str_Real[];
+extern const char str_Byte[];
+extern "C" char InternedStringRefCounted_vtable;
+extern const char hkpNamedMeshMaterialClass_arg0[];
+extern const char hkpMeshMaterialClass_arg0[];
+extern const void* const hkpWeldingUtilityClass_arg5[];
+extern "C" char table_SectorType_010d76e8;
+extern "C" char table_NumAngles_010d76fc;
+extern const char hkpWeldingUtilityClass_arg0[];
+extern const char str_Atoms[];
+extern const char str_BvTreeType[];
+extern const void* const hkpBvTreeShapeClass_arg5[];
+extern const char str_HkSystemClock[];
+extern const char str_HkProcessFactory[];
+extern const char str_HkpUserShapeDisplayBuilder[];
+extern const char str_HkpUserConvexRadiusBuilder[];
+extern const char str_MaxFrictionForce[];
+extern const char str_AngleMeasurementMode[];
+extern const char str_RefAxisInB[];
+extern const char str_TwistAxisInA[];
+extern const char str_AngularLimitsTauFactor[];
+extern const char str_MaxAngle[];
+extern const char str_MinAngle[];
+extern const char str_IsEnabled[];
+extern const char str_Length[];
+extern const char str_Info[];
+extern const void* const hkpConstraintAtomClass_arg5[];
+extern "C" char table_CallbackRequest_010d8d34;
+extern const void* const hkpConeLimitConstraintAtomClass_arg5[];
+extern const char hkpConstraintAtomClass_arg0[];
+extern const char hkpBridgeConstraintAtomClass_arg0[];
+extern const char hkpBridgeAtomsClass_arg0[];
+extern const char hkpSimpleContactConstraintAtomClass_arg0[];
+extern const char hkpBallSocketConstraintAtomClass_arg0[];
+extern const char hkpStiffSpringConstraintAtomClass_arg0[];
+extern const char hkpSetLocalTransformsConstraintAtomClass_arg0[];
+extern const char hkpSetLocalTranslationsConstraintAtomClass_arg0[];
+extern const char hkpSetLocalRotationsConstraintAtomClass_arg0[];
+extern const char hkpOverwritePivotConstraintAtomClass_arg0[];
+extern const char hkpLinConstraintAtomClass_arg0[];
+extern const char hkpLinSoftConstraintAtomClass_arg0[];
+extern const char hkpLinLimitConstraintAtomClass_arg0[];
+extern const char hkp2dAngConstraintAtomClass_arg0[];
+extern const char hkpAngConstraintAtomClass_arg0[];
+extern const char hkpAngLimitConstraintAtomClass_arg0[];
+extern const char hkpTwistLimitConstraintAtomClass_arg0[];
+extern const char str_MemOffsetToAngleOffset[];
+extern const char hkpConeLimitConstraintAtomClass_arg0[];
+extern const char hkpAngFrictionConstraintAtomClass_arg0[];
+extern const char hkpAngMotorConstraintAtomClass_arg0[];
+extern const char hkpRagdollMotorConstraintAtomClass_arg0[];
+extern const char hkpLinFrictionConstraintAtomClass_arg0[];
+extern const char hkpLinMotorConstraintAtomClass_arg0[];
+extern const char hkpPulleyConstraintAtomClass_arg0[];
+extern const char hkpModifierConstraintAtomClass_arg0[];
+extern const char hkpSoftContactModifierConstraintAtomClass_arg0[];
+extern const char hkpMassChangerModifierConstraintAtomClass_arg0[];
+extern const char hkpCenterOfMassChangerModifierConstraintAtomClass_arg0[];
+extern const char hkpViscousSurfaceModifierConstraintAtomClass_arg0[];
+extern const char hkpMovingSurfaceModifierConstraintAtomClass_arg0[];
+extern const char hkpIgnoreModifierConstraintAtomClass_arg0[];
+extern const void* const hkpConstraintDataClass_arg5[];
+extern const void* const hkpConvexListFilterClass_arg5[];
+extern const char str_Prepad[];
+extern const void* const hkpCollisionFilterClass_arg5[];
+extern const char str_Postpad[];
+extern const char hkAabbClass_arg0[];
+extern const char hkAabbUint32Class_arg0[];
+extern "C" char table_HkpUpdateCollisionFilterOnWorldM_010dab58;
+extern "C" char table_HkpUpdateCollisionFilterOnEntity_010dab6c;
+extern "C" char table_HkpEntityActivation_010dab80;
+extern "C" char table_HkpUpdateCollectionFilterMode_010dab94;
+extern "C" char table_HkpStepResult_010daba8;
+extern const void* const hkpWorldClass_arg5[];
+extern "C" char table_MtAccessChecking_010dac10;
+extern "C" char table_CachedAabbUpdate_010dac24;
+extern const void* const hkpCollidableClass_arg5[];
+extern const char hkpCollidableBoundingVolumeDataClass_arg0[];
+extern const char hkpCollidableClass_arg0[];
+extern const void* const hkpMotionClass_arg5[];
+extern "C" char table_Pointers_010db834;
+extern const char str_GravityFactor[];
+extern const char str_SavedQualityTypeIndex[];
+extern const char str_SavedMotion[];
+extern const char str_DeactivationRefOrientation[];
+extern const char str_DeactivationRefPosition[];
+extern const char str_AngularVelocity[];
+extern const char str_LinearVelocity[];
+extern const char str_InertiaAndMassInv[];
+extern const char str_MotionState[];
+extern const char str_DeactivationNumInactiveFrames[];
+extern const void* const hkaAnimationClass_arg5[];
+extern const char str_AnnotationTracks[];
+extern const char str_ExtractedMotion[];
+extern const char str_NumberOfFloatTracks[];
+extern const char str_NumberOfTransformTracks[];
+extern const char str_Duration[];
+extern const void* const hkpVehicleWheelCollideClass_arg5[];
+extern const char hkpVehicleSuspensionSuspensionWheelParametersClass_arg0[];
+extern const void* const hkpConstraintMotorClass_arg5[];
+extern const void* const hkMeshVertexBufferClass_arg5[];
+extern "C" char table_LockResult_010dc444;
+extern "C" char str_VertexBuffer;
+extern const char str_PrimitiveType[];
+extern const void* const hkMeshSectionClass_arg5[];
+extern "C" char table_PrimitiveType_010dc604;
+extern const void* const hkMeshShapeClass_arg5[];
+extern const char str_SectionIndex[];
+extern const char str_Indices[];
+extern const char str_IndexType[];
+extern const char str_TransformIndex[];
+extern const char str_VertexStartIndex[];
+extern const char str_NumIndices[];
+extern const char str_NumPrimitives[];
+extern const char hkMeshSectionClass_arg0[];
+extern const char hkMeshSectionCinfoClass_arg0[];
+extern const void* const hkResourceBaseClass_arg5[];
+extern const char hkMemoryResourceHandleExternalLinkClass_arg0[];
+extern const void* const hkStreamWriterClass_arg5[];
+extern const char hkaKeyFrameHierarchyUtilityControlDataClass_arg0[];
+extern const char hkaKeyFrameHierarchyUtilityClass_arg0[];
+extern const char str_ScaleTolerance[];
+extern const char str_RotationTolerance[];
+extern const char hkaWaveletCompressedAnimationCompressionParamsClass_arg0[];
+extern const char hkaWaveletCompressedAnimationQuantizationFormatClass_arg0[];
+extern const char str_RotationQuantizationType[];
+extern const char str_FloatingDegree[];
+extern const char str_ScaleDegree[];
+extern const char str_TranslationDegree[];
+extern const char str_RotationDegree[];
+extern const char str_FloatingTolerance[];
+extern const char str_TranslationTolerance[];
+extern const void* const hkaSplineCompressedAnimationTrackCompressionParamsClass_arg5[];
+extern "C" char table_ScalarQuantization_010ddf6c;
+extern const char str_FloatQuantizationType[];
+extern const char str_ScaleQuantizationType[];
+extern const char str_TranslationQuantizationType[];
+extern const char hkaSplineCompressedAnimationTrackCompressionParamsClass_arg0[];
+extern const char hkaSplineCompressedAnimationAnimationCompressionParamsClass_arg0[];
+extern const char str_MappingType[];
+extern const char str_KeepUnmappedLocal[];
+extern const char str_ExtractedMotionMapping[];
+extern const char str_UnmappedBones[];
+extern const char str_ChainMappings[];
+extern const char str_SimpleMappings[];
+extern const char str_SkeletonB[];
+extern const char str_SkeletonA[];
+extern const void* const hkaSkeletonMapperDataClass_arg5[];
+extern const char hkaSkeletonMapperDataSimpleMappingClass_arg0[];
+extern const char hkaSkeletonMapperDataChainMappingClass_arg0[];
+extern const char hkaSkeletonMapperDataClass_arg0[];
+extern const char hkaSkeletonLocalFrameOnBoneClass_arg0[];
+extern const char str_OriginalSkeletonName[];
+extern const char hkaMeshBindingMappingClass_arg0[];
+extern const char hkaDeltaCompressedAnimationQuantizationFormatClass_arg0[];
+extern const char hkaBoneClass_arg0[];
+extern const char hkaAnnotationTrackAnnotationClass_arg0[];
+extern const char hkaAnnotationTrackClass_arg0[];
+extern const char hkpVehicleLinearCastWheelCollideWheelStateClass_arg0[];
+extern const char hkpVehicleInstanceWheelInfoClass_arg0[];
+extern const char hkpVehicleFrictionDescriptionAxisDescriptionClass_arg0[];
+extern const char hkpVehicleFrictionDescriptionClass_arg0[];
+extern const char hkpVehicleFrictionStatusAxisStatusClass_arg0[];
+extern const char hkpVehicleFrictionStatusClass_arg0[];
+extern const char hkpVehicleDefaultSuspensionWheelSpringSuspensionParametersClass_arg0[];
+extern const char hkpVehicleDefaultBrakeWheelBrakingPropertiesClass_arg0[];
+extern const char hkpVehicleDataWheelComponentParamsClass_arg0[];
+extern const char hkpTyremarkPointClass_arg0[];
+extern const char str_AgentType[];
+extern const char str_UseEntityIds[];
+extern const char str_BodyBId[];
+extern const char str_BodyAId[];
+extern const char str_BodyB[];
+extern const char str_BodyA[];
+extern const void* const hkpSerializedAgentNnEntryClass_arg5[];
+extern const char hkpSerializedTrack1nInfoClass_arg0[];
+extern const char hkpSerializedSubTrack1nInfoClass_arg0[];
+extern const char str_Version[];
+extern const char str_EndianCheckBuffer[];
+extern const char str_TrackInfo[];
+extern const char str_NnEntryData[];
+extern const char str_CpIdMgr[];
+extern const char str_ContactPoints[];
+extern const char str_PropertiesStream[];
+extern const char str_Atom[];
+extern const char str_Transforms[];
+extern const char hkpSerializedDisplayRbTransformsDisplayTransformPairClass_arg0[];
+extern const char hkpPoweredChainMapperTargetClass_arg0[];
+extern const char hkpPoweredChainMapperLinkInfoClass_arg0[];
+extern const char hkpMassPropertiesClass_arg0[];
+extern const char str_Position[];
+extern const char hkpCharacterProxyCinfoClass_arg0[];
+extern const char str_BuildType[];
+extern const char str_Offset[];
+extern const char hkpMoppCodeReindexedTerminalClass_arg0[];
+extern const char hkpMoppCodeCodeInfoClass_arg0[];
+extern const char str_Flags_010e0c84[];
+extern const char hkpSimpleContactConstraintDataInfoClass_arg0[];
+extern const void* const hkpWheelConstraintDataAtomsClass_arg5[];
+extern const char hkpWheelConstraintDataAtomsClass_arg0[];
+extern const char hkpStiffSpringConstraintDataAtomsClass_arg0[];
+extern const char hkpStiffSpringChainDataConstraintInfoClass_arg0[];
+extern const char hkpSimpleShapePhantomCollisionDetailClass_arg0[];
+extern const char hkpRotationalConstraintDataAtomsClass_arg0[];
+extern const void* const hkpRagdollLimitsDataAtomsClass_arg5[];
+extern const char hkpRagdollLimitsDataAtomsClass_arg0[];
+extern const void* const hkpRagdollConstraintDataClass_arg5[];
+extern const void* const hkpRagdollConstraintDataAtomsClass_arg5[];
+extern const char hkpRagdollConstraintDataAtomsClass_arg0[];
+extern const char hkpPulleyConstraintDataAtomsClass_arg0[];
+extern const void* const hkpPrismaticConstraintDataAtomsClass_arg5[];
+extern const char hkpPrismaticConstraintDataAtomsClass_arg0[];
+extern const char hkpPoweredChainDataConstraintInfoClass_arg0[];
+extern const char hkpPointToPlaneConstraintDataAtomsClass_arg0[];
+extern const void* const hkpLimitedHingeConstraintDataAtomsClass_arg5[];
+extern const char hkpLimitedHingeConstraintDataAtomsClass_arg0[];
+extern const void* const hkpHingeLimitsDataAtomsClass_arg5[];
+extern const char hkpHingeLimitsDataAtomsClass_arg0[];
+extern const void* const hkpHingeConstraintDataAtomsClass_arg5[];
+extern const char hkpHingeConstraintDataAtomsClass_arg0[];
+extern const char hkpGenericConstraintDataSchemeConstraintInfoClass_arg0[];
+extern const char hkpGenericConstraintDataSchemeClass_arg0[];
+extern const char hkpBallSocketChainDataConstraintInfoClass_arg0[];
+extern const char hkpBallAndSocketConstraintDataAtomsClass_arg0[];
+extern const char hkpTypedBroadPhaseHandleClass_arg0[];
+extern const char str_Triangles[];
+extern const char hkpSimpleMeshShapeTriangleClass_arg0[];
+extern const char hkpMultiRayShapeRayClass_arg0[];
+extern const void* const hkpListShapeClass_arg5[];
+extern const char hkpListShapeChildInfoClass_arg0[];
+extern const char hkpConvexVerticesShapeFourVectorsClass_arg0[];
+extern const char str_IndexMask[];
+extern const char str_WIndexMask[];
+extern const char str_BitsPerWIndex[];
+extern const char str_BitsPerIndex[];
+extern const void* const hkpCompressedMeshShapeClass_arg5[];
+extern const char hkpCompressedMeshShapeChunkClass_arg0[];
+extern const char hkpCompressedMeshShapeBigTriangleClass_arg0[];
+extern const char hkpCompressedMeshShapeConvexPieceClass_arg0[];
+extern const char str_MeshMaterials[];
+extern const char str_Bounds[];
+extern const char str_ConvexPieces[];
+extern "C" char str_Chunks;
+extern const char str_BigTriangles[];
+extern const char str_BigVertices[];
+extern const char str_Materials8[];
+extern const char str_Materials16[];
+extern const char str_MaterialType_010e2a10[];
+extern const char hkpCdBodyClass_arg0[];
+extern const char hkpBroadPhaseHandleClass_arg0[];
+extern const char hkpAgent1nSectorClass_arg0[];
+extern const char str_ByteOffset[];
+extern const void* const hkxVertexDescriptionClass_arg5[];
+extern "C" char table_DataUsage_010e2d84;
+extern const char str_ByteStride[];
+extern const char str_Usage[];
+extern const char hkxVertexDescriptionElementDeclClass_arg0[];
+extern const char hkxVertexDescriptionClass_arg0[];
+extern const char hkxVertexBufferVertexDataClass_arg0[];
+extern const char hkxNodeAnnotationDataClass_arg0[];
+extern const char str_UsageHint[];
+extern const void* const hkxMaterialClass_arg5[];
+extern const char str_TcoordChannel[];
+extern const char hkxMaterialTextureStageClass_arg0[];
+extern const char hkxEnvironmentVariableClass_arg0[];
+extern const char str_Enum[];
+extern const char str_Items[];
+extern const char hkxEnumItemClass_arg0[];
+extern const char str_Attributes[];
+extern const char hkxAttributeGroupClass_arg0[];
+extern const void* const hkxAttributeClass_arg5[];
+extern const char hkxAttributeClass_arg0[];
+extern const char hkPackfileSectionHeaderClass_arg0[];
+extern const char hkPackfileHeaderClass_arg0[];
+extern const char hkTraceStreamTitleClass_arg0[];
+extern const char hkSweptTransformClass_arg0[];
+extern const char hkSphereClass_arg0[];
+extern const char hkMotionStateClass_arg0[];
+extern const char str_ColorName[];
+extern const char str_AbsoluteTimeCounter[];
+extern const char str_IndexOfTimer1[];
+extern const char str_IndexOfTimer0[];
+extern const char str_Heading[];
+extern const void* const hkMonitorStreamFrameInfoClass_arg5[];
+extern const char hkMonitorStreamStringMapStringMapClass_arg0[];
+extern const char hkMonitorStreamStringMapClass_arg0[];
+extern const char str_FrameStreamEnd[];
+extern const char str_FrameStreamStart[];
+extern const char str_TimerFactor1[];
+extern const char str_TimerFactor0[];
+extern const char hkMonitorStreamFrameInfoClass_arg0[];
+extern const char hkMonitorStreamColorTableColorPairClass_arg0[];
+extern const char hkGeometryTriangleClass_arg0[];
+extern const char hkGeometryClass_arg0[];
+extern const char hkCustomAttributesAttributeClass_arg0[];
+extern const char hkCustomAttributesClass_arg0[];
+extern const void* const hkContactPointMaterialClass_arg5[];
+extern const char hkContactPointMaterialClass_arg0[];
+extern const char hkContactPointClass_arg0[];
+extern const void* const hkColorClass_arg5[];
+extern const char hkColorClass_arg0[];
+extern const void* const hkClassMemberClass_arg5[];
+extern "C" char table_FlagValues_010e513c;
+extern "C" char table_DeprecatedFlagValues_010e5150;
+extern const char str_CArraySize[];
+extern const char str_Subtype[];
+extern const char hkClassMemberClass_arg0[];
+extern const void* const g_kClassAE4D_arg5[];
+extern const char hkClassEnumItemClass_arg0[];
+extern const char str_Defaults[];
+extern const char str_DeclaredMembers[];
+extern const char str_DeclaredEnums[];
+extern const char str_NumImplementedInterfaces[];
+extern const char str_ObjectSize[];
+extern const void* const g_kClassCE4D_arg5[];
+extern "C" char table_FlagValues_010e529c;
+extern const char str_DescribedVersion[];
+extern const char hkBitFieldClass_arg0[];
+extern const void* const hkaSkeletonMapperClass_arg5[];
+extern const char str_Floats[];
+extern const char str_BlendHint[];
+extern const char str_FloatTrackToFloatSlotIndices[];
+extern const char str_TransformTrackToBoneIndices[];
+extern const void* const hkaAnimationBindingClass_arg5[];
+extern const char str_Pivot[];
+extern const char str_PivotOnOtherBody[];
+extern const char str_RestingLength[];
+extern const char str_Constants[];
+extern const char str_MaxProjectilesInWorld[];
+extern const char str_ReloadDelay[];
+extern const char str_WorldPosition[];
+extern const char str_MaxObjectsPicked[];
+extern const char str_MaxObjectMass[];
+extern const char str_MaxDistance[];
+extern const char str_ImpulseOnUnpicked[];
+extern const char str_ThrowVelocity_010e7158[];
+extern const char str_CapturedObjectSPosition[];
+extern const char str_CapturedObjectSOffset[];
+extern const char str_KeyboardKey[];
+extern const void* const g_StaticObjectStorageD_arg5[];
+extern "C" char table_KeyboardKey_010e741c;
+extern "C" char table_HkUi_010e743c;
+extern "C" char table_Pointers_010e7450;
+extern "C" char str_Mass;
+extern const char str_CenterOffset[];
+extern const char str_AngularConstrainedDOF[];
+extern const char str_Path[];
+extern const void* const g_GlobalDescriptorC_arg5[];
+extern const char str_TransformOSKS[];
+extern const char str_CallbackType[];
+extern const char str_CallbackFunc[];
+extern const void* const hkpCallbackConstraintMotorClass_arg5[];
+extern const char str_UserData2[];
+extern const char str_UserData1[];
+extern const char str_UserData0[];
+extern const char str_VertexC[];
+extern const char str_VertexB[];
+extern const char str_VertexA[];
+extern const char str_IsExtruded[];
+extern const void* const hkpCylinderShapeClass_arg5[];
+extern const void* const hkpCapsuleShapeClass_arg5[];
+extern const char str_Dimensions[];
+extern const char str_PerVertexFloats[];
+extern const void* const hkxVertexFloatDataChannelClass_arg5[];
+extern const void* const hkxMaterialShaderClass_arg5[];
+extern const char str_PixelEntryName[];
+extern const char str_GeomEntryName[];
+extern const char str_VertexEntryName[];
+extern const void* const hkxMaterialEffectClass_arg5[];
+extern const void* const hkxLightClass_arg5[];
+extern const char str_Angle[];
+extern const void* const hkxIndexBufferClass_arg5[];
+extern const char str_VertexBaseOffset[];
+extern const char str_Hint_010ea0f8[];
+extern const char str_Matrices[];
+extern const int kDataBlock_010ea658[];
+extern "C" char kDataBlock_010ea65c;
+extern "C" char IConvexOverlapImpl_vtable;
+extern const void* const g_Object_0126edf0_arg5[];
+extern "C" char table_Flags_010ec564;
+extern "C" char table_Range_010ec578;
+extern "C" char RTTI_hkReferencedObject;
+extern "C" char RTTI_SmallArraySerializeOverrideType_hkpEntity;
+extern "C" char RTTI_SpuCollisionCallback_hkpEntity;
+extern "C" char RTTI_ExtendedListeners_hkpEntity;
+extern "C" char RTTI_NamedVariant_hkRootLevelContainer;
+extern "C" char RTTI_hkRootLevelContainer;
+extern "C" char RTTI_Material_hkpStorageExtendedMeshShape;
+extern "C" char RTTI_Subpart_hkpExtendedMeshShape;
+extern "C" char RTTI_TrianglesSubpart_hkpExtendedMeshShape;
+extern "C" char RTTI_ShapesSubpart_hkpExtendedMeshShape;
+extern "C" char RTTI_Subpart_hkpMeshShape;
+extern "C" char RTTI_SmallArraySerializeOverrideType_hkpConstraintInstance;
+extern "C" char RTTI_hkpPropertyValue;
+extern "C" char RTTI_hkpProperty;
+extern "C" char RTTI_hkMultiThreadCheck;
+extern "C" char RTTI_hkpLinkedCollidable;
+extern "C" char RTTI_hkpMaterial;
+extern "C" char RTTI_hkRangeRealAttribute;
+extern "C" char RTTI_hkRangeInt32Attribute;
+extern "C" char RTTI_hkUiAttribute;
+extern "C" char RTTI_hkGizmoAttribute;
+extern "C" char RTTI_hkModelerNodeTypeAttribute;
+extern "C" char RTTI_hkLinkAttribute;
+extern "C" char RTTI_hkSemanticsAttribute;
+extern "C" char RTTI_hkDescriptionAttribute;
+extern "C" char RTTI_hkArrayTypeAttribute;
+extern "C" char RTTI_hkDataObjectTypeAttribute;
+extern "C" char RTTI_hkDocumentationAttribute;
+extern "C" char RTTI_hkpNamedMeshMaterial;
+extern "C" char RTTI_hkpMeshMaterial;
+extern "C" char RTTI_hkpWeldingUtility;
+extern "C" char RTTI_hkpConstraintAtom;
+extern "C" char RTTI_hkpBridgeConstraintAtom;
+extern "C" char RTTI_hkpBridgeAtoms;
+extern "C" char RTTI_hkpSimpleContactConstraintAtom;
+extern "C" char RTTI_hkpBallSocketConstraintAtom;
+extern "C" char RTTI_hkpStiffSpringConstraintAtom;
+extern "C" char RTTI_hkpSetLocalTransformsConstraintAtom;
+extern "C" char RTTI_hkpSetLocalTranslationsConstraintAtom;
+extern "C" char RTTI_hkpSetLocalRotationsConstraintAtom;
+extern "C" char RTTI_hkpOverwritePivotConstraintAtom;
+extern "C" char RTTI_hkpLinConstraintAtom;
+extern "C" char RTTI_hkpLinSoftConstraintAtom;
+extern "C" char RTTI_hkpLinLimitConstraintAtom;
+extern "C" char RTTI_hkp2dAngConstraintAtom;
+extern "C" char RTTI_hkpAngConstraintAtom;
+extern "C" char RTTI_hkpAngLimitConstraintAtom;
+extern "C" char RTTI_hkpTwistLimitConstraintAtom;
+extern "C" char RTTI_hkpConeLimitConstraintAtom;
+extern "C" char RTTI_hkpAngFrictionConstraintAtom;
+extern "C" char RTTI_hkpAngMotorConstraintAtom;
+extern "C" char RTTI_hkpRagdollMotorConstraintAtom;
+extern "C" char RTTI_hkpLinFrictionConstraintAtom;
+extern "C" char RTTI_hkpLinMotorConstraintAtom;
+extern "C" char RTTI_hkpPulleyConstraintAtom;
+extern "C" char RTTI_hkpModifierConstraintAtom;
+extern "C" char RTTI_hkpSoftContactModifierConstraintAtom;
+extern "C" char RTTI_hkpMassChangerModifierConstraintAtom;
+extern "C" char RTTI_hkpCenterOfMassChangerModifierConstraintAtom;
+extern "C" char RTTI_hkpViscousSurfaceModifierConstraintAtom;
+extern "C" char RTTI_hkpMovingSurfaceModifierConstraintAtom;
+extern "C" char RTTI_hkpIgnoreModifierConstraintAtom;
+extern "C" char RTTI_hkAabb;
+extern "C" char RTTI_hkAabbUint32;
+extern "C" char RTTI_BoundingVolumeData_hkpCollidable;
+extern "C" char RTTI_hkpCollidable;
+extern "C" char RTTI_SuspensionWheelParameters_hkpVehicleSuspension;
+extern "C" char RTTI_hkMeshSection;
+extern "C" char RTTI_hkMeshSectionCinfo;
+extern "C" char RTTI_ExternalLink_hkMemoryResourceHandle;
+extern "C" char RTTI_ControlData_hkaKeyFrameHierarchyUtility;
+extern "C" char RTTI_hkaKeyFrameHierarchyUtility;
+extern "C" char RTTI_CompressionParams_hkaWaveletCompressedAnimation;
+extern "C" char RTTI_QuantizationFormat_hkaWaveletCompressedAnimation;
+extern "C" char RTTI_TrackCompressionParams_hkaSplineCompressedAnimation;
+extern "C" char RTTI_AnimationCompressionParams_hkaSplineCompressedAnimation;
+extern "C" char RTTI_SimpleMapping_hkaSkeletonMapperData;
+extern "C" char RTTI_ChainMapping_hkaSkeletonMapperData;
+extern "C" char RTTI_hkaSkeletonMapperData;
+extern "C" char RTTI_LocalFrameOnBone_hkaSkeleton;
+extern "C" char RTTI_Mapping_hkaMeshBinding;
+extern "C" char RTTI_QuantizationFormat_hkaDeltaCompressedAnimation;
+extern "C" char RTTI_hkaBone;
+extern "C" char RTTI_Annotation_hkaAnnotationTrack;
+extern "C" char RTTI_hkaAnnotationTrack;
+extern "C" char RTTI_WheelState_hkpVehicleLinearCastWheelCollide;
+extern "C" char RTTI_WheelInfo_hkpVehicleInstance;
+extern "C" char RTTI_AxisDescription_hkpVehicleFrictionDescription;
+extern "C" char RTTI_hkpVehicleFrictionDescription;
+extern "C" char RTTI_AxisStatus_hkpVehicleFrictionStatus;
+extern "C" char RTTI_hkpVehicleFrictionStatus;
+extern "C" char RTTI_WheelSpringSuspensionParameters_hkpVehicleDefaultSuspension;
+extern "C" char RTTI_WheelBrakingProperties_hkpVehicleDefaultBrake;
+extern "C" char RTTI_WheelComponentParams_hkpVehicleData;
+extern "C" char RTTI_hkpTyremarkPoint;
+extern "C" char RTTI_hkpSerializedTrack1nInfo;
+extern "C" char RTTI_hkpSerializedSubTrack1nInfo;
+extern "C" char RTTI_DisplayTransformPair_hkpSerializedDisplayRbTransforms;
+extern "C" char RTTI_Target_hkpPoweredChainMapper;
+extern "C" char RTTI_LinkInfo_hkpPoweredChainMapper;
+extern "C" char RTTI_hkpMassProperties;
+extern "C" char RTTI_hkpCharacterProxyCinfo;
+extern "C" char RTTI_hkpMoppCodeReindexedTerminal;
+extern "C" char RTTI_CodeInfo_hkpMoppCode;
+extern "C" char RTTI_hkpSimpleContactConstraintDataInfo;
+extern "C" char RTTI_Atoms_hkpWheelConstraintData;
+extern "C" char RTTI_Atoms_hkpStiffSpringConstraintData;
+extern "C" char RTTI_ConstraintInfo_hkpStiffSpringChainData;
+extern "C" char RTTI_CollisionDetail_hkpSimpleShapePhantom;
+extern "C" char RTTI_Atoms_hkpRotationalConstraintData;
+extern "C" char RTTI_Atoms_hkpRagdollLimitsData;
+extern "C" char RTTI_Atoms_hkpRagdollConstraintData;
+extern "C" char RTTI_Atoms_hkpPulleyConstraintData;
+extern "C" char RTTI_Atoms_hkpPrismaticConstraintData;
+extern "C" char RTTI_ConstraintInfo_hkpPoweredChainData;
+extern "C" char RTTI_Atoms_hkpPointToPlaneConstraintData;
+extern "C" char RTTI_Atoms_hkpLimitedHingeConstraintData;
+extern "C" char RTTI_Atoms_hkpHingeLimitsData;
+extern "C" char RTTI_Atoms_hkpHingeConstraintData;
+extern "C" char RTTI_ConstraintInfo_hkpGenericConstraintDataScheme;
+extern "C" char RTTI_hkpGenericConstraintDataScheme;
+extern "C" char RTTI_ConstraintInfo_hkpBallSocketChainData;
+extern "C" char RTTI_Atoms_hkpBallAndSocketConstraintData;
+extern "C" char RTTI_hkpTypedBroadPhaseHandle;
+extern "C" char RTTI_Triangle_hkpSimpleMeshShape;
+extern "C" char RTTI_Ray_hkpMultiRayShape;
+extern "C" char RTTI_ChildInfo_hkpListShape;
+extern "C" char RTTI_FourVectors_hkpConvexVerticesShape;
+extern "C" char RTTI_Chunk_hkpCompressedMeshShape;
+extern "C" char RTTI_BigTriangle_hkpCompressedMeshShape;
+extern "C" char RTTI_ConvexPiece_hkpCompressedMeshShape;
+extern "C" char RTTI_hkpCdBody;
+extern "C" char RTTI_hkpBroadPhaseHandle;
+extern "C" char RTTI_hkpAgent1nSector;
+extern "C" char RTTI_ElementDecl_hkxVertexDescription;
+extern "C" char RTTI_hkxVertexDescription;
+extern "C" char RTTI_VertexData_hkxVertexBuffer;
+extern "C" char RTTI_AnnotationData_hkxNode;
+extern "C" char RTTI_TextureStage_hkxMaterial;
+extern "C" char RTTI_Variable_hkxEnvironment;
+extern "C" char RTTI_Item_hkxEnum;
+extern "C" char RTTI_hkxAttributeGroup;
+extern "C" char RTTI_hkxAttribute;
+extern "C" char RTTI_hkPackfileSectionHeader;
+extern "C" char RTTI_hkPackfileHeader;
+extern "C" char RTTI_Title_hkTraceStream;
+extern "C" char RTTI_hkSweptTransform;
+extern "C" char RTTI_hkSphere;
+extern "C" char RTTI_hkMotionState;
+extern "C" char RTTI_StringMap_hkMonitorStreamStringMap;
+extern "C" char RTTI_hkMonitorStreamStringMap;
+extern "C" char RTTI_hkMonitorStreamFrameInfo;
+extern "C" char RTTI_ColorPair_hkMonitorStreamColorTable;
+extern "C" char RTTI_Triangle_hkGeometry;
+extern "C" char RTTI_hkGeometry;
+extern "C" char RTTI_Attribute_hkCustomAttributes;
+extern "C" char RTTI_hkCustomAttributes;
+extern "C" char RTTI_hkContactPointMaterial;
+extern "C" char RTTI_hkContactPoint;
+extern "C" char RTTI_hkColor;
+extern "C" char RTTI_hkClassMember;
+extern "C" char RTTI_Item_hkClassEnum;
+extern "C" char RTTI_hkClassEnum;
+extern "C" char RTTI_hkClass;
+extern "C" char RTTI_hkBitField;
+extern "C" char kDataBlock_011bdd88;
+extern "C" char kDataBlock_011bdda4;
+extern "C" char kDataBlock_011bddc0;
+extern "C" char kDataBlock_011bdddc;
+extern "C" char kDataBlock_011bddf8;
+extern "C" char kDataBlock_011bde14;
+extern "C" char kDataBlock_011bde30;
+extern "C" char kDataBlock_011bde4c;
+extern "C" char kDataBlock_011bde68;
+extern "C" char kDataBlock_011bde84;
+extern "C" char g_pReferencedObjectLockState;
+extern "C" char g_pDebugDisplay;
+extern "C" char s_instance_01268360;
+extern "C" char g_pkFileSystemCD1;
+extern "C" char g_pBaseSystemInterface;
+extern "C" char g_kDefaultStatisticsObject;
+extern "C" char g_kEntitiesClass;
+extern "C" char g_pkBuiltinTypeRegistryN;
+extern "C" char hkpExtendedMeshShapeTrianglesSubpartClass;
+extern "C" char hkpExtendedMeshShapeShapesSubpartClass;
+extern "C" char hkpMeshShapeSubpartClass;
+extern "C" char g_pPhantomViewerTypeFilter;
+extern "C" char hkpConstraintInstanceSmallArraySerializeOverrideTypeClass;
+extern "C" char g_Object_012691f8;
+extern "C" char hkpMaxSizeMotionClass;
+extern "C" char g_pStackTracer;
+extern "C" char g_pVtableClassRegistry;
+extern "C" char g_pClassNameRegistry;
+extern "C" char g_pTypeInfoRegistry;
+extern "C" char g_pVersionPatchManager;
+extern "C" char g_pSerializeLoader;
+extern "C" char hkpNamedMeshMaterialClass;
+extern "C" char g_pStopwatchTimeSource;
+extern "C" char hkProcessFactory_registerProcess_01269cd0;
+extern "C" char g_pUserShapeBuilders;
+extern "C" char g_pConvexRadiusShapeBuilders;
+extern "C" char hkpBridgeAtomsClass;
+extern "C" char hkpSimpleContactConstraintAtomClass;
+extern "C" char hkpModifierConstraintAtomClass;
+extern "C" char hkpConstraintDataClass;
+extern "C" char hkWorldMemoryAvailableWatchDogClass;
+extern "C" char hkpConvexListFilterClass;
+extern "C" char hkpCollisionFilterClass;
+extern "C" char hkAabbClass;
+extern "C" char hkpWorldClass;
+extern "C" char hkaAnimationClass;
+extern "C" char hkaAnimatedReferenceFrameClass;
+extern "C" char hkpParametricCurveClass;
+extern "C" char hkMeshVertexBufferClass;
+extern "C" char hkMeshMaterialClass;
+extern "C" char hkaSkeletonMapperDataSimpleMappingClass;
+extern "C" char hkaSkeletonMapperDataChainMappingClass;
+extern "C" char hkaSkeletonClass;
+extern "C" char hkaAnnotationTrackClass;
+extern "C" char hkpSerializedTrack1nInfoClass;
+extern "C" char hkpMoppCodeCodeInfoClass;
+extern "C" char hkpSimpleMeshShapeTriangleClass;
+extern "C" char hkpCompressedMeshShapeChunkClass;
+extern "C" char hkpCompressedMeshShapeBigTriangleClass;
+extern "C" char hkpCompressedMeshShapeConvexPieceClass;
+extern "C" char hkMotionStateClass;
+extern "C" char hkCustomAttributesClass;
+extern "C" char hkContactPointClass;
+extern "C" char hkClassMemberClass;
+extern "C" char hkClassEnumItemClass;
+extern "C" char g_kClassAE4D;
+extern "C" char g_kClassCE4D_0126cae8;
+extern "C" char g_kClassTypeDescriptor;
+extern "C" char g_Object_0126ee50;
 
-unsigned char data_011b012a[] = {190, 66}; // 0x011b012a
-float data_011b012c[5] = {6.9991255f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b012c
-float DAT_011b0140[2] = {0.3f, 7e+02f}; // 0x011b0140
-float DAT_011b0148 = 47.0f; // 0x011b0148
-float DAT_011b014c = 5.0f; // 0x011b014c
-float DAT_011b0150 = 1e+01f; // 0x011b0150
-float data_011b0154[8] = {1.0f, 0.7071f, 0.0f, -0.7071f, -1.0f, -0.7071f, 0.0f, 0.7071f}; // 0x011b0154
-float data_011b0174[8] = {0.0f, 0.7071f, 1.0f, 0.7071f, 0.0f, -0.7071f, -1.0f, -0.7071f}; // 0x011b0174
-float DAT_011b0194 = 6.9991255f; // 0x011b0194
-unsigned char data_011b02de[] = {122, 67}; // 0x011b02de
-float DAT_011b02e0 = 6.2831855f; // 0x011b02e0
-float DAT_011b02e4 = 0.7f; // 0x011b02e4
-float DAT_011b02e8[2] = {3e+03f, 6.9991255f}; // 0x011b02e8
-const void* table_011b02f0[4] = {
-    (void*)&DAT_010c4c64, (void*)37, 0, 0}; // 0x011b02f0
-const void* table_011b0300[4] = {
-    (void*)&DAT_010c4ca4, (void*)37, 0, 0}; // 0x011b0300
-unsigned char data_011b05aa[] = {160, 64}; // 0x011b05aa
-float data_011b06d0[2] = {6.9991255f, 0.0f}; // 0x011b06d0
-float data_011b06d8[65] = {
+unsigned char kDataBlock_011b012a[] = {190, 66}; // 0x011b012a
+float kDataBlock_011b012c[5] = {6.9991255f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b012c
+float g_fInAirFactorPerCommand[2] = {0.3f, 7e+02f}; // 0x011b0140
+float g_fCharacterMaxSlopeDegrees = 47.0f; // 0x011b0148
+float g_fCalculatePitchTimerReset = 5.0f; // 0x011b014c
+float g_fMultipleStepSpeed = 1e+01f; // 0x011b0150
+float kConvexRingCosTable[8] = {1.0f, 0.7071f, 0.0f, -0.7071f, -1.0f, -0.7071f, 0.0f, 0.7071f}; // 0x011b0154
+float kConvexRingSinTable[8] = {0.0f, 0.7071f, 1.0f, 0.7071f, 0.0f, -0.7071f, -1.0f, -0.7071f}; // 0x011b0174
+float g_fConvexRadiusScale = 6.9991255f; // 0x011b0194
+unsigned char kDataBlock_011b02de[] = {122, 67}; // 0x011b02de
+float g_fWindPhasePeriod = 6.2831855f; // 0x011b02e0
+float g_fPoseMatchingThreshold = 0.7f; // 0x011b02e4
+float g_fRagdollFeedbackDuration[2] = {3e+03f, 6.9991255f}; // 0x011b02e8
+const void* g_kPoseMatchingDataMap[4] = {
+    (void*)&MapBase_StandIn_vtable, (void*)37, 0, 0}; // 0x011b02f0
+const void* g_kSkeletonNameCacheMap[4] = {
+    (void*)&NiTMapBase_V_DFALL_V_NiTMapItem_PBDV_NiPointer_VbhkRagdollShareData_vtable, (void*)37, 0, 0}; // 0x011b0300
+unsigned char kDataBlock_011b05aa[] = {160, 64}; // 0x011b05aa
+float kDataBlock_011b06d0[2] = {6.9991255f, 0.0f}; // 0x011b06d0
+float g_akC819A0Ranges[65] = {
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
@@ -1335,37 +1335,37 @@ float data_011b06d8[65] = {
     6.9991255f}; // 0x011b06d8
 int g_uiC66F10NextGroup[2] = {10, 0}; // 0x011b0808
 const void* kFilterLayers[44] = {
-    (void*)str_010c57d8, (void*)&DAT_0109cf88, (void*)str_010c57cc, (void*)str_010c57c0,
-    (void*)str_010c57b8, (void*)str_010c57b0, (void*)str_010c57a4, (void*)str_010c579c,
-    (void*)str_010c5794, (void*)str_010c578c, (void*)str_010c5784, (void*)&DAT_01023014,
-    (void*)str_010c577c, (void*)str_010c5774, (void*)str_010c576c, (void*)str_010c575c,
-    (void*)str_010c5750, (void*)str_010c5748, (void*)str_010c5740, (void*)str_010c5730,
-    (void*)str_010c5720, (void*)str_010c5710, (void*)str_010c5704, (void*)str_010c56f4,
-    (void*)str_010c56ec, (void*)str_010c56e0, (void*)str_010c56cc, (void*)str_010c56bc,
-    (void*)str_010c56a4, (void*)str_010c569c, (void*)str_010c568c, (void*)str_010c5680,
-    (void*)str_010c5670, (void*)str_010c5660, (void*)str_010c5650, (void*)str_010c5644,
-    (void*)str_010c5638, (void*)str_010c562c, (void*)str_010c5620, (void*)str_010c5614,
-    (void*)str_010c5608, (void*)str_010c55f8, (void*)str_010c55e8, 0}; // 0x011b0810
+    (void*)str_UNIDENTIFIED, (void*)&str_STATIC, (void*)str_ANIMSTATIC, (void*)str_TRANSPARENT,
+    (void*)str_CLUTTER, (void*)str_WEAPON, (void*)str_PROJECTILE, (void*)str_SPELL,
+    (void*)str_BIPED, (void*)str_TREES, (void*)str_PROPS, (void*)&str_WATER,
+    (void*)str_TRIGGER, (void*)str_TERRAIN, (void*)str_TRAP, (void*)str_NONCOLLIDABLE,
+    (void*)str_CLOUDTRAP, (void*)str_GROUND, (void*)str_PORTAL, (void*)str_DEBRISSMALL,
+    (void*)str_DEBRISLARGE, (void*)str_ACOUSTICSPACE, (void*)str_ACTORZONE, (void*)str_PROJECTILEZONE,
+    (void*)str_GASTRAP, (void*)str_SHELLCASING, (void*)str_TRANSPARENTSMALL, (void*)str_INVISIBLEWALL,
+    (void*)str_TRANSPARENTSMALLANIM, (void*)str_DEADBIP, (void*)str_CHARCONTROLLER, (void*)str_AVOIDBOX,
+    (void*)str_COLLISIONBOX, (void*)str_CAMERASPHERE, (void*)str_DOORDETECTION, (void*)str_CAMERAPICK,
+    (void*)str_ITEMPICK, (void*)str_LINEOFSIGHT, (void*)str_PATHPICK, (void*)str_CUSTOMPICK1,
+    (void*)str_CUSTOMPICK2, (void*)str_SPELLEXPLOSION, (void*)str_DROPPINGPICK, 0}; // 0x011b0810
 const void* kFilterParts[70] = {
-    (void*)str_010c55e0, (void*)str_010c55d8, (void*)str_010c55d0, (void*)str_010c55c8,
-    (void*)str_010c55c0, (void*)str_010c55b4, (void*)str_010c55a8, (void*)str_010c55a0,
-    (void*)str_010c5598, (void*)str_010c5590, (void*)str_010c5588, (void*)str_010c557c,
-    (void*)str_010c5570, (void*)str_010c5568, (void*)str_010c5560, (void*)str_010c5558,
-    (void*)str_010c5550, (void*)str_010c5548, (void*)str_010c5540, (void*)str_010c5538,
-    (void*)str_010c57b0, (void*)str_010c552c, (void*)str_010c5524, (void*)str_0101c424,
-    (void*)str_010c551c, (void*)str_010c5510, (void*)str_010c5504, (void*)str_010c54f8,
-    (void*)str_010c54ec, 0, 0, 0,
-    (void*)str_010c59c0, (void*)str_010c59b8, (void*)str_010c59b0, (void*)str_010c59a8,
-    (void*)str_010c59a0, (void*)str_010c5998, (void*)str_010c5990, (void*)&DAT_010aec10,
-    (void*)&DAT_01023014, (void*)str_010c5988, (void*)str_010c597c, (void*)str_010c5970,
-    (void*)str_010c5964, (void*)str_010c551c, (void*)str_010c5958, (void*)str_010c594c,
-    (void*)str_010c593c, (void*)str_010c5930, (void*)str_010c5928, (void*)str_010c5918,
-    (void*)str_010c5908, (void*)str_010c58f4, (void*)str_010c58e0, (void*)str_010c58d8,
-    (void*)str_010c58d0, (void*)str_010c58c4, (void*)str_010c58bc, (void*)str_010c58b4,
-    (void*)str_010c58a4, (void*)str_010c5898, (void*)str_010c588c, (void*)str_010c5880,
-    (void*)str_010c5874, (void*)&DAT_0106edc4, (void*)str_010c586c, (void*)str_010c5860,
+    (void*)str_OTHER, (void*)str_HEAD, (void*)str_BODY, (void*)str_SPINE1,
+    (void*)str_SPINE2, (void*)str_LUPPERARM, (void*)str_LFOREARM, (void*)str_LHAND,
+    (void*)str_LTHIGH, (void*)str_LCALF, (void*)str_LFOOT, (void*)str_RUPPERARM,
+    (void*)str_RFOREARM, (void*)str_RHAND, (void*)str_RTHIGH, (void*)str_RCALF,
+    (void*)str_RFOOT, (void*)str_TAIL, (void*)str_SHIELD, (void*)str_QUIVER,
+    (void*)str_WEAPON, (void*)str_PONYTAIL, (void*)str_WING, (void*)str_PACK,
+    (void*)str_CHAIN, (void*)str_ADDONHEAD, (void*)str_ADDONCHEST, (void*)str_ADDONARM,
+    (void*)str_ADDONLEG, 0, 0, 0,
+    (void*)str_STONE, (void*)str_CLOTH, (void*)str_DIRT, (void*)str_GLASS,
+    (void*)str_GRASS, (void*)str_METAL, (void*)str_ORGANIC, (void*)&shader_SKIN,
+    (void*)&str_WATER, (void*)str_WOOD, (void*)str_HEAVYSTONE, (void*)str_HEAVYMETAL,
+    (void*)str_HEAVYWOOD, (void*)str_CHAIN, (void*)str_BOTTLECAP, (void*)str_ELEVATOR,
+    (void*)str_HOLLOWMETAL, (void*)str_SHEETMETAL, (void*)str_SAND, (void*)str_BROKENCONCRETE,
+    (void*)str_VEHICLEBODY, (void*)str_VEHICLEPARTSOLID, (void*)str_VEHICLEPARTHOLLOW, (void*)str_BARREL,
+    (void*)str_BOTTLE, (void*)str_SODACAN, (void*)str_PISTOL, (void*)str_RIFLE,
+    (void*)str_SHOPPINGCART, (void*)str_LUNCHBOX, (void*)str_BABYRATTLE, (void*)str_RUBBERBALL,
+    (void*)str_CHAINLINK, (void*)&str_TILE, (void*)str_CARPET, (void*)str_TUMBLEWEED,
     (void*)0x40dff8d6, 0}; // 0x011b08c0
-float DAT_011b09d8[108] = {
+float g_aiShapeMaterialColorTable[108] = {
     0.65f, 0.65f, 0.55f, 1.0f, 1.0f, 0.5f, 0.81f, 0.73f,
     0.47f, 0.5f, 0.86f, 0.86f, 0.0f, 1.0f, 0.0f, 0.43f,
     0.55f, 0.56f, 1.0f, 0.5f, 0.0f, 1.0f, 0.74f, 0.65f,
@@ -1380,24 +1380,24 @@ float DAT_011b09d8[108] = {
     0.25f, 0.15f, 0.95f, 1.0f, 0.95f, 1.0f, 0.62f, 0.47f,
     0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
     0.0f, 0.0f, 0.0f, 0.0f}; // 0x011b09d8
-float data_011b0ba0[2] = {6.9991255f, 6.9991255f}; // 0x011b0ba0
-float data_011b0c18 = 6.9991255f; // 0x011b0c18
-float data_011b0c3c[2] = {6.9991255f, 6.9991255f}; // 0x011b0c3c
-int DAT_011b0c44 = 1; // 0x011b0c44
-float DAT_011b0c48 = 6.9991255f; // 0x011b0c48
-const void* table_011b0ce0[16] = {
-    (void*)g_012691c8_arg0, (void*)FUN_00c90330, (void*)FUN_00c90340, 0,
-    (void*)&DAT_0118acbc, (void*)8, (void*)str_010c6350, (void*)FUN_00c903e0,
-    0, (void*)&DAT_012681d4, 0, 0,
+float kDataBlock_011b0ba0[2] = {6.9991255f, 6.9991255f}; // 0x011b0ba0
+float kDataBlock_011b0c18 = 6.9991255f; // 0x011b0c18
+float kDataBlock_011b0c3c[2] = {6.9991255f, 6.9991255f}; // 0x011b0c3c
+int g_bQueuedWorldAddEnabled = 1; // 0x011b0c44
+float g_fBodyBuildScale = 6.9991255f; // 0x011b0c48
+const void* table_HkBaseObject_011b0ce0[16] = {
+    (void*)hkBaseObjectClass_arg0, (void*)FinishLoadedBaseObject, (void*)CleanupLoadedBaseObject, 0,
+    (void*)&RTTI_hkReferencedObject, (void*)8, (void*)str_HkReferencedObjectLock, (void*)CreateAndInitObj,
+    0, (void*)&g_pReferencedObjectLockState, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b0ce0
-unsigned char data_011b0ef2[] = {128, 71}; // 0x011b0ef2
-const void* table_011b0ef4[7] = {
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_010c69d8,
-    (void*)FUN_00c99f80, 0, (void*)&DAT_012681e0}; // 0x011b0ef4
-float data_011b0f78[4] = {6.9991255f, 0.0f, 0.2f, 0.9f}; // 0x011b0f78
-float DAT_011b0f88 = 2.0f; // 0x011b0f88
-float DAT_011b0f8c = 1.2f; // 0x011b0f8c
-float data_011b0f90[64] = {
+unsigned char kDataBlock_011b0ef2[] = {128, 71}; // 0x011b0ef2
+const void* table_HkDebugDisplay_011b0ef4[7] = {
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_HkDebugDisplay,
+    (void*)hkDebugDisplaycreate, 0, (void*)&g_pDebugDisplay}; // 0x011b0ef4
+float kDataBlock_011b0f78[4] = {6.9991255f, 0.0f, 0.2f, 0.9f}; // 0x011b0f78
+float g_fKnockDownDirectionScale = 2.0f; // 0x011b0f88
+float g_fKnockDownForceAmount = 1.2f; // 0x011b0f8c
+float g_akHitBlendTimeRanges_0[64] = {
     0.2f, 0.9f, 0.3f, 0.9f, 0.2f, 0.8f, 0.2f, 0.8f,
     0.2f, 0.8f, 0.4f, 0.9f, 0.4f, 0.9f, 0.4f, 0.9f,
     0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f, 0.4f, 0.9f,
@@ -1406,7 +1406,7 @@ float data_011b0f90[64] = {
     1.0f, 1.0f, 0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f,
     0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f,
     0.2f, 0.9f, 0.2f, 0.9f, 0.0f, 0.0f, 0.0f, 0.0f}; // 0x011b0f90
-float data_011b1090[64] = {
+float g_akHitBlendTimeRanges_1[64] = {
     0.2f, 0.9f, 0.3f, 0.9f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
@@ -1415,56 +1415,56 @@ float data_011b1090[64] = {
     1.0f, 1.0f, 0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f,
     0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f, 0.2f, 0.9f,
     0.2f, 0.9f, 0.2f, 0.9f, 0.0f, 0.0f, 0.0f, 0.0f}; // 0x011b1090
-float data_011b1190[32] = {
+float g_afGetUpLayerScale[32] = {
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
     1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, -1.0f,
     -1.0f, -1.0f, -1.0f, -1.0f, -1.0f, -1.0f, 0.0f, 0.0f}; // 0x011b1190
-float DAT_011b1210[34] = {
+float g_afKnockDownLayerSpeed[34] = {
     0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f,
     0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f,
     0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, 0.25f, -1.0f,
     -1.0f, -1.0f, -1.0f, -1.0f, -1.0f, -1.0f, 0.0f, 0.0f,
     6.9991255f, 0.0f}; // 0x011b1210
-unsigned char data_011b14d2[] = {128, 71}; // 0x011b14d2
-float data_011b14d4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b14d4
+unsigned char kDataBlock_011b14d2[] = {128, 71}; // 0x011b14d2
+float kDataBlock_011b14d4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b14d4
 float g_fRadiusF14 = 0.05f; // 0x011b153c
-unsigned char data_011b1572[] = {128, 71}; // 0x011b1572
-float data_011b1574[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1574
-float data_011b15bc = 6.9991255f; // 0x011b15bc
-float DAT_011b15c0[2] = {6.9991255f, 6.9991255f}; // 0x011b15c0
-float DAT_011b15c8 = 6.9991255f; // 0x011b15c8
-int DAT_011b1730 = 4; // 0x011b1730
-int DAT_011b1734[7] = {2, 2, 2, 2, 4, 4, 4}; // 0x011b1734
-int DAT_011b1750 = 4; // 0x011b1750
-int DAT_011b1754[9] = {
+unsigned char kDataBlock_011b1572[] = {128, 71}; // 0x011b1572
+float kDataBlock_011b1574[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1574
+float kDataBlock_011b15bc = 6.9991255f; // 0x011b15bc
+float g_fHavokRadiusDisplayScale[2] = {6.9991255f, 6.9991255f}; // 0x011b15c0
+float g_fSphereGeometryScale = 6.9991255f; // 0x011b15c8
+int g_uiVectorSaveSwapSize = 4; // 0x011b1730
+int g_uiTriangleSaveSwapSize[7] = {2, 2, 2, 2, 4, 4, 4}; // 0x011b1734
+int g_auiVectorLoadSwapSizes = 4; // 0x011b1750
+int g_auiTriangleLoadSwapSizes[9] = {
     2, 2, 2, 2, 4, 4, 4, 0x40dff8d6,
     0}; // 0x011b1754
-float data_011b1838 = 6.9991255f; // 0x011b1838
-unsigned char data_011b1892[] = {128, 71}; // 0x011b1892
-float data_011b1894[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1894
-int data_011b18c4[35] = {
+float kDataBlock_011b1838 = 6.9991255f; // 0x011b1838
+unsigned char kDataBlock_011b1892[] = {128, 71}; // 0x011b1892
+float kDataBlock_011b1894[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1894
+int kDataBlock_011b18c4[35] = {
     0x4096cbe4, 0x3fc90fdb, 0, 0x40afeddf, 0x3f490fdb, 0x40490fdb, 0x407b53d1, 0x4016cbe4,
     0x3eaaa64c, 0, 0x3f2aa64c, 0x3020100, 0x7060504, 0x8010308, 0x20504, 0x1040706,
     0x8020507, 0x5060003, 0x8020601, 0x30407, 0x8000102, 0x4050607, 0x3010803, 0x2000607,
     0x1070405, 0x3000604, 0x6050208, 0x3000501, 0x2080704, 0x1000000, 0x10200, 0x2010101,
     0x1020002, 514, 0x40dff8d6}; // 0x011b18c4
-const void* table_011b1970[1] = {(void*)str_0101142c}; // 0x011b1970
-unsigned char data_011b1a42[] = {128, 71}; // 0x011b1a42
-float data_011b1a44[5] = {65536.0f, 65536.0f, 65536.0f, 6.9991255f, 0.0f}; // 0x011b1a44
-unsigned int DAT_011b1a58[32] = {
+const void* table_BadAllocation_011b1970[1] = {(void*)str_BadAllocation}; // 0x011b1970
+unsigned char kDataBlock_011b1a42[] = {128, 71}; // 0x011b1a42
+float kDataBlock_011b1a44[5] = {65536.0f, 65536.0f, 65536.0f, 6.9991255f, 0.0f}; // 0x011b1a44
+unsigned int g_aiIndexedColorTable[32] = {
     0xffe0e0e0, 0xffff0000, 0xff00ff00, 0xff0000ff, 0xffffff00, 0xff00ffff, 0xffff00ff, 0xffffffff,
     0xffa0a0a0, 0xffc00000, 0xff00c000, 0xff0000c0, 0xffc0c000, 0xff00c0c0, 0xffc000c0, 0xffc0c0c0,
     0xff606060, 0xff800000, 0xff008000, 0xff000080, 0xff808000, 0xff008080, 0xff800080, 0xff808080,
     0xff202020, 0xff400000, 0xff004000, 0xff000040, 0xff404000, 0xff004040, 0xff400040, 0xff404040}; // 0x011b1a58
-const void* table_011b1b1c[13] = {
-    (void*)0x40dff8d6, (void*)str_0101142c, 0, 0,
+const void* table_BadAllocation_011b1b1c[13] = {
+    (void*)0x40dff8d6, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000}; // 0x011b1b1c
-const void* table_011b1c14[35] = {
-    (void*)str_010c8738, 0, 0, (void*)&DAT_01268360,
-    (void*)str_010c8740, 0, 0, (void*)&DAT_01268364,
+const void* table_HkError_011b1c14[35] = {
+    (void*)str_HkError, 0, 0, (void*)&s_instance_01268360,
+    (void*)str_HkFileSystem, 0, 0, (void*)&g_pkFileSystemCD1,
     0, 0, 0, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x3f800000,
     0, 0, 0, 0,
@@ -1472,879 +1472,879 @@ const void* table_011b1c14[35] = {
     0, (void*)0x3f800000, 0, 0,
     0, 0, (void*)0x3f800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b1c14
-float data_011b1cbc[6] = {6.9991255f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 6.9991255f}; // 0x011b1cbc
-float data_011b1cd4 = 6.9991255f; // 0x011b1cd4
-unsigned char data_011b1d02[] = {128, 71}; // 0x011b1d02
-float data_011b1d04[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1d04
-unsigned char data_011b1d3e[] = {128, 63}; // 0x011b1d3e
-const void* table_011b1f34[2] = {(void*)0x40dff8d6, (void*)str_0101142c}; // 0x011b1f34
-const void* table_011b2024[4] = {
-    (void*)str_010c8ee4, (void*)FUN_00cbb9c0, 0, (void*)&DAT_01268410}; // 0x011b2024
-const void* table_011b2054[1] = {(void*)str_0101142c}; // 0x011b2054
-float DAT_011b2178 = 0.15f; // 0x011b2178
-float DAT_011b217c = 0.99f; // 0x011b217c
-float DAT_011b2180 = 1.0f; // 0x011b2180
-float DAT_011b2184 = 1.0f; // 0x011b2184
-float DAT_011b2188 = 6.9991255f; // 0x011b2188
-float DAT_011b218c = -98.100006f; // 0x011b218c
-const void* table_011b2190[12] = {
-    (void*)&DAT_010c91a8, (void*)37, 0, 0,
+float kDataBlock_011b1cbc[6] = {6.9991255f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 6.9991255f}; // 0x011b1cbc
+float g_fViewerPointScale = 6.9991255f; // 0x011b1cd4
+unsigned char kDataBlock_011b1d02[] = {128, 71}; // 0x011b1d02
+float kDataBlock_011b1d04[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b1d04
+unsigned char kDataBlock_011b1d3e[] = {128, 63}; // 0x011b1d3e
+const void* table_BadAllocation_011b1f34[2] = {(void*)0x40dff8d6, (void*)str_BadAllocation}; // 0x011b1f34
+const void* table_HkDummySingleton_011b2024[4] = {
+    (void*)str_HkDummySingleton, (void*)hkDummySingletoncreate, 0, (void*)&g_pBaseSystemInterface}; // 0x011b2024
+const void* table_BadAllocation_011b2054[1] = {(void*)str_BadAllocation}; // 0x011b2054
+float g_fLiquidRadiusFalloffScale = 0.15f; // 0x011b2178
+float g_fLiquidVerticalForceScale = 0.99f; // 0x011b217c
+float g_fLiquidDamping_0 = 1.0f; // 0x011b2180
+float g_fLiquidDamping_1 = 1.0f; // 0x011b2184
+float g_fLiquidPositionScale = 6.9991255f; // 0x011b2188
+float g_fLiquidVerticalDeltaScale = -98.100006f; // 0x011b218c
+const void* g_kLiquidActionMap[12] = {
+    (void*)&NiTMapBase_V_DFALL_V_NiTMapItem_PAVNiAVObject_vtable, (void*)37, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b2190
-float DAT_011b21e8 = 6.9991255f; // 0x011b21e8
-const void* table_011b2260[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+float g_fCollisionBoxMargin = 6.9991255f; // 0x011b21e8
+const void* table_BadAllocation_011b2260[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b2260
-float data_011b2858 = 6.9991255f; // 0x011b2858
-float data_011b28bc = 6.9991255f; // 0x011b28bc
-unsigned char data_011b2912[] = {128, 71}; // 0x011b2912
-float data_011b2914[4] = {65536.0f, 65536.0f, 65536.0f, 6.9991255f}; // 0x011b2914
-float data_011b296c = 6.9991255f; // 0x011b296c
-float data_011b2998 = 6.9991255f; // 0x011b2998
-const void* table_011b2a94[1] = {(void*)str_0101142c}; // 0x011b2a94
-const void* table_011b2b70[1] = {(void*)str_0101142c}; // 0x011b2b70
-float data_011b2bf0 = 6.9991255f; // 0x011b2bf0
-float data_011b2c1c = 6.9991255f; // 0x011b2c1c
-float data_011b2c48[14] = {
+float kDataBlock_011b2858 = 6.9991255f; // 0x011b2858
+float kDataBlock_011b28bc = 6.9991255f; // 0x011b28bc
+unsigned char kDataBlock_011b2912[] = {128, 71}; // 0x011b2912
+float kDataBlock_011b2914[4] = {65536.0f, 65536.0f, 65536.0f, 6.9991255f}; // 0x011b2914
+float kDataBlock_011b296c = 6.9991255f; // 0x011b296c
+float kDataBlock_011b2998 = 6.9991255f; // 0x011b2998
+const void* table_BadAllocation_011b2a94[1] = {(void*)str_BadAllocation}; // 0x011b2a94
+const void* table_BadAllocation_011b2b70[1] = {(void*)str_BadAllocation}; // 0x011b2b70
+float kDataBlock_011b2bf0 = 6.9991255f; // 0x011b2bf0
+float kDataBlock_011b2c1c = 6.9991255f; // 0x011b2c1c
+float kDataBlock_011b2c48[14] = {
     6.9991255f, 0.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b2c48
-float data_011b2cf4 = 6.9991255f; // 0x011b2cf4
-unsigned char data_011b2d42[] = {128, 71}; // 0x011b2d42
-float data_011b2d44[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b2d44
-unsigned char data_011b2e52[] = {128, 71}; // 0x011b2e52
-float data_011b2e54[15] = {
+float kDataBlock_011b2cf4 = 6.9991255f; // 0x011b2cf4
+unsigned char kDataBlock_011b2d42[] = {128, 71}; // 0x011b2d42
+float kDataBlock_011b2d44[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b2d44
+unsigned char kDataBlock_011b2e52[] = {128, 71}; // 0x011b2e52
+float kDataBlock_011b2e54[15] = {
     65536.0f, 65536.0f, 65536.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
     0.0f, 0.0f, 1.0f, 1.0f, 1.0f, 1.0f, 0.0f}; // 0x011b2e54
-const void* table_011b2e94[11] = {
-    0, 0, 0, (void*)str_0101142c,
+const void* table_BadAllocation_011b2e94[11] = {
+    0, 0, 0, (void*)str_BadAllocation,
     0, 0, 0, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b2e94
-unsigned char data_011b3022[] = {128, 71}; // 0x011b3022
-float data_011b3024[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3024
-unsigned char data_011b30a2[] = {128, 71}; // 0x011b30a2
-float data_011b30a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b30a4
-unsigned char data_011b30d2[] = {128, 71}; // 0x011b30d2
-float data_011b30d4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b30d4
-unsigned char data_011b3212[] = {128, 71}; // 0x011b3212
-float data_011b3214[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3214
-unsigned char data_011b3352[] = {128, 71}; // 0x011b3352
-float data_011b3354[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3354
-unsigned char data_011b33f2[] = {128, 71}; // 0x011b33f2
-float data_011b33f4[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b33f4
-unsigned char data_011b3612[] = {128, 71}; // 0x011b3612
-float data_011b3614[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3614
-unsigned char data_011b36f2[] = {128, 71}; // 0x011b36f2
-float data_011b36f4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b36f4
-int data_011b3780[4] = {1, 1, 1, 1}; // 0x011b3780
-float DAT_011b3790[4] = {65532.0f, 65532.0f, 65532.0f, 65532.0f}; // 0x011b3790
-const void* table_011b37a0[1] = {(void*)FUN_00d182a0}; // 0x011b37a0
-int DAT_011b37a4[2] = {8, 10}; // 0x011b37a4
+unsigned char kDataBlock_011b3022[] = {128, 71}; // 0x011b3022
+float kDataBlock_011b3024[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3024
+unsigned char kDataBlock_011b30a2[] = {128, 71}; // 0x011b30a2
+float kDataBlock_011b30a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b30a4
+unsigned char kDataBlock_011b30d2[] = {128, 71}; // 0x011b30d2
+float kDataBlock_011b30d4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b30d4
+unsigned char kDataBlock_011b3212[] = {128, 71}; // 0x011b3212
+float kDataBlock_011b3214[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3214
+unsigned char kDataBlock_011b3352[] = {128, 71}; // 0x011b3352
+float kDataBlock_011b3354[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3354
+unsigned char kDataBlock_011b33f2[] = {128, 71}; // 0x011b33f2
+float kDataBlock_011b33f4[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b33f4
+unsigned char kDataBlock_011b3612[] = {128, 71}; // 0x011b3612
+float kDataBlock_011b3614[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3614
+unsigned char kDataBlock_011b36f2[] = {128, 71}; // 0x011b36f2
+float kDataBlock_011b36f4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b36f4
+int kDataBlock_011b3780[4] = {1, 1, 1, 1}; // 0x011b3780
+float g_kBroadPhaseClampMax[4] = {65532.0f, 65532.0f, 65532.0f, 65532.0f}; // 0x011b3790
+const void* g_pfnCreateBroadPhase[1] = {(void*)hk3AxisSweep16CreateBroadPhase}; // 0x011b37a0
+int g_aiEndPointOffsetTable_Remove[2] = {8, 10}; // 0x011b37a4
 int g_D1A0E0Tables[2] = {0, 4}; // 0x011b37ac
-int DAT_011b37b4[2] = {2, 6}; // 0x011b37b4
-unsigned char data_011b3802[] = {128, 71}; // 0x011b3802
-float data_011b3804[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3804
-float data_011b3810[8] = {1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b3810
-int DAT_011b3830[6] = {0, 1, 3, 7, 15, 0}; // 0x011b3830
-const void* table_011b39c4[22] = {
-    (void*)&DAT_010cd7d0, (void*)&g_01268808_arg5, (void*)&DAT_010cd830, (void*)&g_012688c8_arg5,
-    (void*)g_01268838_arg0, 0, (void*)FUN_00d1f100, 0,
-    (void*)&DAT_011b3a1c, (void*)8, (void*)g_01268868_arg0, (void*)FUN_00d1f170,
-    (void*)FUN_00d1f120, 0, (void*)&DAT_011b3a54, (void*)8,
-    (void*)g_01268898_arg0, 0, (void*)FUN_00d1f1c0, 0,
-    (void*)&DAT_011b3a84, (void*)16}; // 0x011b39c4
-const void* table_011b3ab0[1] = {(void*)&g_01268940_arg5}; // 0x011b3ab0
-unsigned char data_011b3b12[] = {128, 71}; // 0x011b3b12
-float data_011b3b14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3b14
-float data_011b3b20[6] = {0.0f, 0.0f, 0.0f, 1.0f, 1.0f, 1.0f}; // 0x011b3b20
-float DAT_011b3b38[5] = {1.0f, 0.0f, 0.0f, 0.0f, -1.0f}; // 0x011b3b38
-int DAT_011b3b50[16] = {
+int g_aiEndPointOffsetTable_Insert[2] = {2, 6}; // 0x011b37b4
+unsigned char kDataBlock_011b3802[] = {128, 71}; // 0x011b3802
+float kDataBlock_011b3804[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3804
+float g_kScaleQuadFactor[8] = {1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b3810
+int g_aiActiveRayMaskTable[6] = {0, 1, 3, 7, 15, 0}; // 0x011b3830
+const void* table_Pointers_011b39c4[22] = {
+    (void*)&table_Result_010cd7d0, (void*)&hkpWorldObjectClass_arg5, (void*)&table_BroadPhaseType_010cd830, (void*)&g_kEntitiesClass_arg5,
+    (void*)hkpEntitySmallArraySerializeOverrideTypeClass_arg0, 0, (void*)CleanupLoadedEntitySmallArrayOverride, 0,
+    (void*)&RTTI_SmallArraySerializeOverrideType_hkpEntity, (void*)8, (void*)hkpEntitySpuCollisionCallbackClass_arg0, (void*)FinishLoadedSpuCollisionCallback,
+    (void*)CleanupLoadedSpuCollisionCallback, 0, (void*)&RTTI_SpuCollisionCallback_hkpEntity, (void*)8,
+    (void*)hkpEntityExtendedListenersClass_arg0, 0, (void*)CallTargetRun, 0,
+    (void*)&RTTI_ExtendedListeners_hkpEntity, (void*)16}; // 0x011b39c4
+const void* table_Pointers_011b3ab0[1] = {(void*)&hkpConvexShapeClass_arg5}; // 0x011b3ab0
+unsigned char kDataBlock_011b3b12[] = {128, 71}; // 0x011b3b12
+float kDataBlock_011b3b14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3b14
+float g_afTriangleVertexIdTable[6] = {0.0f, 0.0f, 0.0f, 1.0f, 1.0f, 1.0f}; // 0x011b3b20
+float g_afWeldingFaceSignTable[5] = {1.0f, 0.0f, 0.0f, 0.0f, -1.0f}; // 0x011b3b38
+int g_aiTriangleNextVertexTable[16] = {
     1, 2, 0, 1, 2, 0, 0, 0,
     0x47800000, 0x47800000, 0x47800000, 0x47800000, 0x47800000, 0x47800000, 0x47800000, 0x47800000}; // 0x011b3b50
-unsigned char data_011b3bf2[] = {128, 71}; // 0x011b3bf2
-const void* table_011b3bf4[11] = {
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_0101142c,
+unsigned char kDataBlock_011b3bf2[] = {128, 71}; // 0x011b3bf2
+const void* table_BadAllocation_011b3bf4[11] = {
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_BadAllocation,
     0, 0, 0, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b3bf4
-unsigned char data_011b3c92[] = {128, 71}; // 0x011b3c92
-float data_011b3c94[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3c94
-unsigned char data_011b3ce2[] = {128, 71}; // 0x011b3ce2
-float data_011b3ce4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3ce4
-unsigned char data_011b3d52[] = {128, 71}; // 0x011b3d52
-float data_011b3d54[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b3d54
-unsigned char data_011b3dbb[] = {4}; // 0x011b3dbb
-const void* table_011b3dbc[1] = {(void*)FUN_00da25a0}; // 0x011b3dbc
-const void* table_011b3dc0[2] = {(void*)FUN_00d2b330, (void*)FUN_00d2b360}; // 0x011b3dc0
-const void* table_011b3de8[1] = {(void*)FUN_00da2ff0}; // 0x011b3de8
-const void* DAT_011b3dec[1] = {(void*)FUN_00da2da0}; // 0x011b3dec
-const void* table_011b3df0[1] = {(void*)FUN_00d2b820}; // 0x011b3df0
-unsigned char data_011b3f62[] = {128, 71}; // 0x011b3f62
-float data_011b3f64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3f64
-int DAT_011b4284[7] = {1, 0, 0, 0x47800000, 0x47800000, 0x47800000, 0x47800000}; // 0x011b4284
-unsigned char data_011b43b2[] = {128, 71}; // 0x011b43b2
-float data_011b43b4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b43b4
-unsigned char data_011b4552[] = {128, 71}; // 0x011b4552
-float data_011b4554[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b4554
-unsigned char data_011b4602[] = {128, 71}; // 0x011b4602
-float data_011b4604[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4604
-unsigned char data_011b4682[] = {128, 71}; // 0x011b4682
-float data_011b4684[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4684
-unsigned char data_011b4712[] = {128, 71}; // 0x011b4712
-float data_011b4714[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b4714
-unsigned char data_011b47a2[] = {128, 71}; // 0x011b47a2
-float data_011b47a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b47a4
-unsigned char data_011b47e2[] = {128, 71}; // 0x011b47e2
-float data_011b47e4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b47e4
-unsigned char data_011b4862[] = {128, 71}; // 0x011b4862
-float data_011b4864[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4864
-unsigned char data_011b48e2[] = {128, 71}; // 0x011b48e2
-float data_011b48e4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b48e4
-unsigned char data_011b49b2[] = {128, 71}; // 0x011b49b2
-float data_011b49b4[11] = {
+unsigned char kDataBlock_011b3c92[] = {128, 71}; // 0x011b3c92
+float kDataBlock_011b3c94[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3c94
+unsigned char kDataBlock_011b3ce2[] = {128, 71}; // 0x011b3ce2
+float kDataBlock_011b3ce4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3ce4
+unsigned char kDataBlock_011b3d52[] = {128, 71}; // 0x011b3d52
+float kDataBlock_011b3d54[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b3d54
+unsigned char kDataBlock_011b3dbb[] = {4}; // 0x011b3dbb
+const void* g_pfnTwoArgumentCallback[1] = {(void*)hkWin32ListDirectory}; // 0x011b3dbc
+const void* g_pfnConvertFilePath[2] = {(void*)ConvertToBackslashPath, (void*)nativePlatformToHavokConvertPath}; // 0x011b3dc0
+const void* g_pfnNetworkInit[1] = {(void*)hkBsdNetworkInit}; // 0x011b3de8
+const void* g_pfnNetworkShutdown[1] = {(void*)ShutdownNetworkNoOp}; // 0x011b3dec
+const void* g_pfnCreateSocket[1] = {(void*)CreateAllocatedValue}; // 0x011b3df0
+unsigned char kDataBlock_011b3f62[] = {128, 71}; // 0x011b3f62
+float kDataBlock_011b3f64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b3f64
+int g_bSharedByteFlag[7] = {1, 0, 0, 0x47800000, 0x47800000, 0x47800000, 0x47800000}; // 0x011b4284
+unsigned char kDataBlock_011b43b2[] = {128, 71}; // 0x011b43b2
+float kDataBlock_011b43b4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b43b4
+unsigned char kDataBlock_011b4552[] = {128, 71}; // 0x011b4552
+float kDataBlock_011b4554[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b4554
+unsigned char kDataBlock_011b4602[] = {128, 71}; // 0x011b4602
+float kDataBlock_011b4604[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4604
+unsigned char kDataBlock_011b4682[] = {128, 71}; // 0x011b4682
+float kDataBlock_011b4684[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4684
+unsigned char kDataBlock_011b4712[] = {128, 71}; // 0x011b4712
+float kDataBlock_011b4714[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b4714
+unsigned char kDataBlock_011b47a2[] = {128, 71}; // 0x011b47a2
+float kDataBlock_011b47a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b47a4
+unsigned char kDataBlock_011b47e2[] = {128, 71}; // 0x011b47e2
+float kDataBlock_011b47e4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b47e4
+unsigned char kDataBlock_011b4862[] = {128, 71}; // 0x011b4862
+float kDataBlock_011b4864[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4864
+unsigned char kDataBlock_011b48e2[] = {128, 71}; // 0x011b48e2
+float kDataBlock_011b48e4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b48e4
+unsigned char kDataBlock_011b49b2[] = {128, 71}; // 0x011b49b2
+float kDataBlock_011b49b4[11] = {
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f}; // 0x011b49b4
-unsigned char data_011b4a02[] = {128, 71}; // 0x011b4a02
-float data_011b4a04[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4a04
-const void* table_011b4df4[16] = {
-    (void*)str_010cf85c, (void*)FUN_00d47820, 0, (void*)&DAT_01268b08,
-    (void*)g_01268b24_arg0, (void*)FUN_00d47f40, (void*)FUN_00d47fa0, 0,
-    (void*)&DAT_011b4e34, (void*)12, (void*)g_01268b54_arg0, (void*)FUN_00d47f70,
-    (void*)FUN_00d47fd0, 0, (void*)&DAT_011b4e64, (void*)12}; // 0x011b4df4
-const void* table_011b4e88[1] = {(void*)str_0101142c}; // 0x011b4e88
-unsigned char data_011b4f62[] = {128, 71}; // 0x011b4f62
-float data_011b4f64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4f64
-unsigned char data_011b4fa2[] = {128, 71}; // 0x011b4fa2
-const void* table_011b4fa4[9] = {
+unsigned char kDataBlock_011b4a02[] = {128, 71}; // 0x011b4a02
+float kDataBlock_011b4a04[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4a04
+const void* table_HkBuiltinTypeRegistry_011b4df4[16] = {
+    (void*)str_HkBuiltinTypeRegistry, (void*)hkDefaultBuiltinTypeRegistry_AllocateStorage, 0, (void*)&g_pkBuiltinTypeRegistryN,
+    (void*)hkRootLevelContainerNamedVariantClass_arg0, (void*)ForwardValueIfObjectValid, (void*)ReleaseHeldReferences, 0,
+    (void*)&RTTI_NamedVariant_hkRootLevelContainer, (void*)12, (void*)hkRootLevelContainerClass_arg0, (void*)ForwardFinishIfTargetValid,
+    (void*)cleanupLoadedObjecthkRootLevelContainer, 0, (void*)&RTTI_hkRootLevelContainer, (void*)12}; // 0x011b4df4
+const void* table_BadAllocation_011b4e88[1] = {(void*)str_BadAllocation}; // 0x011b4e88
+unsigned char kDataBlock_011b4f62[] = {128, 71}; // 0x011b4f62
+float kDataBlock_011b4f64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b4f64
+unsigned char kDataBlock_011b4fa2[] = {128, 71}; // 0x011b4fa2
+const void* kDataBlock_011b4fa4[9] = {
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&g_01268c5c_arg5,
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&hkpSampledHeightFieldShapeClass_arg5,
     0}; // 0x011b4fa4
-const void* g_01268c5c_arg7[54] = {
-    (void*)str_010cfbd8, 0, 0, (void*)7,
-    (void*)0x100000, 0, (void*)str_010cfbd0, 0,
+const void* hkpSampledHeightFieldShapeClass_arg7[54] = {
+    (void*)str_XRes, 0, 0, (void*)7,
+    (void*)0x100000, 0, (void*)str_ZRes, 0,
     0, (void*)7, (void*)0x140000, 0,
-    (void*)str_010cfbc0, 0, 0, (void*)11,
-    (void*)0x180000, 0, (void*)str_010cfba4, 0,
+    (void*)str_HeightCenter, 0, 0, (void*)11,
+    (void*)0x180000, 0, (void*)str_UseProjectionBasedHeight, 0,
     0, (void*)1, (void*)0x1c0000, 0,
-    (void*)str_010cfb94, 0, 0, (void*)1048,
-    (void*)0x1d0000, 0, (void*)str_010cfcd8, 0,
+    (void*)str_HeightfieldType, 0, 0, (void*)1048,
+    (void*)0x1d0000, 0, (void*)str_IntToFloatScale, 0,
     0, (void*)12, (void*)0x200000, 0,
-    (void*)str_010cfcc8, 0, 0, (void*)12,
-    (void*)0x300000, 0, (void*)str_010cfca8, 0,
+    (void*)str_FloatToIntScale, 0, 0, (void*)12,
+    (void*)0x300000, 0, (void*)str_FloatToIntOffsetFloorCorrected, 0,
     0, (void*)12, (void*)0x400000, 0,
-    (void*)str_010cfca0, 0, 0, (void*)12,
+    (void*)str_Extents_010cfca0, 0, 0, (void*)12,
     (void*)0x500000, 0}; // 0x011b4fc8
-const void* table_011b5170[6] = {
-    (void*)g_01268c8c_arg0, 0, (void*)FUN_00d4b150, 0,
-    (void*)&DAT_011b5188, (void*)12}; // 0x011b5170
-const void* table_011b51c0[3] = {(void*)&g_01268e24_arg5, (void*)&DAT_010d0304, (void*)&DAT_010d0318}; // 0x011b51c0
-const void* g_01268e24_arg9[33] = {
+const void* table_HkpStorageExtendedMeshShapeMater_011b5170[6] = {
+    (void*)hkpStorageExtendedMeshShapeMaterialClass_arg0, 0, (void*)CleanupLoadedStorageMeshMaterial, 0,
+    (void*)&RTTI_Material_hkpStorageExtendedMeshShape, (void*)12}; // 0x011b5170
+const void* table_Pointers_011b51c0[3] = {(void*)&g_kSuperClassCheckClass_1_arg5, (void*)&table_MaterialIndexStridingType_010d0304, (void*)&table_SubpartType_010d0318}; // 0x011b51c0
+const void* g_kSuperClassCheckClass_1_arg9[33] = {
     (void*)0xffffffff, (void*)0xffffffff, (void*)0xffffffff, (void*)0xffffffff,
     (void*)0xffffffff, (void*)0xffffffff, (void*)0xffffffff, (void*)0xffffffff,
     (void*)52, (void*)0xffffffff, (void*)56, (void*)0xffffffff,
-    (void*)0xffffffff, (void*)6, (void*)0xffffffff, (void*)g_01268d94_arg0,
-    (void*)FUN_00d4b360, (void*)FUN_00d4b290, 0, (void*)&DAT_011b5550,
-    (void*)20, (void*)g_01268dc4_arg0, (void*)FUN_00d4b370, (void*)FUN_00d4b2b0,
-    0, (void*)&DAT_011b557c, (void*)96, (void*)g_01268df4_arg0,
-    (void*)FUN_00d4b2d0, (void*)FUN_00d4b380, 0, (void*)&DAT_011b55b0,
+    (void*)0xffffffff, (void*)6, (void*)0xffffffff, (void*)hkpExtendedMeshShapeSubpartClass_arg0,
+    (void*)FinishLoadedExtendedMeshSubpart, (void*)CleanupLoadedExtendedMeshSubpart, 0, (void*)&RTTI_Subpart_hkpExtendedMeshShape,
+    (void*)20, (void*)hkpExtendedMeshShapeTrianglesSubpartClass_arg0, (void*)FinishLoadedTrianglesSubpart, (void*)CleanupLoadedTrianglesSubpart,
+    0, (void*)&RTTI_TrianglesSubpart_hkpExtendedMeshShape, (void*)96, (void*)hkpExtendedMeshShapeShapesSubpartClass_arg0,
+    (void*)ConstructShapesSubpartIfPresent, (void*)CallTailTargetRun, 0, (void*)&RTTI_ShapesSubpart_hkpExtendedMeshShape,
     (void*)64}; // 0x011b51cc
-const void* g_01268d94_arg7[48] = {
-    (void*)str_010cdfb8, 0, table_011b51c0[2], (void*)792,
-    0, 0, (void*)str_010d0418, 0,
-    table_011b51c0[1], (void*)792, (void*)0x10000, 0,
-    (void*)str_010d0404, 0, 0, (void*)5,
-    (void*)0x20000, 0, (void*)str_010d03f0, 0,
+const void* hkpExtendedMeshShapeSubpartClass_arg7[48] = {
+    (void*)str_Type_010cdfb8, 0, table_Pointers_011b51c0[2], (void*)792,
+    0, 0, (void*)str_MaterialIndexStridingType_010d0418, 0,
+    table_Pointers_011b51c0[1], (void*)792, (void*)0x10000, 0,
+    (void*)str_MaterialStriding, 0, 0, (void*)5,
+    (void*)0x20000, 0, (void*)str_MaterialIndexBase, 0,
     0, (void*)20, (void*)0x40400, 0,
-    (void*)str_010d03d8, 0, 0, (void*)6,
-    (void*)0x80000, 0, (void*)str_010d03c8, 0,
+    (void*)str_MaterialIndexStriding, 0, 0, (void*)6,
+    (void*)0x80000, 0, (void*)str_NumMaterials, 0,
     0, (void*)6, (void*)0xa0000, 0,
-    (void*)str_010d03b8, 0, 0, (void*)20,
-    (void*)0xc0400, 0, (void*)str_010d03a8, 0,
+    (void*)str_MaterialBase, 0, 0, (void*)20,
+    (void*)0xc0400, 0, (void*)str_MaterialClass, 0,
     0, (void*)20, (void*)0x100400, 0}; // 0x011b5250
-const void* g_01268dc4_arg7[66] = {
-    (void*)str_010d0170, 0, 0, (void*)7,
-    (void*)0x140000, 0, (void*)str_010d0164, 0,
+const void* hkpExtendedMeshShapeTrianglesSubpartClass_arg7[66] = {
+    (void*)str_NumTriangleShapes, 0, 0, (void*)7,
+    (void*)0x140000, 0, (void*)str_VertexBase, 0,
     0, (void*)20, (void*)0x180400, 0,
-    (void*)str_010d0154, 0, 0, (void*)7,
-    (void*)0x1c0000, 0, (void*)str_010d0148, 0,
+    (void*)str_VertexStriding, 0, 0, (void*)7,
+    (void*)0x1c0000, 0, (void*)str_NumVertices, 0,
     0, (void*)7, (void*)0x200000, 0,
-    (void*)str_010d013c, 0, 0, (void*)12,
-    (void*)0x300000, 0, (void*)str_010d0130, 0,
+    (void*)str_Extrusion, 0, 0, (void*)12,
+    (void*)0x300000, 0, (void*)str_IndexBase, 0,
     0, (void*)20, (void*)0x400400, 0,
-    (void*)str_010d0120, 0, 0, (void*)7,
-    (void*)0x440000, 0, (void*)str_010d0110, 0,
+    (void*)str_IndexStriding, 0, 0, (void*)7,
+    (void*)0x440000, 0, (void*)str_StridingType, 0,
     0, (void*)792, (void*)0x480000, 0,
-    (void*)str_010d0460, 0, 0, (void*)3,
-    (void*)0x490000, 0, (void*)str_010d0450, 0,
+    (void*)str_FlipAlternateTriangles, 0, 0, (void*)3,
+    (void*)0x490000, 0, (void*)str_TriangleOffset, 0,
     0, (void*)7, (void*)0x4c0000, 0,
-    (void*)str_010cd6d8, 0, 0, (void*)30,
+    (void*)str_UserData, 0, 0, (void*)30,
     (void*)0x500000, 0}; // 0x011b5310
-const void* g_01268e24_arg7[78] = {
-    (void*)str_010d00d0, (void*)&DAT_01268dc4, 0, (void*)25,
-    (void*)0x200000, 0, (void*)str_010d00c8, 0,
+const void* g_kSuperClassCheckClass_1_arg7[78] = {
+    (void*)str_EmbeddedTrianglesSubpart, (void*)&hkpExtendedMeshShapeTrianglesSubpartClass, 0, (void*)25,
+    (void*)0x200000, 0, (void*)str_Scaling, 0,
     0, (void*)12, (void*)0x800000, 0,
-    (void*)str_010d00b8, 0, 0, (void*)12,
-    (void*)0x900000, 0, (void*)str_010d00ac, 0,
+    (void*)str_AabbHalfExtents, 0, 0, (void*)12,
+    (void*)0x900000, 0, (void*)str_AabbCenter, 0,
     0, (void*)12, (void*)0xa00000, 0,
-    (void*)str_010d0094, 0, 0, (void*)7,
-    (void*)0xb00000, 0, (void*)str_010d0080, (void*)&DAT_01268dc4,
+    (void*)str_NumBitsForSubpartIndex, 0, 0, (void*)7,
+    (void*)0xb00000, 0, (void*)str_TrianglesSubparts, (void*)&hkpExtendedMeshShapeTrianglesSubpartClass,
     0, (void*)6422, (void*)0xb40000, 0,
-    (void*)str_010d0070, (void*)&DAT_01268df4, 0, (void*)6422,
-    (void*)0xc00000, 0, (void*)str_010d0064, 0,
+    (void*)str_ShapesSubparts, (void*)&hkpExtendedMeshShapeShapesSubpartClass, 0, (void*)6422,
+    (void*)0xc00000, 0, (void*)str_WeldingInfo, 0,
     0, (void*)1558, (void*)0xcc0000, 0,
-    (void*)str_010d0058, 0, 0, (void*)1048,
-    (void*)0xd80000, 0, (void*)str_010d04f4, 0,
+    (void*)str_WeldingType, 0, 0, (void*)1048,
+    (void*)0xd80000, 0, (void*)str_DefaultCollisionFilterInfo, 0,
     0, (void*)8, (void*)0xdc0000, 0,
-    (void*)str_010d04dc, 0, 0, (void*)7,
-    (void*)0xe00000, 0, (void*)str_010d04cc, 0,
+    (void*)str_CachedNumChildShapes, 0, 0, (void*)7,
+    (void*)0xe00000, 0, (void*)str_TriangleRadius, 0,
     0, (void*)11, (void*)0xe40000, 0,
-    (void*)str_010d04c4, 0, 0, (void*)0x20007,
+    (void*)str_Padding, 0, 0, (void*)0x20007,
     (void*)0xe80400, 0}; // 0x011b5418
-const void* table_011b5658[8] = {
-    (void*)&g_01268f2c_arg5, (void*)&DAT_010d071c, (void*)g_01268efc_arg0, 0,
-    (void*)FUN_00d4bef0, 0, (void*)&DAT_011b5888, (void*)56}; // 0x011b5658
-const void* g_01268efc_arg7[90] = {
-    (void*)str_010d0164, 0, 0, (void*)20,
-    (void*)1024, 0, (void*)str_010d0154, 0,
+const void* table_HkpMeshShapeSubpart_011b5658[8] = {
+    (void*)&g_kSnapshotSuperClass_arg5, (void*)&table_MeshShapeMaterialIndexStridingTy_010d071c, (void*)hkpMeshShapeSubpartClass_arg0, 0,
+    (void*)CleanupLoadedMeshShapeSubpart, 0, (void*)&RTTI_Subpart_hkpMeshShape, (void*)56}; // 0x011b5658
+const void* hkpMeshShapeSubpartClass_arg7[90] = {
+    (void*)str_VertexBase, 0, 0, (void*)20,
+    (void*)1024, 0, (void*)str_VertexStriding, 0,
     0, (void*)7, (void*)0x40000, 0,
-    (void*)str_010d0148, 0, 0, (void*)7,
-    (void*)0x80000, 0, (void*)str_010d0130, 0,
+    (void*)str_NumVertices, 0, 0, (void*)7,
+    (void*)0x80000, 0, (void*)str_IndexBase, 0,
     0, (void*)20, (void*)0xc0400, 0,
-    (void*)str_010d0110, 0, table_011b5658[0], (void*)792,
-    (void*)0x100000, 0, (void*)str_010d0418, 0,
-    table_011b5658[1], (void*)792, (void*)0x110000, 0,
-    (void*)str_010d0120, 0, 0, (void*)7,
-    (void*)0x140000, 0, (void*)str_010d0460, 0,
+    (void*)str_StridingType, 0, table_HkpMeshShapeSubpart_011b5658[0], (void*)792,
+    (void*)0x100000, 0, (void*)str_MaterialIndexStridingType_010d0418, 0,
+    table_HkpMeshShapeSubpart_011b5658[1], (void*)792, (void*)0x110000, 0,
+    (void*)str_IndexStriding, 0, 0, (void*)7,
+    (void*)0x140000, 0, (void*)str_FlipAlternateTriangles, 0,
     0, (void*)7, (void*)0x180000, 0,
-    (void*)str_010d0790, 0, 0, (void*)7,
-    (void*)0x1c0000, 0, (void*)str_010d03f0, 0,
+    (void*)str_NumTriangles, 0, 0, (void*)7,
+    (void*)0x1c0000, 0, (void*)str_MaterialIndexBase, 0,
     0, (void*)20, (void*)0x200400, 0,
-    (void*)str_010d03d8, 0, 0, (void*)7,
-    (void*)0x240000, 0, (void*)str_010d03b8, 0,
+    (void*)str_MaterialIndexStriding, 0, 0, (void*)7,
+    (void*)0x240000, 0, (void*)str_MaterialBase, 0,
     0, (void*)20, (void*)0x280400, 0,
-    (void*)str_010d0404, 0, 0, (void*)7,
-    (void*)0x2c0000, 0, (void*)str_010d03c8, 0,
+    (void*)str_MaterialStriding, 0, 0, (void*)7,
+    (void*)0x2c0000, 0, (void*)str_NumMaterials, 0,
     0, (void*)7, (void*)0x300000, 0,
-    (void*)str_010d0450, 0, 0, (void*)7,
+    (void*)str_TriangleOffset, 0, 0, (void*)7,
     (void*)0x340000, 0}; // 0x011b5678
-const void* g_01268f2c_arg7[42] = {
-    (void*)str_010d00c8, 0, 0, (void*)12,
-    (void*)0x200000, 0, (void*)str_010d0094, 0,
+const void* g_kSnapshotSuperClass_arg7[42] = {
+    (void*)str_Scaling, 0, 0, (void*)12,
+    (void*)0x200000, 0, (void*)str_NumBitsForSubpartIndex, 0,
     0, (void*)7, (void*)0x300000, 0,
-    (void*)str_010d0678, (void*)&DAT_01268efc, 0, (void*)6422,
-    (void*)0x340000, 0, (void*)str_010d0064, 0,
+    (void*)str_Subparts, (void*)&hkpMeshShapeSubpartClass, 0, (void*)6422,
+    (void*)0x340000, 0, (void*)str_WeldingInfo, 0,
     0, (void*)1558, (void*)0x400000, 0,
-    (void*)str_010d0058, 0, 0, (void*)1048,
-    (void*)0x4c0000, 0, (void*)str_010ce018, 0,
+    (void*)str_WeldingType, 0, 0, (void*)1048,
+    (void*)0x4c0000, 0, (void*)str_Radius_010ce018, 0,
     0, (void*)11, (void*)0x500000, 0,
-    (void*)str_010d07b4, 0, 0, (void*)0x30007,
+    (void*)str_Pad, 0, 0, (void*)0x30007,
     (void*)0x540000, 0}; // 0x011b57e0
-const void* table_011b58ac[1] = {(void*)str_0101142c}; // 0x011b58ac
-const void* table_011b5904[1] = {(void*)str_0101142c}; // 0x011b5904
-const void* table_011b5928[1] = {(void*)str_0101142c}; // 0x011b5928
-const void* table_011b594c[1] = {(void*)str_0101142c}; // 0x011b594c
-const void* table_011b5970[1] = {(void*)str_0101142c}; // 0x011b5970
-unsigned char data_011b59a2[] = {128, 71}; // 0x011b59a2
-float data_011b59a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b59a4
-unsigned char data_011b5a12[] = {128, 71}; // 0x011b5a12
-float data_011b5a14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5a14
-unsigned char data_011b5a52[] = {128, 71}; // 0x011b5a52
-float data_011b5a54[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5a54
-int DAT_011b5a90 = 1; // 0x011b5a90
-int DAT_011b5a94[3] = {2, 0, 1}; // 0x011b5a94
-unsigned char data_011b5ad2[] = {128, 71}; // 0x011b5ad2
-float data_011b5ad4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5ad4
-const void* table_011b5b84[1] = {(void*)str_010d0d18}; // 0x011b5b84
-int data_011b5ba4 = 0x33d6bf95; // 0x011b5ba4
-unsigned char data_011b5bd2[] = {128, 71}; // 0x011b5bd2
-float data_011b5bd4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5bd4
-float DAT_011b5be0 = 2.6874115f; // 0x011b5be0
-float DAT_011b5be4 = 0.37210527f; // 0x011b5be4
-float DAT_011b5be8 = -1.0f; // 0x011b5be8
-unsigned char data_011b5c32[] = {128, 71}; // 0x011b5c32
-float data_011b5c34[11] = {
+const void* table_BadAllocation_011b58ac[1] = {(void*)str_BadAllocation}; // 0x011b58ac
+const void* table_BadAllocation_011b5904[1] = {(void*)str_BadAllocation}; // 0x011b5904
+const void* table_BadAllocation_011b5928[1] = {(void*)str_BadAllocation}; // 0x011b5928
+const void* table_BadAllocation_011b594c[1] = {(void*)str_BadAllocation}; // 0x011b594c
+const void* table_BadAllocation_011b5970[1] = {(void*)str_BadAllocation}; // 0x011b5970
+unsigned char kDataBlock_011b59a2[] = {128, 71}; // 0x011b59a2
+float kDataBlock_011b59a4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b59a4
+unsigned char kDataBlock_011b5a12[] = {128, 71}; // 0x011b5a12
+float kDataBlock_011b5a14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5a14
+unsigned char kDataBlock_011b5a52[] = {128, 71}; // 0x011b5a52
+float kDataBlock_011b5a54[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5a54
+int g_aiAngleCosAxisTable = 1; // 0x011b5a90
+int g_aiAngleSinAxisTable[3] = {2, 0, 1}; // 0x011b5a94
+unsigned char kDataBlock_011b5ad2[] = {128, 71}; // 0x011b5ad2
+float kDataBlock_011b5ad4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5ad4
+const void* table_YouCanNotSupplyANullMoppCodeWasT_011b5b84[1] = {(void*)str_YouCanNotSupplyANullMoppCodeWasThe}; // 0x011b5b84
+int kDataBlock_011b5ba4 = 0x33d6bf95; // 0x011b5ba4
+unsigned char kDataBlock_011b5bd2[] = {128, 71}; // 0x011b5bd2
+float kDataBlock_011b5bd4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b5bd4
+float g_fCylinderSupportFactor = 2.6874115f; // 0x011b5be0
+float g_fCylinderVertexByteScale = 0.37210527f; // 0x011b5be4
+float g_fCylinderShapeBias = -1.0f; // 0x011b5be8
+unsigned char kDataBlock_011b5c32[] = {128, 71}; // 0x011b5c32
+float kDataBlock_011b5c34[11] = {
     65536.0f, 65536.0f, 65536.0f, 6.9991255f, 0.0f, 0.0f, 0.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f}; // 0x011b5c34
-int data_011b5ccc = 0x7ffa110c; // 0x011b5ccc
-int data_011b5d38 = 50114; // 0x011b5d38
-int DAT_011b5dbc = 2300; // 0x011b5dbc
-const void* DAT_011b5dc0[2] = {(void*)7100, (void*)str_0101142c}; // 0x011b5dc0
-const void* table_011b5e3c[1] = {(void*)str_0101142c}; // 0x011b5e3c
-const void* table_011b5e68[1] = {(void*)str_0101142c}; // 0x011b5e68
-const void* table_011b5e90[1] = {(void*)str_0101142c}; // 0x011b5e90
-const void* table_011b5eb4[1] = {(void*)str_0101142c}; // 0x011b5eb4
-const void* table_011b5ee8[1] = {(void*)str_0101142c}; // 0x011b5ee8
-const void* table_011b5f14[1] = {(void*)str_0101142c}; // 0x011b5f14
-const void* table_011b5f3c[5] = {
-    (void*)str_0101142c, (void*)str_010d1c54, (void*)FUN_00d66730, 0,
-    (void*)&DAT_01268fec}; // 0x011b5f3c
-const void* table_011b5fec[1] = {(void*)str_0101142c}; // 0x011b5fec
-int data_011b5ff0 = 0xb2b1b0; // 0x011b5ff0
-const void* table_011b6018[1] = {(void*)str_0101142c}; // 0x011b6018
-const void* table_011b6044[1] = {(void*)str_0101142c}; // 0x011b6044
-const void* table_011b6070[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+int kDataBlock_011b5ccc = 0x7ffa110c; // 0x011b5ccc
+int g_akConsumableCommands = 50114; // 0x011b5d38
+int g_iCompilerInfoFirstValue = 2300; // 0x011b5dbc
+const void* g_iCompilerInfoSecondValue[2] = {(void*)7100, (void*)str_BadAllocation}; // 0x011b5dc0
+const void* table_BadAllocation_011b5e3c[1] = {(void*)str_BadAllocation}; // 0x011b5e3c
+const void* table_BadAllocation_011b5e68[1] = {(void*)str_BadAllocation}; // 0x011b5e68
+const void* table_BadAllocation_011b5e90[1] = {(void*)str_BadAllocation}; // 0x011b5e90
+const void* table_BadAllocation_011b5eb4[1] = {(void*)str_BadAllocation}; // 0x011b5eb4
+const void* table_BadAllocation_011b5ee8[1] = {(void*)str_BadAllocation}; // 0x011b5ee8
+const void* table_BadAllocation_011b5f14[1] = {(void*)str_BadAllocation}; // 0x011b5f14
+const void* table_BadAllocation_011b5f3c[5] = {
+    (void*)str_BadAllocation, (void*)str_HkpUserShapePhantomTypeIdentifier, (void*)hkpUserShapePhantomTypeIdentifiercreate, 0,
+    (void*)&g_pPhantomViewerTypeFilter}; // 0x011b5f3c
+const void* table_BadAllocation_011b5fec[1] = {(void*)str_BadAllocation}; // 0x011b5fec
+int g_aMousePickingConsumableCommands = 0xb2b1b0; // 0x011b5ff0
+const void* table_BadAllocation_011b6018[1] = {(void*)str_BadAllocation}; // 0x011b6018
+const void* table_BadAllocation_011b6044[1] = {(void*)str_BadAllocation}; // 0x011b6044
+const void* table_BadAllocation_011b6070[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b6070
-const void* table_011b60b8[1] = {(void*)str_0101142c}; // 0x011b60b8
-const void* table_011b610c[1] = {(void*)str_0101142c}; // 0x011b610c
-const void* table_011b613c[1] = {(void*)str_0101142c}; // 0x011b613c
-const void* table_011b6164[1] = {(void*)str_0101142c}; // 0x011b6164
-float DAT_011b6168 = 1.0f; // 0x011b6168
-const void* table_011b6190[1] = {(void*)str_0101142c}; // 0x011b6190
-float DAT_011b6194 = 1.0f; // 0x011b6194
-const void* table_011b61d0[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* table_BadAllocation_011b60b8[1] = {(void*)str_BadAllocation}; // 0x011b60b8
+const void* table_BadAllocation_011b610c[1] = {(void*)str_BadAllocation}; // 0x011b610c
+const void* table_BadAllocation_011b613c[1] = {(void*)str_BadAllocation}; // 0x011b613c
+const void* table_BadAllocation_011b6164[1] = {(void*)str_BadAllocation}; // 0x011b6164
+float g_fConstraintDrawerScale = 1.0f; // 0x011b6168
+const void* table_BadAllocation_011b6190[1] = {(void*)str_BadAllocation}; // 0x011b6190
+float g_fCentreOfMassViewerScale = 1.0f; // 0x011b6194
+const void* table_BadAllocation_011b61d0[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b61d0
-const void* table_011b6210[1] = {(void*)str_0101142c}; // 0x011b6210
-const void* table_011b6238[12] = {
-    (void*)&g_0126908c_arg5, (void*)&DAT_010d26ac, (void*)&DAT_010d26c0, (void*)&DAT_010d26d4,
-    (void*)&DAT_010d26e8, (void*)g_0126905c_arg0, 0, (void*)FUN_00d6add0,
-    0, (void*)&DAT_011b6388, (void*)8, 0}; // 0x011b6238
-const void* g_0126908c_arg7[72] = {
-    (void*)str_010d2468, 0, 0, (void*)20,
-    (void*)0x80400, 0, (void*)&DAT_010a9470, (void*)&DAT_0126a2b8,
+const void* table_BadAllocation_011b6210[1] = {(void*)str_BadAllocation}; // 0x011b6210
+const void* table_Pointers_011b6238[12] = {
+    (void*)&g_CD1FB0Parent_arg5, (void*)&table_InstanceType_010d26ac, (void*)&table_AddReferences_010d26c0, (void*)&table_CloningMode_010d26d4,
+    (void*)&table_OnDestructionRemapInfo_010d26e8, (void*)hkpConstraintInstanceSmallArraySerializeOverrideTypeClass_arg0, 0, (void*)CleanupLoadedConstraintArrayOverride,
+    0, (void*)&RTTI_SmallArraySerializeOverrideType_hkpConstraintInstance, (void*)8, 0}; // 0x011b6238
+const void* g_CD1FB0Parent_arg7[72] = {
+    (void*)str_Owner, 0, 0, (void*)20,
+    (void*)0x80400, 0, (void*)&str_Data, (void*)&hkpConstraintDataClass,
     0, (void*)6420, (void*)0xc0000, 0,
-    (void*)str_010d2454, (void*)&DAT_0126a168, 0, (void*)6420,
-    (void*)0x100000, 0, (void*)str_010d2448, (void*)&DAT_012688c8,
+    (void*)str_ConstraintModifiers, (void*)&hkpModifierConstraintAtomClass, 0, (void*)6420,
+    (void*)0x100000, 0, (void*)str_Entities, (void*)&g_kEntitiesClass,
     0, (void*)0x21914, (void*)0x140000, 0,
-    (void*)str_010d243c, 0, table_011b6238[0], (void*)1048,
-    (void*)0x1c0000, 0, (void*)str_010d27b0, 0,
+    (void*)str_Priority, 0, table_Pointers_011b6238[0], (void*)1048,
+    (void*)0x1c0000, 0, (void*)str_WantRuntime, 0,
     0, (void*)1, (void*)0x1d0000, 0,
-    (void*)str_010d2798, 0, table_011b6238[4], (void*)1048,
-    (void*)0x1e0000, 0, (void*)str_010d278c, (void*)&DAT_0126905c,
+    (void*)str_DestructionRemapInfo, 0, table_Pointers_011b6238[4], (void*)1048,
+    (void*)0x1e0000, 0, (void*)str_Listeners, (void*)&hkpConstraintInstanceSmallArraySerializeOverrideTypeClass,
     0, (void*)25, (void*)0x200400, 0,
-    (void*)&DAT_01094398, 0, 0, (void*)33,
-    (void*)0x280000, 0, (void*)str_010cd6d8, 0,
+    (void*)&str_Name, 0, 0, (void*)33,
+    (void*)0x280000, 0, (void*)str_UserData, 0,
     0, (void*)30, (void*)0x2c0000, 0,
-    (void*)str_010d2780, 0, 0, (void*)20,
-    (void*)0x300400, 0, (void*)&data_010cd974, 0,
+    (void*)str_Internal, 0, 0, (void*)20,
+    (void*)0x300400, 0, (void*)&kDataBlock_010cd974, 0,
     0, (void*)8, (void*)0x340400, 0}; // 0x011b6268
-const void* table_011b63cc[7] = {
-    (void*)1, (void*)&g_01269104_arg5, (void*)&DAT_010d2c64, (void*)&DAT_010d2c78,
-    (void*)&DAT_010d2c8c, (void*)&DAT_010d2ca0, 0}; // 0x011b63cc
-const void* g_01269104_arg7[334] = {
-    (void*)str_010d28bc, 0, 0, (void*)12,
-    (void*)0x100000, 0, (void*)str_010d28a8, 0,
+const void* kDataBlock_011b63cc[7] = {
+    (void*)1, (void*)&hkpWorldCinfoClass_arg5, (void*)&table_SimulationType_010d2c64, (void*)&table_ContactPointGeneration_010d2c78,
+    (void*)&table_BroadPhaseBorderBehaviour_010d2c8c, (void*)&table_TreeUpdateType_010d2ca0, 0}; // 0x011b63cc
+const void* hkpWorldCinfoClass_arg7[334] = {
+    (void*)str_Gravity, 0, 0, (void*)12,
+    (void*)0x100000, 0, (void*)str_BroadPhaseQuerySize, 0,
     0, (void*)7, (void*)0x200000, 0,
-    (void*)str_010d2890, 0, 0, (void*)11,
-    (void*)0x240000, 0, (void*)str_010d2874, 0,
-    table_011b63cc[4], (void*)792, (void*)0x280000, 0,
-    (void*)str_010d3354, 0, 0, (void*)1,
-    (void*)0x290000, 0, (void*)str_010d3340, (void*)&DAT_0126a378,
+    (void*)str_ContactRestingVelocity, 0, 0, (void*)11,
+    (void*)0x240000, 0, (void*)str_BroadPhaseBorderBehaviour, 0,
+    kDataBlock_011b63cc[4], (void*)792, (void*)0x280000, 0,
+    (void*)str_mtPostponeAndSortBroadPhaseBorderCal, 0, 0, (void*)1,
+    (void*)0x290000, 0, (void*)str_BroadPhaseWorldAabb, (void*)&hkAabbClass,
     0, (void*)25, (void*)0x300000, 0,
-    (void*)str_010d3334, 0, 0, (void*)1,
-    (void*)0x500000, 0, (void*)str_010d3324, 0,
+    (void*)str_UseKdTree, 0, 0, (void*)1,
+    (void*)0x500000, 0, (void*)str_UseMultipleTree, 0,
     0, (void*)1, (void*)0x510000, 0,
-    (void*)str_010d3314, 0, table_011b63cc[5], (void*)792,
-    (void*)0x520000, 0, (void*)str_010d3300, 0,
+    (void*)str_TreeUpdateType_010d3314, 0, kDataBlock_011b63cc[5], (void*)792,
+    (void*)0x520000, 0, (void*)str_AutoUpdateKdTree, 0,
     0, (void*)1, (void*)0x530000, 0,
-    (void*)str_010d32ec, 0, 0, (void*)11,
-    (void*)0x540000, 0, (void*)str_010d32dc, (void*)&DAT_0126a348,
+    (void*)str_CollisionTolerance, 0, 0, (void*)11,
+    (void*)0x540000, 0, (void*)str_CollisionFilter, (void*)&hkpCollisionFilterClass,
     0, (void*)6420, (void*)0x580000, 0,
-    (void*)str_010c6564, (void*)&DAT_0126a318, 0, (void*)6420,
-    (void*)0x5c0000, 0, (void*)str_010d32c0, 0,
+    (void*)str_ConvexListFilter, (void*)&hkpConvexListFilterClass, 0, (void*)6420,
+    (void*)0x5c0000, 0, (void*)str_ExpectedMaxLinearVelocity, 0,
     0, (void*)11, (void*)0x600000, 0,
-    (void*)str_010d32ac, 0, 0, (void*)7,
-    (void*)0x640000, 0, (void*)str_010d3294, 0,
+    (void*)str_SizeOfToiEventQueue, 0, 0, (void*)7,
+    (void*)0x640000, 0, (void*)str_ExpectedMinPsiDeltaTime, 0,
     0, (void*)11, (void*)0x680000, 0,
-    (void*)str_010d3284, (void*)&DAT_0126a2e8, 0, (void*)6420,
-    (void*)0x6c0000, 0, (void*)str_010d326c, 0,
+    (void*)str_MemoryWatchDog, (void*)&hkWorldMemoryAvailableWatchDogClass, 0, (void*)6420,
+    (void*)0x6c0000, 0, (void*)str_BroadPhaseNumMarkers, 0,
     0, (void*)7, (void*)0x700000, 0,
-    (void*)str_010d3254, 0, table_011b63cc[3], (void*)792,
-    (void*)0x740000, 0, (void*)str_010d3234, 0,
+    (void*)str_ContactPointGeneration_010d3254, 0, kDataBlock_011b63cc[3], (void*)792,
+    (void*)0x740000, 0, (void*)str_AllowToSkipConfirmedCallbacks, 0,
     0, (void*)1, (void*)0x750000, 0,
-    (void*)str_010d3228, 0, 0, (void*)11,
-    (void*)0x780000, 0, (void*)str_010d321c, 0,
+    (void*)str_SolverTau, 0, 0, (void*)11,
+    (void*)0x780000, 0, (void*)str_SolverDamp, 0,
     0, (void*)11, (void*)0x7c0000, 0,
-    (void*)str_010d3208, 0, 0, (void*)7,
-    (void*)0x800000, 0, (void*)str_010d31f4, 0,
+    (void*)str_SolverIterations, 0, 0, (void*)7,
+    (void*)0x800000, 0, (void*)str_SolverMicrosteps, 0,
     0, (void*)7, (void*)0x840000, 0,
-    (void*)str_010d31dc, 0, 0, (void*)11,
-    (void*)0x880000, 0, (void*)str_010d31b4, 0,
+    (void*)str_MaxConstraintViolation, 0, 0, (void*)11,
+    (void*)0x880000, 0, (void*)str_forceCoherentConstraintOrderingInSol, 0,
     0, (void*)1, (void*)0x8c0000, 0,
-    (void*)str_010d3190, 0, 0, (void*)11,
-    (void*)0x900000, 0, (void*)str_010d316c, 0,
+    (void*)str_SnapCollisionToConvexEdgeThreshold, 0, 0, (void*)11,
+    (void*)0x900000, 0, (void*)str_SnapCollisionToConcaveEdgeThreshold, 0,
     0, (void*)11, (void*)0x940000, 0,
-    (void*)str_010d3154, 0, 0, (void*)1,
-    (void*)0x980000, 0, (void*)str_010d313c, 0,
+    (void*)str_EnableToiWeldRejection, 0, 0, (void*)1,
+    (void*)0x980000, 0, (void*)str_EnableDeprecatedWelding, 0,
     0, (void*)1, (void*)0x990000, 0,
-    (void*)str_010d3118, 0, 0, (void*)11,
-    (void*)0x9c0000, 0, (void*)str_010d30f4, 0,
+    (void*)str_IterativeLinearCastEarlyOutDistance, 0, 0, (void*)11,
+    (void*)0x9c0000, 0, (void*)str_IterativeLinearCastMaxIterations, 0,
     0, (void*)7, (void*)0xa00000, 0,
-    (void*)str_010d30c8, 0, 0, (void*)4,
-    (void*)0xa40000, 0, (void*)str_010d309c, 0,
+    (void*)str_deactivationNumInactiveFramesSelectF_010d30c8, 0, 0, (void*)4,
+    (void*)0xa40000, 0, (void*)str_deactivationNumInactiveFramesSelectF, 0,
     0, (void*)4, (void*)0xa50000, 0,
-    (void*)str_010d307c, 0, 0, (void*)4,
-    (void*)0xa60000, 0, (void*)str_010d3050, 0,
+    (void*)str_DeactivationIntegrateCounter, 0, 0, (void*)4,
+    (void*)0xa60000, 0, (void*)str_shouldActivateOnRigidBodyTransformCh, 0,
     0, (void*)1, (void*)0xa70000, 0,
-    (void*)str_010d3030, 0, 0, (void*)11,
-    (void*)0xa80000, 0, (void*)str_010d300c, 0,
+    (void*)str_DeactivationReferenceDistance, 0, 0, (void*)11,
+    (void*)0xa80000, 0, (void*)str_ToiCollisionResponseRotateNormal, 0,
     0, (void*)11, (void*)0xac0000, 0,
-    (void*)str_010d2ff0, 0, 0, (void*)7,
-    (void*)0xb00000, 0, (void*)str_010d2fd4, 0,
+    (void*)str_MaxSectorsPerCollideTask, 0, 0, (void*)7,
+    (void*)0xb00000, 0, (void*)str_ProcessToisMultithreaded, 0,
     0, (void*)1, (void*)0xb40000, 0,
-    (void*)str_010d2fb8, 0, 0, (void*)7,
-    (void*)0xb80000, 0, (void*)str_010d2f90, 0,
+    (void*)str_MaxEntriesPerToiCollideTask, 0, 0, (void*)7,
+    (void*)0xb80000, 0, (void*)str_maxNumToiCollisionPairsSinglethreade, 0,
     0, (void*)7, (void*)0xbc0000, 0,
-    (void*)str_010d2f64, 0, 0, (void*)11,
-    (void*)0xc00000, 0, (void*)str_010d2f40, 0,
+    (void*)str_numToisTillAllowedPenetrationSimplif, 0, 0, (void*)11,
+    (void*)0xc00000, 0, (void*)str_NumToisTillAllowedPenetrationToi, 0,
     0, (void*)11, (void*)0xc40000, 0,
-    (void*)str_010d2f18, 0, 0, (void*)11,
-    (void*)0xc80000, 0, (void*)str_010d2ef0, 0,
+    (void*)str_numToisTillAllowedPenetrationToiHigh, 0, 0, (void*)11,
+    (void*)0xc80000, 0, (void*)str_numToisTillAllowedPenetrationToiForc, 0,
     0, (void*)11, (void*)0xcc0000, 0,
-    (void*)str_010d2edc, 0, 0, (void*)1,
-    (void*)0xd00000, 0, (void*)str_010d2ecc, 0,
-    table_011b63cc[2], (void*)792, (void*)0xd10000, 0,
-    (void*)str_010d2eb4, 0, 0, (void*)1,
-    (void*)0xd20000, 0, (void*)str_010d2e9c, 0,
+    (void*)str_EnableDeactivation, 0, 0, (void*)1,
+    (void*)0xd00000, 0, (void*)str_SimulationType_010d2ecc, 0,
+    kDataBlock_011b63cc[2], (void*)792, (void*)0xd10000, 0,
+    (void*)str_EnableSimulationIslands, 0, 0, (void*)1,
+    (void*)0xd20000, 0, (void*)str_MinDesiredIslandSize, 0,
     0, (void*)8, (void*)0xd40000, 0,
-    (void*)str_010d2e7c, 0, 0, (void*)1,
-    (void*)0xd80000, 0, (void*)str_010d2e40, 0,
+    (void*)str_ProcessActionsInSingleThread, 0, 0, (void*)1,
+    (void*)0xd80000, 0, (void*)str_allowIntegrationOfIslandsWithoutCons, 0,
     0, (void*)1, (void*)0xd90000, 0,
-    (void*)str_010d2e2c, 0, 0, (void*)11,
-    (void*)0xdc0000, 0, (void*)str_010d2e14, 0,
+    (void*)str_FrameMarkerPsiSnap, 0, 0, (void*)11,
+    (void*)0xdc0000, 0, (void*)str_FireCollisionCallbacks, 0,
     0, (void*)1, (void*)0xe00000, 0,
-    (void*)str_0101142c, 0, (void*)str_0101142c, 0,
+    (void*)str_BadAllocation, 0, (void*)str_BadAllocation, 0,
     0, 0, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000}; // 0x011b63e8
-const void* table_011b6920[1] = {(void*)str_0101142c}; // 0x011b6920
-float DAT_011b6924 = 1.0f; // 0x011b6924
-const void* DAT_011b6928[22] = {
+const void* table_BadAllocation_011b6920[1] = {(void*)str_BadAllocation}; // 0x011b6920
+float g_fMaxDistanceRelaxRate = 1.0f; // 0x011b6924
+const void* g_fDistanceOffsetRelaxFactor[22] = {
     (void*)0x3d4ccccd, 0, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)str_0101142c, 0,
+    (void*)0x47800000, (void*)0x47800000, (void*)str_BadAllocation, 0,
     0, 0, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)str_0101142c, 0,
+    (void*)0x47800000, (void*)0x47800000, (void*)str_BadAllocation, 0,
     0, 0, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000}; // 0x011b6928
-unsigned char data_011b6a12[] = {128, 71}; // 0x011b6a12
-float data_011b6a14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6a14
-const void* table_011b6a4c[13] = {
-    (void*)4, 0, (void*)&DAT_01011584, (void*)str_010d38ec,
-    (void*)&DAT_01011584, 0, (void*)3, (void*)1,
-    (void*)str_010d38f8, (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)1,
-    (void*)&g_01269198_arg5}; // 0x011b6a4c
-const void* g_01269198_arg7[12] = {
-    (void*)str_010d3924, 0, 0, (void*)1,
-    (void*)0x140000, 0, (void*)str_010d3914, 0,
+unsigned char kDataBlock_011b6a12[] = {128, 71}; // 0x011b6a12
+float kDataBlock_011b6a14[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6a14
+const void* table_AttachTo_011b6a4c[13] = {
+    (void*)4, 0, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)str_AttachTo,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)3, (void*)1,
+    (void*)str_OtherBody, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1,
+    (void*)&hkpShapeCollectionClass_arg5}; // 0x011b6a4c
+const void* hkpShapeCollectionClass_arg7[12] = {
+    (void*)str_DisableWelding, 0, 0, (void*)1,
+    (void*)0x140000, 0, (void*)str_CollectionType, 0,
     0, (void*)1048, (void*)0x150000, 0}; // 0x011b6a80
-const void* table_011b6ab4[1] = {(void*)str_010d3b5c}; // 0x011b6ab4
-const void* table_011b6ab8[101] = {
-    (void*)0xffffffff, (void*)1, (void*)str_010d3b64, (void*)0x10001,
-    (void*)2, (void*)str_010d3b6c, (void*)0x10001, (void*)3,
-    (void*)str_010d3b74, (void*)0x10001, (void*)4, (void*)str_010d3b7c,
-    (void*)0x10001, (void*)5, (void*)str_010d3b84, (void*)0x20002,
-    (void*)6, (void*)str_010d3b8c, (void*)0x20002, (void*)7,
-    (void*)str_010d3b98, (void*)0x40004, (void*)8, (void*)str_010d3ba0,
-    (void*)0x40004, (void*)9, (void*)str_010d3bac, (void*)0x80008,
-    (void*)10, (void*)str_010d3bb4, (void*)0x80008, (void*)11,
-    (void*)str_010d3bc0, (void*)0x40004, (void*)12, (void*)str_010d3bc8,
-    (void*)0x100010, (void*)13, (void*)str_010d3bd4, (void*)0x100010,
-    (void*)14, (void*)str_010d3be4, (void*)0x100030, (void*)15,
-    (void*)str_010d3bf0, (void*)0x100030, (void*)16, (void*)str_010d3bfc,
-    (void*)0x100030, (void*)17, (void*)str_010d3c0c, (void*)0x100040,
-    (void*)18, (void*)str_010d3c18, (void*)0x100040, (void*)19,
-    (void*)str_010d3c24, (void*)0xffffffff, (void*)20, (void*)str_010d3c2c,
-    (void*)0x40004, (void*)21, (void*)str_010d3c38, (void*)0x40004,
-    (void*)22, (void*)str_010d3b10, (void*)0x4000c, (void*)23,
-    (void*)str_010d3c4c, (void*)0xffffffff, (void*)24, (void*)str_010d3c5c,
-    (void*)0xffffffff, (void*)25, (void*)str_010d3c64, (void*)0xffffffff,
-    (void*)26, (void*)str_010d3b00, (void*)0x40008, (void*)27,
-    (void*)str_010d3c70, (void*)0x4000c, (void*)28, (void*)str_010d3c84,
-    (void*)0x40008, (void*)29, (void*)&DAT_010d3a88, (void*)0x40004,
-    (void*)30, (void*)str_010d3c90, (void*)0x40004, (void*)31,
-    (void*)str_010d3c98, (void*)0xffffffff, (void*)32, (void*)str_010d3ca0,
-    (void*)0x20002, (void*)33, (void*)&DAT_010d3a7c, (void*)0x40004,
+const void* g_aClassMemberTypeTable[1] = {(void*)str_Void_010d3b5c}; // 0x011b6ab4
+const void* g_akMemberSubtypeInfoTable[101] = {
+    (void*)0xffffffff, (void*)1, (void*)str_HkBool, (void*)0x10001,
+    (void*)2, (void*)str_HkChar, (void*)0x10001, (void*)3,
+    (void*)str_HkInt8, (void*)0x10001, (void*)4, (void*)str_HkUint8,
+    (void*)0x10001, (void*)5, (void*)str_HkInt16, (void*)0x20002,
+    (void*)6, (void*)str_HkUint16, (void*)0x20002, (void*)7,
+    (void*)str_HkInt32, (void*)0x40004, (void*)8, (void*)str_HkUint32,
+    (void*)0x40004, (void*)9, (void*)str_HkInt64, (void*)0x80008,
+    (void*)10, (void*)str_HkUint64, (void*)0x80008, (void*)11,
+    (void*)str_HkReal, (void*)0x40004, (void*)12, (void*)str_HkVector4,
+    (void*)0x100010, (void*)13, (void*)str_HkQuaternion, (void*)0x100010,
+    (void*)14, (void*)str_HkMatrix3, (void*)0x100030, (void*)15,
+    (void*)str_HkRotation, (void*)0x100030, (void*)16, (void*)str_HkQsTransform,
+    (void*)0x100030, (void*)17, (void*)str_HkMatrix4, (void*)0x100040,
+    (void*)18, (void*)str_HkTransform, (void*)0x100040, (void*)19,
+    (void*)str_HkZero, (void*)0xffffffff, (void*)20, (void*)str_HkPointer,
+    (void*)0x40004, (void*)21, (void*)str_HkFunctionPointer, (void*)0x40004,
+    (void*)22, (void*)str_HkArray_010d3b10, (void*)0x4000c, (void*)23,
+    (void*)str_HkInplaceArray, (void*)0xffffffff, (void*)24, (void*)str_HkEnum,
+    (void*)0xffffffff, (void*)25, (void*)str_HkStruct, (void*)0xffffffff,
+    (void*)26, (void*)str_HkSimpleArray_010d3b00, (void*)0x40008, (void*)27,
+    (void*)str_HkHomogeneousArray, (void*)0x4000c, (void*)28, (void*)str_HkVariant,
+    (void*)0x40008, (void*)29, (void*)&str_Char, (void*)0x40004,
+    (void*)30, (void*)str_HkUlong, (void*)0x40004, (void*)31,
+    (void*)str_HkFlags, (void*)0xffffffff, (void*)32, (void*)str_HkHalf,
+    (void*)0x20002, (void*)33, (void*)&str_HkStringPtr, (void*)0x40004,
     (void*)34}; // 0x011b6ab8
-const void* table_011b6c4c[2] = {(void*)str_010d3ca8, (void*)0xffffffff}; // 0x011b6c4c
-const void* table_011b6ca0[4] = {
-    (void*)d_010d3ccc, (void*)FUN_00d87b90, 0, (void*)&DAT_012691f8}; // 0x011b6ca0
-const void* table_011b6d10[8] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* g_aClassMemberTypeTableEnd[2] = {(void*)str_HkTypeMax, (void*)0xffffffff}; // 0x011b6c4c
+const void* table_HkTraceStream_011b6ca0[4] = {
+    (void*)str_hkTraceStream, (void*)CreateD85660Object, 0, (void*)&g_Object_012691f8}; // 0x011b6ca0
+const void* table_BadAllocation_011b6d10[8] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b6d10
-unsigned char data_011b6d62[] = {128, 71}; // 0x011b6d62
-float data_011b6d64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6d64
-int DAT_011b6d70[4] = {0x4efffc00, 0x4efffc00, 0x4efffc00, 0x4efffc00}; // 0x011b6d70
-float data_011b6de0[8] = {1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b6de0
-unsigned char data_011b6e32[] = {128, 71}; // 0x011b6e32
-float data_011b6e34[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b6e34
-unsigned char data_011b6ed2[] = {128, 71}; // 0x011b6ed2
-float data_011b6ed4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6ed4
-unsigned char data_011b6f62[] = {128, 71}; // 0x011b6f62
-const void* table_011b6f64[7] = {
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&g_01269514_arg5,
-    (void*)&DAT_010d4234, (void*)&DAT_010d4248, 0}; // 0x011b6f64
-const void* g_01269514_arg7[64] = {
-    (void*)str_010d4110, 0, 0, (void*)8,
-    (void*)0x80000, 0, (void*)str_010cd6e4, (void*)&DAT_0126a430,
+unsigned char kDataBlock_011b6d62[] = {128, 71}; // 0x011b6d62
+float kDataBlock_011b6d64[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6d64
+int g_aabbQuantMax[4] = {0x4efffc00, 0x4efffc00, 0x4efffc00, 0x4efffc00}; // 0x011b6d70
+float kQuadDecodeUnitScale[8] = {1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 1.5259022e-05f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b6de0
+unsigned char kDataBlock_011b6e32[] = {128, 71}; // 0x011b6e32
+float kDataBlock_011b6e34[7] = {65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b6e34
+unsigned char kDataBlock_011b6ed2[] = {128, 71}; // 0x011b6ed2
+float kDataBlock_011b6ed4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b6ed4
+unsigned char kDataBlock_011b6f62[] = {128, 71}; // 0x011b6f62
+const void* kDataBlock_011b6f64[7] = {
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&hkpSimulationClass_arg5,
+    (void*)&table_ResetCollisionInformation_010d4234, (void*)&table_LastProcessingStep_010d4248, 0}; // 0x011b6f64
+const void* hkpSimulationClass_arg7[64] = {
+    (void*)str_DeterminismCheckFrameCounter, 0, 0, (void*)8,
+    (void*)0x80000, 0, (void*)str_World, (void*)&hkpWorldClass,
     0, (void*)6420, (void*)0xc0000, 0,
-    (void*)str_010d40fc, 0, 0, (void*)1048,
-    (void*)0x100000, 0, (void*)str_010d42a8, 0,
+    (void*)str_LastProcessingStep, 0, 0, (void*)1048,
+    (void*)0x100000, 0, (void*)str_CurrentTime, 0,
     0, (void*)11, (void*)0x140000, 0,
-    (void*)str_010d4298, 0, 0, (void*)11,
-    (void*)0x180000, 0, (void*)str_010d4284, 0,
+    (void*)str_CurrentPsiTime, 0, 0, (void*)11,
+    (void*)0x180000, 0, (void*)str_PhysicsDeltaTime, 0,
     0, (void*)11, (void*)0x1c0000, 0,
-    (void*)str_010d4270, 0, 0, (void*)11,
-    (void*)0x200000, 0, (void*)str_010d2e2c, 0,
+    (void*)str_SimulateUntilTime, 0, 0, (void*)11,
+    (void*)0x200000, 0, (void*)str_FrameMarkerPsiSnap, 0,
     0, (void*)11, (void*)0x240000, 0,
-    (void*)str_010d425c, 0, 0, (void*)8,
+    (void*)str_PreviousStepResult, 0, 0, (void*)8,
     (void*)0x280000, 0, 0, 0,
-    (void*)str_0101142c, 0, 0, 0,
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011b6f80
-const void* table_011b70c8[12] = {
-    (void*)g_0126958c_arg0, 0, (void*)FUN_00da0600, 0,
-    (void*)&DAT_011b70f8, (void*)8, (void*)g_012695bc_arg0, (void*)FUN_00da0640,
-    (void*)FUN_00da0620, 0, (void*)&DAT_011b7118, (void*)16}; // 0x011b70c8
-const void* table_011b7134[8] = {
-    (void*)&g_012695ec_arg5, (void*)&DAT_010d449c, (void*)g_012695ec_arg0, 0,
-    (void*)FUN_00da0650, 0, (void*)&DAT_011b7154, (void*)8}; // 0x011b7134
-const void* table_011b7178[6] = {
-    (void*)g_0126961c_arg0, (void*)FUN_00da0680, (void*)FUN_00da06d0, 0,
-    (void*)&DAT_011b7190, (void*)92}; // 0x011b7178
-const void* table_011b7218[8] = {
-    (void*)&g_0126979c_arg5, (void*)g_0126979c_arg0, (void*)FUN_00da0980, (void*)FUN_00da0960,
-    0, (void*)&DAT_011b7280, (void*)12, 0}; // 0x011b7218
-const void* g_0126979c_arg7[18] = {
-    (void*)str_010d46b8, 0, 0, (void*)792,
-    0, 0, (void*)str_010cfe1c, 0,
+const void* table_HkpPropertyValue_011b70c8[12] = {
+    (void*)hkpPropertyValueClass_arg0, 0, (void*)CleanupLoadedPropertyValue, 0,
+    (void*)&RTTI_hkpPropertyValue, (void*)8, (void*)hkpPropertyClass_arg0, (void*)FinishLoadedProperty,
+    (void*)CleanupLoadedProperty, 0, (void*)&RTTI_hkpProperty, (void*)16}; // 0x011b70c8
+const void* table_HkMultiThreadCheck_011b7134[8] = {
+    (void*)&hkMultiThreadCheckClass_arg5, (void*)&table_ReadMode_010d449c, (void*)hkMultiThreadCheckClass_arg0, 0,
+    (void*)CleanupLoadedMultiThreadCheck, 0, (void*)&RTTI_hkMultiThreadCheck, (void*)8}; // 0x011b7134
+const void* table_HkpLinkedCollidable_011b7178[6] = {
+    (void*)hkpLinkedCollidableClass_arg0, (void*)finishLoadedObjecthkpLinkedCollidable, (void*)cleanupLoadedObjecthkpLinkedCollidable, 0,
+    (void*)&RTTI_hkpLinkedCollidable, (void*)92}; // 0x011b7178
+const void* table_HkpMaterial_011b7218[8] = {
+    (void*)&hkpMaterialClass_arg5, (void*)hkpMaterialClass_arg0, (void*)FinishLoadedMaterial, (void*)CleanupLoadedMaterial,
+    0, (void*)&RTTI_hkpMaterial, (void*)12, 0}; // 0x011b7218
+const void* hkpMaterialClass_arg7[18] = {
+    (void*)str_ResponseType, 0, 0, (void*)792,
+    0, 0, (void*)str_Friction, 0,
     0, (void*)11, (void*)0x40000, 0,
-    (void*)str_010cfe28, 0, 0, (void*)11,
+    (void*)str_Restitution, 0, 0, (void*)11,
     (void*)0x80000, 0}; // 0x011b7238
-const void* table_011b72a0[72] = {
-    (void*)&g_0126982c_arg5, (void*)&g_0126985c_arg5, (void*)&g_0126988c_arg5, (void*)&g_012698bc_arg5,
-    (void*)&g_012698ec_arg5, (void*)&g_0126994c_arg5, (void*)g_012697cc_arg0, 0,
-    (void*)FUN_00da0990, 0, (void*)&DAT_011b7528, (void*)16,
-    (void*)g_012697fc_arg0, 0, (void*)FUN_00da09b0, 0,
-    (void*)&DAT_011b754c, (void*)16, (void*)g_0126982c_arg0, 0,
-    (void*)FUN_00da09d0, 0, (void*)&DAT_011b7570, (void*)20,
-    (void*)g_0126985c_arg0, 0, (void*)FUN_00da09f0, 0,
-    (void*)&DAT_011b758c, (void*)12, (void*)g_0126988c_arg0, 0,
-    (void*)FUN_00da0a10, 0, (void*)&DAT_011b75ac, (void*)1,
-    (void*)g_012698bc_arg0, 0, (void*)FUN_00da0a30, 0,
-    (void*)&DAT_011b75d8, (void*)1, (void*)g_012698ec_arg0, 0,
-    (void*)FUN_00da0a50, 0, (void*)&DAT_011b75f8, (void*)1,
-    (void*)g_0126991c_arg0, 0, (void*)FUN_00da0a70, 0,
-    (void*)&DAT_011b761c, (void*)4, (void*)g_0126994c_arg0, 0,
-    (void*)FUN_00da0a90, 0, (void*)&DAT_011b7644, (void*)1,
-    (void*)g_0126997c_arg0, 0, (void*)FUN_00da0ab0, 0,
-    (void*)&DAT_011b7668, (void*)4, (void*)g_012699ac_arg0, 0,
-    (void*)FUN_00da0ad0, 0, (void*)&DAT_011b7690, (void*)4}; // 0x011b72a0
-const void* g_0126982c_arg7[48] = {
-    (void*)&DAT_0106fc9c, 0, 0, (void*)1,
-    0, 0, (void*)str_010d4848, 0,
+const void* table_Pointers_011b72a0[72] = {
+    (void*)&hkUiAttributeClass_arg5, (void*)&hkGizmoAttributeClass_arg5, (void*)&hkModelerNodeTypeAttributeClass_arg5, (void*)&hkLinkAttributeClass_arg5,
+    (void*)&hkSemanticsAttributeClass_arg5, (void*)&hkArrayTypeAttributeClass_arg5, (void*)hkRangeRealAttributeClass_arg0, 0,
+    (void*)CleanupLoadedRangeRealAttribute, 0, (void*)&RTTI_hkRangeRealAttribute, (void*)16,
+    (void*)hkRangeInt32AttributeClass_arg0, 0, (void*)CleanupLoadedRangeInt32Attribute, 0,
+    (void*)&RTTI_hkRangeInt32Attribute, (void*)16, (void*)hkUiAttributeClass_arg0, 0,
+    (void*)CleanupLoadedUiAttribute, 0, (void*)&RTTI_hkUiAttribute, (void*)20,
+    (void*)hkGizmoAttributeClass_arg0, 0, (void*)CleanupLoadedGizmoAttribute, 0,
+    (void*)&RTTI_hkGizmoAttribute, (void*)12, (void*)hkModelerNodeTypeAttributeClass_arg0, 0,
+    (void*)CleanupLoadedModelerNodeTypeAttribute, 0, (void*)&RTTI_hkModelerNodeTypeAttribute, (void*)1,
+    (void*)hkLinkAttributeClass_arg0, 0, (void*)CleanupLoadedLinkAttribute, 0,
+    (void*)&RTTI_hkLinkAttribute, (void*)1, (void*)hkSemanticsAttributeClass_arg0, 0,
+    (void*)CleanupLoadedSemanticsAttribute, 0, (void*)&RTTI_hkSemanticsAttribute, (void*)1,
+    (void*)hkDescriptionAttributeClass_arg0, 0, (void*)CleanupLoadedDescriptionAttribute, 0,
+    (void*)&RTTI_hkDescriptionAttribute, (void*)4, (void*)hkArrayTypeAttributeClass_arg0, 0,
+    (void*)CleanupLoadedArrayTypeAttribute, 0, (void*)&RTTI_hkArrayTypeAttribute, (void*)1,
+    (void*)hkDataObjectTypeAttributeClass_arg0, 0, (void*)CleanupLoadedDataObjectTypeAttribute, 0,
+    (void*)&RTTI_hkDataObjectTypeAttribute, (void*)4, (void*)hkDocumentationAttributeClass_arg0, 0,
+    (void*)CleanupLoadedDocumentationAttribute, 0, (void*)&RTTI_hkDocumentationAttribute, (void*)4}; // 0x011b72a0
+const void* hkUiAttributeClass_arg7[48] = {
+    (void*)&str_Visible, 0, 0, (void*)1,
+    0, 0, (void*)str_HideInModeler, 0,
     0, (void*)792, (void*)0x10000, 0,
-    (void*)str_010d4824, 0, 0, (void*)29,
-    (void*)0x40000, 0, (void*)str_010d454c, 0,
+    (void*)str_Label, 0, 0, (void*)29,
+    (void*)0x40000, 0, (void*)str_Group, 0,
     0, (void*)29, (void*)0x80000, 0,
-    (void*)str_010d4b14, 0, 0, (void*)29,
-    (void*)0xc0000, 0, (void*)str_010d4b08, 0,
+    (void*)str_HideBaseClassMembers, 0, 0, (void*)29,
+    (void*)0xc0000, 0, (void*)str_EndGroup, 0,
     0, (void*)1, (void*)0x100000, 0,
-    (void*)str_010d4afc, 0, 0, (void*)1,
-    (void*)0x110000, 0, (void*)str_010d4af0, 0,
+    (void*)str_EndGroup2, 0, 0, (void*)1,
+    (void*)0x110000, 0, (void*)str_Advanced, 0,
     0, (void*)1, (void*)0x120000, 0}; // 0x011b73c0
-const void* g_0126985c_arg7[18] = {
-    (void*)&DAT_0106fc9c, 0, 0, (void*)1,
-    0, 0, (void*)str_010d4824, 0,
+const void* hkGizmoAttributeClass_arg7[18] = {
+    (void*)&str_Visible, 0, 0, (void*)1,
+    0, 0, (void*)str_Label, 0,
     0, (void*)29, (void*)0x40000, 0,
-    (void*)str_010cdfb8, 0, 0, (void*)792,
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
     (void*)0x80000, 0}; // 0x011b7480
-const void* g_0126988c_arg7[6] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
+const void* hkModelerNodeTypeAttributeClass_arg7[6] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
     0, 0}; // 0x011b74c8
-const void* g_012698bc_arg7[6] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
+const void* hkLinkAttributeClass_arg7[6] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
     0, 0}; // 0x011b74e0
-const void* g_012698ec_arg7[6] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
+const void* hkSemanticsAttributeClass_arg7[6] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
     0, 0}; // 0x011b74f8
-const void* g_0126994c_arg7[6] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
+const void* hkArrayTypeAttributeClass_arg7[6] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
     0, 0}; // 0x011b7510
-unsigned char data_011b76c2[] = {128, 71}; // 0x011b76c2
-float data_011b76c4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b76c4
-const void* table_011b76d0[5] = {
-    (void*)str_010d4c54, (void*)str_010d4fcc, 0, 0,
-    (void*)&DAT_01269a84}; // 0x011b76d0
-unsigned char data_011b7752[] = {128, 71}; // 0x011b7752
-float data_011b7754[39] = {
+unsigned char kDataBlock_011b76c2[] = {128, 71}; // 0x011b76c2
+float table_DbghelpDll_011b76c4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b76c4
+const void* g_pStackTracerModuleName[5] = {
+    (void*)str_DbghelpDll, (void*)str_HkStackTracer, 0, 0,
+    (void*)&g_pStackTracer}; // 0x011b76d0
+unsigned char kDataBlock_011b7752[] = {128, 71}; // 0x011b7752
+float kDataBlock_011b7754[39] = {
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b7754
-const void* table_011b7814[17] = {
-    (void*)str_010d53b0, (void*)FUN_00db7960, 0, (void*)&DAT_01269b10,
-    (void*)str_010d53c8, (void*)FUN_00db79c0, 0, (void*)&DAT_01269b14,
-    (void*)str_010d53e4, (void*)FUN_00db7a20, 0, (void*)&DAT_01269b18,
-    (void*)str_0101142c, (void*)0x3fc90fdb, (void*)0x40c90fdb, (void*)0x40dff8d6,
+const void* table_HkVtableClassRegistry_011b7814[17] = {
+    (void*)str_HkVtableClassRegistry, (void*)CreateAudioResult, 0, (void*)&g_pVtableClassRegistry,
+    (void*)str_HkDefaultClassNameRegistry, (void*)hkDefaultClassNameRegistrycreate, 0, (void*)&g_pClassNameRegistry,
+    (void*)str_HkTypeInfoRegistry, (void*)CreateThing, 0, (void*)&g_pTypeInfoRegistry,
+    (void*)str_BadAllocation, (void*)0x3fc90fdb, (void*)0x40c90fdb, (void*)0x40dff8d6,
     (void*)0xc2c43334}; // 0x011b7814
-const void* table_011b78dc[4] = {
-    (void*)str_010d6244, (void*)FUN_00dba1e0, 0, (void*)&DAT_01269b70}; // 0x011b78dc
-const void* table_011b7948[4] = {
-    (void*)str_010d62d8, (void*)FUN_00dba610, 0, (void*)&DAT_01269b74}; // 0x011b7948
-const void* table_011b7958[1] = {(void*)&DAT_010cda84}; // 0x011b7958
-const void* DAT_011b7a7c[1] = {(void*)str_010d65a8}; // 0x011b7a7c
-const void* table_011b7ae8[1] = {(void*)str_010d661c}; // 0x011b7ae8
-const void* DAT_011b7aec[1] = {(void*)str_010d6610}; // 0x011b7aec
-unsigned char DAT_011b7b88[] = {4}; // 0x011b7b88
-unsigned char DAT_011b7b89[] = {0, 0, 1}; // 0x011b7b89
-const void* table_011b7b8c[11] = {
-    (void*)str_010d3b5c, (void*)str_010d6cdc, (void*)&data_01044c84, (void*)str_010d6cd4,
-    (void*)str_010d6ccc, (void*)str_010d6cc4, (void*)str_010d6cbc, (void*)str_010d6cb4,
-    (void*)str_010d6cac, (void*)str_010d6ca4, (void*)str_010d6c9c}; // 0x011b7b8c
-const void* DAT_011b7bfc[1] = {(void*)&DAT_010cda84}; // 0x011b7bfc
-const void* table_011b7c00[3] = {(void*)&DAT_010d6da0, (void*)0x1000c, 0}; // 0x011b7c00
-const void* table_011b7f6c[6] = {
-    (void*)g_01269bb4_arg0, (void*)FUN_00dccae0, (void*)FUN_00dccb10, 0,
-    (void*)&DAT_011b7f84, (void*)8}; // 0x011b7f6c
-const void* table_011b7fa8[6] = {
-    (void*)g_01269be4_arg0, 0, (void*)FUN_00dccb20, 0,
-    (void*)&DAT_011b7fc0, (void*)4}; // 0x011b7fa8
-const void* table_011b7fe0[9] = {
-    (void*)&g_01269c14_arg5, (void*)&DAT_010d76e8, (void*)&DAT_010d76fc, (void*)g_01269c14_arg0,
-    0, (void*)FUN_00dccb40, 0, (void*)&DAT_011b8004,
+const void* table_HkVersionPatchManager_011b78dc[4] = {
+    (void*)str_HkVersionPatchManager, (void*)CreateDBA1E0Object, 0, (void*)&g_pVersionPatchManager}; // 0x011b78dc
+const void* table_HkSerializeDeprecated_011b7948[4] = {
+    (void*)str_HkSerializeDeprecated, (void*)hkLogger_nullLogger, 0, (void*)&g_pSerializeLoader}; // 0x011b7948
+const void* table_HkDataObjectType_011b7958[1] = {(void*)&str_HkDataObjectType}; // 0x011b7958
+const void* g_pClassNamesSectionTag[1] = {(void*)str_Classnames}; // 0x011b7a7c
+const void* g_pDataSectionTag[1] = {(void*)str_Data_010d661c}; // 0x011b7ae8
+const void* g_pTypesSectionTag[1] = {(void*)str_Types}; // 0x011b7aec
+unsigned char g_kHostLayoutRules[] = {4}; // 0x011b7b88
+unsigned char g_bHostLittleEndian[] = {0, 0, 1}; // 0x011b7b89
+const void* table_Void_011b7b8c[11] = {
+    (void*)str_Void_010d3b5c, (void*)str_Byte, (void*)&kDataBlock_01044c84, (void*)str_Real,
+    (void*)str_Vec4, (void*)str_Vec8, (void*)str_Vec12, (void*)str_Vec16,
+    (void*)str_Object, (void*)str_Struct_010d6ca4, (void*)str_Cstring}; // 0x011b7b8c
+const void* table_HkDataObjectType_011b7bfc[1] = {(void*)&str_HkDataObjectType}; // 0x011b7bfc
+const void* g_kDefaultDCB990[3] = {(void*)&InternedStringRefCounted_vtable, (void*)0x1000c, 0}; // 0x011b7c00
+const void* table_HkpNamedMeshMaterial_011b7f6c[6] = {
+    (void*)hkpNamedMeshMaterialClass_arg0, (void*)ForwardToEmbeddedMember, (void*)DestroyEmbeddedLock, 0,
+    (void*)&RTTI_hkpNamedMeshMaterial, (void*)8}; // 0x011b7f6c
+const void* table_HkpMeshMaterial_011b7fa8[6] = {
+    (void*)hkpMeshMaterialClass_arg0, 0, (void*)CleanupLoadedMeshMaterial, 0,
+    (void*)&RTTI_hkpMeshMaterial, (void*)4}; // 0x011b7fa8
+const void* table_HkpWeldingUtility_011b7fe0[9] = {
+    (void*)&hkpWeldingUtilityClass_arg5, (void*)&table_SectorType_010d76e8, (void*)&table_NumAngles_010d76fc, (void*)hkpWeldingUtilityClass_arg0,
+    0, (void*)CleanupLoadedWeldingUtility, 0, (void*)&RTTI_hkpWeldingUtility,
     (void*)1}; // 0x011b7fe0
-const void* table_011b8024[1] = {(void*)str_0101142c}; // 0x011b8024
-const void* table_011b80ec[21] = {
-    (void*)str_0101142c, (void*)str_0101142c, 0, 0,
+const void* table_BadAllocation_011b8024[1] = {(void*)str_BadAllocation}; // 0x011b8024
+const void* table_BadAllocation_011b80ec[21] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)str_0101142c, 0, 0,
-    0, (void*)str_0101142c, 0, 0,
+    (void*)0x47800000, (void*)str_BadAllocation, 0, 0,
+    0, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000}; // 0x011b80ec
-const void* table_011b81a0[10] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* table_BadAllocation_011b81a0[10] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_0101142c, (void*)&g_01269c8c_arg5}; // 0x011b81a0
-const void* g_01269c8c_arg7[6] = {
-    (void*)str_010d7a50, 0, 0, (void*)1048,
+    (void*)str_BadAllocation, (void*)&hkpBvTreeShapeClass_arg5}; // 0x011b81a0
+const void* hkpBvTreeShapeClass_arg7[6] = {
+    (void*)str_BvTreeType, 0, 0, (void*)1048,
     (void*)0x100000, 0}; // 0x011b81c8
-const void* table_011b8330[4] = {
-    (void*)str_010d7c6c, (void*)FUN_00dd8fa0, 0, (void*)&DAT_01269cc0}; // 0x011b8330
-const void* table_011b83ac[4] = {
-    (void*)str_010d7c9c, (void*)FUN_00dd9550, 0, (void*)&DAT_01269cd0}; // 0x011b83ac
-const void* table_011b84cc[1] = {(void*)str_0101142c}; // 0x011b84cc
-const void* table_011b8500[12] = {
-    (void*)str_0101142c, 0, 0, 0,
+const void* table_HkSystemClock_011b8330[4] = {
+    (void*)str_HkSystemClock, (void*)S__Vtable, 0, (void*)&g_pStopwatchTimeSource}; // 0x011b8330
+const void* table_HkProcessFactory_011b83ac[4] = {
+    (void*)str_HkProcessFactory, (void*)hkProcessFactorycreate, 0, (void*)&hkProcessFactory_registerProcess_01269cd0}; // 0x011b83ac
+const void* table_BadAllocation_011b84cc[1] = {(void*)str_BadAllocation}; // 0x011b84cc
+const void* table_BadAllocation_011b8500[12] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_010d80b0, (void*)FUN_00ddfcd0, 0, (void*)&DAT_01269ce0}; // 0x011b8500
-const void* table_011b8620[20] = {
-    (void*)str_0101142c, 0, 0, 0,
+    (void*)str_HkpUserShapeDisplayBuilder, (void*)hkpUserShapeDisplayBuildercreate, 0, (void*)&g_pUserShapeBuilders}; // 0x011b8500
+const void* table_BadAllocation_011b8620[20] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_0101142c, 0, 0, 0,
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_010d8230, (void*)FUN_00de43e0, 0, (void*)&DAT_01269ce4}; // 0x011b8620
-const void* table_011b8700[1] = {(void*)str_0101142c}; // 0x011b8700
-unsigned char data_011b8752[] = {128, 71}; // 0x011b8752
-float data_011b8754[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b8754
-const void* table_011b877c[68] = {
-    (void*)str_0101142c, (void*)str_0101142c, 0, 0,
-    0, (void*)str_0101142c, 0, 0,
+    (void*)str_HkpUserConvexRadiusBuilder, (void*)CreateShape, 0, (void*)&g_pConvexRadiusShapeBuilders}; // 0x011b8620
+const void* table_BadAllocation_011b8700[1] = {(void*)str_BadAllocation}; // 0x011b8700
+unsigned char kDataBlock_011b8752[] = {128, 71}; // 0x011b8752
+float kDataBlock_011b8754[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b8754
+const void* table_BadAllocation_011b877c[68] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, 0, 0,
+    0, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)str_0101142c, 0, 0,
+    (void*)0x47800000, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)str_0101142c, 0, 0,
-    0, (void*)str_0101142c, 0, 0,
+    (void*)0x47800000, (void*)str_BadAllocation, 0, 0,
+    0, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    0, (void*)&g_01269ce8_arg5, (void*)&DAT_010d8d34, (void*)&g_0126a018_arg5,
-    (void*)g_01269ce8_arg0, (void*)FUN_00de8540, (void*)FUN_00de8140, 0,
-    (void*)&DAT_011b8c00, (void*)2, (void*)g_01269d18_arg0, (void*)FUN_00de8550,
-    (void*)FUN_00de8160, 0, (void*)&DAT_011b8c20, (void*)12,
-    (void*)g_01269d48_arg0, (void*)FUN_00de8570, (void*)FUN_00de8180, 0,
-    (void*)&DAT_011b8c48, (void*)12, (void*)g_01269d78_arg0, (void*)FUN_00de81a0,
-    (void*)FUN_00de81c0, 0, (void*)&DAT_011b8c68, (void*)48}; // 0x011b877c
-const void* g_01269da8_arg9[167] = {
+    (void*)0x47800000, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    0, (void*)&hkpConstraintAtomClass_arg5, (void*)&table_CallbackRequest_010d8d34, (void*)&hkpConeLimitConstraintAtomClass_arg5,
+    (void*)hkpConstraintAtomClass_arg0, (void*)FinishLoadedConstraintAtom, (void*)CleanupLoadedConstraintAtom, 0,
+    (void*)&RTTI_hkpConstraintAtom, (void*)2, (void*)hkpBridgeConstraintAtomClass_arg0, (void*)InitBridgeAtomIfBothSet,
+    (void*)CleanupLoadedBridgeConstraintAtom, 0, (void*)&RTTI_hkpBridgeConstraintAtom, (void*)12,
+    (void*)hkpBridgeAtomsClass_arg0, (void*)InitBridgeAtomIfRequested, (void*)CleanupLoadedBridgeAtoms, 0,
+    (void*)&RTTI_hkpBridgeAtoms, (void*)12, (void*)hkpSimpleContactConstraintAtomClass_arg0, (void*)ConstructSimpleContactAtomIfPresent,
+    (void*)CleanupLoadedSimpleContactAtom, 0, (void*)&RTTI_hkpSimpleContactConstraintAtom, (void*)48}; // 0x011b877c
+const void* hkpBallSocketConstraintAtomClass_arg9[167] = {
     (void*)0xffffffff, (void*)12, (void*)16, 0,
-    0, (void*)g_01269da8_arg0, (void*)FUN_00de8590, (void*)FUN_00de81e0,
-    0, (void*)&DAT_011b8c98, (void*)8, (void*)g_01269dd8_arg0,
-    (void*)FUN_00de85a0, (void*)FUN_00de8200, 0, (void*)&DAT_011b8cc4,
-    (void*)8, (void*)g_01269e08_arg0, (void*)FUN_00de8730, (void*)FUN_00de8220,
-    0, (void*)&DAT_011b8cf0, (void*)144, (void*)g_01269e38_arg0,
-    (void*)FUN_00de85b0, (void*)FUN_00de8240, 0, (void*)&DAT_011b8d24,
-    (void*)48, (void*)g_01269e68_arg0, (void*)FUN_00de85c0, (void*)FUN_00de8260,
-    0, (void*)&DAT_011b8d58, (void*)112, (void*)g_01269e98_arg0,
-    (void*)FUN_00de85d0, (void*)FUN_00de8280, 0, (void*)&DAT_011b8d8c,
-    (void*)4, (void*)g_01269ec8_arg0, (void*)FUN_00de85e0, (void*)FUN_00de82a0,
-    0, (void*)&DAT_011b8dbc, (void*)4, (void*)g_01269ef8_arg0,
-    (void*)FUN_00de85f0, (void*)FUN_00de82c0, 0, (void*)&DAT_011b8de0,
-    (void*)12, (void*)g_01269f28_arg0, (void*)FUN_00de8600, (void*)FUN_00de82e0,
-    0, (void*)&DAT_011b8e08, (void*)12, (void*)g_01269f58_arg0,
-    (void*)FUN_00de8610, (void*)FUN_00de8300, 0, (void*)&DAT_011b8e30,
-    (void*)4, (void*)g_01269f88_arg0, (void*)FUN_00de8620, (void*)FUN_00de8320,
-    0, (void*)&DAT_011b8e58, (void*)4, (void*)g_01269fb8_arg0,
-    (void*)FUN_00de8630, (void*)FUN_00de8340, 0, (void*)&DAT_011b8e7c,
-    (void*)16, (void*)g_01269fe8_arg0, (void*)FUN_00de8640, (void*)FUN_00de8360,
-    0, (void*)&DAT_011b8ea4, (void*)20, (void*)g_0126a018_arg0,
-    (void*)FUN_00de8650, (void*)FUN_00de8380, 0, (void*)&DAT_011b8ed0,
-    (void*)20, (void*)g_0126a048_arg0, (void*)FUN_00de8660, (void*)FUN_00de83a0,
-    0, (void*)&DAT_011b8efc, (void*)12, (void*)g_0126a078_arg0,
-    (void*)FUN_00de8670, (void*)FUN_00de83c0, 0, (void*)&DAT_011b8f28,
-    (void*)20, (void*)g_0126a0a8_arg0, (void*)FUN_00de8680, (void*)FUN_00de83e0,
-    0, (void*)&DAT_011b8f50, (void*)80, (void*)g_0126a0d8_arg0,
-    (void*)FUN_00de8690, (void*)FUN_00de8400, 0, (void*)&DAT_011b8f7c,
-    (void*)8, (void*)g_0126a108_arg0, (void*)FUN_00de86a0, (void*)FUN_00de8420,
-    0, (void*)&DAT_011b8fa8, (void*)16, (void*)g_0126a138_arg0,
-    (void*)FUN_00de86b0, (void*)FUN_00de8440, 0, (void*)&DAT_011b8fd0,
-    (void*)64, (void*)g_0126a168_arg0, (void*)FUN_00de86c0, (void*)FUN_00de8460,
-    0, (void*)&DAT_011b8ff8, (void*)32, (void*)g_0126a198_arg0,
-    (void*)FUN_00de86d0, (void*)FUN_00de8480, 0, (void*)&DAT_011b9020,
-    (void*)48, (void*)g_0126a1c8_arg0, (void*)FUN_00de86e0, (void*)FUN_00de84a0,
-    0, (void*)&DAT_011b9054, (void*)64, (void*)g_0126a1f8_arg0,
-    (void*)FUN_00de86f0, (void*)FUN_00de84c0, 0, (void*)&DAT_011b9088,
-    (void*)64, (void*)g_0126a228_arg0, (void*)FUN_00de8700, (void*)FUN_00de84e0,
-    0, (void*)&DAT_011b90c4, (void*)32, (void*)g_0126a258_arg0,
-    (void*)FUN_00de8710, (void*)FUN_00de8500, 0, (void*)&DAT_011b90fc,
-    (void*)48, (void*)g_0126a288_arg0, (void*)FUN_00de8720, (void*)FUN_00de8520,
-    0, (void*)&DAT_011b9134, (void*)32}; // 0x011b888c
-const void* g_01269ce8_arg7[6] = {
-    (void*)str_010cdfb8, 0, 0, (void*)1560,
+    0, (void*)hkpBallSocketConstraintAtomClass_arg0, (void*)FinishLoadedBallSocketAtom, (void*)CleanupLoadedBallSocketAtom,
+    0, (void*)&RTTI_hkpBallSocketConstraintAtom, (void*)8, (void*)hkpStiffSpringConstraintAtomClass_arg0,
+    (void*)FinishLoadedStiffSpringAtom, (void*)CleanupLoadedStiffSpringAtom, 0, (void*)&RTTI_hkpStiffSpringConstraintAtom,
+    (void*)8, (void*)hkpSetLocalTransformsConstraintAtomClass_arg0, (void*)FinishLoadedSetLocalTransformsAtom, (void*)CleanupLoadedSetLocalTransformsAtom,
+    0, (void*)&RTTI_hkpSetLocalTransformsConstraintAtom, (void*)144, (void*)hkpSetLocalTranslationsConstraintAtomClass_arg0,
+    (void*)FinishLoadedSetLocalTranslationsAtom, (void*)CleanupLoadedSetLocalTranslationsAtom, 0, (void*)&RTTI_hkpSetLocalTranslationsConstraintAtom,
+    (void*)48, (void*)hkpSetLocalRotationsConstraintAtomClass_arg0, (void*)FinishLoadedSetLocalRotationsAtom, (void*)CleanupLoadedSetLocalRotationsAtom,
+    0, (void*)&RTTI_hkpSetLocalRotationsConstraintAtom, (void*)112, (void*)hkpOverwritePivotConstraintAtomClass_arg0,
+    (void*)FinishLoadedOverwritePivotAtom, (void*)CleanupLoadedOverwritePivotAtom, 0, (void*)&RTTI_hkpOverwritePivotConstraintAtom,
+    (void*)4, (void*)hkpLinConstraintAtomClass_arg0, (void*)FinishLoadedLinAtom, (void*)CleanupLoadedLinAtom,
+    0, (void*)&RTTI_hkpLinConstraintAtom, (void*)4, (void*)hkpLinSoftConstraintAtomClass_arg0,
+    (void*)FinishLoadedLinSoftAtom, (void*)CleanupLoadedLinSoftAtom, 0, (void*)&RTTI_hkpLinSoftConstraintAtom,
+    (void*)12, (void*)hkpLinLimitConstraintAtomClass_arg0, (void*)FinishLoadedLinLimitAtom, (void*)CleanupLoadedLinLimitAtom,
+    0, (void*)&RTTI_hkpLinLimitConstraintAtom, (void*)12, (void*)hkp2dAngConstraintAtomClass_arg0,
+    (void*)FinishLoadedAng2dAtom, (void*)CleanupLoaded2dAngAtom, 0, (void*)&RTTI_hkp2dAngConstraintAtom,
+    (void*)4, (void*)hkpAngConstraintAtomClass_arg0, (void*)FinishLoadedAngAtom, (void*)CleanupLoadedAngAtom,
+    0, (void*)&RTTI_hkpAngConstraintAtom, (void*)4, (void*)hkpAngLimitConstraintAtomClass_arg0,
+    (void*)FinishLoadedAngLimitAtom, (void*)CleanupLoadedAngLimitAtom, 0, (void*)&RTTI_hkpAngLimitConstraintAtom,
+    (void*)16, (void*)hkpTwistLimitConstraintAtomClass_arg0, (void*)FinishLoadedTwistLimitAtom, (void*)CleanupLoadedTwistLimitAtom,
+    0, (void*)&RTTI_hkpTwistLimitConstraintAtom, (void*)20, (void*)hkpConeLimitConstraintAtomClass_arg0,
+    (void*)FinishLoadedConeLimitAtom, (void*)CleanupLoadedConeLimitAtom, 0, (void*)&RTTI_hkpConeLimitConstraintAtom,
+    (void*)20, (void*)hkpAngFrictionConstraintAtomClass_arg0, (void*)FinishLoadedAngFrictionAtom, (void*)CleanupLoadedAngFrictionAtom,
+    0, (void*)&RTTI_hkpAngFrictionConstraintAtom, (void*)12, (void*)hkpAngMotorConstraintAtomClass_arg0,
+    (void*)FinishLoadedAngMotorAtom, (void*)CleanupLoadedAngMotorAtom, 0, (void*)&RTTI_hkpAngMotorConstraintAtom,
+    (void*)20, (void*)hkpRagdollMotorConstraintAtomClass_arg0, (void*)FinishLoadedRagdollMotorAtom, (void*)CleanupLoadedRagdollMotorAtom,
+    0, (void*)&RTTI_hkpRagdollMotorConstraintAtom, (void*)80, (void*)hkpLinFrictionConstraintAtomClass_arg0,
+    (void*)FinishLoadedLinFrictionAtom, (void*)CleanupLoadedLinFrictionAtom, 0, (void*)&RTTI_hkpLinFrictionConstraintAtom,
+    (void*)8, (void*)hkpLinMotorConstraintAtomClass_arg0, (void*)FinishLoadedLinMotorAtom, (void*)CleanupLoadedLinMotorAtom,
+    0, (void*)&RTTI_hkpLinMotorConstraintAtom, (void*)16, (void*)hkpPulleyConstraintAtomClass_arg0,
+    (void*)FinishLoadedPulleyAtom, (void*)CleanupLoadedPulleyAtom, 0, (void*)&RTTI_hkpPulleyConstraintAtom,
+    (void*)64, (void*)hkpModifierConstraintAtomClass_arg0, (void*)FinishLoadedModifierAtom, (void*)CleanupLoadedModifierAtom,
+    0, (void*)&RTTI_hkpModifierConstraintAtom, (void*)32, (void*)hkpSoftContactModifierConstraintAtomClass_arg0,
+    (void*)FinishLoadedSoftContactAtom, (void*)CleanupLoadedSoftContactAtom, 0, (void*)&RTTI_hkpSoftContactModifierConstraintAtom,
+    (void*)48, (void*)hkpMassChangerModifierConstraintAtomClass_arg0, (void*)FinishLoadedMassChangerAtom, (void*)CleanupLoadedMassChangerAtom,
+    0, (void*)&RTTI_hkpMassChangerModifierConstraintAtom, (void*)64, (void*)hkpCenterOfMassChangerModifierConstraintAtomClass_arg0,
+    (void*)FinishLoadedCenterOfMassAtom, (void*)CleanupLoadedCenterOfMassAtom, 0, (void*)&RTTI_hkpCenterOfMassChangerModifierConstraintAtom,
+    (void*)64, (void*)hkpViscousSurfaceModifierConstraintAtomClass_arg0, (void*)FinishLoadedViscousSurfaceAtom, (void*)CleanupLoadedViscousSurfaceAtom,
+    0, (void*)&RTTI_hkpViscousSurfaceModifierConstraintAtom, (void*)32, (void*)hkpMovingSurfaceModifierConstraintAtomClass_arg0,
+    (void*)FinishLoadedMovingSurfaceAtom, (void*)CleanupLoadedMovingSurfaceAtom, 0, (void*)&RTTI_hkpMovingSurfaceModifierConstraintAtom,
+    (void*)48, (void*)hkpIgnoreModifierConstraintAtomClass_arg0, (void*)FinishLoadedIgnoreModifierAtom, (void*)CleanupLoadedIgnoreModifierAtom,
+    0, (void*)&RTTI_hkpIgnoreModifierConstraintAtom, (void*)32}; // 0x011b888c
+const void* hkpConstraintAtomClass_arg7[6] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)1560,
     0, 0}; // 0x011b8b28
-const void* g_0126a018_arg7[48] = {
-    (void*)str_010d8708, 0, 0, (void*)4,
-    (void*)0x20000, 0, (void*)str_010d865c, 0,
+const void* hkpConeLimitConstraintAtomClass_arg7[48] = {
+    (void*)str_IsEnabled, 0, 0, (void*)4,
+    (void*)0x20000, 0, (void*)str_TwistAxisInA, 0,
     0, (void*)4, (void*)0x30000, 0,
-    (void*)str_010d8650, 0, 0, (void*)4,
-    (void*)0x40000, 0, (void*)str_010d8638, 0,
+    (void*)str_RefAxisInB, 0, 0, (void*)4,
+    (void*)0x40000, 0, (void*)str_AngleMeasurementMode, 0,
     0, (void*)1048, (void*)0x50000, 0,
-    (void*)str_010d9770, 0, 0, (void*)4,
-    (void*)0x60000, 0, (void*)str_010d86f0, 0,
+    (void*)str_MemOffsetToAngleOffset, 0, 0, (void*)4,
+    (void*)0x60000, 0, (void*)str_MinAngle, 0,
     0, (void*)11, (void*)0x80000, 0,
-    (void*)str_010d86e4, 0, 0, (void*)11,
-    (void*)0xc0000, 0, (void*)str_010d86cc, 0,
+    (void*)str_MaxAngle, 0, 0, (void*)11,
+    (void*)0xc0000, 0, (void*)str_AngularLimitsTauFactor, 0,
     0, (void*)11, (void*)0x100000, 0}; // 0x011b8b40
-const void* table_011b9164[5] = {
-    (void*)&g_0126a2b8_arg5, (void*)&g_0126a318_arg5, 0, (void*)&g_0126a348_arg5,
+const void* table_Pointers_011b9164[5] = {
+    (void*)&hkpConstraintDataClass_arg5, (void*)&hkpConvexListFilterClass_arg5, 0, (void*)&hkpCollisionFilterClass_arg5,
     0}; // 0x011b9164
-const void* g_0126a348_arg7[30] = {
-    (void*)str_010d9da4, 0, 0, (void*)0x20008,
-    (void*)0x180000, 0, (void*)str_010cdfb8, 0,
+const void* hkpCollisionFilterClass_arg7[30] = {
+    (void*)str_Prepad, 0, 0, (void*)0x20008,
+    (void*)0x180000, 0, (void*)str_Type_010cdfb8, 0,
     0, (void*)2072, (void*)0x200000, 0,
-    (void*)str_010d9e88, 0, 0, (void*)0x30008,
-    (void*)0x240000, 0, (void*)g_0126a378_arg0, 0,
-    (void*)FUN_00de8740, 0, (void*)&DAT_011b91f0, (void*)32,
-    (void*)g_0126a3a8_arg0, 0, (void*)FUN_00de8760, 0,
-    (void*)&DAT_011b9208, (void*)32}; // 0x011b9178
-unsigned char data_011b9232[] = {128, 71}; // 0x011b9232
-float data_011b9234[23] = {
+    (void*)str_Postpad, 0, 0, (void*)0x30008,
+    (void*)0x240000, 0, (void*)hkAabbClass_arg0, 0,
+    (void*)CleanupLoadedAabb, 0, (void*)&RTTI_hkAabb, (void*)32,
+    (void*)hkAabbUint32Class_arg0, 0, (void*)CleanupLoadedAabbUint32, 0,
+    (void*)&RTTI_hkAabbUint32, (void*)32}; // 0x011b9178
+unsigned char kDataBlock_011b9232[] = {128, 71}; // 0x011b9232
+float kDataBlock_011b9234[23] = {
     65536.0f, 65536.0f, 65536.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f,
     1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,
     0.0f, 0.0f, 1.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011b9234
-unsigned char data_011b9382[] = {128, 71}; // 0x011b9382
-float data_011b9384[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b9384
-const void* table_011b93f0[9] = {
-    (void*)str_0101142c, 0, 0, 0,
+unsigned char kDataBlock_011b9382[] = {128, 71}; // 0x011b9382
+float kDataBlock_011b9384[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011b9384
+const void* table_BadAllocation_011b93f0[9] = {
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_0101142c}; // 0x011b93f0
-unsigned int DAT_011b9414[8] = {0x10101010, 0x403030ff, 0x40504040, 0x40303020, 0x30303030, 0x90707070, 0x60202050, 0xffffffff}; // 0x011b9414
-const void* DAT_011b9434[23] = {
+    (void*)str_BadAllocation}; // 0x011b93f0
+unsigned int ms_aucLogicalSchemaSizes[8] = {0x10101010, 0x403030ff, 0x40504040, 0x40303020, 0x30303030, 0x90707070, 0x60202050, 0xffffffff}; // 0x011b9414
+const void* ms_aiSolverResultTempCounts[23] = {
     (void*)0xffffffff, (void*)0x10101ff, (void*)0x1030201, (void*)0x3020101,
     (void*)0x1010101, (void*)0x4030202, (void*)3, (void*)0xffffffff,
-    0, 0, 0, (void*)str_0101142c,
+    0, 0, 0, (void*)str_BadAllocation,
     0, 0, 0, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_0101142c,
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_BadAllocation,
     0, 0, 0}; // 0x011b9434
-const void* table_011b9490[33] = {
+const void* g_vInputHeaderScale[33] = {
     (void*)0x37800080, (void*)0x37800080, (void*)0x37800080, (void*)0x37800080,
-    (void*)str_0101142c, 0, 0, 0,
+    (void*)str_BadAllocation, 0, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)&DAT_010dab58, (void*)&DAT_010dab6c, (void*)&DAT_010dab80, (void*)&DAT_010dab94,
-    (void*)&DAT_010daba8, (void*)&g_0126a430_arg5, (void*)&DAT_010dac10, (void*)&DAT_010dac24,
-    (void*)&g_0126a4a8_arg5, (void*)g_0126a478_arg0, (void*)FUN_00df64d0, (void*)FUN_00df64a0,
-    0, (void*)&DAT_011b9514, (void*)44, (void*)g_0126a4a8_arg0,
-    (void*)FUN_00df6500, (void*)FUN_00df6540, 0, (void*)&DAT_011b9544,
+    (void*)&table_HkpUpdateCollisionFilterOnWorldM_010dab58, (void*)&table_HkpUpdateCollisionFilterOnEntity_010dab6c, (void*)&table_HkpEntityActivation_010dab80, (void*)&table_HkpUpdateCollectionFilterMode_010dab94,
+    (void*)&table_HkpStepResult_010daba8, (void*)&hkpWorldClass_arg5, (void*)&table_MtAccessChecking_010dac10, (void*)&table_CachedAabbUpdate_010dac24,
+    (void*)&hkpCollidableClass_arg5, (void*)hkpCollidableBoundingVolumeDataClass_arg0, (void*)finishLoadedObjecthkpCollidableBoundingVolumeData, (void*)CleanupLoadedBoundingVolumeData,
+    0, (void*)&RTTI_BoundingVolumeData_hkpCollidable, (void*)44, (void*)hkpCollidableClass_arg0,
+    (void*)finishLoadedObjecthkpCollidable, (void*)CleanupLoadedCollidable, 0, (void*)&RTTI_hkpCollidable,
     (void*)80}; // 0x011b9490
-const void* table_011b9560[2] = {(void*)&g_0126a4d8_arg5, 0}; // 0x011b9560
-const void* g_0126a4d8_arg7[86] = {
-    (void*)str_010cdfb8, 0, 0, (void*)1048,
-    (void*)0x80000, 0, (void*)str_010d307c, 0,
+const void* table_Type_011b9560[2] = {(void*)&hkpMotionClass_arg5, 0}; // 0x011b9560
+const void* hkpMotionClass_arg7[86] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)1048,
+    (void*)0x80000, 0, (void*)str_DeactivationIntegrateCounter, 0,
     0, (void*)4, (void*)0x90000, 0,
-    (void*)str_010db8e4, 0, 0, (void*)0x20006,
-    (void*)0xa0000, 0, (void*)str_010db8d8, (void*)&DAT_0126c7d0,
+    (void*)str_DeactivationNumInactiveFrames, 0, 0, (void*)0x20006,
+    (void*)0xa0000, 0, (void*)str_MotionState, (void*)&hkMotionStateClass,
     0, (void*)25, (void*)0x100000, 0,
-    (void*)str_010db8c4, 0, 0, (void*)12,
-    (void*)0xc00000, 0, (void*)str_010db8b4, 0,
+    (void*)str_InertiaAndMassInv, 0, 0, (void*)12,
+    (void*)0xc00000, 0, (void*)str_LinearVelocity, 0,
     0, (void*)12, (void*)0xd00000, 0,
-    (void*)str_010db8a4, 0, 0, (void*)12,
-    (void*)0xe00000, 0, (void*)str_010db88c, 0,
+    (void*)str_AngularVelocity, 0, 0, (void*)12,
+    (void*)0xe00000, 0, (void*)str_DeactivationRefPosition, 0,
     0, (void*)0x2000c, (void*)0xf00000, 0,
-    (void*)str_010db870, 0, 0, (void*)0x20008,
-    (void*)0x1100000, 0, (void*)str_010db864, (void*)&DAT_01269754,
-    0, (void*)6420, (void*)0x1180000, (void*)&DAT_010db834,
-    (void*)str_010db84c, 0, 0, (void*)6,
-    (void*)0x11c0000, 0, (void*)str_010db83c, 0,
+    (void*)str_DeactivationRefOrientation, 0, 0, (void*)0x20008,
+    (void*)0x1100000, 0, (void*)str_SavedMotion, (void*)&hkpMaxSizeMotionClass,
+    0, (void*)6420, (void*)0x1180000, (void*)&table_Pointers_010db834,
+    (void*)str_SavedQualityTypeIndex, 0, 0, (void*)6,
+    (void*)0x11c0000, 0, (void*)str_GravityFactor, 0,
     0, (void*)32, (void*)0x11e0000, 0,
     0, 0, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000}; // 0x011b9568
-unsigned char data_011b9702[] = {128, 71}; // 0x011b9702
-float data_011b9704[11] = {
+unsigned char kDataBlock_011b9702[] = {128, 71}; // 0x011b9702
+float kDataBlock_011b9704[11] = {
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f}; // 0x011b9704
-unsigned char data_011b9762[] = {128, 71}; // 0x011b9762
-float data_011b9764[19] = {
+unsigned char kDataBlock_011b9762[] = {128, 71}; // 0x011b9762
+float kDataBlock_011b9764[19] = {
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f}; // 0x011b9764
-unsigned char data_011b9812[] = {128, 71}; // 0x011b9812
-const void* table_011b9814[13] = {
+unsigned char kDataBlock_011b9812[] = {128, 71}; // 0x011b9812
+const void* kDataBlock_011b9814[13] = {
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&g_0126a508_arg5,
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&hkaAnimationClass_arg5,
     0}; // 0x011b9814
-const void* g_0126a508_arg7[43] = {
-    (void*)str_010cdfb8, 0, 0, (void*)1816,
-    (void*)0x80000, 0, (void*)str_010dbcac, 0,
+const void* hkaAnimationClass_arg7[43] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)1816,
+    (void*)0x80000, 0, (void*)str_Duration, 0,
     0, (void*)11, (void*)0xc0000, 0,
-    (void*)str_010dbc94, 0, 0, (void*)7,
-    (void*)0x100000, 0, (void*)str_010dbc80, 0,
+    (void*)str_NumberOfTransformTracks, 0, 0, (void*)7,
+    (void*)0x100000, 0, (void*)str_NumberOfFloatTracks, 0,
     0, (void*)7, (void*)0x140000, 0,
-    (void*)str_010dbc70, (void*)&DAT_0126a538, 0, (void*)6420,
-    (void*)0x180000, 0, (void*)str_010dbc5c, (void*)&DAT_0126b0d8,
+    (void*)str_ExtractedMotion, (void*)&hkaAnimatedReferenceFrameClass, 0, (void*)6420,
+    (void*)0x180000, 0, (void*)str_AnnotationTracks, (void*)&hkaAnnotationTrackClass,
     0, (void*)6422, (void*)0x1c0000, 0,
-    (void*)&g_0126a568_arg5, (void*)g_0126a5f8_arg0, 0, (void*)FUN_00dfb250,
-    0, (void*)&DAT_011b98f4, (void*)48}; // 0x011b9848
-const void* table_011b9934[1] = {(void*)&g_0126a838_arg5}; // 0x011b9934
-const void* g_0126a838_arg7[24] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
-    (void*)0x80000, 0, (void*)&g_0126aa60_arg5, (void*)&DAT_010dc444,
-    (void*)&g_0126aac0_arg5, (void*)&DAT_010dc604, (void*)&g_0126ab20_arg5, (void*)g_0126aac0_arg0,
-    0, (void*)FUN_00dfb350, 0, (void*)&DAT_011b9b48,
-    (void*)40, (void*)g_0126aaf0_arg0, 0, (void*)FUN_00dfb370,
-    0, (void*)&DAT_011b9b64, (void*)32, 0}; // 0x011b9938
-const void* g_0126aac0_arg7[60] = {
-    (void*)str_010dc4b0, 0, g_0126a838_arg7[9], (void*)1048,
-    0, 0, (void*)str_010dc6a0, 0,
+    (void*)&hkpVehicleWheelCollideClass_arg5, (void*)hkpVehicleSuspensionSuspensionWheelParametersClass_arg0, 0, (void*)CleanupLoadedSuspensionWheelParams,
+    0, (void*)&RTTI_SuspensionWheelParameters_hkpVehicleSuspension, (void*)48}; // 0x011b9848
+const void* table_Type_011b9934[1] = {(void*)&hkpConstraintMotorClass_arg5}; // 0x011b9934
+const void* hkpConstraintMotorClass_arg7[24] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
+    (void*)0x80000, 0, (void*)&hkMeshVertexBufferClass_arg5, (void*)&table_LockResult_010dc444,
+    (void*)&hkMeshSectionClass_arg5, (void*)&table_PrimitiveType_010dc604, (void*)&hkMeshShapeClass_arg5, (void*)hkMeshSectionClass_arg0,
+    0, (void*)CleanupLoadedMeshSection, 0, (void*)&RTTI_hkMeshSection,
+    (void*)40, (void*)hkMeshSectionCinfoClass_arg0, 0, (void*)CleanupLoadedMeshSectionCinfo,
+    0, (void*)&RTTI_hkMeshSectionCinfo, (void*)32, 0}; // 0x011b9938
+const void* hkMeshSectionClass_arg7[60] = {
+    (void*)str_PrimitiveType, 0, hkpConstraintMotorClass_arg7[9], (void*)1048,
+    0, 0, (void*)str_NumPrimitives, 0,
     0, (void*)7, (void*)0x40000, 0,
-    (void*)str_010dc694, 0, 0, (void*)7,
-    (void*)0x80000, 0, (void*)str_010dc680, 0,
+    (void*)str_NumIndices, 0, 0, (void*)7,
+    (void*)0x80000, 0, (void*)str_VertexStartIndex, 0,
     0, (void*)7, (void*)0xc0000, 0,
-    (void*)str_010dc670, 0, 0, (void*)7,
-    (void*)0x100000, 0, (void*)str_010dc664, 0,
-    g_0126a838_arg7[8], (void*)1048, (void*)0x140000, 0,
-    (void*)str_010dc65c, 0, 0, (void*)20,
-    (void*)0x180400, 0, (void*)&DAT_010dc4a0, (void*)&DAT_0126aa60,
+    (void*)str_TransformIndex, 0, 0, (void*)7,
+    (void*)0x100000, 0, (void*)str_IndexType, 0,
+    hkpConstraintMotorClass_arg7[8], (void*)1048, (void*)0x140000, 0,
+    (void*)str_Indices, 0, 0, (void*)20,
+    (void*)0x180400, 0, (void*)&str_VertexBuffer, (void*)&hkMeshVertexBufferClass,
     0, (void*)6420, (void*)0x1c0000, 0,
-    (void*)&DAT_010cda78, (void*)&DAT_0126aa90, 0, (void*)6420,
-    (void*)0x200000, 0, (void*)str_010dc64c, 0,
+    (void*)&str_Material, (void*)&hkMeshMaterialClass, 0, (void*)6420,
+    (void*)0x200000, 0, (void*)str_SectionIndex, 0,
     0, (void*)7, (void*)0x240000, 0}; // 0x011b9998
-const void* g_0126aaf0_arg7[48] = {
-    (void*)&DAT_010dc4a0, (void*)&DAT_0126aa60, 0, (void*)6420,
-    0, 0, (void*)&DAT_010cda78, (void*)&DAT_0126aa90,
+const void* hkMeshSectionCinfoClass_arg7[48] = {
+    (void*)&str_VertexBuffer, (void*)&hkMeshVertexBufferClass, 0, (void*)6420,
+    0, 0, (void*)&str_Material, (void*)&hkMeshMaterialClass,
     0, (void*)6420, (void*)0x40000, 0,
-    (void*)str_010dc4b0, 0, g_0126a838_arg7[9], (void*)1048,
-    (void*)0x80000, 0, (void*)str_010dc6a0, 0,
+    (void*)str_PrimitiveType, 0, hkpConstraintMotorClass_arg7[9], (void*)1048,
+    (void*)0x80000, 0, (void*)str_NumPrimitives, 0,
     0, (void*)7, (void*)0xc0000, 0,
-    (void*)str_010dc664, 0, g_0126a838_arg7[8], (void*)1048,
-    (void*)0x100000, 0, (void*)str_010dc65c, 0,
+    (void*)str_IndexType, 0, hkpConstraintMotorClass_arg7[8], (void*)1048,
+    (void*)0x100000, 0, (void*)str_Indices, 0,
     0, (void*)20, (void*)0x140400, 0,
-    (void*)str_010dc680, 0, 0, (void*)7,
-    (void*)0x180000, 0, (void*)str_010dc670, 0,
+    (void*)str_VertexStartIndex, 0, 0, (void*)7,
+    (void*)0x180000, 0, (void*)str_TransformIndex, 0,
     0, (void*)7, (void*)0x1c0000, 0}; // 0x011b9a88
-const void* table_011b9b88[7] = {
-    (void*)&g_0126ab50_arg5, (void*)g_0126abe0_arg0, (void*)FUN_00dfb390, (void*)FUN_00dfb490,
-    0, (void*)&DAT_011b9ba4, (void*)8}; // 0x011b9b88
-const void* table_011b9c28[61] = {
-    (void*)&g_0126aca0_arg5, 0, (void*)0x3f800000, 0,
+const void* table_HkMemoryResourceHandleExternalLi_011b9b88[7] = {
+    (void*)&hkResourceBaseClass_arg5, (void*)hkMemoryResourceHandleExternalLinkClass_arg0, (void*)FinishMemoryResourceObject, (void*)CleanupMemoryResourceObject,
+    0, (void*)&RTTI_ExternalLink_hkMemoryResourceHandle, (void*)8}; // 0x011b9b88
+const void* table_Pointers_011b9c28[61] = {
+    (void*)&hkStreamWriterClass_arg5, 0, (void*)0x3f800000, 0,
     (void*)0x3f800000, 0, (void*)0x3f800000, 0,
     (void*)0x3f800000, 0, (void*)0x3f800000, 0,
     (void*)0x3f800000, 0, (void*)0x3f800000, 0,
@@ -2356,622 +2356,622 @@ const void* table_011b9c28[61] = {
     (void*)0x41200000, 0, (void*)0x42c80000, 0,
     (void*)0x41200000, 0, (void*)0x41200000, 0,
     (void*)0x3f800000, 0, (void*)0x41200000, 0,
-    (void*)0x3f800000, (void*)g_0126acd0_arg0, (void*)FUN_00dfb4b0, (void*)FUN_00dfb4c0,
-    0, (void*)&DAT_011b9d1c, (void*)48, (void*)g_0126ad00_arg0,
-    0, (void*)FUN_00dfb4e0, 0, (void*)&DAT_011b9d54,
+    (void*)0x3f800000, (void*)hkaKeyFrameHierarchyUtilityControlDataClass_arg0, (void*)FinishLoadedKeyFrameControlData, (void*)CleanupLoadedKeyFrameControlData,
+    0, (void*)&RTTI_ControlData_hkaKeyFrameHierarchyUtility, (void*)48, (void*)hkaKeyFrameHierarchyUtilityClass_arg0,
+    0, (void*)CleanupLoadedKeyFrameHierarchyUtility, 0, (void*)&RTTI_hkaKeyFrameHierarchyUtility,
     (void*)1}; // 0x011b9c28
-const void* table_011b9dc8[12] = {
-    (void*)g_0126ad30_arg0, 0, (void*)FUN_00dfb500, 0,
-    (void*)&DAT_011b9df8, (void*)36, (void*)g_0126ad60_arg0, (void*)FUN_00dfb520,
-    (void*)FUN_00dfb530, 0, (void*)&DAT_011b9e38, (void*)20}; // 0x011b9dc8
-const void* table_011b9e78[14] = {
-    (void*)&g_0126add8_arg5, (void*)&DAT_010ddf6c, (void*)g_0126add8_arg0, 0,
-    (void*)FUN_00dfb850, 0, (void*)&DAT_011ba000, (void*)28,
-    (void*)g_0126ae08_arg0, 0, (void*)FUN_00dfb870, 0,
-    (void*)&DAT_011ba048, (void*)4}; // 0x011b9e78
-const void* g_0126add8_arg7[72] = {
-    (void*)str_010dd7f8, 0, 0, (void*)11,
-    0, 0, (void*)str_010dde78, 0,
+const void* table_HkaWaveletCompressedAnimationCom_011b9dc8[12] = {
+    (void*)hkaWaveletCompressedAnimationCompressionParamsClass_arg0, 0, (void*)CleanupLoadedWaveletCompressionParams, 0,
+    (void*)&RTTI_CompressionParams_hkaWaveletCompressedAnimation, (void*)36, (void*)hkaWaveletCompressedAnimationQuantizationFormatClass_arg0, (void*)FinishLoadedWaveletQuantizationFormat,
+    (void*)CleanupLoadedWaveletQuantizationFormat, 0, (void*)&RTTI_QuantizationFormat_hkaWaveletCompressedAnimation, (void*)20}; // 0x011b9dc8
+const void* table_HkaSplineCompressedAnimationTrac_011b9e78[14] = {
+    (void*)&hkaSplineCompressedAnimationTrackCompressionParamsClass_arg5, (void*)&table_ScalarQuantization_010ddf6c, (void*)hkaSplineCompressedAnimationTrackCompressionParamsClass_arg0, 0,
+    (void*)CleanupLoadedSplineTrackParams, 0, (void*)&RTTI_TrackCompressionParams_hkaSplineCompressedAnimation, (void*)28,
+    (void*)hkaSplineCompressedAnimationAnimationCompressionParamsClass_arg0, 0, (void*)CleanupLoadedSplineAnimationParams, 0,
+    (void*)&RTTI_AnimationCompressionParams_hkaSplineCompressedAnimation, (void*)4}; // 0x011b9e78
+const void* hkaSplineCompressedAnimationTrackCompressionParamsClass_arg7[72] = {
+    (void*)str_RotationTolerance, 0, 0, (void*)11,
+    0, 0, (void*)str_TranslationTolerance, 0,
     0, (void*)11, (void*)0x40000, 0,
-    (void*)str_010dd7e8, 0, 0, (void*)11,
-    (void*)0x80000, 0, (void*)str_010dde64, 0,
+    (void*)str_ScaleTolerance, 0, 0, (void*)11,
+    (void*)0x80000, 0, (void*)str_FloatingTolerance, 0,
     0, (void*)11, (void*)0xc0000, 0,
-    (void*)str_010dde54, 0, 0, (void*)6,
-    (void*)0x100000, 0, (void*)str_010dde40, 0,
+    (void*)str_RotationDegree, 0, 0, (void*)6,
+    (void*)0x100000, 0, (void*)str_TranslationDegree, 0,
     0, (void*)6, (void*)0x120000, 0,
-    (void*)str_010dde34, 0, 0, (void*)6,
-    (void*)0x140000, 0, (void*)str_010dde24, 0,
+    (void*)str_ScaleDegree, 0, 0, (void*)6,
+    (void*)0x140000, 0, (void*)str_FloatingDegree, 0,
     0, (void*)6, (void*)0x160000, 0,
-    (void*)str_010dde08, 0, table_011b9e78[0], (void*)1048,
-    (void*)0x180000, 0, (void*)str_010de15c, 0,
-    table_011b9e78[1], (void*)1048, (void*)0x190000, 0,
-    (void*)str_010de144, 0, table_011b9e78[1], (void*)1048,
-    (void*)0x1a0000, 0, (void*)str_010de12c, 0,
-    table_011b9e78[1], (void*)1048, (void*)0x1b0000, 0}; // 0x011b9eb0
-const void* table_011ba090[20] = {
-    (void*)&g_0126aee0_arg5, (void*)g_0126ae80_arg0, 0, (void*)FUN_00dfb910,
-    0, (void*)&DAT_011ba1a0, (void*)64, (void*)g_0126aeb0_arg0,
-    0, (void*)FUN_00dfb930, 0, (void*)&DAT_011ba1d4,
-    (void*)112, (void*)g_0126aee0_arg0, (void*)FUN_00dfb950, (void*)FUN_00dfb980,
-    0, (void*)&DAT_011ba208, (void*)112, 0}; // 0x011ba090
-const void* g_0126aee0_arg7[48] = {
-    (void*)str_010de278, (void*)&DAT_0126af40, 0, (void*)6420,
-    0, 0, (void*)str_010de26c, (void*)&DAT_0126af40,
+    (void*)str_RotationQuantizationType, 0, table_HkaSplineCompressedAnimationTrac_011b9e78[0], (void*)1048,
+    (void*)0x180000, 0, (void*)str_TranslationQuantizationType, 0,
+    table_HkaSplineCompressedAnimationTrac_011b9e78[1], (void*)1048, (void*)0x190000, 0,
+    (void*)str_ScaleQuantizationType, 0, table_HkaSplineCompressedAnimationTrac_011b9e78[1], (void*)1048,
+    (void*)0x1a0000, 0, (void*)str_FloatQuantizationType, 0,
+    table_HkaSplineCompressedAnimationTrac_011b9e78[1], (void*)1048, (void*)0x1b0000, 0}; // 0x011b9eb0
+const void* table_HkaSkeletonMapperDataSimpleMappi_011ba090[20] = {
+    (void*)&hkaSkeletonMapperDataClass_arg5, (void*)hkaSkeletonMapperDataSimpleMappingClass_arg0, 0, (void*)CleanupLoadedMapperSimpleMapping,
+    0, (void*)&RTTI_SimpleMapping_hkaSkeletonMapperData, (void*)64, (void*)hkaSkeletonMapperDataChainMappingClass_arg0,
+    0, (void*)CleanupLoadedMapperChainMapping, 0, (void*)&RTTI_ChainMapping_hkaSkeletonMapperData,
+    (void*)112, (void*)hkaSkeletonMapperDataClass_arg0, (void*)ForwardArgumentIfObjectPresent, (void*)CallObjectCleanupMethod,
+    0, (void*)&RTTI_hkaSkeletonMapperData, (void*)112, 0}; // 0x011ba090
+const void* hkaSkeletonMapperDataClass_arg7[48] = {
+    (void*)str_SkeletonA, (void*)&hkaSkeletonClass, 0, (void*)6420,
+    0, 0, (void*)str_SkeletonB, (void*)&hkaSkeletonClass,
     0, (void*)6420, (void*)0x40000, 0,
-    (void*)str_010de25c, (void*)&DAT_0126ae80, 0, (void*)6422,
-    (void*)0x80000, 0, (void*)str_010de24c, (void*)&DAT_0126aeb0,
+    (void*)str_SimpleMappings, (void*)&hkaSkeletonMapperDataSimpleMappingClass, 0, (void*)6422,
+    (void*)0x80000, 0, (void*)str_ChainMappings, (void*)&hkaSkeletonMapperDataChainMappingClass,
     0, (void*)6422, (void*)0x140000, 0,
-    (void*)str_010de23c, 0, 0, (void*)1302,
-    (void*)0x200000, 0, (void*)str_010de224, 0,
+    (void*)str_UnmappedBones, 0, 0, (void*)1302,
+    (void*)0x200000, 0, (void*)str_ExtractedMotionMapping, 0,
     0, (void*)16, (void*)0x300000, 0,
-    (void*)str_010de210, 0, 0, (void*)1,
-    (void*)0x600000, 0, (void*)str_010de204, 0,
+    (void*)str_KeepUnmappedLocal, 0, 0, (void*)1,
+    (void*)0x600000, 0, (void*)str_MappingType, 0,
     0, (void*)1816, (void*)0x640000, 0}; // 0x011ba0e0
-const void* table_011ba22c[6] = {
-    (void*)g_0126af10_arg0, (void*)FUN_00dfb9c0, (void*)FUN_00dfb9d0, 0,
-    (void*)&DAT_011ba244, (void*)8}; // 0x011ba22c
-const void* table_011ba270[6] = {
-    (void*)g_0126af88_arg0, (void*)FUN_00dfbab0, (void*)FUN_00dfbac0, 0,
-    (void*)&DAT_011ba288, (void*)12}; // 0x011ba270
-const void* table_011ba2fc[6] = {
-    (void*)g_0126b000_arg0, (void*)FUN_00dfbb00, (void*)FUN_00dfbb10, 0,
-    (void*)&DAT_011ba314, (void*)20}; // 0x011ba2fc
-const void* table_011ba354[6] = {
-    (void*)g_0126b078_arg0, (void*)FUN_00dfbbf0, (void*)FUN_00dfbc20, 0,
-    (void*)&DAT_011ba36c, (void*)8}; // 0x011ba354
-const void* table_011ba384[12] = {
-    (void*)g_0126b0a8_arg0, (void*)FUN_00dfbc30, (void*)FUN_00dfbc70, 0,
-    (void*)&DAT_011ba3b4, (void*)8, (void*)g_0126b0d8_arg0, (void*)FUN_00dfbc80,
-    (void*)FUN_00dfbca0, 0, (void*)&DAT_011ba3e0, (void*)16}; // 0x011ba384
-const void* table_011ba484[6] = {
-    (void*)g_0126b108_arg0, 0, (void*)FUN_00dfbcb0, 0,
-    (void*)&DAT_011ba49c, (void*)96}; // 0x011ba484
-const void* table_011ba4fc[6] = {
-    (void*)g_0126b180_arg0, 0, (void*)FUN_00dfbdb0, 0,
-    (void*)&DAT_011ba514, (void*)224}; // 0x011ba4fc
-const void* table_011ba540[24] = {
-    (void*)g_0126b1f8_arg0, 0, (void*)FUN_00dfbe80, 0,
-    (void*)&DAT_011ba5a0, (void*)100, (void*)g_0126b228_arg0, 0,
-    (void*)FUN_00dfbea0, 0, (void*)&DAT_011ba5dc, (void*)208,
-    (void*)g_0126b258_arg0, 0, (void*)FUN_00dfbec0, 0,
-    (void*)&DAT_011ba608, (void*)36, (void*)g_0126b288_arg0, (void*)FUN_00dfbf00,
-    (void*)FUN_00dfbee0, 0, (void*)&DAT_011ba63c, (void*)72}; // 0x011ba540
-const void* table_011ba6b4[7] = {
-    (void*)g_0126b2b8_arg0, 0, (void*)FUN_00dfbf10, 0,
-    (void*)&DAT_011ba6d0, (void*)12, 0}; // 0x011ba6b4
-const void* table_011ba764[6] = {
-    (void*)g_0126b330_arg0, 0, (void*)FUN_00dfc020, 0,
-    (void*)&DAT_011ba77c, (void*)12}; // 0x011ba764
-const void* table_011ba7d8[6] = {
-    (void*)g_0126b3a8_arg0, 0, (void*)FUN_00dfc0f0, 0,
-    (void*)&DAT_011ba7f0, (void*)40}; // 0x011ba7d8
-const void* table_011ba864[6] = {
-    (void*)g_0126b420_arg0, (void*)FUN_00dfc270, (void*)FUN_00dfc210, 0,
-    (void*)&DAT_011ba87c, (void*)32}; // 0x011ba864
-const void* table_011ba8a0[14] = {
-    (void*)str_0101142c, (void*)&g_0126b558_arg5, (void*)g_0126b528_arg0, (void*)FUN_00dfc3c0,
-    (void*)FUN_00dfc3a0, 0, (void*)&DAT_011baa28, (void*)24,
-    (void*)g_0126b4e0_arg0, (void*)FUN_00dfc3d0, (void*)FUN_00dfc3b0, 0,
-    (void*)&DAT_011baa50, (void*)32}; // 0x011ba8a0
-const void* g_0126b558_arg7[84] = {
-    (void*)str_010e0160, (void*)&DAT_012688c8, 0, (void*)6420,
-    (void*)0x80000, 0, (void*)str_010e0158, (void*)&DAT_012688c8,
+const void* table_HkaSkeletonLocalFrameOnBone_011ba22c[6] = {
+    (void*)hkaSkeletonLocalFrameOnBoneClass_arg0, (void*)FinishLoadedLocalFrameOnBone, (void*)cleanupLoadedObjecthkaSkeletonLocalFrameOnBone, 0,
+    (void*)&RTTI_LocalFrameOnBone_hkaSkeleton, (void*)8}; // 0x011ba22c
+const void* table_HkaMeshBindingMapping_011ba270[6] = {
+    (void*)hkaMeshBindingMappingClass_arg0, (void*)FinishLoadedMeshBindingMapping, (void*)cleanupLoadedObjecthkaMeshBindingMapping, 0,
+    (void*)&RTTI_Mapping_hkaMeshBinding, (void*)12}; // 0x011ba270
+const void* table_HkaDeltaCompressedAnimationQuant_011ba2fc[6] = {
+    (void*)hkaDeltaCompressedAnimationQuantizationFormatClass_arg0, (void*)FinishLoadedDeltaQuantizationFormat, (void*)CleanupLoadedDeltaQuantizationFormat, 0,
+    (void*)&RTTI_QuantizationFormat_hkaDeltaCompressedAnimation, (void*)20}; // 0x011ba2fc
+const void* table_HkaBone_011ba354[6] = {
+    (void*)hkaBoneClass_arg0, (void*)FinishObjectIfPresentWithFlag, (void*)Object_DestroyFields, 0,
+    (void*)&RTTI_hkaBone, (void*)8}; // 0x011ba354
+const void* table_HkaAnnotationTrackAnnotation_011ba384[12] = {
+    (void*)hkaAnnotationTrackAnnotationClass_arg0, (void*)FinishSubObjectAt4IfPresent, (void*)ReleaseSubObjectAt4, 0,
+    (void*)&RTTI_Annotation_hkaAnnotationTrack, (void*)8, (void*)hkaAnnotationTrackClass_arg0, (void*)DispatchToHelper,
+    (void*)DestroyAnimationElement, 0, (void*)&RTTI_hkaAnnotationTrack, (void*)16}; // 0x011ba384
+const void* table_HkpVehicleLinearCastWheelCollide_011ba484[6] = {
+    (void*)hkpVehicleLinearCastWheelCollideWheelStateClass_arg0, 0, (void*)CleanupLoadedLinearCastWheelState, 0,
+    (void*)&RTTI_WheelState_hkpVehicleLinearCastWheelCollide, (void*)96}; // 0x011ba484
+const void* table_HkpVehicleInstanceWheelInfo_011ba4fc[6] = {
+    (void*)hkpVehicleInstanceWheelInfoClass_arg0, 0, (void*)CleanupLoadedVehicleWheelInfo, 0,
+    (void*)&RTTI_WheelInfo_hkpVehicleInstance, (void*)224}; // 0x011ba4fc
+const void* table_HkpVehicleFrictionDescriptionAxi_011ba540[24] = {
+    (void*)hkpVehicleFrictionDescriptionAxisDescriptionClass_arg0, 0, (void*)CleanupLoadedFrictionAxisDescription, 0,
+    (void*)&RTTI_AxisDescription_hkpVehicleFrictionDescription, (void*)100, (void*)hkpVehicleFrictionDescriptionClass_arg0, 0,
+    (void*)CleanupLoadedFrictionDescription, 0, (void*)&RTTI_hkpVehicleFrictionDescription, (void*)208,
+    (void*)hkpVehicleFrictionStatusAxisStatusClass_arg0, 0, (void*)CleanupLoadedFrictionAxisStatus, 0,
+    (void*)&RTTI_AxisStatus_hkpVehicleFrictionStatus, (void*)36, (void*)hkpVehicleFrictionStatusClass_arg0, (void*)FinishLoadedFrictionStatus,
+    (void*)CleanupLoadedFrictionStatus, 0, (void*)&RTTI_hkpVehicleFrictionStatus, (void*)72}; // 0x011ba540
+const void* table_HkpVehicleDefaultSuspensionWheel_011ba6b4[7] = {
+    (void*)hkpVehicleDefaultSuspensionWheelSpringSuspensionParametersClass_arg0, 0, (void*)CleanupLoadedWheelSpringParams, 0,
+    (void*)&RTTI_WheelSpringSuspensionParameters_hkpVehicleDefaultSuspension, (void*)12, 0}; // 0x011ba6b4
+const void* table_HkpVehicleDefaultBrakeWheelBraki_011ba764[6] = {
+    (void*)hkpVehicleDefaultBrakeWheelBrakingPropertiesClass_arg0, 0, (void*)CleanupLoadedBrakeWheelProperties, 0,
+    (void*)&RTTI_WheelBrakingProperties_hkpVehicleDefaultBrake, (void*)12}; // 0x011ba764
+const void* table_HkpVehicleDataWheelComponentPara_011ba7d8[6] = {
+    (void*)hkpVehicleDataWheelComponentParamsClass_arg0, 0, (void*)CleanupLoadedWheelComponentParams, 0,
+    (void*)&RTTI_WheelComponentParams_hkpVehicleData, (void*)40}; // 0x011ba7d8
+const void* table_HkpTyremarkPoint_011ba864[6] = {
+    (void*)hkpTyremarkPointClass_arg0, (void*)FinishLoadedTyremarkPoint, (void*)CleanupLoadedTyremarkPoint, 0,
+    (void*)&RTTI_hkpTyremarkPoint, (void*)32}; // 0x011ba864
+const void* table_BadAllocation_011ba8a0[14] = {
+    (void*)str_BadAllocation, (void*)&hkpSerializedAgentNnEntryClass_arg5, (void*)hkpSerializedTrack1nInfoClass_arg0, (void*)FinishLoadedSerializedTrack1nInfo,
+    (void*)CallReleaseSectorAndSubtrackArrays, 0, (void*)&RTTI_hkpSerializedTrack1nInfo, (void*)24,
+    (void*)hkpSerializedSubTrack1nInfoClass_arg0, (void*)FinishLoadedSerializedSubTrack1nInfo, (void*)RunTargetObject, 0,
+    (void*)&RTTI_hkpSerializedSubTrack1nInfo, (void*)32}; // 0x011ba8a0
+const void* hkpSerializedAgentNnEntryClass_arg7[84] = {
+    (void*)str_BodyA, (void*)&g_kEntitiesClass, 0, (void*)6420,
+    (void*)0x80000, 0, (void*)str_BodyB, (void*)&g_kEntitiesClass,
     0, (void*)6420, (void*)0xc0000, 0,
-    (void*)str_010e0150, 0, 0, (void*)30,
-    (void*)0x100000, 0, (void*)str_010e0148, 0,
+    (void*)str_BodyAId, 0, 0, (void*)30,
+    (void*)0x100000, 0, (void*)str_BodyBId, 0,
     0, (void*)30, (void*)0x140000, 0,
-    (void*)str_010e0138, 0, 0, (void*)1,
-    (void*)0x180000, 0, (void*)str_010e012c, 0,
+    (void*)str_UseEntityIds, 0, 0, (void*)1,
+    (void*)0x180000, 0, (void*)str_AgentType, 0,
     0, (void*)792, (void*)0x190000, 0,
-    (void*)str_010e03fc, (void*)&DAT_01269d78, 0, (void*)25,
-    (void*)0x200000, 0, (void*)str_010e03e8, 0,
+    (void*)str_Atom, (void*)&hkpSimpleContactConstraintAtomClass, 0, (void*)25,
+    (void*)0x200000, 0, (void*)str_PropertiesStream, 0,
     0, (void*)1046, (void*)0x500000, 0,
-    (void*)str_010e03d8, (void*)&DAT_0126c9f8, 0, (void*)6422,
-    (void*)0x5c0000, 0, (void*)str_010e03d0, 0,
+    (void*)str_ContactPoints, (void*)&hkContactPointClass, 0, (void*)6422,
+    (void*)0x5c0000, 0, (void*)str_CpIdMgr, 0,
     0, (void*)1046, (void*)0x680000, 0,
-    (void*)str_010e03c4, 0, 0, (void*)0xa00004,
-    (void*)0x740000, 0, (void*)str_010e03b8, (void*)&DAT_0126b528,
+    (void*)str_NnEntryData, 0, 0, (void*)0xa00004,
+    (void*)0x740000, 0, (void*)str_TrackInfo, (void*)&hkpSerializedTrack1nInfoClass,
     0, (void*)25, (void*)0x1140000, 0,
-    (void*)str_010e03a4, 0, 0, (void*)0x40004,
-    (void*)0x12c0000, 0, (void*)str_010e039c, 0,
+    (void*)str_EndianCheckBuffer, 0, 0, (void*)0x40004,
+    (void*)0x12c0000, 0, (void*)str_Version, 0,
     0, (void*)8, (void*)0x1300000, 0}; // 0x011ba8d8
-const void* table_011baa7c[7] = {
-    (void*)str_0101142c, (void*)g_0126b5d0_arg0, 0, (void*)FUN_00dfc430,
-    0, (void*)&DAT_011baac8, (void*)80}; // 0x011baa7c
-const void* table_011bab0c[13] = {
-    (void*)str_0101142c, (void*)g_0126b678_arg0, 0, (void*)FUN_00dfc4c0,
-    0, (void*)&DAT_011bab64, (void*)8, (void*)g_0126b648_arg0,
-    0, (void*)FUN_00dfc4e0, 0, (void*)&DAT_011bab90,
+const void* table_BadAllocation_011baa7c[7] = {
+    (void*)str_BadAllocation, (void*)hkpSerializedDisplayRbTransformsDisplayTransformPairClass_arg0, 0, (void*)CleanupLoadedDisplayTransformPair,
+    0, (void*)&RTTI_DisplayTransformPair_hkpSerializedDisplayRbTransforms, (void*)80}; // 0x011baa7c
+const void* table_BadAllocation_011bab0c[13] = {
+    (void*)str_BadAllocation, (void*)hkpPoweredChainMapperTargetClass_arg0, 0, (void*)CleanupLoadedPoweredChainTarget,
+    0, (void*)&RTTI_Target_hkpPoweredChainMapper, (void*)8, (void*)hkpPoweredChainMapperLinkInfoClass_arg0,
+    0, (void*)CleanupLoadedPoweredChainLinkInfo, 0, (void*)&RTTI_LinkInfo_hkpPoweredChainMapper,
     (void*)12}; // 0x011bab0c
-const void* table_011babc0[7] = {
-    (void*)str_0101142c, (void*)g_0126b6a8_arg0, (void*)FUN_00dfc570, (void*)FUN_00dfc580,
-    0, (void*)&DAT_011babdc, (void*)80}; // 0x011babc0
-const void* table_011babfc[7] = {
-    (void*)str_0101142c, (void*)g_0126b6d8_arg0, 0, (void*)FUN_00dfc5a0,
-    0, (void*)&DAT_011bac18, (void*)128}; // 0x011babfc
-const void* table_011bac44[13] = {
-    (void*)g_0126b708_arg0, 0, (void*)FUN_00dfc5c0, 0,
-    (void*)&DAT_011bacc0, (void*)8, (void*)g_0126b738_arg0, 0,
-    (void*)FUN_00dfc5e0, 0, (void*)&DAT_011bacec, (void*)16,
+const void* table_BadAllocation_011babc0[7] = {
+    (void*)str_BadAllocation, (void*)hkpMassPropertiesClass_arg0, (void*)FinishLoadedMassProperties, (void*)CleanupLoadedMassProperties,
+    0, (void*)&RTTI_hkpMassProperties, (void*)80}; // 0x011babc0
+const void* table_BadAllocation_011babfc[7] = {
+    (void*)str_BadAllocation, (void*)hkpCharacterProxyCinfoClass_arg0, 0, (void*)CleanupLoadedCharacterProxyCinfo,
+    0, (void*)&RTTI_hkpCharacterProxyCinfo, (void*)128}; // 0x011babfc
+const void* table_HkpMoppCodeReindexedTerminal_011bac44[13] = {
+    (void*)hkpMoppCodeReindexedTerminalClass_arg0, 0, (void*)CleanupLoadedMoppReindexedTerminal, 0,
+    (void*)&RTTI_hkpMoppCodeReindexedTerminal, (void*)8, (void*)hkpMoppCodeCodeInfoClass_arg0, 0,
+    (void*)CleanupLoadedMoppCodeInfo, 0, (void*)&RTTI_CodeInfo_hkpMoppCode, (void*)16,
     0}; // 0x011bac44
-const void* g_0126b768_arg7[18] = {
-    (void*)str_010d880c, (void*)&DAT_0126b738, 0, (void*)25,
-    (void*)0x100000, 0, (void*)&DAT_010a9470, 0,
+const void* hkpMoppCodeClass_arg7[18] = {
+    (void*)str_Info, (void*)&hkpMoppCodeCodeInfoClass, 0, (void*)25,
+    (void*)0x100000, 0, (void*)&str_Data, 0,
     0, (void*)1046, (void*)0x200000, 0,
-    (void*)str_010e0b24, 0, 0, (void*)792,
+    (void*)str_BuildType, 0, 0, (void*)792,
     (void*)0x2c0000, 0}; // 0x011bac78
-const void* table_011bad10[6] = {
-    (void*)g_0126b7b0_arg0, (void*)FUN_00dfc640, (void*)FUN_00dfc650, 0,
-    (void*)&DAT_011bad28, (void*)32}; // 0x011bad10
-const void* table_011bad5c[7] = {
-    (void*)&g_0126b7e0_arg5, (void*)g_0126b7e0_arg0, (void*)FUN_00dfc6b0, (void*)FUN_00dfc670,
-    0, (void*)&DAT_011bad78, (void*)304}; // 0x011bad5c
-const void* table_011bada4[6] = {
-    (void*)g_0126b858_arg0, (void*)FUN_00dfc720, (void*)FUN_00dfc6e0, 0,
-    (void*)&DAT_011badbc, (void*)64}; // 0x011bada4
-const void* table_011badf0[6] = {
-    (void*)g_0126b8d0_arg0, 0, (void*)FUN_00dfc750, 0,
-    (void*)&DAT_011bae08, (void*)48}; // 0x011badf0
-const void* table_011bae68[6] = {
-    (void*)g_0126b948_arg0, 0, (void*)FUN_00dfc7d0, 0,
-    (void*)&DAT_011bae80, (void*)4}; // 0x011bae68
-const void* table_011baee0[6] = {
-    (void*)g_0126b9c0_arg0, (void*)FUN_00dfc8f0, (void*)FUN_00dfc8b0, 0,
-    (void*)&DAT_011baef8, (void*)128}; // 0x011baee0
-const void* table_011baf28[7] = {
-    (void*)&g_0126ba38_arg5, (void*)g_0126ba38_arg0, (void*)FUN_00dfc960, (void*)FUN_00dfc920,
-    0, (void*)&DAT_011baf44, (void*)176}; // 0x011baf28
-const void* table_011baf70[8] = {
-    (void*)&g_0126bae0_arg5, (void*)&g_0126bab0_arg5, (void*)g_0126bab0_arg0, (void*)FUN_00dfc9f0,
-    (void*)FUN_00dfc9b0, 0, (void*)&DAT_011baf90, (void*)304}; // 0x011baf70
-const void* table_011bafc0[6] = {
-    (void*)g_0126bb28_arg0, (void*)FUN_00dfca80, (void*)FUN_00dfca40, 0,
-    (void*)&DAT_011bafd8, (void*)112}; // 0x011bafc0
-const void* table_011bb004[7] = {
-    (void*)&g_0126bba0_arg5, (void*)g_0126bba0_arg0, (void*)FUN_00dfcaf0, (void*)FUN_00dfcab0,
-    0, (void*)&DAT_011bb020, (void*)192}; // 0x011bb004
-const void* table_011bb050[6] = {
-    (void*)g_0126bc18_arg0, 0, (void*)FUN_00dfcb20, 0,
-    (void*)&DAT_011bb068, (void*)80}; // 0x011bb050
-const void* table_011bb0c0[6] = {
-    (void*)g_0126bc90_arg0, (void*)FUN_00dfcbe0, (void*)FUN_00dfcba0, 0,
-    (void*)&DAT_011bb0d8, (void*)160}; // 0x011bb0c0
-const void* table_011bb10c[7] = {
-    (void*)&g_0126bd08_arg5, (void*)g_0126bd08_arg0, (void*)FUN_00dfcc50, (void*)FUN_00dfcc10,
-    0, (void*)&DAT_011bb128, (void*)208}; // 0x011bb10c
-const void* table_011bb15c[7] = {
-    (void*)&g_0126bd80_arg5, (void*)g_0126bd80_arg0, (void*)FUN_00dfccc0, (void*)FUN_00dfcc80,
-    0, (void*)&DAT_011bb178, (void*)144}; // 0x011bb15c
-const void* table_011bb1a0[7] = {
-    (void*)&g_0126bdf8_arg5, (void*)g_0126bdf8_arg0, (void*)FUN_00dfcd30, (void*)FUN_00dfccf0,
-    0, (void*)&DAT_011bb1bc, (void*)160}; // 0x011bb1a0
-const void* table_011bb1e8[12] = {
-    (void*)g_0126be70_arg0, 0, (void*)FUN_00dfcd60, 0,
-    (void*)&DAT_011bb218, (void*)16, (void*)g_0126bea0_arg0, (void*)FUN_00dfcd80,
-    (void*)FUN_00dfcdb0, 0, (void*)&DAT_011bb254, (void*)64}; // 0x011bb1e8
-const void* table_011bb284[6] = {
-    (void*)g_0126bed0_arg0, 0, (void*)FUN_00dfcdc0, 0,
-    (void*)&DAT_011bb29c, (void*)32}; // 0x011bb284
-const void* table_011bb2d0[6] = {
-    (void*)g_0126bf48_arg0, (void*)FUN_00dfce80, (void*)FUN_00dfce40, 0,
-    (void*)&DAT_011bb2e8, (void*)64}; // 0x011bb2d0
-const void* table_011bb31c[6] = {
-    (void*)g_0126bfc0_arg0, (void*)FUN_00dfced0, (void*)FUN_00dfceb0, 0,
-    (void*)&DAT_011bb334, (void*)12}; // 0x011bb31c
-const void* table_011bb380[6] = {
-    (void*)g_0126bff0_arg0, 0, (void*)FUN_00dfcee0, 0,
-    (void*)&DAT_011bb410, (void*)16}; // 0x011bb380
-const void* g_0126c020_arg7[30] = {
-    (void*)str_010cfe10, 0, 0, (void*)3094,
-    (void*)0x180000, 0, (void*)str_010e2094, (void*)&DAT_0126bff0,
+const void* table_HkpSimpleContactConstraintDataIn_011bad10[6] = {
+    (void*)hkpSimpleContactConstraintDataInfoClass_arg0, (void*)FinishLoadedSimpleContactDataInfo, (void*)CleanupLoadedSimpleContactDataInfo, 0,
+    (void*)&RTTI_hkpSimpleContactConstraintDataInfo, (void*)32}; // 0x011bad10
+const void* table_HkpWheelConstraintDataAtoms_011bad5c[7] = {
+    (void*)&hkpWheelConstraintDataAtomsClass_arg5, (void*)hkpWheelConstraintDataAtomsClass_arg0, (void*)FinishLoadedWheelDataAtoms, (void*)CleanupLoadedWheelDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpWheelConstraintData, (void*)304}; // 0x011bad5c
+const void* table_HkpStiffSpringConstraintDataAtom_011bada4[6] = {
+    (void*)hkpStiffSpringConstraintDataAtomsClass_arg0, (void*)FinishLoadedStiffSpringDataAtoms, (void*)CleanupLoadedStiffSpringDataAtoms, 0,
+    (void*)&RTTI_Atoms_hkpStiffSpringConstraintData, (void*)64}; // 0x011bada4
+const void* table_HkpStiffSpringChainDataConstrain_011badf0[6] = {
+    (void*)hkpStiffSpringChainDataConstraintInfoClass_arg0, 0, (void*)CleanupLoadedStiffSpringChainInfo, 0,
+    (void*)&RTTI_ConstraintInfo_hkpStiffSpringChainData, (void*)48}; // 0x011badf0
+const void* table_HkpSimpleShapePhantomCollisionDe_011bae68[6] = {
+    (void*)hkpSimpleShapePhantomCollisionDetailClass_arg0, 0, (void*)CleanupLoadedPhantomCollisionDetail, 0,
+    (void*)&RTTI_CollisionDetail_hkpSimpleShapePhantom, (void*)4}; // 0x011bae68
+const void* table_HkpRotationalConstraintDataAtoms_011baee0[6] = {
+    (void*)hkpRotationalConstraintDataAtomsClass_arg0, (void*)FinishLoadedRotationalDataAtoms, (void*)CleanupLoadedRotationalDataAtoms, 0,
+    (void*)&RTTI_Atoms_hkpRotationalConstraintData, (void*)128}; // 0x011baee0
+const void* table_HkpRagdollLimitsDataAtoms_011baf28[7] = {
+    (void*)&hkpRagdollLimitsDataAtomsClass_arg5, (void*)hkpRagdollLimitsDataAtomsClass_arg0, (void*)FinishLoadedRagdollLimitsDataAtoms, (void*)CleanupLoadedRagdollLimitsDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpRagdollLimitsData, (void*)176}; // 0x011baf28
+const void* table_HkpRagdollConstraintDataAtoms_011baf70[8] = {
+    (void*)&hkpRagdollConstraintDataClass_arg5, (void*)&hkpRagdollConstraintDataAtomsClass_arg5, (void*)hkpRagdollConstraintDataAtomsClass_arg0, (void*)FinishLoadedRagdollDataAtoms,
+    (void*)CleanupLoadedRagdollDataAtoms, 0, (void*)&RTTI_Atoms_hkpRagdollConstraintData, (void*)304}; // 0x011baf70
+const void* table_HkpPulleyConstraintDataAtoms_011bafc0[6] = {
+    (void*)hkpPulleyConstraintDataAtomsClass_arg0, (void*)FinishLoadedPulleyDataAtoms, (void*)CleanupLoadedPulleyDataAtoms, 0,
+    (void*)&RTTI_Atoms_hkpPulleyConstraintData, (void*)112}; // 0x011bafc0
+const void* table_HkpPrismaticConstraintDataAtoms_011bb004[7] = {
+    (void*)&hkpPrismaticConstraintDataAtomsClass_arg5, (void*)hkpPrismaticConstraintDataAtomsClass_arg0, (void*)FinishLoadedPrismaticDataAtoms, (void*)CleanupLoadedPrismaticDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpPrismaticConstraintData, (void*)192}; // 0x011bb004
+const void* table_HkpPoweredChainDataConstraintInf_011bb050[6] = {
+    (void*)hkpPoweredChainDataConstraintInfoClass_arg0, 0, (void*)CleanupLoadedPoweredChainInfo, 0,
+    (void*)&RTTI_ConstraintInfo_hkpPoweredChainData, (void*)80}; // 0x011bb050
+const void* table_HkpPointToPlaneConstraintDataAto_011bb0c0[6] = {
+    (void*)hkpPointToPlaneConstraintDataAtomsClass_arg0, (void*)FinishLoadedPointToPlaneDataAtoms, (void*)CleanupLoadedPointToPlaneDataAtoms, 0,
+    (void*)&RTTI_Atoms_hkpPointToPlaneConstraintData, (void*)160}; // 0x011bb0c0
+const void* table_HkpLimitedHingeConstraintDataAto_011bb10c[7] = {
+    (void*)&hkpLimitedHingeConstraintDataAtomsClass_arg5, (void*)hkpLimitedHingeConstraintDataAtomsClass_arg0, (void*)FinishLoadedLimitedHingeDataAtoms, (void*)CleanupLoadedLimitedHingeDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpLimitedHingeConstraintData, (void*)208}; // 0x011bb10c
+const void* table_HkpHingeLimitsDataAtoms_011bb15c[7] = {
+    (void*)&hkpHingeLimitsDataAtomsClass_arg5, (void*)hkpHingeLimitsDataAtomsClass_arg0, (void*)FinishLoadedHingeLimitsDataAtoms, (void*)CleanupLoadedHingeLimitsDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpHingeLimitsData, (void*)144}; // 0x011bb15c
+const void* table_HkpHingeConstraintDataAtoms_011bb1a0[7] = {
+    (void*)&hkpHingeConstraintDataAtomsClass_arg5, (void*)hkpHingeConstraintDataAtomsClass_arg0, (void*)FinishLoadedHingeDataAtoms, (void*)CleanupLoadedHingeDataAtoms,
+    0, (void*)&RTTI_Atoms_hkpHingeConstraintData, (void*)160}; // 0x011bb1a0
+const void* table_HkpGenericConstraintDataSchemeCo_011bb1e8[12] = {
+    (void*)hkpGenericConstraintDataSchemeConstraintInfoClass_arg0, 0, (void*)CleanupLoadedGenericSchemeInfo, 0,
+    (void*)&RTTI_ConstraintInfo_hkpGenericConstraintDataScheme, (void*)16, (void*)hkpGenericConstraintDataSchemeClass_arg0, (void*)FinishGenericConstraintDataScheme,
+    (void*)CleanupGenericConstraintDataScheme, 0, (void*)&RTTI_hkpGenericConstraintDataScheme, (void*)64}; // 0x011bb1e8
+const void* table_HkpBallSocketChainDataConstraint_011bb284[6] = {
+    (void*)hkpBallSocketChainDataConstraintInfoClass_arg0, 0, (void*)CleanupLoadedBallSocketChainInfo, 0,
+    (void*)&RTTI_ConstraintInfo_hkpBallSocketChainData, (void*)32}; // 0x011bb284
+const void* table_HkpBallAndSocketConstraintDataAt_011bb2d0[6] = {
+    (void*)hkpBallAndSocketConstraintDataAtomsClass_arg0, (void*)FinishLoadedBallAndSocketDataAtoms, (void*)CleanupLoadedBallAndSocketDataAtoms, 0,
+    (void*)&RTTI_Atoms_hkpBallAndSocketConstraintData, (void*)64}; // 0x011bb2d0
+const void* table_HkpTypedBroadPhaseHandle_011bb31c[6] = {
+    (void*)hkpTypedBroadPhaseHandleClass_arg0, (void*)FinishLoadedTypedBroadPhaseHandle, (void*)CleanupLoadedTypedBroadPhaseHandle, 0,
+    (void*)&RTTI_hkpTypedBroadPhaseHandle, (void*)12}; // 0x011bb31c
+const void* table_HkpSimpleMeshShapeTriangle_011bb380[6] = {
+    (void*)hkpSimpleMeshShapeTriangleClass_arg0, 0, (void*)CleanupLoadedSimpleMeshTriangle, 0,
+    (void*)&RTTI_Triangle_hkpSimpleMeshShape, (void*)16}; // 0x011bb380
+const void* hkpSimpleMeshShapeClass_arg7[30] = {
+    (void*)str_Vertices_010cfe10, 0, 0, (void*)3094,
+    (void*)0x180000, 0, (void*)str_Triangles, (void*)&hkpSimpleMeshShapeTriangleClass,
     0, (void*)6422, (void*)0x240000, 0,
-    (void*)str_010cfddc, 0, 0, (void*)1046,
-    (void*)0x300000, 0, (void*)str_010ce018, 0,
+    (void*)str_MaterialIndices, 0, 0, (void*)1046,
+    (void*)0x300000, 0, (void*)str_Radius_010ce018, 0,
     0, (void*)11, (void*)0x3c0000, 0,
-    (void*)str_010d0058, 0, 0, (void*)1048,
+    (void*)str_WeldingType, 0, 0, (void*)1048,
     (void*)0x400000, 0}; // 0x011bb398
-const void* table_011bb45c[6] = {
-    (void*)g_0126c068_arg0, 0, (void*)FUN_00dfd0b0, 0,
-    (void*)&DAT_011bb474, (void*)32}; // 0x011bb45c
-const void* table_011bb498[7] = {
-    (void*)&g_0126c110_arg5, (void*)g_0126c0e0_arg0, 0, (void*)FUN_00dfd1a0,
-    0, (void*)&DAT_011bb4b4, (void*)16}; // 0x011bb498
-const void* table_011bb4dc[6] = {
-    (void*)g_0126c158_arg0, 0, (void*)FUN_00dfd220, 0,
-    (void*)&DAT_011bb4f4, (void*)48}; // 0x011bb4dc
-const void* table_011bb528[20] = {
-    (void*)&g_0126c260_arg5, (void*)g_0126c1d0_arg0, (void*)FUN_00dfd340, (void*)FUN_00dfd360,
-    0, (void*)&DAT_011bb770, (void*)80, (void*)g_0126c200_arg0,
-    0, (void*)FUN_00dfd2b0, 0, (void*)&DAT_011bb79c,
-    (void*)16, (void*)g_0126c230_arg0, (void*)FUN_00dfd350, (void*)FUN_00dfd370,
-    0, (void*)&DAT_011bb7d0, (void*)64, 0}; // 0x011bb528
-const void* g_0126c260_arg7[126] = {
-    (void*)str_010e25ec, 0, 0, (void*)7,
-    (void*)0x180000, 0, (void*)str_010e25dc, 0,
+const void* table_HkpMultiRayShapeRay_011bb45c[6] = {
+    (void*)hkpMultiRayShapeRayClass_arg0, 0, (void*)CleanupLoadedMultiRayShapeRay, 0,
+    (void*)&RTTI_Ray_hkpMultiRayShape, (void*)32}; // 0x011bb45c
+const void* table_HkpListShapeChildInfo_011bb498[7] = {
+    (void*)&hkpListShapeClass_arg5, (void*)hkpListShapeChildInfoClass_arg0, 0, (void*)CleanupLoadedListShapeChildInfo,
+    0, (void*)&RTTI_ChildInfo_hkpListShape, (void*)16}; // 0x011bb498
+const void* table_HkpConvexVerticesShapeFourVector_011bb4dc[6] = {
+    (void*)hkpConvexVerticesShapeFourVectorsClass_arg0, 0, (void*)CleanupLoadedConvexFourVectors, 0,
+    (void*)&RTTI_FourVectors_hkpConvexVerticesShape, (void*)48}; // 0x011bb4dc
+const void* table_HkpCompressedMeshShapeChunk_011bb528[20] = {
+    (void*)&hkpCompressedMeshShapeClass_arg5, (void*)hkpCompressedMeshShapeChunkClass_arg0, (void*)FinishLoadedCompressedMeshChunk, (void*)CallReleaseFourArrays,
+    0, (void*)&RTTI_Chunk_hkpCompressedMeshShape, (void*)80, (void*)hkpCompressedMeshShapeBigTriangleClass_arg0,
+    0, (void*)CleanupLoadedBigTriangle, 0, (void*)&RTTI_BigTriangle_hkpCompressedMeshShape,
+    (void*)16, (void*)hkpCompressedMeshShapeConvexPieceClass_arg0, (void*)FinishLoadedCompressedConvexPiece, (void*)CallReleaseThreeArrays,
+    0, (void*)&RTTI_ConvexPiece_hkpCompressedMeshShape, (void*)64, 0}; // 0x011bb528
+const void* hkpCompressedMeshShapeClass_arg7[126] = {
+    (void*)str_BitsPerIndex, 0, 0, (void*)7,
+    (void*)0x180000, 0, (void*)str_BitsPerWIndex, 0,
     0, (void*)7, (void*)0x1c0000, 0,
-    (void*)str_010e25d0, 0, 0, (void*)7,
-    (void*)0x200000, 0, (void*)str_010e25c4, 0,
+    (void*)str_WIndexMask, 0, 0, (void*)7,
+    (void*)0x200000, 0, (void*)str_IndexMask, 0,
     0, (void*)7, (void*)0x240000, 0,
-    (void*)str_010ce018, 0, 0, (void*)11,
-    (void*)0x280000, 0, (void*)str_010d0058, 0,
-    table_011b7fe0[0], (void*)1048, (void*)0x2c0000, 0,
-    (void*)str_010e2a10, 0, table_011bb528[0], (void*)1048,
-    (void*)0x2d0000, 0, (void*)str_010cfdd0, 0,
+    (void*)str_Radius_010ce018, 0, 0, (void*)11,
+    (void*)0x280000, 0, (void*)str_WeldingType, 0,
+    table_HkpWeldingUtility_011b7fe0[0], (void*)1048, (void*)0x2c0000, 0,
+    (void*)str_MaterialType_010e2a10, 0, table_HkpCompressedMeshShapeChunk_011bb528[0], (void*)1048,
+    (void*)0x2d0000, 0, (void*)str_Materials, 0,
     0, (void*)2070, (void*)0x300000, 0,
-    (void*)str_010e2a04, 0, 0, (void*)1558,
-    (void*)0x3c0000, 0, (void*)str_010e29f8, 0,
+    (void*)str_Materials16, 0, 0, (void*)1558,
+    (void*)0x3c0000, 0, (void*)str_Materials8, 0,
     0, (void*)1046, (void*)0x480000, 0,
-    (void*)str_010e0420, 0, 0, (void*)4630,
-    (void*)0x540000, 0, (void*)str_010e29ec, 0,
+    (void*)str_Transforms, 0, 0, (void*)4630,
+    (void*)0x540000, 0, (void*)str_BigVertices, 0,
     0, (void*)3094, (void*)0x600000, 0,
-    (void*)str_010e29dc, (void*)&DAT_0126c200, 0, (void*)6422,
-    (void*)0x6c0000, 0, (void*)&DAT_010e29d4, (void*)&DAT_0126c1d0,
+    (void*)str_BigTriangles, (void*)&hkpCompressedMeshShapeBigTriangleClass, 0, (void*)6422,
+    (void*)0x6c0000, 0, (void*)&str_Chunks, (void*)&hkpCompressedMeshShapeChunkClass,
     0, (void*)6422, (void*)0x780000, 0,
-    (void*)str_010e29c4, (void*)&DAT_0126c230, 0, (void*)6422,
-    (void*)0x840000, 0, (void*)&DAT_010cfa34, 0,
+    (void*)str_ConvexPieces, (void*)&hkpCompressedMeshShapeConvexPieceClass, 0, (void*)6422,
+    (void*)0x840000, 0, (void*)&str_Error, 0,
     0, (void*)11, (void*)0x900000, 0,
-    (void*)str_010e29bc, (void*)&DAT_0126a378, 0, (void*)25,
-    (void*)0xa00000, 0, (void*)str_010e29ac, 0,
+    (void*)str_Bounds, (void*)&hkAabbClass, 0, (void*)25,
+    (void*)0xa00000, 0, (void*)str_MeshMaterials, 0,
     0, (void*)20, (void*)0xc00400, 0,
-    (void*)str_010d0404, 0, 0, (void*)6,
-    (void*)0xc40000, 0, (void*)str_010d03c8, 0,
+    (void*)str_MaterialStriding, 0, 0, (void*)6,
+    (void*)0xc40000, 0, (void*)str_NumMaterials, 0,
     0, (void*)6, (void*)0xc60000, 0,
-    (void*)str_010cfdc0, (void*)&DAT_01269bb4, 0, (void*)6422,
+    (void*)str_NamedMaterials, (void*)&hkpNamedMeshMaterialClass, 0, (void*)6422,
     (void*)0xc80000, 0}; // 0x011bb578
-const void* table_011bb82c[6] = {
-    (void*)g_0126c2a8_arg0, 0, (void*)FUN_00dfd4d0, 0,
-    (void*)&DAT_011bb844, (void*)16}; // 0x011bb82c
-const void* table_011bb85c[6] = {
-    (void*)g_0126c2d8_arg0, (void*)FUN_00dfd510, (void*)FUN_00dfd4f0, 0,
-    (void*)&DAT_011bb874, (void*)4}; // 0x011bb85c
-const void* table_011bb898[6] = {
-    (void*)g_0126c308_arg0, (void*)FUN_00dfd520, (void*)FUN_00dfd530, 0,
-    (void*)&DAT_011bb8b0, (void*)512}; // 0x011bb898
-const void* table_011bb8d0[14] = {
-    (void*)&g_0126c368_arg5, (void*)&DAT_010e2d84, (void*)g_0126c338_arg0, 0,
-    (void*)FUN_00dfd550, 0, (void*)&DAT_011bb968, (void*)12,
-    (void*)g_0126c368_arg0, (void*)FUN_00dfd570, (void*)FUN_00dfd5a0, 0,
-    (void*)&DAT_011bb998, (void*)12}; // 0x011bb8d0
-const void* g_0126c338_arg7[24] = {
-    (void*)str_010e2b9c, 0, 0, (void*)8,
-    0, 0, (void*)str_010cdfb8, 0,
-    table_011bb8d0[0], (void*)1560, (void*)0x40000, 0,
-    (void*)str_010e2dbc, 0, table_011bb8d0[1], (void*)1560,
-    (void*)0x60000, 0, (void*)str_010e2db0, 0,
+const void* table_HkpCdBody_011bb82c[6] = {
+    (void*)hkpCdBodyClass_arg0, 0, (void*)CleanupLoadedCdBody, 0,
+    (void*)&RTTI_hkpCdBody, (void*)16}; // 0x011bb82c
+const void* table_HkpBroadPhaseHandle_011bb85c[6] = {
+    (void*)hkpBroadPhaseHandleClass_arg0, (void*)FinishLoadedBroadPhaseHandle, (void*)CleanupLoadedBroadPhaseHandle, 0,
+    (void*)&RTTI_hkpBroadPhaseHandle, (void*)4}; // 0x011bb85c
+const void* table_HkpAgent1nSector_011bb898[6] = {
+    (void*)hkpAgent1nSectorClass_arg0, (void*)FinishLoadedAgent1nSector, (void*)CleanupLoadedAgent1nSector, 0,
+    (void*)&RTTI_hkpAgent1nSector, (void*)512}; // 0x011bb898
+const void* table_HkxVertexDescriptionElementDecl_011bb8d0[14] = {
+    (void*)&hkxVertexDescriptionClass_arg5, (void*)&table_DataUsage_010e2d84, (void*)hkxVertexDescriptionElementDeclClass_arg0, 0,
+    (void*)CleanupLoadedVertexElementDecl, 0, (void*)&RTTI_ElementDecl_hkxVertexDescription, (void*)12,
+    (void*)hkxVertexDescriptionClass_arg0, (void*)FinishObjectIfPresent, (void*)ClearAndFreeData, 0,
+    (void*)&RTTI_hkxVertexDescription, (void*)12}; // 0x011bb8d0
+const void* hkxVertexDescriptionElementDeclClass_arg7[24] = {
+    (void*)str_ByteOffset, 0, 0, (void*)8,
+    0, 0, (void*)str_Type_010cdfb8, 0,
+    table_HkxVertexDescriptionElementDecl_011bb8d0[0], (void*)1560, (void*)0x40000, 0,
+    (void*)str_Usage, 0, table_HkxVertexDescriptionElementDecl_011bb8d0[1], (void*)1560,
+    (void*)0x60000, 0, (void*)str_ByteStride, 0,
     0, (void*)8, (void*)0x80000, 0}; // 0x011bb908
-const void* table_011bb9bc[6] = {
-    (void*)g_0126c398_arg0, (void*)FUN_00dfd660, (void*)FUN_00dfd670, 0,
-    (void*)&DAT_011bb9d4, (void*)84}; // 0x011bb9bc
-const void* table_011bba5c[6] = {
-    (void*)g_0126c410_arg0, (void*)FUN_00dfd770, (void*)FUN_00dfd7c0, 0,
-    (void*)&DAT_011bba74, (void*)8}; // 0x011bba5c
-const void* table_011bbaa0[8] = {
-    (void*)&g_0126c4b8_arg5, (void*)g_0126c488_arg0, (void*)FUN_00dfd960, (void*)FUN_00dfd970,
-    0, (void*)&DAT_011bbb24, (void*)12, 0}; // 0x011bbaa0
-const void* g_0126c488_arg7[18] = {
-    (void*)&DAT_01016884, (void*)&DAT_01268748, 0, (void*)6420,
-    0, 0, (void*)str_010e31ac, 0,
+const void* table_HkxVertexBufferVertexData_011bb9bc[6] = {
+    (void*)hkxVertexBufferVertexDataClass_arg0, (void*)FinishLoadedVertexBufferData, (void*)CallReleaseMeshArrays, 0,
+    (void*)&RTTI_VertexData_hkxVertexBuffer, (void*)84}; // 0x011bb9bc
+const void* table_HkxNodeAnnotationData_011bba5c[6] = {
+    (void*)hkxNodeAnnotationDataClass_arg0, (void*)FinishOffsetMemberIfObjectPresent, (void*)ReleaseMemberAtOffset4, 0,
+    (void*)&RTTI_AnnotationData_hkxNode, (void*)8}; // 0x011bba5c
+const void* table_HkxMaterialTextureStage_011bbaa0[8] = {
+    (void*)&hkxMaterialClass_arg5, (void*)hkxMaterialTextureStageClass_arg0, (void*)FinishLoadedMaterialTextureStage, (void*)cleanupLoadedObjecthkaSkeletonLocalFrameOnBone_00dfd970,
+    0, (void*)&RTTI_TextureStage_hkxMaterial, (void*)12, 0}; // 0x011bbaa0
+const void* hkxMaterialTextureStageClass_arg7[18] = {
+    (void*)&str_Texture, (void*)&g_kDefaultStatisticsObject, 0, (void*)6420,
+    0, 0, (void*)str_UsageHint, 0,
     0, (void*)1816, (void*)0x40000, 0,
-    (void*)str_010e33e8, 0, 0, (void*)7,
+    (void*)str_TcoordChannel, 0, 0, (void*)7,
     (void*)0x80000, 0}; // 0x011bbac0
-const void* table_011bbb4c[6] = {
-    (void*)g_0126c500_arg0, (void*)FUN_00dfda10, (void*)FUN_00dfdab0, 0,
-    (void*)&DAT_011bbb64, (void*)8}; // 0x011bbb4c
-const void* table_011bbc14[6] = {
-    (void*)g_0126c578_arg0, (void*)FUN_00dfdad0, (void*)FUN_00dfdb40, 0,
-    (void*)&DAT_011bbc2c, (void*)8}; // 0x011bbc14
-const void* table_011bbc48[6] = {
-    (void*)g_0126c638_arg0, (void*)FUN_00dfdd30, (void*)FUN_00dfdd50, 0,
-    (void*)&DAT_011bbc60, (void*)16}; // 0x011bbc48
-const void* table_011bbc80[7] = {
-    (void*)&g_0126c668_arg5, (void*)g_0126c668_arg0, (void*)FUN_00dfdd60, (void*)FUN_00dfdd90,
-    0, (void*)&DAT_011bbc9c, (void*)8}; // 0x011bbc80
-const void* table_011bbcb8[6] = {
-    (void*)g_0126c698_arg0, 0, (void*)FUN_00dfddb0, 0,
-    (void*)&DAT_011bbcd0, (void*)48}; // 0x011bbcb8
-const void* table_011bbcf8[6] = {
-    (void*)g_0126c6c8_arg0, 0, (void*)FUN_00dfddd0, 0,
-    (void*)&DAT_011bbd10, (void*)64}; // 0x011bbcf8
-const void* table_011bbd30[6] = {
-    (void*)g_0126c6f8_arg0, 0, (void*)FUN_00dfddf0, 0,
-    (void*)&DAT_011bbd48, (void*)32}; // 0x011bbd30
-const void* table_011bbd6c[6] = {
-    (void*)g_0126c770_arg0, 0, (void*)FUN_00dfde60, 0,
-    (void*)&DAT_011bbd84, (void*)80}; // 0x011bbd6c
-const void* table_011bbda4[6] = {
-    (void*)g_0126c7a0_arg0, 0, (void*)FUN_00dfde80, 0,
-    (void*)&DAT_011bbdbc, (void*)16}; // 0x011bbda4
-const void* table_011bbdd4[6] = {
-    (void*)g_0126c7d0_arg0, 0, (void*)FUN_00dfdea0, 0,
-    (void*)&DAT_011bbdec, (void*)176}; // 0x011bbdd4
-const void* table_011bbe08[26] = {
-    (void*)&g_0126c860_arg5, (void*)g_0126c800_arg0, (void*)FUN_00dfdec0, (void*)FUN_00dfdf90,
-    0, (void*)&DAT_011bbfa0, (void*)16, (void*)g_0126c830_arg0,
-    (void*)FUN_00dfdef0, (void*)FUN_00dfdfd0, 0, (void*)&DAT_011bbfd4,
-    (void*)12, (void*)g_0126c860_arg0, 0, (void*)FUN_00dfdf20,
-    0, (void*)&DAT_011bbffc, (void*)36, (void*)g_0126c890_arg0,
-    (void*)FUN_00dfdf70, (void*)FUN_00dfdfa0, 0, (void*)&DAT_011bc024,
+const void* table_HkxEnvironmentVariable_011bbb4c[6] = {
+    (void*)hkxEnvironmentVariableClass_arg0, (void*)FinishObjectAndMemberAt4, (void*)ReleaseAdjacentObjectPair, 0,
+    (void*)&RTTI_Variable_hkxEnvironment, (void*)8}; // 0x011bbb4c
+const void* table_HkxEnumItem_011bbc14[6] = {
+    (void*)hkxEnumItemClass_arg0, (void*)FinishSecondIntMemberIfPresent, (void*)ReleaseSecondWordMember, 0,
+    (void*)&RTTI_Item_hkxEnum, (void*)8}; // 0x011bbc14
+const void* table_HkxAttributeGroup_011bbc48[6] = {
+    (void*)hkxAttributeGroupClass_arg0, (void*)FinishAttributeGroup, (void*)DestroyAttributeHolderElement, 0,
+    (void*)&RTTI_hkxAttributeGroup, (void*)16}; // 0x011bbc48
+const void* table_HkxAttribute_011bbc80[7] = {
+    (void*)&hkxAttributeClass_arg5, (void*)hkxAttributeClass_arg0, (void*)ForwardFlagIfObjectPresent, (void*)Runtime_ReleaseSubobjectAndClear,
+    0, (void*)&RTTI_hkxAttribute, (void*)8}; // 0x011bbc80
+const void* table_HkPackfileSectionHeader_011bbcb8[6] = {
+    (void*)hkPackfileSectionHeaderClass_arg0, 0, (void*)EmptyFunction, 0,
+    (void*)&RTTI_hkPackfileSectionHeader, (void*)48}; // 0x011bbcb8
+const void* table_HkPackfileHeader_011bbcf8[6] = {
+    (void*)hkPackfileHeaderClass_arg0, 0, (void*)CleanupLoadedPackfileHeader, 0,
+    (void*)&RTTI_hkPackfileHeader, (void*)64}; // 0x011bbcf8
+const void* table_HkTraceStreamTitle_011bbd30[6] = {
+    (void*)hkTraceStreamTitleClass_arg0, 0, (void*)CleanupLoadedTraceStreamTitle, 0,
+    (void*)&RTTI_Title_hkTraceStream, (void*)32}; // 0x011bbd30
+const void* table_HkSweptTransform_011bbd6c[6] = {
+    (void*)hkSweptTransformClass_arg0, 0, (void*)CleanupLoadedSweptTransform, 0,
+    (void*)&RTTI_hkSweptTransform, (void*)80}; // 0x011bbd6c
+const void* table_HkSphere_011bbda4[6] = {
+    (void*)hkSphereClass_arg0, 0, (void*)CleanupLoadedSphere, 0,
+    (void*)&RTTI_hkSphere, (void*)16}; // 0x011bbda4
+const void* table_HkMotionState_011bbdd4[6] = {
+    (void*)hkMotionStateClass_arg0, 0, (void*)CleanupLoadedMotionState, 0,
+    (void*)&RTTI_hkMotionState, (void*)176}; // 0x011bbdd4
+const void* table_HkMonitorStreamStringMapStringMa_011bbe08[26] = {
+    (void*)&hkMonitorStreamFrameInfoClass_arg5, (void*)hkMonitorStreamStringMapStringMapClass_arg0, (void*)FinishMonitorStreamStringMapEntry, (void*)ReleaseMemberAtOffset8,
+    0, (void*)&RTTI_StringMap_hkMonitorStreamStringMap, (void*)16, (void*)hkMonitorStreamStringMapClass_arg0,
+    (void*)FinishMonitorStreamStringMap, (void*)CallEntryCleanupOnObject, 0, (void*)&RTTI_hkMonitorStreamStringMap,
+    (void*)12, (void*)hkMonitorStreamFrameInfoClass_arg0, 0, (void*)CleanupLoadedMonitorFrameInfo,
+    0, (void*)&RTTI_hkMonitorStreamFrameInfo, (void*)36, (void*)hkMonitorStreamColorTableColorPairClass_arg0,
+    (void*)FinishTableEntryIfPresent, (void*)DestroyFormatDetectLock, 0, (void*)&RTTI_ColorPair_hkMonitorStreamColorTable,
     (void*)8, 0}; // 0x011bbe08
-const void* g_0126c860_arg7[54] = {
-    (void*)str_010e3d4c, 0, 0, (void*)29,
-    0, 0, (void*)str_010e3d3c, 0,
+const void* hkMonitorStreamFrameInfoClass_arg7[54] = {
+    (void*)str_Heading, 0, 0, (void*)29,
+    0, 0, (void*)str_IndexOfTimer0, 0,
     0, (void*)7, (void*)0x40000, 0,
-    (void*)str_010e3d2c, 0, 0, (void*)7,
-    (void*)0x80000, 0, (void*)str_010e3d18, 0,
+    (void*)str_IndexOfTimer1, 0, 0, (void*)7,
+    (void*)0x80000, 0, (void*)str_AbsoluteTimeCounter, 0,
     0, (void*)2072, (void*)0xc0000, 0,
-    (void*)str_010e3edc, 0, 0, (void*)11,
-    (void*)0x100000, 0, (void*)str_010e3ecc, 0,
+    (void*)str_TimerFactor0, 0, 0, (void*)11,
+    (void*)0x100000, 0, (void*)str_TimerFactor1, 0,
     0, (void*)11, (void*)0x140000, 0,
-    (void*)str_010d43e4, 0, 0, (void*)7,
-    (void*)0x180000, 0, (void*)str_010e3eb8, 0,
+    (void*)str_ThreadId, 0, 0, (void*)7,
+    (void*)0x180000, 0, (void*)str_FrameStreamStart, 0,
     0, (void*)7, (void*)0x1c0000, 0,
-    (void*)str_010e3ea8, 0, 0, (void*)7,
+    (void*)str_FrameStreamEnd, 0, 0, (void*)7,
     (void*)0x200000, 0}; // 0x011bbe70
-const void* g_0126c890_arg7[12] = {
-    (void*)str_010e3d0c, 0, 0, (void*)33,
-    0, 0, (void*)DAT_0103c808, 0,
+const void* hkMonitorStreamColorTableColorPairClass_arg7[12] = {
+    (void*)str_ColorName, 0, 0, (void*)33,
+    0, 0, (void*)str_Color, 0,
     0, (void*)2072, (void*)0x40000, 0}; // 0x011bbf48
-const void* table_011bc058[12] = {
-    (void*)g_0126c908_arg0, 0, (void*)FUN_00dfe080, 0,
-    (void*)&DAT_011bc088, (void*)16, (void*)g_0126c938_arg0, (void*)FUN_00dfe0b0,
-    (void*)FUN_00dfe0c0, 0, (void*)&DAT_011bc0ac, (void*)24}; // 0x011bc058
-const void* table_011bc0c8[12] = {
-    (void*)g_0126c968_arg0, 0, (void*)FUN_00dfe0d0, 0,
-    (void*)&DAT_011bc0f8, (void*)12, (void*)g_0126c998_arg0, 0,
-    (void*)FUN_00dfe0f0, 0, (void*)&DAT_011bc124, (void*)8}; // 0x011bc0c8
-const void* table_011bc148[7] = {
-    (void*)&g_0126c9c8_arg5, (void*)g_0126c9c8_arg0, 0, (void*)FUN_00dfe110,
-    0, (void*)&DAT_011bc164, (void*)8}; // 0x011bc148
-const void* table_011bc18c[6] = {
-    (void*)g_0126c9f8_arg0, 0, (void*)FUN_00dfe130, 0,
-    (void*)&DAT_011bc1a4, (void*)32}; // 0x011bc18c
-const void* table_011bc1c4[7] = {
-    (void*)&g_0126ca28_arg5, (void*)g_0126ca28_arg0, 0, (void*)FUN_00dfe150,
-    0, (void*)&DAT_011bc1e0, (void*)1}; // 0x011bc1c4
-const void* table_011bc1f8[10] = {
-    (void*)&g_0126ca58_arg5, (void*)&DAT_010e513c, (void*)&DAT_010e5150, (void*)g_0126ca58_arg0,
-    0, (void*)FUN_00dfe170, 0, (void*)&DAT_011bc2f8,
+const void* table_HkGeometryTriangle_011bc058[12] = {
+    (void*)hkGeometryTriangleClass_arg0, 0, (void*)CleanupLoadedGeometryTriangle, 0,
+    (void*)&RTTI_Triangle_hkGeometry, (void*)16, (void*)hkGeometryClass_arg0, (void*)FinishLoadedGeometry,
+    (void*)DestroyArrayPair, 0, (void*)&RTTI_hkGeometry, (void*)24}; // 0x011bc058
+const void* table_HkCustomAttributesAttribute_011bc0c8[12] = {
+    (void*)hkCustomAttributesAttributeClass_arg0, 0, (void*)CleanupLoadedCustomAttribute, 0,
+    (void*)&RTTI_Attribute_hkCustomAttributes, (void*)12, (void*)hkCustomAttributesClass_arg0, 0,
+    (void*)CleanupLoadedCustomAttributes, 0, (void*)&RTTI_hkCustomAttributes, (void*)8}; // 0x011bc0c8
+const void* table_HkContactPointMaterial_011bc148[7] = {
+    (void*)&hkContactPointMaterialClass_arg5, (void*)hkContactPointMaterialClass_arg0, 0, (void*)CleanupLoadedContactPointMaterial,
+    0, (void*)&RTTI_hkContactPointMaterial, (void*)8}; // 0x011bc148
+const void* table_HkContactPoint_011bc18c[6] = {
+    (void*)hkContactPointClass_arg0, 0, (void*)CleanupLoadedContactPoint, 0,
+    (void*)&RTTI_hkContactPoint, (void*)32}; // 0x011bc18c
+const void* table_HkColor_011bc1c4[7] = {
+    (void*)&hkColorClass_arg5, (void*)hkColorClass_arg0, 0, (void*)CleanupLoadedColor,
+    0, (void*)&RTTI_hkColor, (void*)1}; // 0x011bc1c4
+const void* table_HkClassMember_011bc1f8[10] = {
+    (void*)&hkClassMemberClass_arg5, (void*)&table_FlagValues_010e513c, (void*)&table_DeprecatedFlagValues_010e5150, (void*)hkClassMemberClass_arg0,
+    0, (void*)CleanupLoadedClassMember, 0, (void*)&RTTI_hkClassMember,
     (void*)24, 0}; // 0x011bc1f8
-const void* g_0126ca58_arg7[54] = {
-    (void*)&DAT_01094398, 0, 0, (void*)29,
-    0, 0, (void*)str_01094344, (void*)&DAT_0126cae8,
+const void* hkClassMemberClass_arg7[54] = {
+    (void*)&str_Name, 0, 0, (void*)29,
+    0, 0, (void*)str_Class, (void*)&g_kClassCE4D_0126cae8,
     0, (void*)6420, (void*)0x40000, 0,
-    (void*)str_010e3498, (void*)&DAT_0126cab8, 0, (void*)6420,
-    (void*)0x80000, 0, (void*)str_010cdfb8, 0,
-    table_011bc1f8[0], (void*)1048, (void*)0xc0000, 0,
-    (void*)str_010e5170, 0, table_011bc1f8[0], (void*)1048,
-    (void*)0xd0000, 0, (void*)str_010e5164, 0,
+    (void*)str_Enum, (void*)&g_kClassAE4D, 0, (void*)6420,
+    (void*)0x80000, 0, (void*)str_Type_010cdfb8, 0,
+    table_HkClassMember_011bc1f8[0], (void*)1048, (void*)0xc0000, 0,
+    (void*)str_Subtype, 0, table_HkClassMember_011bc1f8[0], (void*)1048,
+    (void*)0xd0000, 0, (void*)str_CArraySize, 0,
     0, (void*)5, (void*)0xe0000, 0,
-    (void*)str_010e0c84, 0, table_011bc1f8[1], (void*)1567,
-    (void*)0x100000, 0, (void*)str_010e0b30, 0,
+    (void*)str_Flags_010e0c84, 0, table_HkClassMember_011bc1f8[1], (void*)1567,
+    (void*)0x100000, 0, (void*)str_Offset, 0,
     0, (void*)6, (void*)0x120000, 0,
-    (void*)str_010e3564, (void*)&DAT_0126c998, 0, (void*)6420,
+    (void*)str_Attributes, (void*)&hkCustomAttributesClass, 0, (void*)6420,
     (void*)0x140400, 0}; // 0x011bc220
-const void* table_011bc318[14] = {
-    (void*)&g_0126cab8_arg5, (void*)g_0126ca88_arg0, 0, (void*)FUN_00dfe190,
-    0, (void*)&DAT_011bc3b0, (void*)8, (void*)&DAT_010d6640,
-    0, (void*)FUN_00dfe1b0, 0, (void*)&DAT_011bc3d0,
+const void* table_HkClassEnumItem_011bc318[14] = {
+    (void*)&g_kClassAE4D_arg5, (void*)hkClassEnumItemClass_arg0, 0, (void*)CleanupLoadedClassEnumItem,
+    0, (void*)&RTTI_Item_hkClassEnum, (void*)8, (void*)&str_HkClassEnum,
+    0, (void*)CleanupLoadedClassEnum, 0, (void*)&RTTI_hkClassEnum,
     (void*)20, 0}; // 0x011bc318
-const void* g_0126cab8_arg7[24] = {
-    (void*)&DAT_01094398, 0, 0, (void*)29,
-    0, 0, (void*)str_010e34a0, (void*)&DAT_0126ca88,
+const void* g_kClassAE4D_arg7[24] = {
+    (void*)&str_Name, 0, 0, (void*)29,
+    0, 0, (void*)str_Items, (void*)&hkClassEnumItemClass,
     0, (void*)6426, (void*)0x40000, 0,
-    (void*)str_010e3564, (void*)&DAT_0126c998, 0, (void*)6420,
-    (void*)0xc0400, 0, (void*)str_010e0c84, 0,
+    (void*)str_Attributes, (void*)&hkCustomAttributesClass, 0, (void*)6420,
+    (void*)0xc0400, 0, (void*)str_Flags_010e0c84, 0,
     0, (void*)2079, (void*)0x100000, 0}; // 0x011bc350
-const void* table_011bc3f0[8] = {
-    (void*)&g_0126cae8_arg5, (void*)&DAT_010e529c, (void*)&DAT_010d66fc, 0,
-    (void*)FUN_00dfe1d0, 0, (void*)&DAT_011bc500, (void*)48}; // 0x011bc3f0
-const void* g_0126cae8_arg7[60] = {
-    (void*)&DAT_01094398, 0, 0, (void*)29,
-    0, 0, (void*)str_01093fa0, (void*)&DAT_0126cae8,
+const void* table_HkClass_011bc3f0[8] = {
+    (void*)&g_kClassCE4D_arg5, (void*)&table_FlagValues_010e529c, (void*)&str_HkClass, 0,
+    (void*)CleanupLoadedClass, 0, (void*)&RTTI_hkClass, (void*)48}; // 0x011bc3f0
+const void* g_kClassCE4D_arg7[60] = {
+    (void*)&str_Name, 0, 0, (void*)29,
+    0, 0, (void*)str_Parent, (void*)&g_kClassCE4D_0126cae8,
     0, (void*)6420, (void*)0x40000, 0,
-    (void*)str_010e522c, 0, 0, (void*)7,
-    (void*)0x80000, 0, (void*)str_010e5210, 0,
+    (void*)str_ObjectSize, 0, 0, (void*)7,
+    (void*)0x80000, 0, (void*)str_NumImplementedInterfaces, 0,
     0, (void*)7, (void*)0xc0000, 0,
-    (void*)str_010e5200, (void*)&DAT_0126cab8, 0, (void*)6426,
-    (void*)0x100000, 0, (void*)str_010e51f0, (void*)&DAT_0126ca58,
+    (void*)str_DeclaredEnums, (void*)&g_kClassAE4D, 0, (void*)6426,
+    (void*)0x100000, 0, (void*)str_DeclaredMembers, (void*)&hkClassMemberClass,
     0, (void*)6426, (void*)0x180000, 0,
-    (void*)str_010e51e4, 0, 0, (void*)20,
-    (void*)0x200400, 0, (void*)str_010e3564, (void*)&DAT_0126c998,
+    (void*)str_Defaults, 0, 0, (void*)20,
+    (void*)0x200400, 0, (void*)str_Attributes, (void*)&hkCustomAttributesClass,
     0, (void*)6420, (void*)0x240400, 0,
-    (void*)str_010e0c84, 0, 0, (void*)2079,
-    (void*)0x280000, 0, (void*)str_010e52b0, 0,
+    (void*)str_Flags_010e0c84, 0, 0, (void*)2079,
+    (void*)0x280000, 0, (void*)str_DescribedVersion, 0,
     0, (void*)7, (void*)0x2c0000, 0}; // 0x011bc410
-const void* table_011bc518[6] = {
-    (void*)g_0126cb18_arg0, (void*)FUN_00dfe200, (void*)FUN_00dfe210, 0,
-    (void*)&DAT_011bc530, (void*)16}; // 0x011bc518
-const void* table_011bc54c[1] = {(void*)&g_0126cb90_arg5}; // 0x011bc54c
-const void* table_011bc6a8[2] = {(void*)&g_0126cdd0_arg5, 0}; // 0x011bc6a8
-const void* g_0126cdd0_arg7[30] = {
-    (void*)str_010de604, 0, 0, (void*)33,
-    (void*)0x80000, 0, (void*)str_01094378, (void*)&DAT_0126a508,
+const void* table_HkBitField_011bc518[6] = {
+    (void*)hkBitFieldClass_arg0, (void*)FinishLoadedBitField, (void*)ClearArray, 0,
+    (void*)&RTTI_hkBitField, (void*)16}; // 0x011bc518
+const void* table_Pointers_011bc54c[1] = {(void*)&hkaSkeletonMapperClass_arg5}; // 0x011bc54c
+const void* table_OriginalSkeletonName_011bc6a8[2] = {(void*)&hkaAnimationBindingClass_arg5, 0}; // 0x011bc6a8
+const void* hkaAnimationBindingClass_arg7[30] = {
+    (void*)str_OriginalSkeletonName, 0, 0, (void*)33,
+    (void*)0x80000, 0, (void*)str_Animation, (void*)&hkaAnimationClass,
     0, (void*)6420, (void*)0xc0000, 0,
-    (void*)str_010e59fc, 0, 0, (void*)1302,
-    (void*)0x100000, 0, (void*)str_010e59dc, 0,
+    (void*)str_TransformTrackToBoneIndices, 0, 0, (void*)1302,
+    (void*)0x100000, 0, (void*)str_FloatTrackToFloatSlotIndices, 0,
     0, (void*)1302, (void*)0x1c0000, 0,
-    (void*)str_010e59d0, 0, 0, (void*)792,
+    (void*)str_BlendHint, 0, 0, (void*)792,
     (void*)0x280000, 0}; // 0x011bc6b0
-unsigned char data_011bc782[] = {128, 71}; // 0x011bc782
-float data_011bc784[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bc784
-unsigned char data_011bc812[] = {128, 71}; // 0x011bc812
-float data_011bc814[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bc814
-const void* table_011bca9c[60] = {
-    (void*)str_0101142c, (void*)0xc47a0000, (void*)0x447a0000, (void*)0xc1200000,
-    (void*)0x41200000, (void*)1, (void*)str_010e6670, (void*)str_010e6670,
-    (void*)&DAT_01011584, 0, (void*)4, (void*)0xc47a0000,
+unsigned char kDataBlock_011bc782[] = {128, 71}; // 0x011bc782
+float kDataBlock_011bc784[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bc784
+unsigned char kDataBlock_011bc812[] = {128, 71}; // 0x011bc812
+float kDataBlock_011bc814[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bc814
+const void* table_BadAllocation_011bca9c[60] = {
+    (void*)str_BadAllocation, (void*)0xc47a0000, (void*)0x447a0000, (void*)0xc1200000,
+    (void*)0x41200000, (void*)1, (void*)str_Pivot, (void*)str_Pivot,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)4, (void*)0xc47a0000,
     (void*)0x447a0000, (void*)0xc1200000, (void*)0x41200000, (void*)1,
-    (void*)str_010e6678, (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)1,
+    (void*)str_PivotOnOtherBody, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1,
     (void*)4, 0, (void*)0x447a0000, (void*)0x3dcccccd,
-    (void*)0x41200000, (void*)1, (void*)str_010e668c, (void*)str_010e669c,
-    (void*)&DAT_01011584, 0, (void*)1, (void*)0x3dcccccd,
+    (void*)0x41200000, (void*)1, (void*)str_RestingLength, (void*)str_Constants,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)1, (void*)0x3dcccccd,
     (void*)0x447a0000, (void*)0x3dcccccd, (void*)0x447a0000, (void*)1,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
     (void*)0x3dcccccd, (void*)0x447a0000, (void*)0x3dcccccd, (void*)0x447a0000,
-    (void*)1, (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)&DAT_01011584,
-    0, (void*)1, (void*)&DAT_01011584, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, 0, (void*)1, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)1, (void*)str_0101142c}; // 0x011bca9c
-const void* table_011bcbbc[1] = {(void*)str_0101142c}; // 0x011bcbbc
-const void* table_011bcbec[1] = {(void*)str_0101142c}; // 0x011bcbec
-const void* table_011bcc10[19] = {
-    (void*)str_0101142c, (void*)1, (void*)str_010e69c0, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, 0, 0, (void*)1000,
+    (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584,
+    0, (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, (void*)str_BadAllocation}; // 0x011bca9c
+const void* table_BadAllocation_011bcbbc[1] = {(void*)str_BadAllocation}; // 0x011bcbbc
+const void* table_BadAllocation_011bcbec[1] = {(void*)str_BadAllocation}; // 0x011bcbec
+const void* table_BadAllocation_011bcc10[19] = {
+    (void*)str_BadAllocation, (void*)1, (void*)str_MaxProjectilesInWorld, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0, (void*)1000,
     0, (void*)1000, 0, (void*)0x42c80000,
-    0, (void*)0x42c80000, (void*)1, (void*)str_010e69dc,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, 0}; // 0x011bcc10
-const void* table_011bcc7c[13] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)0xc61c4000,
+    0, (void*)0x42c80000, (void*)1, (void*)str_ReloadDelay,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0}; // 0x011bcc10
+const void* table_BadAllocation_011bcc7c[13] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)0xc61c4000,
     (void*)0x47c35000, (void*)0xc61c4000, (void*)0x47c35000, (void*)1,
-    (void*)str_010e6c68, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
+    (void*)str_WorldPosition, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
     (void*)4}; // 0x011bcc7c
-const void* table_011bccd0[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x011bccd0
-const void* table_011bcd00[67] = {
-    (void*)str_0101142c, (void*)1, (void*)str_010e710c, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, 0, 0, (void*)1000,
+const void* table_BadAllocation_011bccd0[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011bccd0
+const void* table_BadAllocation_011bcd00[67] = {
+    (void*)str_BadAllocation, (void*)1, (void*)str_MaxObjectsPicked, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0, (void*)1000,
     0, (void*)1000, 0, (void*)0x49742400,
-    0, (void*)0x49742400, (void*)1, (void*)str_010e7120,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, 0, 0,
+    0, (void*)0x49742400, (void*)1, (void*)str_MaxObjectMass,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
     (void*)0x461c4000, 0, (void*)0x461c4000, (void*)1,
-    (void*)str_010e7134, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
+    (void*)str_MaxDistance, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
     (void*)1, 0, (void*)0x447a0000, 0,
-    (void*)0x447a0000, (void*)1, (void*)str_010e7144, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, 0, 0, (void*)0x447a0000,
-    0, (void*)0x42c80000, (void*)1, (void*)str_010e7158,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, 0, (void*)0xc61c4000,
+    (void*)0x447a0000, (void*)1, (void*)str_ImpulseOnUnpicked, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0, (void*)0x447a0000,
+    0, (void*)0x42c80000, (void*)1, (void*)str_ThrowVelocity_010e7158,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)0xc61c4000,
     (void*)0x47c35000, (void*)0xc61c4000, (void*)0x47c35000, (void*)1,
-    (void*)str_010e7168, (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)0x10000,
+    (void*)str_CapturedObjectSPosition, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000,
     (void*)4, (void*)0xc61c4000, (void*)0x47c35000, (void*)0xc61c4000,
-    (void*)0x47c35000, (void*)1, (void*)str_010e7184, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, (void*)0x10000, (void*)4}; // 0x011bcd00
-const void* table_011bce28[14] = {
-    (void*)str_0101142c, (void*)&g_0126d490_arg5, (void*)&DAT_010e741c, 0,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
-    (void*)1, (void*)&DAT_01011584, (void*)&DAT_01011584, (void*)&DAT_01011584,
+    (void*)0x47c35000, (void*)1, (void*)str_CapturedObjectSOffset, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)0x10000, (void*)4}; // 0x011bcd00
+const void* table_BadAllocation_011bce28[14] = {
+    (void*)str_BadAllocation, (void*)&g_StaticObjectStorageD_arg5, (void*)&table_KeyboardKey_010e741c, 0,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
+    (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584,
     0, 0}; // 0x011bce28
-const void* g_0126d490_arg7[24] = {
-    (void*)str_010cdfb8, 0, 0, (void*)1048,
-    (void*)0x80400, 0, (void*)&DAT_01094398, 0,
-    0, (void*)33, (void*)0xc0000, (void*)&DAT_010e743c,
-    (void*)str_010e71b0, 0, 0, (void*)1048,
-    (void*)0x100000, (void*)&DAT_010e7450, (void*)str_010d278c, 0,
+const void* g_StaticObjectStorageD_arg7[24] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)1048,
+    (void*)0x80400, 0, (void*)&str_Name, 0,
+    0, (void*)33, (void*)0xc0000, (void*)&table_HkUi_010e743c,
+    (void*)str_KeyboardKey, 0, 0, (void*)1048,
+    (void*)0x100000, (void*)&table_Pointers_010e7450, (void*)str_Listeners, 0,
     0, (void*)5142, (void*)0x140400, 0}; // 0x011bce60
-const void* table_011bcee0[1] = {(void*)str_0101142c}; // 0x011bcee0
-const void* table_011bcf6c[1] = {(void*)str_0101142c}; // 0x011bcf6c
-const void* table_011bcfa0[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x011bcfa0
-const void* table_011bcfd4[57] = {
-    (void*)str_0101142c, 0, (void*)0x42c80000, 0,
-    (void*)0x3f800000, (void*)1, (void*)&DAT_01015a9c, (void*)DAT_010c6064,
-    (void*)&DAT_01011584, 0, (void*)1, 0,
+const void* table_BadAllocation_011bcee0[1] = {(void*)str_BadAllocation}; // 0x011bcee0
+const void* table_BadAllocation_011bcf6c[1] = {(void*)str_BadAllocation}; // 0x011bcf6c
+const void* table_BadAllocation_011bcfa0[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011bcfa0
+const void* table_BadAllocation_011bcfd4[57] = {
+    (void*)str_BadAllocation, 0, (void*)0x42c80000, 0,
+    (void*)0x3f800000, (void*)1, (void*)&str_Radius, (void*)str_Bullet,
+    (void*)&g_emptyTopicInfoPrompt_01011584, 0, (void*)1, 0,
     (void*)0x461c4000, 0, (void*)0x42c80000, (void*)1,
-    (void*)&DAT_010b8220, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
+    (void*)&str_Velocity, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
     0, (void*)0x49742400, 0, (void*)0x42c80000,
-    (void*)1, (void*)&DAT_010e7ae0, (void*)&DAT_01011584, (void*)&DAT_01011584,
+    (void*)1, (void*)&str_Mass, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584,
     0, 0, (void*)0x461c4000, 0,
-    (void*)0x41200000, (void*)1, (void*)&DAT_01011584, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, (void*)1, (void*)1, (void*)&DAT_01011584,
-    (void*)&DAT_01011584, (void*)&DAT_01011584, 0, 0,
+    (void*)0x41200000, (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)1, (void*)1, (void*)&g_emptyTopicInfoPrompt_01011584,
+    (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0, 0,
     (void*)100, 0, (void*)100, (void*)0xc61c4000,
     (void*)0x47c35000, (void*)0xc61c4000, (void*)0x47c35000, (void*)1,
-    (void*)str_010e7ae8, (void*)&DAT_01011584, (void*)&DAT_01011584, 0,
+    (void*)str_CenterOffset, (void*)&g_emptyTopicInfoPrompt_01011584, (void*)&g_emptyTopicInfoPrompt_01011584, 0,
     (void*)4}; // 0x011bcfd4
-const void* table_011bd0d4[1] = {(void*)str_0101142c}; // 0x011bd0d4
-const void* table_011bd100[2] = {(void*)&g_0126d8c8_arg5, 0}; // 0x011bd100
-const void* g_0126d8c8_arg7[30] = {
-    (void*)str_010d7890, (void*)&DAT_01269d48, 0, (void*)25,
-    (void*)0xc0000, 0, (void*)str_010e7e44, (void*)&DAT_0126a7d8,
+const void* table_BadAllocation_011bd0d4[1] = {(void*)str_BadAllocation}; // 0x011bd0d4
+const void* table_Atoms_011bd100[2] = {(void*)&g_GlobalDescriptorC_arg5, 0}; // 0x011bd100
+const void* g_GlobalDescriptorC_arg7[30] = {
+    (void*)str_Atoms, (void*)&hkpBridgeAtomsClass, 0, (void*)25,
+    (void*)0xc0000, 0, (void*)str_Path, (void*)&hkpParametricCurveClass,
     0, (void*)6420, (void*)0x180000, 0,
-    (void*)str_010d8534, 0, 0, (void*)11,
-    (void*)0x1c0000, 0, (void*)str_010e7e2c, 0,
+    (void*)str_MaxFrictionForce, 0, 0, (void*)11,
+    (void*)0x1c0000, 0, (void*)str_AngularConstrainedDOF, 0,
     0, (void*)792, (void*)0x200000, 0,
-    (void*)str_010e7f44, 0, 0, (void*)0x20012,
+    (void*)str_TransformOSKS, 0, 0, (void*)0x20012,
     (void*)0x300000, 0}; // 0x011bd108
-const void* table_011bd228[2] = {(void*)&g_0126db50_arg5, 0}; // 0x011bd228
-const void* g_0126db50_arg7[30] = {
-    (void*)str_010e82b4, 0, 0, (void*)20,
-    (void*)0x140400, 0, (void*)str_010e82a4, 0,
+const void* table_CallbackFunc_011bd228[2] = {(void*)&hkpCallbackConstraintMotorClass_arg5, 0}; // 0x011bd228
+const void* hkpCallbackConstraintMotorClass_arg7[30] = {
+    (void*)str_CallbackFunc, 0, 0, (void*)20,
+    (void*)0x140400, 0, (void*)str_CallbackType, 0,
     0, (void*)2072, (void*)0x180000, 0,
-    (void*)str_010e83dc, 0, 0, (void*)30,
-    (void*)0x1c0000, 0, (void*)str_010e83d0, 0,
+    (void*)str_UserData0, 0, 0, (void*)30,
+    (void*)0x1c0000, 0, (void*)str_UserData1, 0,
     0, (void*)30, (void*)0x200000, 0,
-    (void*)str_010e83c4, 0, 0, (void*)30,
+    (void*)str_UserData2, 0, 0, (void*)30,
     (void*)0x240000, 0}; // 0x011bd230
-const void* g_0126dc70_arg7[50] = {
-    (void*)str_010d0064, 0, 0, (void*)6,
-    (void*)0x140000, 0, (void*)str_010d0058, 0,
+const void* hkpTriangleShapeClass_arg7[50] = {
+    (void*)str_WeldingInfo, 0, 0, (void*)6,
+    (void*)0x140000, 0, (void*)str_WeldingType, 0,
     0, (void*)1048, (void*)0x160000, 0,
-    (void*)str_010e8510, 0, 0, (void*)4,
-    (void*)0x170000, 0, (void*)str_010e8508, 0,
+    (void*)str_IsExtruded, 0, 0, (void*)4,
+    (void*)0x170000, 0, (void*)str_VertexA, 0,
     0, (void*)12, (void*)0x200000, 0,
-    (void*)str_010e8500, 0, 0, (void*)12,
-    (void*)0x300000, 0, (void*)str_010e84f8, 0,
+    (void*)str_VertexB, 0, 0, (void*)12,
+    (void*)0x300000, 0, (void*)str_VertexC, 0,
     0, (void*)12, (void*)0x400000, 0,
-    (void*)str_010d013c, 0, 0, (void*)12,
+    (void*)str_Extrusion, 0, 0, (void*)12,
     (void*)0x500000, 0, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000}; // 0x011bd2d8
-const void* table_011bd44c[1] = {(void*)&g_0126e018_arg5}; // 0x011bd44c
-unsigned char data_011bd4b2[] = {128, 71}; // 0x011bd4b2
-float data_011bd4b4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bd4b4
-const void* table_011bd51c[1] = {(void*)&g_0126e258_arg5}; // 0x011bd51c
-const void* table_011bd5d8[1] = {(void*)&g_0126e450_arg5}; // 0x011bd5d8
-const void* g_0126e450_arg7[12] = {
-    (void*)str_010e93dc, 0, 0, (void*)2838,
-    (void*)0x80000, 0, (void*)str_010e93d0, 0,
+const void* table_Pointers_011bd44c[1] = {(void*)&hkpCylinderShapeClass_arg5}; // 0x011bd44c
+unsigned char kDataBlock_011bd4b2[] = {128, 71}; // 0x011bd4b2
+float kDataBlock_011bd4b4[3] = {65536.0f, 65536.0f, 65536.0f}; // 0x011bd4b4
+const void* table_Pointers_011bd51c[1] = {(void*)&hkpCapsuleShapeClass_arg5}; // 0x011bd51c
+const void* table_PerVertexFloats_011bd5d8[1] = {(void*)&hkxVertexFloatDataChannelClass_arg5}; // 0x011bd5d8
+const void* hkxVertexFloatDataChannelClass_arg7[12] = {
+    (void*)str_PerVertexFloats, 0, 0, (void*)2838,
+    (void*)0x80000, 0, (void*)str_Dimensions, 0,
     0, (void*)1048, (void*)0x140000, 0}; // 0x011bd5dc
-const void* table_011bd7d0[2] = {(void*)&g_0126e840_arg5, 0}; // 0x011bd7d0
-const void* g_0126e840_arg7[36] = {
-    (void*)&DAT_01094398, 0, 0, (void*)33,
-    (void*)0x80000, 0, (void*)str_010cdfb8, 0,
+const void* table_Name_011bd7d0[2] = {(void*)&hkxMaterialShaderClass_arg5, 0}; // 0x011bd7d0
+const void* hkxMaterialShaderClass_arg7[36] = {
+    (void*)&str_Name, 0, 0, (void*)33,
+    (void*)0x80000, 0, (void*)str_Type_010cdfb8, 0,
     0, (void*)1048, (void*)0xc0000, 0,
-    (void*)str_010e9cf8, 0, 0, (void*)33,
-    (void*)0x100000, 0, (void*)str_010e9ce8, 0,
+    (void*)str_VertexEntryName, 0, 0, (void*)33,
+    (void*)0x100000, 0, (void*)str_GeomEntryName, 0,
     0, (void*)33, (void*)0x140000, 0,
-    (void*)str_010e9cd8, 0, 0, (void*)33,
-    (void*)0x180000, 0, (void*)&DAT_010a9470, 0,
+    (void*)str_PixelEntryName, 0, 0, (void*)33,
+    (void*)0x180000, 0, (void*)&str_Data, 0,
     0, (void*)1046, (void*)0x1c0000, 0}; // 0x011bd7d8
-const void* table_011bd888[2] = {(void*)&g_0126e888_arg5, 0}; // 0x011bd888
-const void* g_0126e888_arg7[18] = {
-    (void*)&DAT_01094398, 0, 0, (void*)33,
-    (void*)0x80000, 0, (void*)str_010cdfb8, 0,
+const void* table_Name_011bd888[2] = {(void*)&hkxMaterialEffectClass_arg5, 0}; // 0x011bd888
+const void* hkxMaterialEffectClass_arg7[18] = {
+    (void*)&str_Name, 0, 0, (void*)33,
+    (void*)0x80000, 0, (void*)str_Type_010cdfb8, 0,
     0, (void*)1048, (void*)0xc0000, 0,
-    (void*)&DAT_010a9470, 0, 0, (void*)1046,
+    (void*)&str_Data, 0, 0, (void*)1046,
     (void*)0x100000, 0}; // 0x011bd890
-const void* table_011bd8f8[2] = {(void*)&g_0126e8d0_arg5, 0}; // 0x011bd8f8
-const void* g_0126e8d0_arg7[30] = {
-    (void*)str_010cdfb8, 0, 0, (void*)792,
-    (void*)0x80000, 0, (void*)str_010e08c0, 0,
+const void* table_Type_011bd8f8[2] = {(void*)&hkxLightClass_arg5, 0}; // 0x011bd8f8
+const void* hkxLightClass_arg7[30] = {
+    (void*)str_Type_010cdfb8, 0, 0, (void*)792,
+    (void*)0x80000, 0, (void*)str_Position, 0,
     0, (void*)12, (void*)0x100000, 0,
-    (void*)&DAT_0103c350, 0, 0, (void*)12,
-    (void*)0x200000, 0, (void*)DAT_0103c808, 0,
+    (void*)&str_Direction, 0, 0, (void*)12,
+    (void*)0x200000, 0, (void*)str_Color, 0,
     0, (void*)8, (void*)0x300000, 0,
-    (void*)str_010e9e80, 0, 0, (void*)11,
+    (void*)str_Angle, 0, 0, (void*)11,
     (void*)0x340000, 0}; // 0x011bd900
-const void* table_011bd990[2] = {(void*)&g_0126e918_arg5, 0}; // 0x011bd990
-const void* g_0126e918_arg7[30] = {
-    (void*)str_010dc664, 0, 0, (void*)792,
-    (void*)0x80000, 0, (void*)&DAT_010cfdf8, 0,
+const void* table_IndexType_011bd990[2] = {(void*)&hkxIndexBufferClass_arg5, 0}; // 0x011bd990
+const void* hkxIndexBufferClass_arg7[30] = {
+    (void*)str_IndexType, 0, 0, (void*)792,
+    (void*)0x80000, 0, (void*)&str_Indices16, 0,
     0, (void*)1558, (void*)0xc0000, 0,
-    (void*)&DAT_010cfdec, 0, 0, (void*)2070,
-    (void*)0x180000, 0, (void*)str_010e9f54, 0,
+    (void*)&str_Indices32, 0, 0, (void*)2070,
+    (void*)0x180000, 0, (void*)str_VertexBaseOffset, 0,
     0, (void*)8, (void*)0x240000, 0,
-    (void*)str_010d87d4, 0, 0, (void*)8,
+    (void*)str_Length, 0, 0, (void*)8,
     (void*)0x280000, 0}; // 0x011bd998
-const void* table_011bda94[11] = {
+const void* kDataBlock_011bda94[11] = {
     0, 0, (void*)3094, (void*)0x80000,
-    0, (void*)str_010ea0f8, 0, 0,
+    0, (void*)str_Hint_010ea0f8, 0, 0,
     (void*)1048, (void*)0x140000, 0}; // 0x011bda94
-const void* g_0126eac8_arg7[12] = {
-    (void*)str_010ea178, 0, 0, (void*)4374,
-    (void*)0x80000, 0, (void*)str_010ea0f8, 0,
+const void* hkxAnimatedMatrixClass_arg7[12] = {
+    (void*)str_Matrices, 0, 0, (void*)4374,
+    (void*)0x80000, 0, (void*)str_Hint_010ea0f8, 0,
     0, (void*)1048, (void*)0x140000, 0}; // 0x011bdb04
-const void* g_0126eb10_arg7[12] = {
-    (void*)str_010e5438, 0, 0, (void*)2838,
-    (void*)0x80000, 0, (void*)str_010ea0f8, 0,
+const void* hkxAnimatedFloatClass_arg7[12] = {
+    (void*)str_Floats, 0, 0, (void*)2838,
+    (void*)0x80000, 0, (void*)str_Hint_010ea0f8, 0,
     0, (void*)1048, (void*)0x140000, 0}; // 0x011bdb54
-const void* table_011bdc80[2] = {(void*)str_0101142c, (void*)str_0101142c}; // 0x011bdc80
-const void* table_011bdd7c[2] = {(void*)&DAT_010ea65c, (void*)data_010ea658}; // 0x011bdd7c
-int DAT_011bdd84[71] = {
+const void* table_BadAllocation_011bdc80[2] = {(void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011bdc80
+const void* table_Pointers_011bdd7c[2] = {(void*)&kDataBlock_010ea65c, (void*)kDataBlock_010ea658}; // 0x011bdd7c
+int g_fTargetFrameTimeMicros[71] = {
     0x46823533, 2048, 32896, 0x80008, 0x80008, 0x80008, 32896, 2048,
     34816, 0x80800, 2048, 2048, 2048, 2048, 0x88888, 34944,
     0x80008, 8, 128, 2048, 32768, 0x88888, 0x88880, 8,
@@ -2981,96 +2981,96 @@ int DAT_011bdd84[71] = {
     0x80008, 34944, 0x88888, 8, 128, 2048, 32768, 32768,
     32768, 34944, 0x80008, 0x80008, 34944, 0x80008, 0x80008, 34944,
     34944, 0x80008, 0x80008, 34952, 8, 128, 0x88800}; // 0x011bdd84
-const void* DAT_011bdea0[16] = {
-    (void*)&DAT_011bdd88, (void*)&DAT_011bdda4, (void*)&DAT_011bddc0, (void*)&DAT_011bdddc,
-    (void*)&DAT_011bddf8, (void*)&DAT_011bde14, (void*)&DAT_011bde30, (void*)&DAT_011bde4c,
-    (void*)&DAT_011bde68, (void*)&DAT_011bde84, (void*)str_0101142c, 0,
+const void* g_apDigitGlyphTable[16] = {
+    (void*)&kDataBlock_011bdd88, (void*)&kDataBlock_011bdda4, (void*)&kDataBlock_011bddc0, (void*)&kDataBlock_011bdddc,
+    (void*)&kDataBlock_011bddf8, (void*)&kDataBlock_011bde14, (void*)&kDataBlock_011bde30, (void*)&kDataBlock_011bde4c,
+    (void*)&kDataBlock_011bde68, (void*)&kDataBlock_011bde84, (void*)str_BadAllocation, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011bdea0
-const void* DAT_011bdee0[1] = {(void*)&DAT_010eadec}; // 0x011bdee0
-unsigned char data_011be3a2[] = {128, 71}; // 0x011be3a2
-float data_011be3a4[15] = {
+const void* g_iMeshDefaultDataBlock[1] = {(void*)&IConvexOverlapImpl_vtable}; // 0x011bdee0
+unsigned char kDataBlock_011be3a2[] = {128, 71}; // 0x011be3a2
+float kDataBlock_011be3a4[15] = {
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f,
     65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f, 65536.0f}; // 0x011be3a4
-const void* DAT_011be488[6] = {
-    (void*)FUN_00e52320, (void*)FUN_00e52590, (void*)FUN_00e526f0, (void*)FUN_00e52190,
-    (void*)FUN_00e520b0, (void*)FUN_00e52860}; // 0x011be488
-const void* table_011be4a0[6] = {
-    (void*)FUN_00e52fe0, (void*)FUN_00e52f30, (void*)FUN_00e53000, (void*)FUN_00e52f10,
-    (void*)FUN_00e52f20, (void*)FUN_00e53030}; // 0x011be4a0
-const void* table_011be4b8[6] = {
-    (void*)FUN_00e52a70, (void*)FUN_00e52c30, (void*)FUN_00e52d90, (void*)FUN_00e52920,
-    (void*)FUN_00e52880, (void*)FUN_00e52ef0}; // 0x011be4b8
-const void* table_011be4d0[34] = {
-    0, (void*)FUN_00e33610, (void*)FUN_00e33670, (void*)FUN_00e33760,
+const void* g_apfnHandlerTable[6] = {
+    (void*)PackQuaternionPolar32, (void*)PackQuaternion40, (void*)PackQuaternionTo48Bits, (void*)PackQuaternionTo24Bits,
+    (void*)PackFourFloatsToNibbles, (void*)CopyFourFloats}; // 0x011be488
+const void* g_apfnQuaternionEndianHandlers[6] = {
+    (void*)SwapBytes, (void*)SkipQuaternionEndianSwap_0, (void*)_handleEndianSignedQuaternion48, (void*)SkipQuaternionEndianSwap_1,
+    (void*)SkipQuaternionEndianSwap_2, (void*)_handleEndianSignedQuaternion128}; // 0x011be4a0
+const void* kRotationUnpackFuncTable[6] = {
+    (void*)UnpackQuaternion, (void*)UnpackQuaternion40, (void*)UnpackQuaternionFrom48Bits, (void*)UnpackQuaternion24,
+    (void*)Object_UnpackFourSignedNibbles, (void*)CopyVector4}; // 0x011be4b8
+const void* g_apfnSplineEvalByDegreeTable[34] = {
+    0, (void*)EvaluateLinearSpline, (void*)EvaluateQuadraticSpline, (void*)EvaluateCubicSpline,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_0101142c, (void*)str_0101142c, 0, 0,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, 0, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)str_0101142c, (void*)str_0101142c}; // 0x011be4d0
-const void* table_011be578[14] = {
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, 0,
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
+    (void*)str_BadAllocation, (void*)str_BadAllocation}; // 0x011be4d0
+const void* table_BadAllocation_011be578[14] = {
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, 0,
     0, 0, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000}; // 0x011be578
-unsigned char data_011be5e2[] = {128, 71}; // 0x011be5e2
-const void* table_011be5e4[7] = {
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&g_0126edf0_arg5,
-    (void*)&DAT_010ec564, (void*)&DAT_010ec578, 0}; // 0x011be5e4
-const void* g_0126edf0_arg7[56] = {
-    (void*)&DAT_01094398, 0, 0, (void*)29,
-    0, 0, (void*)str_01094344, (void*)&DAT_0126ed90,
+unsigned char kDataBlock_011be5e2[] = {128, 71}; // 0x011be5e2
+const void* kDataBlock_011be5e4[7] = {
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)&g_Object_0126edf0_arg5,
+    (void*)&table_Flags_010ec564, (void*)&table_Range_010ec578, 0}; // 0x011be5e4
+const void* g_Object_0126edf0_arg7[56] = {
+    (void*)&str_Name, 0, 0, (void*)29,
+    0, 0, (void*)str_Class, (void*)&g_kClassTypeDescriptor,
     0, (void*)6420, (void*)0x40000, 0,
-    (void*)str_010e3498, (void*)&DAT_0126ee50, 0, (void*)6420,
-    (void*)0x80000, 0, (void*)str_010cdfb8, 0,
-    table_011be5e4[3], (void*)792, (void*)0xc0000, 0,
-    (void*)str_010e5170, 0, table_011be5e4[3], (void*)792,
-    (void*)0xd0000, 0, (void*)str_010e5164, 0,
+    (void*)str_Enum, (void*)&g_Object_0126ee50, 0, (void*)6420,
+    (void*)0x80000, 0, (void*)str_Type_010cdfb8, 0,
+    kDataBlock_011be5e4[3], (void*)792, (void*)0xc0000, 0,
+    (void*)str_Subtype, 0, kDataBlock_011be5e4[3], (void*)792,
+    (void*)0xd0000, 0, (void*)str_CArraySize, 0,
     0, (void*)5, (void*)0xe0000, 0,
-    (void*)str_010e0c84, 0, 0, (void*)6,
-    (void*)0x100000, 0, (void*)str_010e0b30, 0,
+    (void*)str_Flags_010e0c84, 0, 0, (void*)6,
+    (void*)0x100000, 0, (void*)str_Offset, 0,
     0, (void*)6, (void*)0x120000, 0,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000}; // 0x011be600
-unsigned char data_011be719[] = {8, 4, 12}; // 0x011be719
-const void* table_011be71c[29] = {
-    (void*)0xe060a02, (void*)0xd050901, (void*)0xf070b03, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c, (void*)str_0101142c,
-    (void*)str_0101142c, (void*)str_0101142c, 0, 0,
-    0, (void*)str_0101142c, 0, 0,
+unsigned char kDataBlock_011be719[] = {8, 4, 12}; // 0x011be719
+const void* table_BadAllocation_011be71c[29] = {
+    (void*)0xe060a02, (void*)0xd050901, (void*)0xf070b03, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation, (void*)str_BadAllocation,
+    (void*)str_BadAllocation, (void*)str_BadAllocation, 0, 0,
+    0, (void*)str_BadAllocation, 0, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)str_0101142c, (void*)str_0101142c, 0,
+    (void*)0x47800000, (void*)str_BadAllocation, (void*)str_BadAllocation, 0,
     0, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000}; // 0x011be71c
-unsigned char data_011be7c2[] = {128, 71}; // 0x011be7c2
-const void* table_011be7c4[12] = {
+unsigned char kDataBlock_011be7c2[] = {128, 71}; // 0x011be7c2
+const void* kDataBlock_011be7c4[12] = {
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
     (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)0x47800000,
-    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_0101142c}; // 0x011be7c4
-char str_011be83c[] = "Copyright 2006 Emergent Game Technologies"; // 0x011be83c
-char str_011be868[] = "NiDX9 Gamebryo Version 2.2.0.0"; // 0x011be868
-int data_011bee6c[17] = {
+    (void*)0x47800000, (void*)0x47800000, (void*)0x47800000, (void*)str_BadAllocation}; // 0x011be7c4
+char kDataBlock_011be83c[] = "Copyright 2006 Emergent Game Technologies"; // 0x011be83c
+char kDataBlock_011be868[] = "NiDX9 Gamebryo Version 2.2.0.0"; // 0x011be868
+int kDataBlock_011bee6c[17] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     9, 10, 11, 12, 13, 14, 15, 16,
     0}; // 0x011bee6c
-int data_011beeb0[7] = {0, 1, 2, 3, 4, 5, 6}; // 0x011beeb0
-int data_011beecc[14] = {
+int kDeclElementMethodTable[7] = {0, 1, 2, 3, 4, 5, 6}; // 0x011beeb0
+int kDeclElementUsageTable[14] = {
     0, 1, 2, 3, 4, 5, 6, 7,
     8, 9, 10, 11, 12, 13}; // 0x011beecc
-int DAT_011bf140[10] = {
+int g_auiDepthStencilFormats[10] = {
     70, 71, 73, 75, 77, 79, 82, 83,
     80, 0}; // 0x011bf140
-int DAT_011bf400 = 1; // 0x011bf400
-int DAT_011bf558 = 2; // 0x011bf558
-int DAT_011bf55c = 2; // 0x011bf55c
+int g_iTextureDiscardMode = 1; // 0x011bf400
+int g_uiTextureStageSlotCount = 2; // 0x011bf558
+int g_uiAvailableTextureSlotCount = 2; // 0x011bf55c
 int g_uiF860MaxPasses[2] = {2, 0}; // 0x011bf560
-unsigned char data_011bf63e[] = {128, 63}; // 0x011bf63e
-float data_011bf640[3] = {-0.16161616f, 0.0083333f, -0.00019841f}; // 0x011bf640
-float data_011bf64c[4] = {-0.5f, -0.041666664f, -0.0013888889f, 2.4801588e-05f}; // 0x011bf64c
-const void* DAT_011bf65c[1] = {(void*)str_010a1464}; // 0x011bf65c
-int data_011bfce8[514] = {
+unsigned char kDataBlock_011bf63e[] = {128, 63}; // 0x011bf63e
+float kDataBlock_011bf640[3] = {-0.16161616f, 0.0083333f, -0.00019841f}; // 0x011bf640
+float g_ShaderMatrixDesc1[4] = {-0.5f, -0.041666664f, -0.0013888889f, 2.4801588e-05f}; // 0x011bf64c
+const void* g_pcShaderExtraDataName[1] = {(void*)str_NDLUpdateTime}; // 0x011bf65c
+int g_aRenderStateDefaultTable[514] = {
     7, 1, 8, 3, 9, 2, 14, 1,
     15, 0, 16, 1, 19, 2, 20, 1,
     22, 2, 23, 4, 24, 0, 25, 5,
