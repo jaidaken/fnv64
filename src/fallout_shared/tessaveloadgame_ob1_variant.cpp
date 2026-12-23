@@ -229,6 +229,10 @@ struct Pair20
 struct FUN_00c42180
 {
     int a, b, c, d;
+    static void* operator new(unsigned int n)
+    {
+        return g_memoryManager.Allocate(n);
+    }
     FUN_00c42180(unsigned int);
 };
 struct PointerEntry
@@ -278,7 +282,7 @@ FUN_00c3ec80::FUN_00c3ec80(unsigned int a, unsigned int b, unsigned int c)
     unk0c = (void**)entries3;
     unk04 = new (&g_memoryManager) void*[a * 3];
     unk10 = c;
-    unk14 = new (&g_memoryManager) FUN_00c42180(a);
+    unk14 = new FUN_00c42180(a);
 }
 
 extern "C" void* __cdecl memset(void* pvDest, int iValue, unsigned int uiSize);

@@ -11435,10 +11435,7 @@ class B61TriShapeData : public B61Ref
     {
         return Object_DispatchCommandFour(uiSize);
     }
-    static void operator delete(void* pvMem)
-    {
-        g_memoryManager.Deallocate(pvMem);
-    }
+    static void operator delete(void* p, unsigned int size);
     int unk008;
     int unk00c;
     int unk010;
@@ -11471,10 +11468,7 @@ class B61TriStripsData : public B61Ref
     {
         return Object_DispatchCommandFour(uiSize);
     }
-    static void operator delete(void* pvMem)
-    {
-        g_memoryManager.Deallocate(pvMem);
-    }
+    static void operator delete(void* p, unsigned int size);
     int unk008;
     int unk00c;
     int unk010;
@@ -12480,7 +12474,7 @@ B61Entry* __cdecl TallGrassShaderProperty_GetCachedGeometry(const char** apGrass
                 B61Color* pkColor = new B61Color[iTotalVertexCount];
                 B61UV* pkTexture = new B61UV[iTotalVertexCount];
                 pkNumbers = new B61Float[iTotalVertexCount];
-                B61Index* v = new B61Index[B61Promote(iListLen) * usCopies];
+                B61Index* v = new B61Index[B61Promote(iListLen) * (unsigned int)usCopies];
                 int pkSrcVertex = 0;
                 NiPoint3* pkSrcNormal = pkData->m_pkNormal;
                 B61Color* pkSrcColor = pkData->m_pkColor;

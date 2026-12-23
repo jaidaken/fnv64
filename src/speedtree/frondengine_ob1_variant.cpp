@@ -11511,7 +11511,8 @@ struct PtrCatQ
 struct VBQ
 {
     void* p;
-    ~VBQ();
+    ~VBQ() { VBQ_Clear(); }
+    void VBQ_Clear();
 };
 inline void FreeQ(void* p);
 struct ElQ : VBQ

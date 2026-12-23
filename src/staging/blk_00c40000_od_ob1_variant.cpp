@@ -7193,12 +7193,27 @@ struct DerQ : FUN_00c450d0
         vtbl = (int)&DAT_010c1eb4;
     }
 };
+struct DerQ_f2e86d : FUN_00c450d0
+{
+    static void operator delete(void* memory, unsigned int size);
+    int unk64, unk68, unk6C, unk70, unk74, unk78, unk7C, unk80, unk84, unk88, unk8C, unk90, unk94, unk98, unk9C, unkA0,
+        unkA4, unkA8, unkAC;
+    static void* operator new(unsigned int size)
+    {
+        return Object_DispatchCommandFour(size);
+    }
+    DerQ_f2e86d()
+    {
+        vtbl = (int)&DAT_010c1eb4;
+    }
+};
+
 // @fnv 0x00c4ac00
 // src: EXE 0x00c4ac00
 // pdb: BSBlastNode::CreateObject | BSBlastNode.obj | retail, upstream name already matches, high
 DerQ* BSBlastNode_CreateObject()
 {
-    return new DerQ;
+    return (DerQ*)new DerQ_f2e86d;
 }
 
 struct S_00c4aca0_Base
@@ -7256,6 +7271,15 @@ struct S_00c4aca0_Obj : S_00c4aca0_Base
     {}
     virtual void vf0();
 };
+struct S_00c4aca0_Obj_f2e8a0 : S_00c4aca0_Base
+{
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    S_00c4aca0_Obj_f2e8a0()
+    {}
+    virtual void vf0();
+};
+
 struct S_00c4aca0_Self
 {
     void __thiscall BSDebrisNode_CopyMembers(S_00c4aca0_Obj* pDest, int arCloneData);
@@ -7268,7 +7292,7 @@ struct S_00c4aca0_Self
 // pdb locals: pobj
 S_00c4aca0_Obj* __thiscall S_00c4aca0_Self::BSDebrisNode_CreateClone(int arCloneData)
 {
-    S_00c4aca0_Obj* p = new S_00c4aca0_Obj;
+    S_00c4aca0_Obj* p = (S_00c4aca0_Obj*)new S_00c4aca0_Obj_f2e8a0;
     this->BSDebrisNode_CopyMembers(p, arCloneData);
     return p;
 }
@@ -10394,6 +10418,38 @@ struct ObjC4aa40 : FUN_00c450d0
         vtbl = (int)&DAT_010c1eb4;
     }
 };
+struct ObjC4aa40_f2e840 : FUN_00c450d0
+{
+    static void operator delete(void* memory, unsigned int size);
+    int unk64;
+    int unk68;
+    int unk6c;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7c;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8c;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9c;
+    int unka0;
+    int unka4;
+    int unka8;
+    int unkac;
+    __forceinline static void* operator new(unsigned int size)
+    {
+        return Object_DispatchCommandFour(size);
+    }
+    __forceinline ObjC4aa40_f2e840()
+    {
+        vtbl = (int)&DAT_010c1eb4;
+    }
+};
+
 
 struct OwnerC4aa40 : FUN_00c4aae0_class
 {
@@ -10407,7 +10463,7 @@ struct OwnerC4aa40 : FUN_00c4aae0_class
 // pdb locals: pobj
 ObjC4aa40* OwnerC4aa40::BSBlastNode_CreateClone(int arCloneData)
 {
-    ObjC4aa40* p = new ObjC4aa40();
+    ObjC4aa40* p = (ObjC4aa40*)new ObjC4aa40_f2e840();
     this->BSRangeNode_CopyMembers((int)p, arCloneData);
     return p;
 }
@@ -10456,6 +10512,38 @@ struct S00c4af00_Obj : FUN_00c450d0
         return Object_DispatchCommandFour(size);
     }
 };
+struct S00c4af00_Obj_f2e900 : FUN_00c450d0
+{
+    static void operator delete(void* memory, unsigned int size);
+    int unk64;
+    int unk68;
+    int unk6C;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7C;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8C;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9C;
+    int unkA0;
+    int unkA4;
+    int unkA8;
+    int unkAC;
+    S00c4af00_Obj_f2e900() : FUN_00c450d0()
+    {
+        vtbl = (int)&DAT_010c20d4;
+    }
+    static void* operator new(unsigned int size) throw()
+    {
+        return Object_DispatchCommandFour(size);
+    }
+};
+
 
 struct S00c4af00_Cls
 {
@@ -10470,7 +10558,7 @@ struct S00c4af00_Cls
 // pdb locals: pobj
 S00c4af00_Obj* S00c4af00_Cls::BSDamageStage_CreateClone(unsigned int arCloneData)
 {
-    S00c4af00_Obj* obj = new S00c4af00_Obj();
+    S00c4af00_Obj* obj = (S00c4af00_Obj*)new S00c4af00_Obj_f2e900();
     this->BSDamageStage_CopyMembers(obj, arCloneData);
     return obj;
 }
@@ -10506,12 +10594,44 @@ struct C4B0C0_Obj : FUN_00c450d0
         vtbl = (int)&DAT_010c20d4;
     }
 };
+struct C4B0C0_Obj_f2e92d : FUN_00c450d0
+{
+    static void operator delete(void* memory, unsigned int size);
+    int u64;
+    int u68;
+    int u6C;
+    int u70;
+    int u74;
+    int u78;
+    int u7C;
+    int u80;
+    int u84;
+    int u88;
+    int u8C;
+    int u90;
+    int u94;
+    int u98;
+    int u9C;
+    int uA0;
+    int uA4;
+    int uA8;
+    int uAC;
+    static void* operator new(unsigned int size)
+    {
+        return Object_DispatchCommandFour(size);
+    }
+    __forceinline C4B0C0_Obj_f2e92d()
+    {
+        vtbl = (int)&DAT_010c20d4;
+    }
+};
+
 // @fnv 0x00c4b0c0
 // src: EXE 0x00c4b0c0
 // pdb: BSDamageStage::CreateObject | BSDamageStage1.obj | retail, upstream name already matches, high
 C4B0C0_Obj* BSDamageStage_CreateObject()
 {
-    return new C4B0C0_Obj;
+    return (C4B0C0_Obj*)new C4B0C0_Obj_f2e92d;
 }
 
 // Same-TU body is visible, so /Ob1 tries to inline it and refuses.
@@ -11490,6 +11610,15 @@ struct TESObjectDoorController
     TESObjectDoorController(unsigned short a1, NP3* a2, NP3* a3, NC4* a4, NP2* a5, int a6, int a7, unsigned short a8,
                             void* a9);
 };
+struct TESObjectDoorController_f2eae9
+{
+    char pad[0x58];
+    static void* operator new(unsigned int n);
+    static void operator delete(void*, unsigned int size);
+    TESObjectDoorController_f2eae9(unsigned short a1, NP3* a2, NP3* a3, NC4* a4, NP2* a5, int a6, int a7, unsigned short a8,
+                            void* a9);
+};
+
 
 struct C4E1E0
 {
@@ -11534,7 +11663,7 @@ TESObjectDoorController* C4E1E0::BSPolygon2D_CreateTriData()
         m1c[k] = NC4(1.0f, 1.0f, 1.0f, 1.0f);
     }
     TESObjectDoorController* pCtrl =
-        new TESObjectDoorController((unsigned short)m24, m0c, m14, m1c, m18, 1, 0, (unsigned short)m28, m10);
+        (TESObjectDoorController*)new TESObjectDoorController_f2eae9((unsigned short)m24, m0c, m14, m1c, m18, 1, 0, (unsigned short)m28, m10);
     return pCtrl;
 }
 
@@ -13115,6 +13244,24 @@ struct Q5Obj
     bool InitializeData_00c52d80(Q5Item* pkBoneRoot);
     bool NiBSBoneLODController_SetBoneLOD(unsigned iLOD);
 };
+struct Q5Obj_f2f3d8
+{
+    static void operator delete(void* memory, unsigned int size);
+    virtual void v00(), v04(), v08(), v0c(), v10(), v14(), v18(), v1c(), v20(), v24(), v28(), v2c(), v30(), v34(),
+        v38(), v3c(), v40(), v44(), v48(), v4c(), v50(), v54(), v58(), v5c(), v60(), v64(), v68(), v6c(), v70(), v74(),
+        v78(), v7c(), v80(), v84(), v88(), v8c(), v90(), v94();
+    virtual void v98(Q5Item*);
+    char pad[0x48];
+    static __forceinline void* operator new(unsigned int amount)
+    {
+        int dq[2];
+        return Object_DispatchCommandFour(amount);
+    }
+    Q5Obj_f2f3d8();
+    bool InitializeData_00c52d80(Q5Item* pkBoneRoot);
+    bool NiBSBoneLODController_SetBoneLOD(unsigned iLOD);
+};
+
 struct Q5Item
 {
     void NiObjectNET_RemoveController(Q5Obj* pkControl);
@@ -13134,7 +13281,7 @@ bool __cdecl NiBSBoneLODController_ProcessScene(void* pkSceneRoot)
     for (unsigned i6 = 0; i6 < items9.Count(); i6++)
     {
         Q5Item* it2 = items9.m_data[i6];
-        Q5Obj* obj = new Q5Obj;
+        Q5Obj* obj = (Q5Obj*)new Q5Obj_f2f3d8;
         obj->v98(it2);
         bool ok = obj->InitializeData_00c52d80(it2);
         if (ok)
@@ -13179,6 +13326,18 @@ struct List
     }
     ~List();
 };
+struct List_f2f928
+{
+    int field_00, field_04, field_08;
+    __forceinline List_f2f928()
+    {
+        field_08 = 0;
+        field_00 = 0;
+        field_04 = 0;
+    }
+    ~List_f2f928();
+};
+
 struct Object
 {
     int field_00;
@@ -13211,14 +13370,21 @@ struct Tail
     ~Tail();
     static int DAT_010840e4;
 };
+
+struct ListScope_f2f928 : List
+{
+    ListScope_f2f928() : List() {}
+    ~ListScope_f2f928() {}
+};
+
 struct FUN_00c5a9d0 : Base
 {
-    List field_08, field_14, field_20;
+    ListScope_f2f928 field_08, field_14, field_20;
     Ref field_2c;
     List field_30;
     NiTObjectArray<NiPointer<NiAVObject> > field_3c;
     Ref field_4c;
-    List field_50, field_5c;
+    List_f2f928 field_50, field_5c;
     Tail field_68;
     FUN_00c5a9d0();
     virtual ~FUN_00c5a9d0();

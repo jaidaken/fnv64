@@ -19170,7 +19170,6 @@ struct FUN_00aca9a0 : FUN_00ad2fa0
 {
     bool _Ok;
     FUN_00aca9a0(FUN_00aca560_Q& s, bool n);
-    ~FUN_00aca9a0();
     operator bool() const
     {
         return _Ok;
@@ -19348,7 +19347,6 @@ struct FUN_00aca9a0 : FUN_00ad2fa0
 {
     bool _Ok;
     FUN_00aca9a0(FUN_00aca7a0_Q& s, bool n);
-    ~FUN_00aca9a0();
     operator bool() const
     {
         return _Ok;
@@ -21656,18 +21654,16 @@ int FUN_00acc070_SB::UpdateState_00acc070()
 }
 
 extern int DAT_010a3138;
-struct Tracked970
+struct C970Base
 {
-    ~Tracked970()
-    {}
-};
-struct C970
-{
-    void* m_vft;
+    virtual ~C970Base();
     unsigned int unk04, unk08, unk0c, unk10, unk14, unk18, unk1c, unk20;
     unsigned int unk24, unk28, unk2c, unk30, unk34, unk38, unk3c, unk40, unk44;
+};
+struct C970 : C970Base
+{
     unsigned char m_48;
-    void UpdateState_00acc970();
+    virtual ~C970();
 };
 // src: GUESS 0x00acfb90 (confidence: low)
 inline void* __thiscall S_00acfb90_Class::UpdateState_00acfb90()
@@ -21753,15 +21749,11 @@ inline void* __thiscall S_00acfb90_Class::UpdateState_00acfb90()
 }
 // @fnv 0x00acc970
 // src: GUESS 0x00acc970 (confidence: low)
-void C970::UpdateState_00acc970()
+C970::~C970()
 {
-    m_vft = (void*)&DAT_010a3138;
-    {
-        Tracked970 obj;
-        if (m_48)
-            ((S_00acfb90_Class*)this)->UpdateState_00acfb90();
-    }
-    ((FUN_00ace030_class*)this)->UpdateState_00acb6b0();
+    int unused;
+    if (m_48)
+        ((S_00acfb90_Class*)this)->UpdateState_00acfb90();
 }
 
 int FUN_00ecd5bf(int c, void* f);
@@ -27927,7 +27919,6 @@ struct FUN_00aca9a0 : FUN_00ad2fa0
 {
     bool _Ok;
     FUN_00aca9a0(FUN_00ad5770_Q& s, bool n);
-    ~FUN_00aca9a0();
     operator bool() const
     {
         return _Ok;

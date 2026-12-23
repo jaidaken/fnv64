@@ -14340,7 +14340,7 @@ void SpeedTreeImpl::CSpeedTreeRT_GetGeometry(void* sGeometry, unsigned long ulBi
             }
         }
     }
-    catch (const std::exception& e)
+    catch (std::exception& e)
     {
         CSpeedTreeRT_SetError(IdvFormatString("%s - failed [%s]", "CSpeedTreeRT::GetGeometry", e.what()).c_str());
     }
@@ -14639,7 +14639,7 @@ void CSpeedTreeRT_NotifyAllTreesOfEvent(int nMessage)
         }
         DAT_00fdf100(&DAT_011f8bc4);
     }
-    catch (const std::exception& e)
+    catch (std::exception& e)
     {
         CSpeedTreeRT_SetError(IdvFormatString("%s - failed [%s]", "CSpeedTreeRT::NotifyAllTreesOfEvent", e.what()).c_str());
     }

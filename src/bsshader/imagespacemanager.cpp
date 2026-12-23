@@ -2454,7 +2454,7 @@ void ImageSpaceManager::CreatePartialScreenGeometry(float afWidthRatio, float af
     NiPointer<NiScreenElements>& apScreenElements = *static_cast<NiPointer<NiScreenElements>*>(aspScreenElement);
     ::AutoMemContext memContext(0x27);
     NiPointer<NiScreenElementsData> spScreenData(new NiScreenElementsData(false, false, 1, 1, 1, 4, 1, 2, 1));
-    (*reinterpret_cast<NiPointer<NiScreenElements>*>(spPartialScreenTriShape)) = ::new NiScreenElements(spScreenData);
+    (*reinterpret_cast<NiPointer<NiScreenElements>*>(spPartialScreenTriShape)) = new NiScreenElements(spScreenData);
     float width = afWidthRatio * 2.0f;
     float height = afHeightRatio * -2.0;
     (*reinterpret_cast<NiPointer<NiScreenElements>*>(spPartialScreenTriShape))->GetData()->Insert(4, 0, 0);

@@ -949,20 +949,17 @@ inline void InitWaterVertexVariant(WaterShaderDesc& desc, const char* macro)
     fnv_zlib_memset(&desc.kMacros[1].Definition, 0, 60);
 }
 
-class WaterShaderMemScope
+extern __declspec(thread) int t_memoryContext;
+struct WaterShaderMemScope
 {
-    WaterShaderThreadState* pState;
-    int iPrevious;
-
-  public:
-    WaterShaderMemScope(int m_uiMemoryContext) : pState(WaterShaderGetThreadState())
+    int previous;
+    WaterShaderMemScope() : previous(t_memoryContext)
     {
-        iPrevious = pState->m_uiMemoryContext;
-        pState->m_uiMemoryContext = m_uiMemoryContext;
+        t_memoryContext = 0x1d;
     }
     ~WaterShaderMemScope()
     {
-        pState->m_uiMemoryContext = iPrevious;
+        t_memoryContext = previous;
     }
 };
 
@@ -978,7 +975,7 @@ class WaterShaderLoader : public WaterShader
 // pdb locals: pShader, ptempFName, vertexShaderParams_Lighting, vertexShaderParams_Vc, ptarget, tempMemContext, vertexShaderParams, pdir, pcacheFName, plighting, i
 void WaterShaderLoader::WaterShader_LoadShaders()
 {
-    WaterShaderMemScope kScope(0x1d);
+    WaterShaderMemScope kScope;
 
     WaterShaderScratch scratch;
     InitWaterVertexBase(scratch.kVertexDelta);

@@ -53939,6 +53939,7 @@ struct __declspec(align(16)) Ray
 };
 struct Sphere
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk000;
     int unk004;
     int unk008;
@@ -59329,6 +59330,7 @@ struct AudioSource
 };
 struct AudioNode
 {
+    static void operator delete(void* memory, unsigned int size);
     unsigned int unk00;
     unsigned int unk04;
     unsigned int unk08;

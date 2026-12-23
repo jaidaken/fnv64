@@ -648,24 +648,14 @@ void CopyBlendCollisionObject();
 void ConstructNiCollisionObject();
 
 // Release the raw allocation if the original base constructor throws.
-struct AllocationCleanup
+struct NewBlendCollisionObject
 {
-    void* memory;
-    __forceinline AllocationCleanup(void* block) : memory(block) {}
-    __forceinline ~AllocationCleanup()
+    char data[sizeof(bhkBlendCollisionObject)];
+    static void* operator new(unsigned int size) { return NiRefObject::operator new(size); }
+    static void operator delete(void* memory, unsigned int size);
+    __forceinline NewBlendCollisionObject()
     {
-        if (memory)
-            ::operator delete(memory);
-    }
-};
-
-// Construct through the shared layout while retaining the original inline initialization.
-__forceinline bhkBlendCollisionObject* AllocateBlendCollisionObject()
-{
-    bhkBlendCollisionObject* object = (bhkBlendCollisionObject*)NiRefObject::operator new(sizeof(bhkBlendCollisionObject));
-    AllocationCleanup cleanup(object);
-    if (object)
-    {
+        bhkBlendCollisionObject* object = (bhkBlendCollisionObject*)this;
         ((void(__thiscall*)(bhkBlendCollisionObject*))&ConstructNiCollisionObject)(object);
         *(void**)object = &DAT_010c53dc;
         ++DAT_01267e60;
@@ -677,13 +667,12 @@ __forceinline bhkBlendCollisionObject* AllocateBlendCollisionObject()
         object->iForceAddCount = 0;
         object->bRagdollUpdated = 0;
     }
-    else
-    {
-        cleanup.memory = 0;
-        return 0;
-    }
-    cleanup.memory = 0;
-    return object;
+};
+
+// Construct through the shared layout while retaining the original inline initialization.
+__forceinline bhkBlendCollisionObject* AllocateBlendCollisionObject()
+{
+    return (bhkBlendCollisionObject*)new NewBlendCollisionObject;
 }
 
 // @fnv 0x00c81670
@@ -11367,12 +11356,7 @@ struct hkRefObj_c8b090
         b->m_usMemSizeAndFlags = (unsigned short)size;
         return b;
     }
-    static void operator delete(void* p, unsigned int size)
-    {
-        hkMemoryRouter* holder = hkMemoryRouter_getInstance();
-        Alloc8b_c8b090* alloc = (Alloc8b_c8b090*)holder->m_heap;
-        alloc->ReleaseBlock(p, static_cast<int>(size));
-    }
+    static void operator delete(void* p);
     void removeReference();
 };
 

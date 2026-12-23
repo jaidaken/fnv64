@@ -455,10 +455,12 @@ extern unsigned int __cdecl FUN_00ec62c0();
 extern void __cdecl FUN_00a5b690_(const char*);
 struct FUN_00c5cf30
 {
-    static __forceinline void* operator new(size_t)
+    char data[0xd4];
+    static __forceinline void* operator new(size_t size)
     {
-        return Object_DispatchCommandFour(0xd4);
+        return Object_DispatchCommandFour(size);
     }
+    static void operator delete(void* memory, size_t size);
     FUN_00c5cf30(int, NiPoint3*, NiPoint3*, int, NiPoint2*, int, int, int, unsigned short*, int, int, unsigned int);
 };
 static __forceinline unsigned int GeometryTime()

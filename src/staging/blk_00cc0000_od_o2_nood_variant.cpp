@@ -418,10 +418,7 @@ class Cc6830Motion
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes)
-    {
-        FUN_00c8b4f0(p, nbytes);
-    }
+    static void operator delete(void* p);
 
     Cc6830Motion();
 
@@ -1219,7 +1216,7 @@ struct EntityObj
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes);
+    static void operator delete(void* memory);
     EntityObj(int entityA, int entityB, int userData);
     void hkpSpringAction_setPositionsInBodySpace(const hkVector4& pivotA, const hkVector4& pivotB);
     void removeReference();
@@ -1702,7 +1699,7 @@ struct ShapeObj
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes);
+    static void operator delete(void* memory);
 
     ShapeObj(int body, const ShapeVector& kVec, float fA, float fB);
     void FUN_00c905b0();
@@ -3386,20 +3383,17 @@ struct ThreadTlsBlock
 };
 extern volatile unsigned int DAT_0126fd98;
 
+extern __declspec(thread) int t_memoryContext;
 struct TlsFlagGuard
 {
-    ThreadTlsBlock* m_blk;
-    unsigned int m_saved;
-    TlsFlagGuard()
+    int previous;
+    TlsFlagGuard() : previous(t_memoryContext)
     {
-        unsigned int index = DAT_0126fd98;
-        m_blk = reinterpret_cast<ThreadTlsBlock**>(__readfsdword(0x2c))[index];
-        m_saved = m_blk->m_2b4;
-        m_blk->m_2b4 = 0x10;
+        t_memoryContext = 0x10;
     }
     ~TlsFlagGuard()
     {
-        m_blk->m_2b4 = m_saved;
+        t_memoryContext = previous;
     }
 };
 
@@ -4532,10 +4526,7 @@ class FUN_00d55240_cls : public ::hkReferencedObject
   public:
     FUN_00d55240_cls(const Ccb5d0Vector& a, const Ccb5d0Vector& b, const Ccb5d0Vector& c);
 
-    static void operator delete(void* p, unsigned int nbytes)
-    {
-        ::fnv_00cc6830::FUN_00c8b4f0(p, nbytes);
-    }
+    static void operator delete(void* p);
 
     int unk08;
     int unk0C;
@@ -4727,7 +4718,7 @@ struct FUN_00d569c0
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes);
+    static void operator delete(void* memory);
 
     FUN_00d569c0(float fRadius, int iCount);
     void hkpExtendedMeshShape_setScaling(const ::hkVec4* pkVector);
@@ -5279,7 +5270,7 @@ struct FUN_00d58510
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes);
+    static void operator delete(void* memory);
 
     FUN_00d58510(const ::ShapeVector& kA, const ::ShapeVector& kB, float fRadius, int iA, int iB);
 };

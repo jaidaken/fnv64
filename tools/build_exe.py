@@ -163,7 +163,7 @@ class Layout:
             field, = struct.unpack_from('<I', original, rel)
             if kind == DIR32:
                 value = field
-                if self.pe.holds(value) or value == self.pe.base:        # an absolute symbol (fs:[2Ch], the TLS array) needs no relocation
+                if self.pe.holds(value) or 0 <= value - self.pe.base < self.pe.sections[0][0]:        # an absolute symbol (fs:[2Ch], the TLS array) needs no relocation
                     fixups.append(at + rel)
             elif kind == REL32:
                 value = field + at + rel + 4
@@ -198,6 +198,19 @@ class Layout:
         if fixups != there[bisect_left(there, at):bisect_left(there, at + len(built))]:
             return 'address fields differ'      # equal bytes by chance: another object belongs here
         return bytes(built), fixups, bound, reached
+
+    def start_entries(self):
+        """A library's start-up entries (.CRT$): nothing refers to one, the function it points to finds it."""
+        there, seeds = dict(self.placed), []
+        for i, relocs in self.relocs.items():
+            if self.coff.sections[i]['name'].startswith('.CRT$'):
+                self.cuts[i] = sorted({0} | {offset for offset, _, _ in relocs})
+                for offset, index, _ in relocs:
+                    s = self.coff.symbols[index]
+                    for (piece, at) in there:
+                        if piece == (s['section'], s['value']) and len(PE.pointers[at]) == 1:
+                            seeds.append(((i, offset), PE.pointers[at][0]))
+        self.run(seeds)
 
     def exports(self):
         """Addresses this layout gives to names other objects can use."""
@@ -309,7 +322,8 @@ def lay_unit(job):
     unit, obj, known = job
     coff = Coff(obj)
     renamed = restore_class_names(coff, unit['source'])
-    layout = Layout(coff, PE, unit['functions'], {k: int(v, 0) for k, v in unit.get('symbols', {}).items()})
+    layout = Layout(coff, PE, unit['functions'], {k: int(v, 0) for k, v in unit.get('symbols', {}).items()
+                                                  if not k.startswith('$SG')})         # the compiler numbers these again after each edit
     layout.renamed = renamed
     seeds, extra = [], defaultdict(set)
     for f in unit['functions']:
@@ -347,14 +361,8 @@ def lay_member(job):
     for pieces in layout.starts().items():
         piece, symbols = pieces
         seeds += [(piece, known[s['name']] - s['value'] + piece[1]) for s in symbols if s['name'] in known]
-    for i, relocs in layout.relocs.items():
-        if coff.sections[i]['name'].startswith('.CRT$'):
-            layout.cuts[i] = sorted({0} | {offset for offset, _, _ in relocs})
-            for offset, index, _ in relocs:
-                places = PE.pointers[known.get(coff.symbols[index]['name'])]
-                if len(places) == 1:
-                    seeds.append(((i, offset), places[0]))
     layout.run(seeds)
+    layout.start_entries()
     done = {p for p, _ in layout.placed}
     names = {**known, **layout.exports()}
     for i in range(1, len(coff.sections)):
@@ -382,12 +390,13 @@ def lay_member(job):
             if len(hits) == 1:
                 layout.run([((i, start), hits[0])])
                 done = {p for p, _ in layout.placed}
+    layout.start_entries()
     return layout.result(label) if layout.placed else None
 
 
 def lay_at(job):
     """For each address where unclaimed code starts: the function of this library object that fits best there."""
-    label, data, known, sure, starts = job
+    label, data, known, sure, starts, present = job
     try:
         coff = Member(data)
     except (ValueError, struct.error, UnicodeDecodeError):
@@ -401,16 +410,18 @@ def lay_at(job):
             end = probe.extent((i, start))
             head = sec['data'][start:min([end] + [r[0] for r in probe.relocs[i] if r[0] >= start])]
             for at in starts:
-                if end - start < 5 or not PE.data.startswith(bytes(head), PE.offset(at)):
+                size = end - start
+                if size < 12 and at - 1 in starts or size < 5 and size != starts[at] and not present or not PE.data.startswith(bytes(head), PE.offset(at)):
                     continue
                 verdict = probe.check(i, start, end, at)
                 if isinstance(verdict, str) or any(sure.get(n, a) != a for n, a in verdict[2].items()):
                     continue
                 layout = Layout(coff, PE)
                 layout.run([((i, start), at)])
-                ties = sum(known.get(n) == a for n, a in verdict[2].items()) + 2 * sum(n in sure for n in verdict[2]) + len(layout.placed) - 1 - 2 * len(layout.failed)
-                score = ties, end - start
-                if (ties > 0 or end - start >= 12 or end - start == starts[at]) and score > best.get(at, ((-1, 0),))[0]:
+                layout.start_entries()
+                named = sum(known.get(n) == a for n, a in verdict[2].items()) + 2 * sum(n in sure for n in verdict[2])
+                score = named + present + len(layout.placed) - 1 - 2 * len(layout.failed), size
+                if (named or present or size >= 12 or size == starts[at]) and score > best.get(at, ((-99, 0),))[0]:
                     best[at] = score, layout.result(label)
     return [(at, score, r) for at, (score, r) in best.items()]
 
@@ -667,11 +678,13 @@ def main():
             known = names
         # Library functions that differ only in what they call: the address decides, and the names they use.
         while True:
-            starts = {base + k: len(body) - k for base, body in exe.holes() if body.strip(b'\xcc') and len(body) > 4 for k in range(3)}
+            starts = {base + m.start() + k: m.end() - m.start() - k for base, body in exe.holes()
+                      for m in re.finditer(rb'[^\xcc].*?(?=\xcc\xcc|$)', body, re.S) for k in range(min(3, m.end() - m.start()))}
+            present = {r['source'] for r in found}
             fits = {}
-            for found_at in pool.map(lay_at, [(n, b, known, sure, starts) for n, b in libraries], chunksize=16):
+            for found_at in pool.map(lay_at, [(n, b, known, sure, starts, n in present) for n, b in libraries], chunksize=16):
                 for at, score, r in found_at:
-                    if score > fits.get(at, ((-1, 0),))[0]:
+                    if score > fits.get(at, ((-99, 0),))[0]:
                         fits[at] = score, r
             taken = 0
             for at, (score, r) in sorted(fits.items(), key=lambda x: (-x[1][0][0], x[0])):
@@ -679,7 +692,7 @@ def main():
                     for where, data, fix, _ in r['pieces']:
                         exe.put(where, data, LIBRARY); exe.fixups.update(fix)
                     found.append(r); taken += 1
-            print('library functions placed by address: %d' % taken, flush=True)
+            print('library functions placed by address: %d of %d' % (taken, len(fits)), flush=True)
             if not taken:
                 break
             known, sure = agreed(results + found), agreed(found)
@@ -756,6 +769,7 @@ def main():
     missing = exe.origin.count(0)
     report['fixups'] = sorted(exe.fixups)
     (out / 'report.json').write_text(json.dumps(report))
+    (out / 'names.json').write_text(json.dumps({'known': known, 'library': sure}))
     (out / 'origin.bin').write_bytes(exe.origin)
     wrong = [k for k, o in enumerate(exe.origin) if o and exe.data[k] != pe.data[k]]
     for name in ('FalloutNV.exe', 'FalloutNV.incomplete.exe'):

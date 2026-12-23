@@ -521,6 +521,7 @@ struct ThreadBaseE8
 };
 struct HandleHolderB0
 {
+    int unk00;
     void* m_hHandle;
     ~HandleHolderB0()
     {
@@ -556,7 +557,6 @@ struct OwnerRefB0
 struct BSWin32TaskletGroupData : ThreadBaseE8 // src: EXE 0x010a48d8 (vtable; old: FUN_00b02860)
 {
     unsigned char m_bStopped;
-    int unk08;
     HandleHolderB0 m_kHandle;
     int unk10;
     CSHolderB0 m_kCS;

@@ -378,6 +378,8 @@ ShadowSceneLight* __fastcall FUN_00ba00e0(ShadowSceneLight* this_ptr, int /*edx*
     return this_ptr;
 }
 
+inline NiTPointerList<NiPointer<NiAVObject> >::~NiTPointerList() { RemoveAll(); }
+inline NiTPointerList<NiPointer<NiTriBasedGeom> >::~NiTPointerList() { RemoveAll(); }
 typedef NiTPointerListBase<NiTPointerAllocator<unsigned int>, NiPointer<BSRenderedTexture> > ShadowRefList;
 typedef NiTListItem<NiPointer<BSRenderedTexture> > ShadowRefListItem;
 

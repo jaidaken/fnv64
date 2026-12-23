@@ -1173,37 +1173,32 @@ void __cdecl OEI_IO_terminate()
 extern MemoryManager DAT_011f6238;
 extern int DAT_010a29a0;
 
-struct Guard
+struct RequestListRoot
 {
-    int m0;
-    int m1;
-    Guard()
-    {}
-    ~Guard()
-    {}
+    virtual ~RequestListRoot()
+    {
+        int unused0, unused1;
+    }
 };
 
-struct Derived
+struct Derived : RequestListRoot
 {
-    void* m_vtbl;
+    Derived();
     void __thiscall ClearList();
-    void* FUN_00aa88d0(unsigned int flags);
+    virtual ~Derived()
+    {
+        ClearList();
+    }
+    static void operator delete(void* p)
+    {
+        DAT_011f6238.Deallocate(p);
+    }
 };
 
 // @fnv 0x00aa88d0
 // pdb: BSList<OEI::IO::IO_Request *>::`scalar deleting destructor' | oei_io_thread.obj | debug, object-file run extension, low
-void* Derived::FUN_00aa88d0(unsigned int flags)
-{
-    m_vtbl = &DAT_010a29a0;
-    {
-        Guard guard;
-        this->ClearList();
-    }
-    m_vtbl = &DAT_010a29b0;
-    if (flags & 1)
-        DAT_011f6238.Deallocate(this);
-    return this;
-}
+Derived::Derived()
+{}
 
 void __cdecl ReportAssertionViolation(const char*, int);
 inline MemoryManager* GetMemoryManager()
@@ -2720,34 +2715,30 @@ struct S_00aa8950_MM
     void __thiscall MemoryManager_Deallocate(void*);
 };
 
-struct S00aa8950_ReleaseGuard
+struct S00aa8950_Root
 {
-    unsigned int m_uiFirstValue;
-    unsigned int m_pSecondNode;
-    __forceinline ~S00aa8950_ReleaseGuard()
-    {}
+    virtual ~S00aa8950_Root()
+    {
+        int unused0, unused1;
+    }
 };
 
-struct S00aa8950_Obj : FUN_00aa8be0_cls
+struct S00aa8950_Obj : S00aa8950_Root
 {
-    void* __thiscall FUN_00aa8950(unsigned int flags);
+    S00aa8950_Obj();
+    virtual ~S00aa8950_Obj()
+    {
+        ((FUN_00aa8be0_cls*)this)->ClearList();
+    }
+    static void operator delete(void* p)
+    {
+        reinterpret_cast<S_00aa8950_MM*>(&DAT_011f6238)->MemoryManager_Deallocate(p);
+    }
 };
 
 // @fnv 0x00aa8950
-void* __thiscall S00aa8950_Obj::FUN_00aa8950(unsigned int flags)
-{
-    ((int*)this)[0] = (int)&DAT_010a2970;
-    {
-        S00aa8950_ReleaseGuard guard;
-        ClearList();
-    }
-    ((int*)this)[0] = (int)&DAT_010a2980;
-    if (flags & 1)
-    {
-        reinterpret_cast<S_00aa8950_MM*>(&DAT_011f6238)->MemoryManager_Deallocate(this);
-    }
-    return this;
-}
+S00aa8950_Obj::S00aa8950_Obj()
+{}
 
 extern "C" size_t __cdecl strlen(const char*);
 void* __cdecl std_allocator_SIdvLeafTexture_allocator_SIdvLeafTexture(unsigned int, int);
@@ -5252,7 +5243,8 @@ struct FGBaseQ
 {
     int unk00, unk04, unk08, unk0C, unk10, unk14;
     FGBaseQ();
-    ~FGBaseQ();
+    ~FGBaseQ() { FGBaseQ_Clear(); }
+    void FGBaseQ_Clear();
 };
 struct FGMatQ : FGBaseQ
 {
@@ -14656,7 +14648,8 @@ struct FgCoord
 
 struct FgVecBase
 {
-    ~FgVecBase();
+    ~FgVecBase() { FgVecBase_Clear(); }
+    void FgVecBase_Clear();
 };
 
 struct FgVecT : FgVecBase
@@ -15512,7 +15505,7 @@ struct FgRow
     }
 };
 
-struct FgStore
+struct FgVector
 {
     int unk00;
     int unk04;
@@ -15520,10 +15513,13 @@ struct FgStore
     float* last;
     float* end;
     int unk14;
-    FgStore();
-    ~FgStore();
+    FgVector();
+    ~FgVector();
     void FUN_0065f240();
 };
+
+struct FgStore : FgVector
+{};
 
 struct FgCore : FgStore
 {
@@ -15558,13 +15554,16 @@ struct FgMat : FgCore
     {}
     void e4()
     {}
+    static void s0()
+    {}
     ~FgMat()
     {
         e0();
         e1();
         e2();
         e3();
-        e4();
+        s0();
+        s0();
     }
     void std_vector_float_std_allocator_float_resize_0060b410(unsigned int n, float v);
     void FillMemory_0060b3b0();

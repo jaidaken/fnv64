@@ -87284,6 +87284,93 @@ class B4E10Effect
     int unk64;
     int unk68;
 };
+class B4E10Effect_f157c0
+{
+  public:
+    B4E10Effect_f157c0(B4E10Outer* pkOwner, B4E10Item* apEffectData, float afTime);
+
+    static void* operator new(unsigned int uiSize);
+    static void operator delete(void* pvMem, unsigned int size);
+
+    virtual ~B4E10Effect_f157c0();
+    virtual void vfn004();
+    virtual void vfn008();
+    virtual void vfn00C();
+    virtual void vfn010();
+    virtual void vfn014();
+    virtual void vfn018();
+    virtual void vfn01C();
+    virtual void vfn020();
+    virtual void vfn024();
+    virtual void vfn028();
+    virtual void vfn02C();
+    virtual void vfn030();
+    virtual void vfn034();
+    virtual void vfn038();
+    virtual void vfn03C();
+    virtual void vfn040();
+    virtual void vfn044();
+    virtual void vfn048();
+    virtual void vfn04C();
+    virtual void vfn050();
+    virtual void vfn054();
+    virtual void vfn058();
+    virtual void vfn05C();
+    virtual void vfn060();
+    virtual void vfn064();
+    virtual void vfn068();
+    virtual void vfn06C();
+    virtual void vfn070();
+    virtual void vfn074();
+    virtual void vfn078();
+    virtual void vfn07C();
+    virtual void vfn080();
+    virtual void vfn084();
+    virtual void vfn088();
+    virtual void vfn08C();
+    virtual void vfn090();
+    virtual void vfn094();
+    virtual void vfn098();
+    virtual void vfn09C();
+    virtual void vfn0A0();
+    virtual void vfn0A4();
+    virtual void vfn0A8();
+    virtual void vfn0AC();
+    virtual void vfn0B0();
+    virtual void vfn0B4();
+    virtual void vfn0B8();
+    virtual void vfn0BC();
+    virtual void vfn0C0();
+    virtual bool Apply();
+
+    int unk04;
+    int unk08;
+    int unk0C;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1C;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2C;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3C;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4C;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5C;
+    int unk60;
+    int unk64;
+    int unk68;
+};
+
 
 class B4E10EffectList
 {
@@ -87359,7 +87446,7 @@ class B4E10Outer : public B4E10Primary, public B4E10Inner
 void B4E10Outer::CreateAndApplyEffect(void* apCaster, void* apEffect)
 {
     B4E10Item* pkItem = MagicSystem_GetAbsorbShaderEffect();
-    B4E10Effect* pkEffect2 = new B4E10Effect(this, pkItem, 0.0f);
+    B4E10Effect* pkEffect2 = (B4E10Effect*)new B4E10Effect_f157c0(this, pkItem, 0.0f);
     if (pkEffect2->Apply())
         g_kB4E10Effects.Add(pkEffect2);
     else
@@ -96422,6 +96509,7 @@ void* GetGunWobble(int aeWeaponType, float afTime, ::NiMatrix3* apReturnWobble);
 
 struct Class50
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00;
     int unk04;
     int unk08;

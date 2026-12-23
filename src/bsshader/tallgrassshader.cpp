@@ -1584,20 +1584,17 @@ struct GrassThreadMemory
 };
 extern "C" volatile unsigned int DAT_0126fd98;
 extern "C" unsigned long __readfsdword(unsigned long);
+extern __declspec(thread) int t_memoryContext;
 struct GrassMemoryScope
 {
-    GrassThreadMemory* thread;
     int previous;
-    GrassMemoryScope()
+    GrassMemoryScope() : previous(t_memoryContext)
     {
-        unsigned int index = DAT_0126fd98;
-        thread = ((GrassThreadMemory**)__readfsdword(0x2c))[index];
-        previous = thread->context;
-        thread->context = 28;
+        t_memoryContext = 0x1c;
     }
     ~GrassMemoryScope()
     {
-        thread->context = previous;
+        t_memoryContext = previous;
     }
 };
 struct GrassMacro

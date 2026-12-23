@@ -1680,6 +1680,65 @@ struct Shape_b899a0 : NiRefObject
     int sbc;
     int sc0;
 };
+struct Shape_f29340 : NiRefObject
+{
+    Shape_f29340(unsigned short usVertices, Pt3_b899a0* pkVertex, void* pkNormal, Col_b899a0* pkColor, void* pkTexture, unsigned short usNumTextureSets,
+                 unsigned int eNBTMethod, unsigned short usTriangles, unsigned short* pusTriList);
+    void* operator new(unsigned int size)
+    {
+        return Object_DispatchCommandFour(size);
+    }
+    void operator delete(void*, unsigned int size)
+    {}
+    int s08;
+    int s0c;
+    int s10;
+    int s14;
+    int s18;
+    int s1c;
+    int s20;
+    int s24;
+    int s28;
+    int s2c;
+    int s30;
+    int s34;
+    int s38;
+    int s3c;
+    int s40;
+    int s44;
+    int s48;
+    int s4c;
+    int s50;
+    int s54;
+    int s58;
+    int s5c;
+    int s60;
+    int s64;
+    int s68;
+    int s6c;
+    int s70;
+    int s74;
+    int s78;
+    int s7c;
+    int s80;
+    int s84;
+    int s88;
+    int s8c;
+    int s90;
+    int s94;
+    int s98;
+    int s9c;
+    int sa0;
+    int sa4;
+    int sa8;
+    int sac;
+    int sb0;
+    int sb4;
+    SkyGeometryDataView* m_spGeometryData;
+    int sbc;
+    int sc0;
+};
+
 struct ShapePtr_b899a0
 {
     Shape_b899a0* m_p;
@@ -1789,7 +1848,7 @@ void __cdecl SkyShader_CreateSkyQuad(ShapePtr_b899a0& aspTriShape)
         Col_b899a0 kColor = DAT_011a9bd0;
         pkColors[i] = kColor;
     }
-    ShapePtr_b899a0 pShape = new Shape_b899a0(4, pkVerts, 0, pkColors, 0, 0, 0, 2, pusTris);
+    ShapePtr_b899a0 pShape = (Shape_b899a0*)new Shape_f29340(4, pkVerts, 0, pkColors, 0, 0, 0, 2, pusTris);
     SkyGeometryDataView* pkGeometryData = pShape->m_spGeometryData;
     pkGeometryData->m_kCenter = Pt3_b899a0(0.0f, 0.0f, 0.0f);
     pkGeometryData->m_fBoundRadius = 1000.0f;

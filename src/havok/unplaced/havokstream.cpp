@@ -501,6 +501,8 @@ struct FUN_00625fe0
 
 struct FUN_00b00260
 {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory);
     int unk00;
     int unk04;
     int unk08;

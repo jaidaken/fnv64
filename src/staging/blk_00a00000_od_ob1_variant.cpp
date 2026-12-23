@@ -504,6 +504,7 @@ StrB& StrB::UpdateState_00a0c570(const StrB& _Right, unsigned int _Roff, unsigne
 
 struct FUN_00a1bc70_Base
 {
+    ~FUN_00a1bc70_Base();
     unsigned int m_00;
     unsigned int m_04;
     unsigned int m_08;
@@ -526,7 +527,6 @@ struct FUN_00a1bc70_Sub
     unsigned int m_04;
     unsigned int m_08;
     unsigned int m_0c;
-    ~FUN_00a1bc70_Sub();
 };
 
 class FUN_00a1bc70 : public FUN_00a1bc70_Base

@@ -3226,39 +3226,30 @@ extern int DAT_010a3308;
 extern int DAT_010a33b0;
 void __cdecl NiFree(void* p);
 
-struct ScopeGuard_b10070
+struct SoundMapRoot
 {
-    int unk00;
-    int unk04;
-    int unk08;
-    int unk0C;
-
-    __forceinline ~ScopeGuard_b10070()
-    {}
-};
-
-struct FUN_00ae8e70_cls
-{
-    void* vtbl;
     int unk04;
     void* m_08;
 
     void ClearAll();
-    void SetVtableAndProcessState_00ae8e70();
+    virtual ~SoundMapRoot()
+    {
+        ClearAll();
+        NiFree(m_08);
+    }
+};
+
+struct FUN_00ae8e70_cls : SoundMapRoot
+{
+    virtual ~FUN_00ae8e70_cls();
 };
 
 // @fnv 0x00ae8e70
 // src: GUESS 0x00ae8e70 (confidence: low)
-void FUN_00ae8e70_cls::SetVtableAndProcessState_00ae8e70()
+FUN_00ae8e70_cls::~FUN_00ae8e70_cls()
 {
-    *(void**)this = (void*)&DAT_010a3308;
-    {
-        ScopeGuard_b10070 g;
-        ClearAll();
-    }
-    *(void**)this = (void*)&DAT_010a33b0;
+    int unused0, unused1, unused2, unused3;
     ClearAll();
-    NiFree(m_08);
 }
 
 struct SoundList936

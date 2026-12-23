@@ -180,7 +180,7 @@ struct MouseSpringAction
         p->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return p;
     }
-    static void operator delete(void* p, unsigned int nbytes);
+    static void operator delete(void* memory);
 
     MouseSpringAction(const hkVector4& positionInRbLocal, const hkVector4& mousePositionInWorld, float springDamping,
                       float springElasticity, float objectDamping, void* rb, int appliedCallbacks);

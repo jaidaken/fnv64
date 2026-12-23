@@ -6537,6 +6537,19 @@ class SSImage
     unsigned char* NiPixelData_GetPixels(int iA, int iB);
     unsigned int unk04[28];
 };
+class SSImage_f14520
+{
+  public:
+    SSImage_f14520(unsigned int uiWidth, unsigned int uiHeight, SSFormat* kFormat, bool uiMipmapLevels, bool uiFaces);
+    virtual ~SSImage_f14520();
+    static void* operator new(unsigned int uiSize);
+    static void operator delete(void* pvMem, unsigned int size);
+    unsigned int NiPixelData_GetWidth(int uiMipmapLevel, int uiFace);
+    unsigned int DetailedActorPathHandler_GetCurrentNodeIndex();
+    unsigned char* NiPixelData_GetPixels(int iA, int iB);
+    unsigned int unk04[28];
+};
+
 
 class SSFile
 {
@@ -6631,7 +6644,7 @@ void SaveScreenshot(const char* pcPath)
         pkSurfaceInfo->Release();
         return;
     }
-    SSImage* pkImageNew = new SSImage(Renderer_GetScreenWidth(), Renderer_GetScreenHeight(), &kFormatRes, true, true);
+    SSImage* pkImageNew = (SSImage*)new SSImage_f14520(Renderer_GetScreenWidth(), Renderer_GetScreenHeight(), &kFormatRes, true, true);
     unsigned int uiRowSize = pkImageNew->NiPixelData_GetWidth(0, 0) * pkImageNew->DetailedActorPathHandler_GetCurrentNodeIndex();
     unsigned char* pucDstPtr = pkImageNew->NiPixelData_GetPixels(0, 0);
     unsigned char* pucSrc = kRectValue.pBits;

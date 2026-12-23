@@ -287,8 +287,8 @@ void GameObject::ImageSpaceEffectWaterDisplacement_Render(void* apGeometry, void
                 if (!widget.m_pObject)
                 {
                     NiPointer<NiScreenElementsData> spScreenData(
-                        ::new NiScreenElementsData(false, false, 1, 1, 1, 4, 1, 2, 1));
-                    widget = ::new NiScreenElements(spScreenData);
+                        new NiScreenElementsData(false, false, 1, 1, 1, 4, 1, 2, 1));
+                    widget = new NiScreenElements(spScreenData);
 
                     NiScreenElementsData* localData0 = (NiScreenElementsData*)widget->m_spModelData.m_pObject;
                     localData0->Insert(4, 0, 0);

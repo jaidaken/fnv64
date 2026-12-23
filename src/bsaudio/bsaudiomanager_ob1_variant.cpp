@@ -1433,18 +1433,15 @@ template <int* V, int* B, int Pad = 1> struct ContainerView : ContainerBase<B, P
         ClearAll();
     }
 };
-struct ArrayView
+struct ArrayEntry
 {
-    int offset_00, offset_04, offset_08, offset_0c, offset_10, offset_14;
-    ~ArrayView()
-    {
-        FUN_0065ee50_Helper(this, 12, 2, FUN_00a1bbd0);
-    }
+    int offset_00, offset_04, offset_08;
+    ~ArrayEntry();
 };
 struct FUN_00ad93f0
 {
     int offset_04, offset_08;
-    ArrayView offset_0c;
+    ArrayEntry offset_0c[2];
     StackView offset_24, offset_34, offset_44;
     ContainerView<&DAT_010a3348, &DAT_010a3370> offset_54;
     ContainerView<&DAT_010a3328, &DAT_010a3390, 2> offset_64;

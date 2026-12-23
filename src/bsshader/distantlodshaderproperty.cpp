@@ -618,14 +618,38 @@ struct S_00b6f0b0_Base
     void ResizeActivePool(int a, int b) throw();
 };
 
+struct S_00b6f0b0_ListCScope_f28ac9 : S_00b6f0b0_ListC
+{
+    ~S_00b6f0b0_ListCScope_f28ac9() {}
+};
+
+struct S_00b6f0b0_ListCScope_f28ad4 : S_00b6f0b0_ListC
+{
+    ~S_00b6f0b0_ListCScope_f28ad4() {}
+};
+
+struct S_00b6f0b0_ListAScope_f28ae2 : S_00b6f0b0_ListA
+{
+    ~S_00b6f0b0_ListAScope_f28ae2() {}
+};
+
+struct S_00b6f0b0_ListAScope_f28af0 : S_00b6f0b0_ListA
+{
+    ~S_00b6f0b0_ListAScope_f28af0() {}
+};
+
+
+
+
+
 struct FUN_00b6f0b0 : S_00b6f0b0_Base
 {
     S_00b6f0b0_ListE m0[5];
     S_00b6f0b0_ListE m3c[5];
-    S_00b6f0b0_ListC m78;
-    S_00b6f0b0_ListC m84;
-    S_00b6f0b0_ListA m90;
-    S_00b6f0b0_ListA m9c;
+    S_00b6f0b0_ListCScope_f28ac9 m78;
+    S_00b6f0b0_ListCScope_f28ad4 m84;
+    S_00b6f0b0_ListAScope_f28ae2 m90;
+    S_00b6f0b0_ListAScope_f28af0 m9c;
     S_00b6f0b0_Ptr ma8;
     S_00b6f0b0_Ptr mac;
     ~FUN_00b6f0b0();

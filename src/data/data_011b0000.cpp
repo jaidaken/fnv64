@@ -2489,7 +2489,6 @@ const void* table_011babc0[7] = {
 const void* table_011babfc[7] = {
     (void*)str_0101142c, (void*)g_0126b6d8_arg0, 0, (void*)FUN_00dfc5a0,
     0, (void*)&DAT_011bac18, (void*)128}; // 0x011babfc
-unsigned char data_011bac41[] = {12, 14, 1}; // 0x011bac41
 const void* table_011bac44[13] = {
     (void*)g_0126b708_arg0, 0, (void*)FUN_00dfc5c0, 0,
     (void*)&DAT_011bacc0, (void*)8, (void*)g_0126b738_arg0, 0,
@@ -2958,7 +2957,6 @@ const void* g_0126e918_arg7[30] = {
     0, (void*)8, (void*)0x240000, 0,
     (void*)str_010d87d4, 0, 0, (void*)8,
     (void*)0x280000, 0}; // 0x011bd998
-unsigned char data_011bda91[] = {161, 14, 1}; // 0x011bda91
 const void* table_011bda94[11] = {
     0, 0, (void*)3094, (void*)0x80000,
     0, (void*)str_010ea0f8, 0, 0,

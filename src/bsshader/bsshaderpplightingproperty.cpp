@@ -1951,18 +1951,25 @@ struct ShaderVector8
     {}
 };
 
+struct TextureArrayPtrScope_f282d8 : TextureArrayPtr<NiTexture>
+{
+    using TextureArrayPtr<NiTexture>::operator=;
+    ~TextureArrayPtrScope_f282d8() {}
+};
+
+
 struct FUN_00b66f50 : FUN_00b71720
 {
     ShaderVector8 vectors;
-    TextureArrayPtr<NiTexture> referencea4;
+    TextureArrayPtrScope_f282d8 referencea4;
     unsigned short count;
     TextureArrayPtr<NiTexture>* textures[6];
     unsigned char* channels;
     unsigned int fieldc8;
     unsigned char* enabled;
-    TextureArrayPtr<NiTexture> referenced0;
+    TextureArrayPtrScope_f282d8 referenced0;
     unsigned int fieldd4, fieldd8;
-    TextureArrayPtr<NiTexture> referencedc;
+    TextureArrayPtrScope_f282d8 referencedc;
     float valuee0;
     unsigned int fielde4;
     float valuee8, valueec;

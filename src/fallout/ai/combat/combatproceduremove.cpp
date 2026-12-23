@@ -1225,6 +1225,7 @@ struct Location052
 };
 struct Avoid052
 {
+    static void operator delete(void* memory, unsigned int size);
     int unk00, unk04, unk08, unk0c, unk10, unk14;
     static void* operator new(unsigned int);
     Avoid052();

@@ -42,10 +42,7 @@ struct SpawnedRefObject
         b->m_usMemSizeAndFlags = (unsigned short)n;
         return b;
     }
-    static void operator delete(void* p, unsigned int n)
-    {
-        hkMemoryRouter::getInstance().m_heap->blockFree(p, n);
-    }
+    static void operator delete(void* p);
     SpawnedRefObject(const hkVector4&, float);
     void FUN_00c905b0();
 };

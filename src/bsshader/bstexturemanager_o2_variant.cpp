@@ -313,12 +313,33 @@ struct EmptyList
     }
     ~EmptyList();
 };
+struct EmptyList_f28919
+{
+    int head;
+    int tail;
+    int count;
+    EmptyList_f28919()
+    {
+        count = 0;
+        head = 0;
+        tail = 0;
+    }
+    ~EmptyList_f28919();
+};
+
+struct EmptyListScope_f28924 : EmptyList
+{
+    EmptyListScope_f28924() : EmptyList() {}
+    ~EmptyListScope_f28924() {}
+};
+
+
 struct FUN_00b6dd80
 {
     ResourceList active[5];
     ResourceList inactive[5];
-    EmptyList list78;
-    EmptyList list84;
+    EmptyList_f28919 list78;
+    EmptyListScope_f28924 list84;
     EmptyList list90;
     EmptyList list9c;
     NiPointer<Resource> depth;
@@ -443,26 +464,12 @@ struct Handle1E4
     {}
 };
 
-struct List1F0
+struct ShaderPtr1F4
 {
     int m_iUnk00;
-    int m_iUnk04;
-    int m_iUnk08;
-    unsigned char m_bUnk0C;
-    List1F0() : m_iUnk00(0), m_iUnk04(0), m_iUnk08(0), m_bUnk0C(0)
+    ShaderPtr1F4() : m_iUnk00(0)
     {}
-    ~List1F0();
-};
-
-struct Block200
-{
-    int m_iUnk00;
-    unsigned char m_bUnk04;
-    unsigned char m_bUnk05;
-    unsigned char m_bUnk06;
-    Block200() : m_iUnk00(0), m_bUnk04(0), m_bUnk05(0), m_bUnk06(0)
-    {}
-    ~Block200();
+    ~ShaderPtr1F4();
 };
 
 struct Ptr208
@@ -471,6 +478,19 @@ struct Ptr208
     Ptr208() : m_iUnk00(0)
     {}
     ~Ptr208();
+};
+
+struct Image204
+{
+    unsigned char m_bUnk00;
+    unsigned char m_bUnk01;
+    unsigned char m_bUnk02;
+    int m_iUnk04;
+    int m_iUnk08;
+    int m_iUnk0C;
+    Image204() : m_bUnk00(0), m_bUnk01(0), m_bUnk02(0), m_iUnk04(0), m_iUnk08(0), m_iUnk0C(0)
+    {}
+    ~Image204();
 };
 
 struct FUN_00b97a80
@@ -594,11 +614,12 @@ struct FUN_00b97a80
     int unk1DC;
     int unk1E0;
     Handle1E4 m_kHandle;
-    List1F0 m_kList1F0;
-    Block200 m_kBlock200;
-    Ptr208 m_kPtr208;
-    Ptr208 m_kPtr20C;
-    Ptr208 m_kPtr210;
+    Ptr208 m_kPtr1F0;
+    ShaderPtr1F4 m_kPtr1F4;
+    Ptr208 m_kPtr1F8;
+    unsigned char m_bUnk1FC;
+    Ptr208 m_kPtr200;
+    Image204 m_kImage204;
     float m_f214;
     float m_f218;
     float m_f21C;
@@ -673,7 +694,7 @@ struct FUN_00b97a80
 // pdb: ImageSpaceManager::RenderEffect | ImageSpaceManager.obj | debug, object-file run extension, low
 // pdb params: aiEffect, apRenderer, apSourceBuffer, apDestinationBuffer, apParam, abEndFrame
 // pdb locals: tempMemContext, peffect
-FUN_00b97a80::FUN_00b97a80() : m_kArray(0x74, 1)
+FUN_00b97a80::FUN_00b97a80() : m_kArray(0x74, 1), m_bUnk1FC(0)
 {
     m_f214 = 0.0f;
     m_f218 = 0.0f;

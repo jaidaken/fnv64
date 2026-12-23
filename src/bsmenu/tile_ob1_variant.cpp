@@ -610,6 +610,8 @@ void FUN_00a087d0_shell::Tile_SetParent(Tile* apParent, Tile* apReplacedTile)
 }
 
 extern MemoryManager _g_memoryManager;
+struct TileCollection;
+template <> inline BSSimpleList<TileCollection*>::~BSSimpleList() { RemoveAll(); }
 struct TileCollection : FUN_00a0c190 {
     ~TileCollection() { int a; int b; int c; int d; int e; }
     static void operator delete(void* p) { _g_memoryManager.Deallocate(p); }
@@ -1729,13 +1731,12 @@ struct S009ff340_M10 {
     ~S009ff340_M10() { InitAndClear(); }
 };
 struct S009ff340_Empty {
-    int unk00;
     ~S009ff340_Empty() {}
 };
-struct S009ff340_Base04 {
+struct S009ff340_Base04 : S009ff340_Empty {
     int unk00;
     int unk04;
-    S009ff340_Empty e;
+    int unk08;
     void FUN_004ed900();
     ~S009ff340_Base04() { FUN_004ed900(); }
 };
@@ -4104,7 +4105,8 @@ struct FUN_00ae83e0 {
     FadeRecord* item; FUN_00ae83e0* next;
     static void* operator new(unsigned int size) {return g_memoryManager.Allocate(size);}
     static void operator delete(void* p) {g_memoryManager.Deallocate(p);}
-    ~FUN_00ae83e0();
+    ~FUN_00ae83e0() { FUN_00ae83e0_Clear(); }
+    void FUN_00ae83e0_Clear();
     inline void RemoveAll() { while (next) { FUN_00ae83e0* after=next->next; next->next=0; delete next; next=after; } item=0; }
     inline void AddToHead(FadeRecord*& p) {
         if (!p) return;

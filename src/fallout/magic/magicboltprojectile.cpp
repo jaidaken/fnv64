@@ -685,6 +685,15 @@ struct BoltProperty
     static void operator delete(void*);
     void BSXFlags_SetFlags(bool, bool);
 };
+struct BoltProperty_f10ed0
+{
+    int unk00, unk04, unk08, unk0c;
+    BoltProperty_f10ed0();
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+    void BSXFlags_SetFlags(bool, bool);
+};
+
 struct BoltNode
 {
     int unk00;
@@ -732,20 +741,71 @@ struct BoltNode
     int unka8;
     BoltNode(int);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void*, unsigned int size);
     void NiAVObject_SetWorldTranslate(const BoltPoint&);
     void NiAVObject_SetTranslate(const BoltPoint&);
     BoltProperty* FUN_00a5bdd0(const char*);
     void NiObjectNET_AddExtraData(const char*, BoltProperty*);
     void SetRotate_0043fa80(const BoltMatrix&);
 };
+struct BoltNode_f10ed0
+{
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1c;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2c;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3c;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4c;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5c;
+    int unk60;
+    int unk64;
+    int unk68;
+    int unk6c;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7c;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8c;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9c;
+    int unka0;
+    int unka4;
+    int unka8;
+    BoltNode_f10ed0(int);
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+    void NiAVObject_SetWorldTranslate(const BoltPoint&);
+    void NiAVObject_SetTranslate(const BoltPoint&);
+    BoltProperty* FUN_00a5bdd0(const char*);
+    void NiObjectNET_AddExtraData(const char*, BoltProperty*);
+    void SetRotate_0043fa80(const BoltMatrix&);
+};
+
 __forceinline void* BoltNode::operator new(unsigned int n)
 {
     return Object_DispatchCommandFour(n);
-}
-__forceinline void BoltNode::operator delete(void* p)
-{
-    FUN_00aa13f0(p);
 }
 __forceinline void* BoltProperty::operator new(unsigned int n)
 {
@@ -973,14 +1033,14 @@ struct Bolt
 // @fnv 0x00812220
 void Bolt::InitEffect()
 {
-    root.FUN_0066b0d0(new BoltNode(0));
+    root.FUN_0066b0d0((BoltNode*)new BoltNode_f10ed0(0));
     root.Modelloader_GetReferencedThis()->NiAVObject_SetWorldTranslate(Position());
     emitter.FUN_0066b0d0(new BoltNode(0));
     emitter.Modelloader_GetReferencedThis()->NiAVObject_SetTranslate(Position());
     BoltProperty* property = emitter.Modelloader_GetReferencedThis()->FUN_00a5bdd0(BSXFlags_Tag());
     if (!property)
     {
-        property = new BoltProperty;
+        property = (BoltProperty*)new BoltProperty_f10ed0;
         emitter.Modelloader_GetReferencedThis()->NiObjectNET_AddExtraData(BSXFlags_Tag(), property);
     }
     property->BSXFlags_SetFlags(true, true);
@@ -2935,6 +2995,14 @@ struct F139NewNode : F139Node
     static void* operator new(unsigned int);
     static void operator delete(void*);
 };
+struct F139NewNode_f10f50 : F139Node
+{
+    char data[0xa8];
+    F139NewNode_f10f50(int);
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+};
+
 __forceinline void* F139NewNode::operator new(unsigned int n)
 {
     return Object_DispatchCommandFour(n);
@@ -2968,7 +3036,7 @@ void F139This::AttachEffectToSpine(F139Owner* apTarget, F139Arg* apActiveEffect)
 {
     if (apActiveEffect && (apActiveEffect->GetHavokWorldObjectCountInSceneGraph_0084e3a0() != CombatController_GetCombatState() || ref == apTarget->v1()))
         return;
-    F139NewNode* s = new F139NewNode(0);
+    F139NewNode* s = (F139NewNode*)new F139NewNode_f10f50(0);
     F139Node* a = FUN_008d6f30()->FUN_005497a0();
     a->attach(s, true);
     F139Fx* h = BoltShader_Start(s, 0);

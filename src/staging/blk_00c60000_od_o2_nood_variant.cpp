@@ -2222,7 +2222,6 @@ struct T741_M3
         _mm_store_ps(f4c0, _mm_setr_ps(0.0f, 0.0f, 1.0f, 0.0f));
         _mm_store_ps(f4d0, _mm_setr_ps(1.0f, 0.0f, 0.0f, 0.0f));
     }
-    ~T741_M3();
 };
 struct T741_M4
 {
@@ -2257,8 +2256,6 @@ struct T741_M4
     int f588;
     int f58c;
     int f590;
-    int f594;
-    int f598;
     __forceinline T741_M4()
     {
         _mm_store_ps(f500, DAT_01267e30);
@@ -2276,10 +2273,25 @@ struct T741_M4
         f554 = 0.0f;
         f558 = 1.0f;
         _mm_store_ps(f570, DAT_01267e30);
-        f594 = 0;
-        f598 = 0;
     }
-    ~T741_M4();
+};
+struct T741_Texture
+{
+    int v;
+    __forceinline T741_Texture()
+    {
+        v = 0;
+    }
+    ~T741_Texture();
+};
+struct T741_Ref
+{
+    int v;
+    __forceinline T741_Ref()
+    {
+        v = 0;
+    }
+    ~T741_Ref();
 };
 struct T741_E
 {
@@ -2306,29 +2318,22 @@ struct T741_M6
         f608 = 0;
         f5fc = -1.0f;
     }
-    ~T741_M6();
 };
 struct T741_M7
 {
     float f620[4];
-    int f630;
     __forceinline T741_M7()
     {
         _mm_store_ps(f620, DAT_01267e30);
-        f630 = 0;
     }
-    ~T741_M7();
 };
 struct T741_M8
 {
     float f634;
-    int f638;
     __forceinline T741_M8()
     {
         f634 = 0.0f;
-        f638 = 0;
     }
-    ~T741_M8();
 };
 struct T741_Arr
 {
@@ -2380,6 +2385,8 @@ struct FUN_00c741e0 : T741_B0, T741_B1, T741_B2a, T741_B3
 {
     T741_M3 m4c0;
     T741_M4 m500;
+    T741_Texture m594;
+    T741_Texture m598;
     int f59c;
     int f5a0;
     T741_E m5a4[2];
@@ -2401,13 +2408,15 @@ struct FUN_00c741e0 : T741_B0, T741_B1, T741_B2a, T741_B3
     int f5e8;
     int f5ec;
     T741_M6 m5f0;
-    int f60c;
+    T741_Ref f60c;
     bool f610;
     int f614;
     int f618;
     int f61c;
     T741_M7 m620;
-    T741_M8 m630;
+    T741_Ref m630;
+    T741_M8 m634;
+    T741_Ref m638;
     T741_Arr m63c;
     T741_M10 m648;
     FUN_00c741e0(T741_Src* arInfo);
@@ -2422,7 +2431,7 @@ struct FUN_00c741e0 : T741_B0, T741_B1, T741_B2a, T741_B3
 FUN_00c741e0::FUN_00c741e0(T741_Src* arInfo)
     : T741_B1(arInfo->fa4, arInfo->f09c),
       T741_B2a(T741_V(_mm_setr_ps(0.0f, 0.0f, 1.0f, 0.0f)), (float)(DAT_011b0148 * DAT_01023128), arInfo->fac * arInfo->fa8),
-      f59c(2), f5a0(2), f60c(0), f610(false)
+      f59c(2), f5a0(2), f610(false)
 {
     T741_Guard guard;
     Reset();
@@ -7143,12 +7152,8 @@ struct S00c6e680_C6PickData
     S00c6e680_C6Collector* collectorPointer;
     unsigned int unkA8;
     bool unkAC;
-    S00c6e680_C6Collector collector;
 
     __forceinline S00c6e680_C6PickData() : unk80(0), unkA0(0), unkAC(false)
-    {}
-
-    __forceinline ~S00c6e680_C6PickData()
     {}
 };
 
@@ -7256,7 +7261,8 @@ void S00c6e680_Class::bhkCharacterController_FindSupportPoint(int aiFrontBack, L
     unsigned int pick;
     bool none = false;
     S00c6e680_C6PickData filterInfo;
-    filterInfo.collectorPointer = &filterInfo.collector;
+    S00c6e680_C6Collector collector;
+    filterInfo.collectorPointer = &collector;
     filterInfo.unkA8 = 0;
 
     *arPos = *(LocalM128*)((char*)this + ((aiFrontBack + 0x5B) << 4));
@@ -7280,7 +7286,7 @@ void S00c6e680_Class::bhkCharacterController_FindSupportPoint(int aiFrontBack, L
     if (hit != none && hit)
     {
         float fraction;
-        fraction = 1.0f - filterInfo.collector.output.hitFraction;
+        fraction = 1.0f - collector.output.hitFraction;
         arPos->m128_f32[2] = fraction * DAT_0104f2f0 + arPos->m128_f32[2];
     }
 }

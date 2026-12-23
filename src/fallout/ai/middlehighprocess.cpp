@@ -6816,6 +6816,15 @@ struct FUN_00528cb0
     void AssignCloneReserverReference(int);
     int m_00;
 };
+struct FUN_00528cb0_f16f32
+{
+    FUN_00528cb0_f16f32(int);
+    ~FUN_00528cb0_f16f32();
+    void AssignTaskReference(int);
+    void AssignCloneReserverReference(int);
+    int m_00;
+};
+
 struct FUN_00633c90
 {
     FUN_00633c90(int);
@@ -6952,7 +6961,7 @@ struct FUN_00913fe0 : FUN_0092c950
     FUN_008c5e20 m_e4;
     FUN_006815c0 m_fc;
     FUN_00528cb0 m_11c;
-    FUN_00528cb0 m_120;
+    FUN_00528cb0_f16f32 m_120;
     unsigned char m_124;
     unsigned char m_125;
     unsigned char m_126;

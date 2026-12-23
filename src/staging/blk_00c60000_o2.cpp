@@ -17806,6 +17806,16 @@ struct ConstructorArray
     {}
     ~ConstructorArray();
 };
+struct ConstructorArray_f308c8
+{
+    void* data;
+    int size;
+    unsigned int capacity;
+    ConstructorArray_f308c8() : data(0), size(0), capacity(0x80000000)
+    {}
+    ~ConstructorArray_f308c8();
+};
+
 struct ConstructorList : C67F20List
 {
     ConstructorList()
@@ -18021,7 +18031,7 @@ struct FUN_00c69010 : ConstructorParent
     unsigned int unk50, unk54, unk58, unk5c;
     __m128 vector60;
     ConstructorArray array70;
-    ConstructorArray array7c;
+    ConstructorArray_f308c8 array7c;
     float value88, value8c;
     ConstructorList list90;
     FUN_00c69010(ConstructorArgument*);
@@ -21382,7 +21392,7 @@ struct EntryBase
         ((AllocHeader*)p)->m_iElementCount = (unsigned short)n;
         return p;
     }
-    static void operator delete(void* p, unsigned int n);
+    static void operator delete(void* p);
 };
 struct FUN_00cbc460 : EntryBase
 {
@@ -21446,7 +21456,6 @@ struct RefPtr
 struct FUN_00c6cde0
 {
     FUN_00c6cde0();
-    ~FUN_00c6cde0();
 };
 struct InitialDefaults
 {
@@ -21464,7 +21473,6 @@ struct InitialDefaults
     char m_9a;
     char m_9b;
     int m_9c;
-    int m_a0;
     InitialDefaults()
     {
         m_80 = 0;
@@ -21477,8 +21485,14 @@ struct InitialDefaults
         m_97 = 0;
         m_98 = 0;
         m_9c = 0;
-        m_a0 = 0;
     }
+};
+struct NodePtr6DA50
+{
+    int object;
+    NodePtr6DA50() : object(0)
+    {}
+    ~NodePtr6DA50();
 };
 struct FUN_00c6da50 : FUN_00c6cde0
 {
@@ -21509,6 +21523,7 @@ struct FUN_00c6da50 : FUN_00c6cde0
     int m_78;
     int m_7c;
     InitialDefaults defaults;
+    NodePtr6DA50 m_a0;
     RefPtr m_a4;
     float m_a8;
     float m_ac;

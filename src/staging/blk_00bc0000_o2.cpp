@@ -4015,10 +4015,12 @@ void* Object_DispatchCommandFour(unsigned int size);
 
 struct Spawned_t
 {
+    char data[0x180];
     void* operator new(unsigned int size)
     {
-        return Object_DispatchCommandFour(0x180);
+        return Object_DispatchCommandFour(size);
     }
+    void operator delete(void* memory, unsigned int size);
     Spawned_t();
 };
 

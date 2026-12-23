@@ -11833,55 +11833,38 @@ namespace fnv_00cce290 {
 
 hkMemoryRouter* __cdecl hkMemoryRouter_getInstance();
 
-struct AudioScopeGuard {
-    void* m_pSharedOwner;
-    AudioScopeGuard(void* owner) { m_pSharedOwner = owner; }
-    ~AudioScopeGuard() { m_pSharedOwner = 0; }
+struct VertexArray {
+    void* m_pData;
+    int m_iCount;
+    unsigned int m_uCapBits;
+    ~VertexArray() {
+        hkMemoryRouter* pHolder = hkMemoryRouter_getInstance();
+        hkMemoryAllocator* pAllocator = reinterpret_cast<hkMemoryAllocator*>(reinterpret_cast<::hkMemoryRouter*>(pHolder)->m_heap);
+        unsigned int uCapBits = m_uCapBits;
+        m_iCount = 0;
+        if ((uCapBits & 0x80000000u) == 0) {
+            FreeAudioArray(pAllocator, m_pData, (uCapBits & 0x3fffffffu) * 16);
+        }
+        m_pData = 0;
+        m_uCapBits = 0x80000000u;
+    }
 };
 
 struct FUN_00cce290_cls {
     int unk00;
     int unk04;
-    void* m_pData2;
-    int m_iCount2;
-    unsigned int m_uCapBits2;
-    void* m_pData1;
-    int m_iCount1;
-    unsigned int m_uCapBits1;
+    VertexArray m_kArray2;
+    VertexArray m_kArray1;
 
-    void UpdateState_00cce290();
+    ~FUN_00cce290_cls();
 };
 
 // Frees both allocated arrays through the audio allocator and resets their pointers, counts and capacity bits.
 // @fnv 0x00cce290
 // src: GUESS 0x00cce290 (confidence: low)
 // pdb: hkConvexVerticesShapeCinfo::~hkConvexVerticesShapeCinfo | bhkConvexVerticesShape.obj | retail, call graph, low
-void FUN_00cce290_cls::UpdateState_00cce290()
-{
-    {
-        AudioScopeGuard guard(this);
-        hkMemoryRouter* pHolder = hkMemoryRouter_getInstance();
-        hkMemoryAllocator* pAllocator = reinterpret_cast<hkMemoryAllocator*>(reinterpret_cast<::hkMemoryRouter*>(pHolder)->m_heap);
-        unsigned int uCapBits1 = m_uCapBits1;
-        m_iCount1 = 0;
-        if ((uCapBits1 & 0x80000000u) == 0) {
-            void* pData1 = m_pData1;
-            FreeAudioArray(pAllocator, pData1, (uCapBits1 & 0x3fffffffu) * 16);
-        }
-        m_pData1 = 0;
-        m_uCapBits1 = 0x80000000u;
-    }
-
-    hkMemoryRouter* pHolder2 = hkMemoryRouter_getInstance();
-    hkMemoryAllocator* pAllocator2 = reinterpret_cast<hkMemoryAllocator*>(reinterpret_cast<::hkMemoryRouter*>(pHolder2)->m_heap);
-    unsigned int uCapBits2 = m_uCapBits2;
-    m_iCount2 = 0;
-    if ((uCapBits2 & 0x80000000u) == 0) {
-        FreeAudioArray(pAllocator2, m_pData2, (uCapBits2 & 0x3fffffffu) * 16);
-    }
-    m_pData2 = 0;
-    m_uCapBits2 = 0x80000000u;
-}
+FUN_00cce290_cls::~FUN_00cce290_cls()
+{}
 }  // namespace fnv_00cce290
 
 extern int DAT_012686b0;
@@ -13768,9 +13751,7 @@ struct RefObject {
         b->GetAllocationSize = static_cast<unsigned short>(size);
         return b;
     }
-    static void operator delete(void* p, unsigned int size) {
-        GetMemHolder()->freeChunk(p, size);
-    }
+    static void operator delete(void* p);
 };
 
 struct ShapeBase : RefObject {
@@ -16752,6 +16733,7 @@ extern float g_fConvexRadiusCCD;
 
 class ShapeCCD : public hkReferencedObject {
 public:
+    static void operator delete(void* memory);
     ShapeCCD(const ShapeCinfoCCD& kCinfo, const hkVector4& m_kPoint2, float fRadius);
 
     int unk08;

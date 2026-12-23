@@ -146,7 +146,7 @@ ShadowSceneLight* BSShaderLightingProperty::GetFirstActiveLight(void*& aitIter)
 // pdb locals: pprop
 NiObject* BSShaderNoLightingProperty::MakeClone(CloningProcess& process)
 {
-    BSShaderNoLightingProperty* clone = ::new (LightingAllocation) BSShaderNoLightingProperty;
+    BSShaderNoLightingProperty* clone = new BSShaderNoLightingProperty;
     CopyMembers(clone, process);
     return clone;
 }
@@ -158,7 +158,7 @@ extern unsigned int _data_011c16bc;
 // pdb locals: pkObject
 NiObject* BSShaderNoLightingProperty::CreateObject()
 {
-    return ::new (LightingAllocation) BSShaderNoLightingProperty;
+    return new BSShaderNoLightingProperty;
 }
 
 void __fastcall FUN_00b6fd30(void* pThis);

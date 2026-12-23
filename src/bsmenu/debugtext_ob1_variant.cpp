@@ -1786,11 +1786,11 @@ struct DebugItem {
     static void operator delete(void* p) { g_011f6238.MemoryManager_Deallocate((PendingObj*)p); }
 };
 
-struct ListGuard {
-    ~ListGuard() {}
+struct TextListRoot {
+    ~TextListRoot() {}
 };
 
-struct TextList {
+struct TextList : TextListRoot {
     Link* first;
     Link* last;
     unsigned count;
@@ -1803,9 +1803,8 @@ struct TextList {
     inline DebugItem* NiTPointerListBase_DFALL_NiTListItem_DebugText_DebugTextData_DebugText_DebugTextData_GetNext(DebugItem*& kPos);
     void ClearLinkedNodes();
     ~TextList() {
-        TextList* self = this;
-        ListGuard guard;
-        self->ClearLinkedNodes();
+        int unused;
+        ClearLinkedNodes();
     }
 };
 

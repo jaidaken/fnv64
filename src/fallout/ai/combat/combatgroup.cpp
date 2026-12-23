@@ -5789,6 +5789,21 @@ struct DebugMaterial
     static void operator delete(void*);
     void NiAlphaProperty_SetAlphaBlending(bool);
 };
+struct DebugMaterial_f197fc
+{
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    DebugMaterial_f197fc();
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+    void NiAlphaProperty_SetAlphaBlending(bool);
+};
+
 struct DebugUpdate
 {
     float time;
@@ -5900,7 +5915,7 @@ struct DebugNode
     int unka8;
     DebugNode(int);
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void*, unsigned int size);
     DebugNode* NiAVObject_GetParent();
     void NiAVObject_SetTranslate_004bc1f0(float, float, float);
     void NiAVObject_SetTranslate(const DebugPoint&);
@@ -5908,6 +5923,120 @@ struct DebugNode
     void UpdateProperties();
     void NiAVObject_Update(const DebugUpdate&);
 };
+struct DebugNode_f197a0
+{
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38();
+    virtual void v39();
+    virtual void v40();
+    virtual void v41();
+    virtual void v42();
+    virtual void v43();
+    virtual void v44();
+    virtual void v45();
+    virtual void v46();
+    virtual void v47();
+    virtual void v48();
+    virtual void v49();
+    virtual void v50();
+    virtual void v51();
+    virtual void v52();
+    virtual void v53();
+    virtual void v54();
+    virtual void Attach(DebugNode_f197a0*, bool);
+    virtual void v56();
+    virtual void v57();
+    virtual void Detach(DebugNode_f197a0*);
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1c;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2c;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3c;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4c;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5c;
+    int unk60;
+    int unk64;
+    int unk68;
+    int unk6c;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7c;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8c;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9c;
+    int unka0;
+    int unka4;
+    int unka8;
+    DebugNode_f197a0(int);
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+    DebugNode_f197a0* NiAVObject_GetParent();
+    void NiAVObject_SetTranslate_004bc1f0(float, float, float);
+    void NiAVObject_SetTranslate(const DebugPoint&);
+    void NiAVObject_AttachProperty(DebugMaterial*);
+    void UpdateProperties();
+    void NiAVObject_Update(const DebugUpdate&);
+};
+
 struct DebugNodePtr
 {
     DebugNode* ptr;
@@ -5919,10 +6048,6 @@ void FUN_00aa13f0(void*);
 __forceinline void* DebugNode::operator new(unsigned int n)
 {
     return Object_DispatchCommandFour(n);
-}
-__forceinline void DebugNode::operator delete(void* p)
-{
-    FUN_00aa13f0(p);
 }
 __forceinline void* DebugMaterial::operator new(unsigned int n)
 {
@@ -6269,6 +6394,34 @@ struct DebugBuilder
     static void operator delete(void*);
     DebugNode* CreateSortAdjustNode();
 };
+struct DebugBuilder_f197a0
+{
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1c;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2c;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3c;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4c;
+    DebugBuilder_f197a0(DebugPoint, float);
+    static void* operator new(unsigned int);
+    static void operator delete(void*, unsigned int size);
+    DebugNode* CreateSortAdjustNode();
+};
+
 __forceinline void* DebugBuilder::operator new(unsigned int n)
 {
     return Object_DispatchCommandFour(n);
@@ -6422,7 +6575,7 @@ void DebugGroup::RebuildDebugVisuals(bool clearOnly)
         {
             DebugSearchPoint* spot = points.BSSimpleArray_NiAVObject_1024_GetAt(i);
             if (!debug.Modelloader_GetReferencedThis())
-                debug.FUN_0066b0d0(new DebugNode(0));
+                debug.FUN_0066b0d0((DebugNode*)new DebugNode_f197a0(0));
             NiColorA color(0.5f, 0.0f, 0.5f, 0.5f);
             bool found3 = false;
             DebugPoint position = spot->FUN_006815c0();
@@ -6513,7 +6666,7 @@ void DebugGroup::RebuildDebugVisuals(bool clearOnly)
         if (search.Modelloader_GetReferencedThis() && searchDirty && selected3->TESObjectREFR_GetSpace() == space)
         {
             DebugBuilderPtr builder(
-                new DebugBuilder(search.Modelloader_GetReferencedThis()->GetLocationAndReturn(), search.Modelloader_GetReferencedThis()->GetFieldAtOffset44()));
+                (DebugBuilder*)new DebugBuilder_f197a0(search.Modelloader_GetReferencedThis()->GetLocationAndReturn(), search.Modelloader_GetReferencedThis()->GetFieldAtOffset44()));
             search.Modelloader_GetReferencedThis()->UpdateNavMeshes(builder);
             searchNode.FUN_0066b0d0(builder.Modelloader_GetReferencedThis()->CreateSortAdjustNode());
             searchDirty = false;
@@ -6522,7 +6675,7 @@ void DebugGroup::RebuildDebugVisuals(bool clearOnly)
     }
     if (debug.Modelloader_GetReferencedThis())
     {
-        DebugMaterial* material = new DebugMaterial;
+        DebugMaterial* material = (DebugMaterial*)new DebugMaterial_f197fc;
         material->NiAlphaProperty_SetAlphaBlending(true);
         debug.Modelloader_GetReferencedThis()->NiAVObject_AttachProperty(material);
         AddNoLightingPropertyRecurse(debug.Modelloader_GetReferencedThis());

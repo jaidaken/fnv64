@@ -11467,6 +11467,7 @@ struct FUN_00c7f9e0 : RuntimeObject
     {
         return Object_DispatchCommandFour(n);
     }
+    static void operator delete(void* memory, unsigned size);
 
     FUN_00c7f9e0(const Context&);
 };

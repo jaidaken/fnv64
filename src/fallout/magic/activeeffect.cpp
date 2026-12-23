@@ -1567,7 +1567,7 @@ void ActiveEffect::SaveGame(Actor* apActor)
 struct ShaderHitEffect : FUN_0081c530
 {
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void*, unsigned int size);
     ShaderHitEffect();
 };
 struct ModelHitEffect : MagicHitEffect
@@ -1590,7 +1590,7 @@ struct ModelHitEffect : MagicHitEffect
     unsigned int unk64;
     unsigned int unk68;
     static void* operator new(unsigned int);
-    static void operator delete(void*);
+    static void operator delete(void*, unsigned int size);
     ModelHitEffect();
 };
 struct HitEffectList : BSSimpleList<MagicHitEffect*>

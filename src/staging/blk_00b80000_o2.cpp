@@ -13293,6 +13293,7 @@ FUN_00b8d4d0::~FUN_00b8d4d0()
 struct Header6c
 {
     static void* operator new(unsigned int n);
+    static void operator delete(void* memory, unsigned int n);
     virtual void h0();
     int hdr_00_4, hdr_00_8, hdr_00_c, hdr_00_10, hdr_00_14, hdr_00_18, hdr_00_1c, hdr_00_20, hdr_00_24, hdr_00_28,
         hdr_00_2c, hdr_00_30, hdr_00_34, hdr_00_38, hdr_00_3c, hdr_00_40, hdr_00_44, hdr_00_48, hdr_00_4c, hdr_00_50,
@@ -14658,11 +14659,11 @@ void __thiscall B94520Cls::ImageSpaceManager_InitEffects()
     {
         m_04.SetAt(0x4d, (ISSBase*)new CNB8C070);
     }
-    for (unsigned int off = 34; off < 116; ++off)
+    for (unsigned int off = 136; off < 464; off += 4)
     {
-        if (m_04.r_04[off])
+        if (*(void**)(off + (char*)m_04.r_04))
         {
-            ShaderLayout* shader = static_cast<ShaderLayout*>(static_cast<ISSBase*>(m_04.r_04[off]));
+            ShaderLayout* shader = static_cast<ShaderLayout*>(static_cast<ISSBase*>(*(void**)(off + (char*)m_04.r_04)));
             shader->Call120();
         }
     }

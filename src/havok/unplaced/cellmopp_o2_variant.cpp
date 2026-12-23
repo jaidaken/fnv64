@@ -1245,7 +1245,7 @@ struct S00cb0820_Ref
         b->m_usAllocationSize = (unsigned short)size;
         return b;
     }
-    void operator delete(void* p, unsigned int size);
+    static void operator delete(void* p);
     void FUN_00c905b0();
 };
 

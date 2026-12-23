@@ -2267,6 +2267,13 @@ struct FUN_00c465a0_class {
     FUN_00c465a0_class();
     char pad[0x1c];
 };
+struct FUN_00c465a0_class_f2e640 {
+    static void operator delete(void* memory, unsigned int size);
+    void* operator new(unsigned int);
+    FUN_00c465a0_class_f2e640();
+    char pad[0x1c];
+};
+
 struct FUN_00c46670_class {
     void* __thiscall BSWindModifier_CreateClone(CloningProcess& arCloneData);
 };
@@ -2278,7 +2285,7 @@ struct FUN_00c46670_class {
 // pdb locals: pobj
 void* __thiscall FUN_00c46670_class::BSWindModifier_CreateClone(CloningProcess& arCloneData)
 {
-    BSWindModifier* p = (BSWindModifier*)new FUN_00c465a0_class;
+    BSWindModifier* p = (BSWindModifier*)(FUN_00c465a0_class*)new FUN_00c465a0_class_f2e640;
     ((BSWindModifier*)this)->CopyModifier(p, arCloneData);
     return (void*)p;
 }
@@ -2295,13 +2302,27 @@ struct FUN_00c465a0 {
     ~FUN_00c465a0();
     static void* operator new(unsigned int);
 };
+struct FUN_00c465a0_f2e66a {
+    static void operator delete(void* memory, unsigned int size);
+    char* p;
+    int a;
+    int b;
+    int c;
+    int d;
+    int e;
+    int f;
+    FUN_00c465a0_f2e66a();
+    ~FUN_00c465a0_f2e66a();
+    static void* operator new(unsigned int);
+};
+
 // Allocates and constructs a new FUN_00c465a0 object, returning its pointer.
 // @fnv 0x00c46740
 // src: EXE 0x00c46740
 // pdb: BSWindModifier::CreateObject | BSWindModifier.obj | retail, upstream name already matches, high
 FUN_00c465a0* __cdecl BSWindModifier_CreateObject()
 {
-    return new FUN_00c465a0;
+    return (FUN_00c465a0*)new FUN_00c465a0_f2e66a;
 }
 
 struct FUN_00c48fe0_Class {
@@ -2766,6 +2787,17 @@ struct A51BF0Base {
     void __thiscall BSMultiBoundNode_CopyMembers(A51BF0Base* copy, int arCloneData);
     A51BF0Base* __thiscall BSMultiBoundNode_CreateClone(int arCloneData);
 };
+struct A51BF0Base_f2e733 {
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xb4];
+
+    static void* __cdecl operator new(unsigned int size);
+    A51BF0Base_f2e733();
+
+    void __thiscall BSMultiBoundNode_CopyMembers(A51BF0Base_f2e733* copy, int arCloneData);
+    A51BF0Base_f2e733* __thiscall BSMultiBoundNode_CreateClone(int arCloneData);
+};
+
 
 // Allocates a new A51BF0Base, initialises it from a via FUN_00c46c30, and returns the new object.
 // @fnv 0x00c46ba0
@@ -2775,7 +2807,7 @@ struct A51BF0Base {
 // pdb locals: pobj
 A51BF0Base* __thiscall A51BF0Base::BSMultiBoundNode_CreateClone(int arCloneData)
 {
-    A51BF0Base* copy = new A51BF0Base;
+    A51BF0Base* copy = (A51BF0Base*)new A51BF0Base_f2e733;
     BSMultiBoundNode_CopyMembers(copy, arCloneData);
     return copy;
 }
@@ -3074,6 +3106,13 @@ struct FUN_00a74480 : A51BF0Base {
     char pad[0xc4];
     FUN_00a74480(unsigned int);
 };
+struct FUN_00a74480_f2eabc : A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xc4];
+    FUN_00a74480_f2eabc(unsigned int);
+};
+
 
 struct FUN_00c4e160_Class {
     FUN_00a74480* __thiscall BSPolygon2D_CreateTriShape(unsigned int);
@@ -3086,7 +3125,7 @@ struct FUN_00c4e160_Class {
 // pdb params: data
 FUN_00a74480* __thiscall FUN_00c4e160_Class::BSPolygon2D_CreateTriShape(unsigned int data)
 {
-    return new FUN_00a74480(data);
+    return (FUN_00a74480*)new FUN_00a74480_f2eabc(data);
 }
 }  // namespace fnv_00c4e160
 
@@ -3180,6 +3219,73 @@ struct FUN_00c5da70 : public A51BF0Base {
 
     FUN_00c5da70();
 };
+struct FUN_00c5da70_f2edc0 : public A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xdc];
+
+    virtual void v00();
+    virtual void v01();
+    virtual void v02();
+    virtual void v03();
+    virtual void v04();
+    virtual void v05();
+    virtual void v06();
+    virtual void v07();
+    virtual void v08();
+    virtual void v09();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38();
+    virtual void v39();
+    virtual void v40();
+    virtual void v41();
+    virtual void v42();
+    virtual void v43();
+    virtual void v44();
+    virtual void v45();
+    virtual void v46();
+    virtual void v47();
+    virtual void v48();
+    virtual void v49();
+    virtual void v50();
+    virtual void v51();
+    virtual void v52();
+    virtual void v53();
+    virtual void v54();
+    virtual void v55(int, int);
+
+    void BSMasterParticleSystem_UpdateParticleSystemList();
+
+    FUN_00c5da70_f2edc0();
+};
+
 
 FUN_00c5da70::FUN_00c5da70()
 {
@@ -3197,7 +3303,7 @@ FUN_00c5da70* __cdecl CreateAndInitObject(int a)
     FUN_00c5da70* result = 0;
 
     if (BSParticleSystemManager_CheckEmitterRecurse(a, 0)) {
-        result = new FUN_00c5da70;
+        result = (FUN_00c5da70*)new FUN_00c5da70_f2edc0;
         SetParticleSystemTarget(a, result);
         result->v55(a, 1);
         result->BSMasterParticleSystem_UpdateParticleSystemList();
@@ -3218,6 +3324,13 @@ struct FUN_00c503d0 : public A51BF0Base {
     char pad[0xb8];
     FUN_00c503d0();
 };
+struct FUN_00c503d0_f2eded : public A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xb8];
+    FUN_00c503d0_f2eded();
+};
+
 
 struct FUN_00c514c0_Class : public FUN_00c51550 {
     void* __thiscall BSParticleSystemManager_CreateClone(void* kCloning);
@@ -3230,7 +3343,7 @@ struct FUN_00c514c0_Class : public FUN_00c51550 {
 // pdb locals: pkObject
 void* __thiscall FUN_00c514c0_Class::BSParticleSystemManager_CreateClone(void* kCloning)
 {
-    FUN_00c503d0* copy = new FUN_00c503d0;
+    FUN_00c503d0* copy = (FUN_00c503d0*)new FUN_00c503d0_f2eded;
     Copy(reinterpret_cast<NiNode*>(copy), kCloning);
     return copy;
 }
@@ -3320,6 +3433,14 @@ struct FUN_00c5da70 : public A51BF0Base {
 
     FUN_00c5da70();
 };
+struct FUN_00c5da70_f2fe09 : public A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xe0];
+
+    FUN_00c5da70_f2fe09();
+};
+
 
 FUN_00c5da70::FUN_00c5da70()
 {
@@ -3335,7 +3456,7 @@ struct FUN_00c5e4d0_class : public FUN_00c5e560_class {
 // pdb locals: pkObject
 FUN_00c5da70* __thiscall FUN_00c5e4d0_class::CreateNode(void* kCloning)
 {
-    FUN_00c5da70* object = new FUN_00c5da70;
+    FUN_00c5da70* object = (FUN_00c5da70*)new FUN_00c5da70_f2fe09;
     this->NiNode_CopyMembers(reinterpret_cast<NiNode*>(object), kCloning);
     return object;
 }
@@ -3350,6 +3471,13 @@ struct FUN_00c5da70_Class : public A51BF0Base {
     char pad[0xe0];
     FUN_00c5da70_Class();
 };
+struct FUN_00c5da70_Class_f2fe36 : public A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char pad[0xe0];
+    FUN_00c5da70_Class_f2fe36();
+};
+
 
 // Allocates and constructs a FUN_00c5da70_Class object, returning the new instance.
 // @fnv 0x00c5e5a0
@@ -3358,7 +3486,7 @@ struct FUN_00c5da70_Class : public A51BF0Base {
 // pdb locals: pkObject
 FUN_00c5da70_Class* __cdecl BSMasterParticleSystem_CreateObject()
 {
-    FUN_00c5da70_Class* result = new FUN_00c5da70_Class;
+    FUN_00c5da70_Class* result = (FUN_00c5da70_Class*)new FUN_00c5da70_Class_f2fe36;
     return result;
 }
 }  // namespace fnv_00c5e5a0
@@ -3429,6 +3557,13 @@ struct FUN_00c5ecf0 : A51BF0Base {
     char m_data[0x1c];
     FUN_00c5ecf0();
 };
+struct FUN_00c5ecf0_f2feb6 : A51BF0Base {
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+    char m_data[0x1c];
+    FUN_00c5ecf0_f2feb6();
+};
+
 
 struct FUN_00c5ee00_Class {
     void __thiscall BSTextureData_CopyMembers(A51BF0Base* pDest, int kCloning);
@@ -3442,7 +3577,7 @@ struct FUN_00c5ee00_Class {
 // pdb locals: pkExtra
 A51BF0Base* __thiscall FUN_00c5ee00_Class::CreateObjectWithValue(int kCloning)
 {
-    A51BF0Base* object = new FUN_00c5ecf0;
+    A51BF0Base* object = (FUN_00c5ecf0*)new FUN_00c5ecf0_f2feb6;
 
     this->BSTextureData_CopyMembers(object, kCloning);
     return object;
@@ -3633,6 +3768,13 @@ struct S_00c437c0_Obj {
     static void* operator new(unsigned int);
     S_00c437c0_Obj();
 };
+struct S_00c437c0_Obj_f2e433 {
+    static void operator delete(void* memory, unsigned int size);
+    int unk00, unk04, unk08, unk0c, unk10, unk14, unk18, unk1c, unk20, unk24, unk28, unk2c, unk30, unk34, unk38, unk3c, unk40, unk44, unk48, unk4c, unk50, unk54, unk58, unk5c, unk60, unk64, unk68, unk6c, unk70, unk74, unk78, unk7c, unk80, unk84, unk88, unk8c, unk90, unk94, unk98, unk9c, unka0, unka4, unka8, unkac, unkb0, unkb4;
+    static void* operator new(unsigned int);
+    S_00c437c0_Obj_f2e433();
+};
+
 struct S_00c437c0 : FUN_00c43850_Class {
     S_00c437c0_Obj* CreateObject(unsigned int arCloneData);
 };
@@ -3642,7 +3784,7 @@ struct S_00c437c0 : FUN_00c43850_Class {
 // pdb locals: pobj
 S_00c437c0_Obj* S_00c437c0::CreateObject(unsigned int arCloneData)
 {
-    S_00c437c0_Obj* p = new S_00c437c0_Obj;
+    S_00c437c0_Obj* p = (S_00c437c0_Obj*)new S_00c437c0_Obj_f2e433;
     this->BSNiNode_CopyMembers(p, arCloneData);
     return p;
 }
@@ -3652,13 +3794,18 @@ void* __cdecl Object_DispatchCommandFour(unsigned int size);
 struct SpawnedObject_b9504 : FUN_00c43660 {
     static void* operator new(unsigned int size) throw() { return Object_DispatchCommandFour(size); }
 };
+struct SpawnedObject_b9504_f2e460 : FUN_00c43660 {
+    static void operator delete(void* memory, unsigned int size);
+    static void* operator new(unsigned int size) throw() { return Object_DispatchCommandFour(size); }
+};
+
 
 // Allocates and returns a new SpawnedObject_b9504 instance via its class-specific operator new.
 // @fnv 0x00c43a30
 // src: EXE 0x00c43a30
 // pdb: BSValueNode::CreateObject | BSValueNode.obj | retail, upstream name already matches, high
 FUN_00c43660* __cdecl BSValueNode_CreateObject() {
-    return new SpawnedObject_b9504();
+    return (SpawnedObject_b9504*)new SpawnedObject_b9504_f2e460();
 }
 
 class FUN_00c43be0_cls {
@@ -4491,12 +4638,63 @@ struct NewObject_b9649 {
     NewObject_b9649();
     static void* operator new(unsigned int size) { return Object_DispatchCommandFour(size); }
 };
+struct NewObject_b9649_f2e760 {
+    static void operator delete(void* memory, unsigned int size);
+    unsigned int unk00;
+    unsigned int unk04;
+    unsigned int unk08;
+    unsigned int unk0C;
+    unsigned int unk10;
+    unsigned int unk14;
+    unsigned int unk18;
+    unsigned int unk1C;
+    unsigned int unk20;
+    unsigned int unk24;
+    unsigned int unk28;
+    unsigned int unk2C;
+    unsigned int unk30;
+    unsigned int unk34;
+    unsigned int unk38;
+    unsigned int unk3C;
+    unsigned int unk40;
+    unsigned int unk44;
+    unsigned int unk48;
+    unsigned int unk4C;
+    unsigned int unk50;
+    unsigned int unk54;
+    unsigned int unk58;
+    unsigned int unk5C;
+    unsigned int unk60;
+    unsigned int unk64;
+    unsigned int unk68;
+    unsigned int unk6C;
+    unsigned int unk70;
+    unsigned int unk74;
+    unsigned int unk78;
+    unsigned int unk7C;
+    unsigned int unk80;
+    unsigned int unk84;
+    unsigned int unk88;
+    unsigned int unk8C;
+    unsigned int unk90;
+    unsigned int unk94;
+    unsigned int unk98;
+    unsigned int unk9C;
+    unsigned int unkA0;
+    unsigned int unkA4;
+    unsigned int unkA8;
+    unsigned int unkAC;
+    unsigned int unkB0;
+    NewObject_b9649_f2e760();
+    static void* operator new(unsigned int size) { return Object_DispatchCommandFour(size); }
+};
+
 
 // Allocates and constructs a NewObject_b9649 via its operator new and returns the pointer.
 // @fnv 0x00c46df0
 // pdb: BSMultiBoundNode::CreateObject | BSMultiBoundNode.obj | debug, object-file gap fill, medium
 NewObject_b9649* CreateNewObject() {
-    return new NewObject_b9649();
+    return (NewObject_b9649*)new NewObject_b9649_f2e760();
 }
 
 struct UpdateContext {
@@ -7002,6 +7200,37 @@ struct FUN_00c5c400 {
     static void* __cdecl operator new(unsigned int size);
     FUN_00c5c400();
 };
+struct FUN_00c5c400_f2fcd0 {
+    static void operator delete(void* memory, unsigned int size);
+    unsigned int unk00;
+    unsigned int unk04;
+    unsigned int unk08;
+    unsigned int unk0c;
+    unsigned int unk10;
+    unsigned int unk14;
+    unsigned int unk18;
+    unsigned int unk1c;
+    unsigned int unk20;
+    unsigned int unk24;
+    unsigned int unk28;
+    unsigned int unk2c;
+    unsigned int unk30;
+    unsigned int unk34;
+    unsigned int unk38;
+    unsigned int unk3c;
+    unsigned int unk40;
+    unsigned int unk44;
+    unsigned int unk48;
+    unsigned int unk4c;
+    unsigned int unk50;
+    unsigned int unk54;
+    unsigned int unk58;
+    unsigned int m_0x5c;
+    unsigned int m_0x60;
+    static void* __cdecl operator new(unsigned int size);
+    FUN_00c5c400_f2fcd0();
+};
+
 // The factory at 0x00c5ca90 constructs a 0x64-byte multi-target controller, including its +0x60 count.
 struct MultiTargetEmitterCloneFactory : MultiTargetEmitterCloneWriter {
     FUN_00c5c400* BSPSysMultiTargetEmitterCtlr_CreateClone(void* kCloning);
@@ -7012,7 +7241,7 @@ struct MultiTargetEmitterCloneFactory : MultiTargetEmitterCloneWriter {
 // pdb params: kCloning
 // pdb locals: pkObject
 FUN_00c5c400* MultiTargetEmitterCloneFactory::BSPSysMultiTargetEmitterCtlr_CreateClone(void* kCloning) {
-    FUN_00c5c400* clone = new FUN_00c5c400;
+    FUN_00c5c400* clone = (FUN_00c5c400*)new FUN_00c5c400_f2fcd0;
     BSPSysMultiTargetEmitterCtlr_CopyMembers(reinterpret_cast<MultiTargetEmitterCloneWriter*>(clone), kCloning);
     return clone;
 }
@@ -7089,6 +7318,42 @@ public:
     int unk5C;
     int unk60;
 };
+class BC5CBB0Controller_f2fcfa : public BC5CBB0Object {
+  public:
+    static void* operator new(unsigned int size);
+    static void operator delete(void* memory, unsigned int size);
+
+  private:
+public:
+    BC5CBB0Controller_f2fcfa();
+
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0C;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1C;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2C;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3C;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4C;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5C;
+    int unk60;
+};
+
 
 // Allocates and constructs a BC5CBB0Controller, returning it as a BC5CBB0Object pointer.
 // @fnv 0x00c5cbb0
@@ -7097,7 +7362,7 @@ public:
 // pdb locals: pkObject
 BC5CBB0Object* __cdecl BSPSysMultiTargetEmitterCtlr_CreateObject()
 {
-    BC5CBB0Controller* pkController = new BC5CBB0Controller;
+    BC5CBB0Controller* pkController = (BC5CBB0Controller*)new BC5CBB0Controller_f2fcfa;
     return pkController;
 }
 
@@ -7159,6 +7424,65 @@ struct EmitterObjectStub {
     static void* operator new(unsigned int size);
     static void operator delete(void* p);
 };
+struct EmitterObjectStub_f2fd30 {
+    void* m_ppVirtualMethodTable;
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1c;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2c;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3c;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4c;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5c;
+    int unk60;
+    int unk64;
+    int unk68;
+    int unk6c;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7c;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8c;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9c;
+    int unka0;
+    int unka4;
+    int unka8;
+    int unkac;
+    int unkb0;
+    int unkb4;
+    int unkb8;
+    int unkbc;
+    int unkc0;
+    int unkc4;
+    int unkc8;
+    int unkcc;
+    int unkd0;
+    EmitterObjectStub_f2fd30();
+    static void* operator new(unsigned int size);
+    static void operator delete(void* p, unsigned int size);
+};
+
 
 struct EmitterOwnerStub {
     void Attach(EmitterObjectStub* pkObject, int iParam);
@@ -7171,7 +7495,7 @@ struct EmitterOwnerStub {
 // pdb params: arCloneData
 // pdb locals: pNode
 EmitterObjectStub* EmitterOwnerStub::CreateAndAttachEmitterObject(int iParam) {
-    EmitterObjectStub* pkObject = new EmitterObjectStub;
+    EmitterObjectStub* pkObject = (EmitterObjectStub*)new EmitterObjectStub_f2fd30;
     Attach(pkObject, iParam);
     return pkObject;
 }

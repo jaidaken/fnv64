@@ -1114,15 +1114,27 @@ struct MemberX
 {
     MemberX();
 };
+
+struct RoomValueBufferScope_f2da38 : RoomValueBuffer<int>
+{
+    ~RoomValueBufferScope_f2da38() {}
+};
+
+struct RoomValueBufferScope_f2da46 : RoomValueBuffer<int>
+{
+    ~RoomValueBufferScope_f2da46() {}
+};
+
+
 struct FUN_00c39640 : FUN_00c46970
 {
     char pad04[0x2c];
     unsigned int m_uiValue1;
     char pad34[0x80];
-    RoomValueBuffer<int> m_kA;
+    RoomValueBufferScope_f2da38 m_kA;
     RoomValueBuffer<int> m_kB;
     unsigned int m_uiCC;
-    RoomValueBuffer<int> m_kC;
+    RoomValueBufferScope_f2da46 m_kC;
     MemberX m_kCubicCoefficient;
     void SetBit(unsigned int uiMask, bool bVal)
     {
@@ -2983,7 +2995,12 @@ void Node144::BSMultiBoundRoom_UpdateWorldBound()
     }
 }
 
-struct S00c3a180_cls
+struct S00c3a180_Base
+{
+    ~S00c3a180_Base()
+    {}
+};
+struct S00c3a180_cls : S00c3a180_Base
 {
     unsigned int unk00;
     unsigned int unk04;
@@ -2991,25 +3008,14 @@ struct S00c3a180_cls
     unsigned int unk0C;
 
     void FUN_004ed900();
-    void ProcessState_00c3a180();
-};
-
-struct S00c3a180_Scope
-{
-    unsigned int unk00;
-    unsigned int unk04;
-    unsigned int unk08;
-    unsigned int unk0C;
-    unsigned int unk10;
-    __forceinline ~S00c3a180_Scope()
-    {}
+    ~S00c3a180_cls();
 };
 
 // @fnv 0x00c3a180
 // src: GUESS 0x00c3a180 (confidence: low)
-void S00c3a180_cls::ProcessState_00c3a180()
+S00c3a180_cls::~S00c3a180_cls()
 {
-    S00c3a180_Scope s;
+    int unused0, unused1, unused2, unused3, unused4;
     FUN_004ed900();
 }
 

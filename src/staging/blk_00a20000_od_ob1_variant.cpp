@@ -5971,7 +5971,8 @@ struct WaveController
 struct FUN_00a26240
 {
     int a, b;
-    ~FUN_00a26240();
+    ~FUN_00a26240() { FUN_00a26240_Clear(); }
+    void FUN_00a26240_Clear();
 };
 struct PoolDelQ
 {
@@ -6296,7 +6297,7 @@ __forceinline void __cdecl operator delete(void* memory)
 }
 
 // @fnv 0x00a26240
-FUN_00a26240::~FUN_00a26240()
+void FUN_00a26240::FUN_00a26240_Clear()
 {
     while (b)
     {

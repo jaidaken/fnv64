@@ -2900,6 +2900,13 @@ struct RefSlot {
     ~RefSlot();
     void clear() { RefTarget* old=object; if(old) { if(!InterlockedDecrement(&old->refs)) old->destroy(); object=0; } }
 };
+struct RefSlot_f31a38 {
+    RefTarget* object;
+    RefSlot_f31a38():object(0){}
+    ~RefSlot_f31a38();
+    void clear() { RefTarget* old=object; if(old) { if(!InterlockedDecrement(&old->refs)) old->destroy(); object=0; } }
+};
+
 struct RefSlotArray {
     unsigned int data, size, capacity;
     RefSlotArray():data(0),size(0),capacity(0x80000000){}
@@ -2915,11 +2922,9 @@ struct NameSlot {
     NameSlot():name(DAT_0109b220){}
     ~NameSlot();
 };
-struct NamePair { NameSlot name; unsigned int value; NamePair():value(0){} };
 struct PlainArray {
     unsigned int data,size,capacity,extra;
     PlainArray():data(0),size(0),capacity(0),extra(0){}
-    ~PlainArray();
 };
 struct __declspec(align(16)) StateRecord {
     unsigned int unk00;
@@ -2940,6 +2945,13 @@ struct TempArray {
     TempArray():vtable(&DAT_010c4db8),data(0),size(0),capacity(0){}
     ~TempArray();
 };
+
+struct RefSlotArrayScope_f31a46 : RefSlotArray
+{
+    RefSlotArrayScope_f31a46() : RefSlotArray() {}
+    ~RefSlotArrayScope_f31a46() {}
+};
+
 typedef void (__thiscall *FreeTemp)(TempArray*,unsigned int);
 extern FreeTemp DAT_010c4dc0;
 TempArray::~TempArray() { vtable=&DAT_010c4db8; if(data) DAT_010c4dc0(this,data); }
@@ -3074,7 +3086,7 @@ public:
     unsigned char unk226;
     unsigned char unk227;
     unsigned int unk228;
-    RefSlotArray array22c;
+    RefSlotArrayScope_f31a46 array22c;
     unsigned short unk238;
     unsigned short unk23a;
     float unk23c;
@@ -3084,7 +3096,8 @@ public:
     bool unk243;
     float unk244;
     unsigned int unk248;
-    NamePair name24c;
+    NameSlot name24c;
+    RefSlot ref250;
     bool unk254;
     bool unk255;
     bool unk256;
@@ -3111,7 +3124,7 @@ public:
     unsigned int unk298;
     unsigned int unk29c;
     NameSlot name2a0;
-    RefSlot ref2a4;
+    RefSlot_f31a38 ref2a4;
     LastArray array2a8;
     unsigned int unk2b8;
     virtual ~FUN_00c7f060();
@@ -3664,7 +3677,7 @@ struct SkeletonPoseData {
     HkArrayLocalForm<float> m_kPoseData;
 
     void* operator new(unsigned int n) { return HeapAllocator()->blockAlloc(n); }
-    void operator delete(void* p, unsigned int n) { HeapAllocator()->blockFree(p, n); }
+    static void operator delete(void* p);
 
     __forceinline SkeletonPoseData(const hkaSkeleton* skeleton) : m_pSkeleton(skeleton), m_bPoseFlag(false), m_bPoseInitialized(false)
     {

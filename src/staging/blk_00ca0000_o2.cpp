@@ -8998,10 +8998,7 @@ struct ObjB
         b->m_usMemSizeAndFlags = (unsigned short)nbytes;
         return b;
     }
-    static void operator delete(void* p, unsigned int nbytes)
-    {
-        GetRouterHeap(hkMemoryRouter_getInstance()).bufFree(p, ((ObjB*)p)->m_usMemSizeAndFlags);
-    }
+    static void operator delete(void* p);
     ObjB(CinfoA* ci);
 };
 
@@ -9145,10 +9142,7 @@ struct ObjD
     {
         return hkAllocateChunkStub(nbytes);
     }
-    static void operator delete(void* p, unsigned int nbytes)
-    {
-        hkDeallocateChunkStub(p, nbytes);
-    }
+    static void operator delete(void* p);
     ObjD(CinfoC* info);
 };
 

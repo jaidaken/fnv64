@@ -6207,11 +6207,13 @@ struct S00cb39d0_S_00aa3e40
 struct S00cb39d0_S_00cb3860
 {
     S00cb39d0_S_00cb3860();
+    static void* operator new(unsigned int size);
+    static void operator delete(void* ptr);
 };
 
-void* __cdecl operator new(unsigned int size, S00cb39d0_S_00aa3e40& manager, unsigned int allocationSize)
+inline void* S00cb39d0_S_00cb3860::operator new(unsigned int size)
 {
-    unsigned char* ptr = static_cast<unsigned char*>(manager.Game_DoHeapAlloc(allocationSize));
+    unsigned char* ptr = static_cast<unsigned char*>(((S00cb39d0_S_00aa3e40*)&DAT_011f6238)->Game_DoHeapAlloc(0x50));
     unsigned int address = reinterpret_cast<unsigned int>(ptr);
     unsigned char alignment = static_cast<unsigned char>(0x10 - (address & 0x0f));
     ptr += alignment;
@@ -6219,15 +6221,12 @@ void* __cdecl operator new(unsigned int size, S00cb39d0_S_00aa3e40& manager, uns
     return ptr;
 }
 
-void __cdecl operator delete(void* ptr, S00cb39d0_S_00aa3e40& manager, unsigned int allocationSize)
-{}
-
 // @fnv 0x00cb39d0
 // src: EXE 0x00cb39d0
 // pdb: bhkRigidBodyT::CreateObject | bhkRigidBodyT.obj | retail, upstream name already matches, high
 void __cdecl bhkRigidBodyT_CreateObject(void* arg0, void* arg1, void* arg2, void* arg3)
 {
-    new (*(S00cb39d0_S_00aa3e40*)&DAT_011f6238, 0x50) S00cb39d0_S_00cb3860();
+    new S00cb39d0_S_00cb3860();
 }
 
 struct ShapeViewerFields

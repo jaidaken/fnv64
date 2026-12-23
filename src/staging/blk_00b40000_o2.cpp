@@ -1359,6 +1359,12 @@ class BB595B0Queue
     void Clear();
 };
 
+struct BB595B0QueueScope_f27386 : BB595B0Queue
+{
+    ~BB595B0QueueScope_f27386() {}
+};
+
+
 class FUN_00b595b0_cls
 {
   public:
@@ -1369,7 +1375,7 @@ class FUN_00b595b0_cls
     int unk08;
     BB595B0List<BB595B0Entry*> m_kEntries;
     BB595B0Pointer<NiRefObject> m_pReferencedObject;
-    BB595B0Queue m_kQueue;
+    BB595B0QueueScope_f27386 m_kQueue;
 };
 
 // Releases the held reference object, clears the queue, deletes all entry pointers in the list, then removes the list nodes.

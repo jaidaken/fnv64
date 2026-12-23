@@ -1805,6 +1805,18 @@ struct MemberB
     MemberB();
     ~MemberB();
 };
+struct MemberB_f257cb
+{
+    int b0;
+    int b4;
+    int b8;
+    int bC;
+    int b10;
+    int b14;
+    MemberB_f257cb();
+    ~MemberB_f257cb();
+};
+
 struct MemberC
 {
     int c0;
@@ -1858,7 +1870,7 @@ class FUN_00b2e810
     unsigned short unk26;
     MemberA list28;
     MemberB list40;
-    MemberB list58;
+    MemberB_f257cb list58;
     MemberC list70;
     MemberD list88;
     MemberD listA0;

@@ -5662,6 +5662,18 @@ class FUN_009fcfe0
     void* m_pvObject;
 };
 
+struct FUN_009fd320Scope_f1cb83 : FUN_009fd320
+{
+    ~FUN_009fd320Scope_f1cb83() {}
+};
+
+struct FUN_009fd320Scope_f1cb8e : FUN_009fd320
+{
+    ~FUN_009fd320Scope_f1cb8e() {}
+};
+
+
+
 class FUN_009fe870
 {
   public:
@@ -5671,8 +5683,8 @@ class FUN_009fe870
 
     OwnedLock m_kLockA;              // +0x00
     OwnedLock m_kLockB;              // +0x1c
-    class FUN_009fd320 m_kListA;     // +0x38
-    class FUN_009fd320 m_kListB;     // +0x50
+    class FUN_009fd320Scope_f1cb83 m_kListA;     // +0x38
+    class FUN_009fd320Scope_f1cb8e m_kListB;     // +0x50
     class FUN_009fcfe0 m_kHandle68;  // +0x68
     class FUN_009fcfe0 m_kHandle6c;  // +0x6c
     int unk70;

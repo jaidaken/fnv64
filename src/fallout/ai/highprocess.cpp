@@ -23761,6 +23761,21 @@ struct PRMessageQueue
     static void* __cdecl operator new(unsigned int auiSize);
     PRMessageQueue();
 };
+struct PRMessageQueue_f1a3b0
+{
+    static void operator delete(void* memory, unsigned int size);
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0C;
+    int unk10;
+    int unk14;
+    int unk18;
+
+    static void* __cdecl operator new(unsigned int auiSize);
+    PRMessageQueue_f1a3b0();
+};
+
 
 
 struct PRLocation
@@ -23844,7 +23859,7 @@ bool PRProcedure::SetMode(int aiLocation)
         return false;
 
     if (!(PRMessageQueue*)m_spQueue)
-        m_spQueue = new PRMessageQueue;
+        m_spQueue = (PRMessageQueue*)new PRMessageQueue_f1a3b0;
 
     switch (aiLocation)
     {

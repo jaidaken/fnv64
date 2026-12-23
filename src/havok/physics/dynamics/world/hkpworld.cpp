@@ -12663,16 +12663,14 @@ public:
 };
 
 // Keep the allocation alive only after its inline initialization succeeds.
-struct RefObjectAllocationGuard
+struct NewRefObject
 {
-    void* allocation;
-    ~RefObjectAllocationGuard() { if (allocation) ::operator delete(allocation); }
-};
-__forceinline bhkRefObject* CreateRefObject()
-{
-    bhkRefObject* obj = static_cast<bhkRefObject*>(Object_DispatchCommandFour(16));
-    RefObjectAllocationGuard guard = { obj };
-    if (obj != 0) {
+    char data[16];
+    static void* operator new(unsigned int size) { return Object_DispatchCommandFour(size); }
+    static void operator delete(void* memory, unsigned int size);
+    __forceinline NewRefObject()
+    {
+        bhkRefObject* obj = (bhkRefObject*)this;
         obj->Initialize();
         *(const void**)obj = (const void*)&DAT_0108febc;
         _ReadWriteBarrier();
@@ -12684,10 +12682,10 @@ __forceinline bhkRefObject* CreateRefObject()
         _ReadWriteBarrier();
         DAT_01268318 += inc;
     }
-    else
-        obj = 0;
-    guard.allocation = 0;
-    return obj;
+};
+__forceinline bhkRefObject* CreateRefObject()
+{
+    return (bhkRefObject*)new NewRefObject;
 }
 
 struct caa4a0_TblHost { void* m_00; void* m_04; void* m_08; unsigned int* m_0c; };
@@ -13303,10 +13301,7 @@ public:
 class ShapeCAA : public hkReferencedObject {
 public:
     ShapeCAA(); // FUN_00cb9090
-    static void operator delete(void* p, unsigned int nbytes)
-    {
-        hkReferencedObject::operator delete(p, nbytes);
-    }
+    static void operator delete(void* p);
 
     void SetReferencedObject(hkReferencedObject* obj);
 

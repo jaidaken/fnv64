@@ -23,7 +23,7 @@ struct ShadowList
     void RemoveAll();
 };
 
-template <class T> class ShadowSceneList : public NiTPointerList<NiPointer<T> >
+template <class T> class ShadowSceneList : public NiTPointerListBase<NiTPointerAllocator<unsigned int>, NiPointer<T> >
 {
   public:
     ShadowSceneList();

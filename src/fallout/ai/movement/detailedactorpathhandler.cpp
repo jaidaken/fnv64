@@ -4144,6 +4144,61 @@ struct UpdateRequest
     PointLocation* Destination();
     void Prepare();
 };
+struct UpdateRequest_f1bd00
+{
+    static void operator delete(void* memory, unsigned int size);
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0c;
+    int unk10;
+    int unk14;
+    int unk18;
+    int unk1c;
+    int unk20;
+    int unk24;
+    int unk28;
+    int unk2c;
+    int unk30;
+    int unk34;
+    int unk38;
+    int unk3c;
+    int unk40;
+    int unk44;
+    int unk48;
+    int unk4c;
+    int unk50;
+    int unk54;
+    int unk58;
+    int unk5c;
+    int unk60;
+    int unk64;
+    int unk68;
+    int unk6c;
+    int unk70;
+    int unk74;
+    int unk78;
+    int unk7c;
+    int unk80;
+    int unk84;
+    int unk88;
+    int unk8c;
+    int unk90;
+    int unk94;
+    int unk98;
+    int unk9c;
+    int unka0;
+    int unka4;
+    int unka8;
+    int unkac;
+    UpdateRequest_f1bd00();
+    static void* operator new(unsigned);
+    void CopyTo(UpdateRequest_f1bd00*);
+    void SetDestination(PointLocation*);
+    PointLocation* Destination();
+    void Prepare();
+};
+
 struct UpdatePtr
 {
     UpdateRequest* ptr;
@@ -4605,7 +4660,7 @@ int UpdateHandler::UpdateMovementState(float afDeltaT)
                     break;
 
                 case 2: {
-                    UpdatePtr newRequest = new UpdateRequest;
+                    UpdatePtr newRequest = (UpdateRequest*)new UpdateRequest_f1bd00;
 
                     ((UpdateRequest*)request)->CopyTo(newRequest);
 
@@ -5981,6 +6036,17 @@ struct AvoidArray
     AvoidArray();
     void AppendNode(const AvoidElement*);
 };
+struct AvoidArray_f1be22
+{
+    static void operator delete(void* memory, unsigned int size);
+    void* vtable;
+    void* data;
+    unsigned int size, capacity, grow, flags;
+    static void* operator new(unsigned int);
+    AvoidArray_f1be22();
+    void AppendNode(const AvoidElement*);
+};
+
 struct AvoidSetting
 {
     float* Setting_Float_00403e20();
@@ -6152,7 +6218,7 @@ int AvoidHandler::UpdateAvoidance(float afDeltaT)
                 avoidTimer = *g_011f2b3c.Setting_Float_00403e20();
             else
                 avoidTimer = BSMAX_00404010(avoidTimer, *g_011f2bc4.Setting_Float_00403e20());
-            AvoidArray* avoidNodes = new AvoidArray;
+            AvoidArray* avoidNodes = (AvoidArray*)new AvoidArray_f1be22;
             unsigned int count = nearbyActors.GetSize();
             for (unsigned int j = 0; j < count; ++j)
                 actors.FUN_005ae3d0((AvoidActor* const&)nearbyActors.GetAt(j));

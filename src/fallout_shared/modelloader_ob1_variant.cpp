@@ -1712,6 +1712,7 @@ class BSNodeReferences : public FUN_00a5d3a0 // src: EXE 0x010c13f4 (vtable; old
     {
         return Object_DispatchCommandFour(size);
     }
+    static void operator delete(void* memory, unsigned int size);
     virtual void vf00();
     __forceinline BSNodeReferences()
     {}

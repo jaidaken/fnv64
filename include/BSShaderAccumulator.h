@@ -77,7 +77,6 @@ public:
     BSShaderAccumulator(int aeMode, unsigned int auiA, unsigned int auiB);
     BSShaderAccumulator(BSShaderManager::BATCHRENDERER_CREATION_MODE eMode, unsigned int uiA, unsigned int uiB);
     static void* __cdecl operator new(size_t uiSize);
-    static void operator delete(void* pvMem);
     static void operator delete(void* pvMem, unsigned int uiSize);
 
     void ClearActivePasses();
