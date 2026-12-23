@@ -1585,14 +1585,6 @@ struct Pool_b899a0
     void __thiscall FUN_00aa3e90(void* p);
 };
 extern Pool_b899a0 DAT_011f6238;
-inline void* operator new[](unsigned int size, Pool_b899a0& pool)
-{
-    return pool.Game_DoHeapAlloc(size);
-}
-inline void operator delete[](void* p, Pool_b899a0& pool)
-{
-    pool.FUN_00aa3e90(p);
-}
 struct Pt3_b899a0
 {
     float x;
@@ -1610,6 +1602,11 @@ struct Col_b899a0
     float b;
     float a;
     Col_b899a0();
+    static void* operator new[](unsigned int size)
+    {
+        return DAT_011f6238.Game_DoHeapAlloc(size);
+    }
+    static void operator delete[](void* memory);
 };
 extern Col_b899a0 DAT_011a9bd0;
 // Geometry-data prefix: the sphere is at 0x10 (NiGeometryData::m_kBound), not at 0 as in Bound.
@@ -1842,7 +1839,8 @@ void __cdecl SkyShader_CreateSkyQuad(ShapePtr_b899a0& aspTriShape)
     pusTris[3] = 3;
     pusTris[4] = 0;
     pusTris[5] = 2;
-    Col_b899a0* pkColors = new (DAT_011f6238) Col_b899a0[4];
+    // allow-raw-new: matches the original
+    Col_b899a0* pkColors = new Col_b899a0[4];
     for (unsigned int i = 0; i < 4; i++)
     {
         Col_b899a0 kColor = DAT_011a9bd0;

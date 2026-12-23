@@ -654,6 +654,7 @@ class FUN_00ae6f50 : public BaseObj_b5112
   public:
     virtual void vfn_0000();
     int m_30;
+    int m_34;
 
     FUN_00ae6f50(int apSound);
 };
@@ -8837,14 +8838,6 @@ struct NodeQ4
     int unk4;
     WrapQ4* pData;
 };
-inline void* operator new(unsigned int, PoolX& kMgr)
-{
-    return kMgr.Game_DoHeapAlloc(0x38);
-}
-inline void operator delete(void* p, PoolX& kMgr)
-{
-    ((MemoryManager*)&kMgr)->Deallocate(p);
-}
 typedef FUN_00ae6f50 TaskQ4;
 struct TaskListQ4
 {
@@ -8901,7 +8894,8 @@ void OwnerQ4::BSAudioManager_Precache_00add960(SoundQ4* apToCache)
         }
         apToCache->uiFlags = apToCache->GetFlags() | 0x8000;
         DeadN();
-        pTask = new (DAT_011f6238) TaskQ4((int)apToCache);
+        // allow-raw-new: matches the original
+        pTask = new TaskQ4((int)apToCache);
         apToCache->SetFlag1000(true);
         DAT_01202d98->AddTask((QIOTask*)pTask);
         m_kTasks.AddItem(pTask);

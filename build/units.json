@@ -26264,7 +26264,8 @@
     "__real@bf800000": "0x01012054",
     "?DestroyIfFlagged_fnv_00b8a360@S@@QAEPAXI@Z": "0x00b8a360",
     "?waterCameraZ@@3MA": "0x011ff8a8",
-    "??0Shape_f29340@@QAE@GPAUPt3_b899a0@@PAXPAUCol_b899a0@@1GIGPAG@Z": "0x00a74410"
+    "??0Shape_f29340@@QAE@GPAUPt3_b899a0@@PAXPAUCol_b899a0@@1GIGPAG@Z": "0x00a74410",
+    "??_VCol_b899a0@@SAXPAX@Z": "0x00401030"
    }
   },
   {
