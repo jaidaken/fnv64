@@ -85,7 +85,7 @@ class Layout:
         self.placed, self.failed, self.bound = {}, {}, {}
         self.renamed = set()        # sections holding a class name of build/class_names.json
         self.relocs = {i: sorted(s['relocs']) for i, s in enumerate(coff.sections) if s}
-        self.strings = {(s['section'], s['value']) for s in coff.symbols.values() if s['name'].startswith('$SG')}
+        self.strings = {(s['section'], s['value']) for s in coff.symbols.values() if s['name'].startswith('$SG') or s['name'].endswith(('@@3QBDB', '@@3PADA'))}
         marks = defaultdict(set)
         for s in coff.symbols.values():
             i = s['section']
@@ -598,6 +598,12 @@ def main():
         for m in re.finditer(rb'\xcc+', body):     # the linker fills between functions with INT3
             exe.put(base + m.start(), m.group(), LINKER)
 
+    for _, size, raw, offset in pe.sections[1:3]:       # each piece of data starts on its alignment: zeros before it
+        end = offset + min(size, raw)
+        for m in re.finditer(b'\0{1,15}', bytes(exe.origin[offset:end])):
+            first, after = offset + m.start(), offset + m.end()
+            if exe.origin[first - 1] and after < end and exe.origin[after] and not after % 4 and not any(pe.data[first:after]):
+                exe.fill(first, bytes(after - first), LINKER)
     for address, entry in relocation_table(pe):
         if address in exe.fixups:
             struct.pack_into('<H', exe.data, entry, 3 << 12 | (address - pe.base) & 0xfff)
