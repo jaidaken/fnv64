@@ -138,6 +138,9 @@ class Layout:
             if end <= start:
                 continue
             verdict = self.check(section, start, end, at)
+            if verdict == 'bytes differ' and not sec['flags'] & (CODE | COMDAT):    # zeros after a variable are the object's alignment
+                last = end - min(15, len(sec['data'][start:end]) - len(sec['data'][start:end].rstrip(b'\0')), end - start - 1)
+                verdict = next((v for v in (self.check(section, start, k, at) for k in range(end - 1, last - 1, -1)) if not isinstance(v, str)), verdict)
             if isinstance(verdict, str):
                 self.failed[(piece, at)] = (verdict, end - start)
                 continue
