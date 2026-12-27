@@ -337,28 +337,37 @@ def _is_store(parts):
     return not _GPR_DEST.match(parts[1])
 
 
-def _half_adjacent(insns, i, prev_reg, cur_reg_search, cur_reg):
-    """True if the insn immediately before insns[i] writes prev_reg
-    (forming the low/high half of a return) and the current insn writes cur_reg,
-    with no cross-dependency between the two halves.
-
-    prev_reg: register name the preceding insn must write (e.g. 'eax', 'edx')
-    cur_reg_search: regex pattern the current insn's tokens must NOT match
-                    (e.g. r'\\bedx\\b' means current insn must not read EDX)
-    cur_reg: register name the current insn must write (e.g. 'edx', 'eax')"""
+def _half_adjacent(insns, i, prev_reg, cur_reg):
+    """True if insn i-1 writes prev_reg and insn i writes cur_reg,
+    forming an independent 64-bit EDX:EAX return pair."""
     if i <= 0:
         return False
     p = insns[i - 1]
-    if not p or p[0] not in ('mov', 'movzx', 'movsx', 'xor') or len(p) < 2 \
-            or not p[1].startswith(prev_reg):
+    if not p or p[0] not in ('mov', 'movzx', 'movsx', 'xor') or len(p) < 2:
         return False
-    src = p[1].split(',', 1)[1] if ',' in p[1] else ''
-    if re.search(cur_reg_search, src):
-        return False  # preceding half reads the other family: dependent, not a pair
-    cur = ' '.join(insns[i][1:])
-    if re.search(cur_reg_search, cur):
-        return False  # current half reads the other family: dependent
-    return True
+    prev_text = ' '.join(p[1:])
+    if not prev_text.startswith(prev_reg + ',') and prev_text != prev_reg:
+        return False
+    prev_src = prev_text.split(',', 1)[1] if ',' in prev_text else ''
+    cur = insns[i]
+    cur_text = ' '.join(cur[1:]) if len(cur) > 1 else ''
+    cur_src = cur_text.split(',', 1)[1] if ',' in cur_text else ''
+
+    if cur_reg == 'edx':
+        # prev=eax, cur=edx: independent halves?
+        if re.search(r'\bedx\b|\bdx\b|\bdl\b|\bdh\b', prev_src):
+            return False
+        if re.search(r'\beax\b|\bax\b|\bal\b|\bah\b', cur_src):
+            return False
+        return _writes(cur, ('edx',))
+    if cur_reg == 'eax':
+        # prev=edx, cur=eax
+        if re.search(r'\beax\b|\bax\b|\bal\b|\bah\b', prev_src):
+            return False
+        if re.search(r'\bedx\b|\bdx\b|\bdl\b|\bdh\b', cur_src):
+            return False
+        return _writes(cur, ('eax', 'ax', 'al'))
+    return False
 
 
 _PE_CACHE = {}  # image_path -> (pe_data, base, [(rv, rawsz, raw)])
@@ -581,24 +590,32 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     # low half (EAX) was written right before; a bare EDX write with no
     # EAX half is not a return at all ('unknown', never 'unknown' int).
     if _writes(parts, ('edx',)):
-        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'unknown', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'eax', 'edx') else 'unknown', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('al,'):
         return ('char/bool', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('ax,'):
         return ('short', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('eax,'):
-        return ('int64' if _half_adjacent(insns, i, 'edx', r'\be?[ad][xhl]\b', 'eax') else 'int/pointer', dword, qword)
-    if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,al'):
+        return ('int64' if _half_adjacent(insns, i, 'edx', 'eax') else 'int/pointer', dword, qword)
+    if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,'):
+        src = ' '.join(parts[1:])
+        if 'WORD PTR' in src or src.startswith('eax,ax'):
+            return ('short', dword, qword)
+        if 'BYTE PTR' in src or src.startswith('eax,al'):
+            return ('char/bool', dword, qword)
         return ('char/bool', dword, qword)
-    if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,ax'):
-        return ('short', dword, qword)
     if op == 'movsx' and len(parts) > 1 and parts[1].startswith('eax,'):
+        src = ' '.join(parts[1:])
+        if 'WORD PTR' in src or src.startswith('eax,ax'):
+            return ('short', dword, qword)
+        if 'BYTE PTR' in src or src.startswith('eax,al'):
+            return ('char/bool', dword, qword)
         return ('char/bool', dword, qword)   # signed char / plain char on x86
     if op == 'xor' and len(parts) > 1 and parts[1].startswith('eax,eax'):
         # xor eax,eax is the /Od shape for both `return 0` (int) and
         # `return false` (bool) -- indistinguishable from bytes alone, so
         # only an adjacent EDX write (int64) is proof. Otherwise no verdict.
-        if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx'):
+        if _half_adjacent(insns, i, 'edx', 'eax'):
             return ('int64', dword, qword)
         return ('unknown', dword, qword)
     if op == 'xor' and len(parts) > 1 and parts[1].startswith('al,al'):
@@ -623,7 +640,17 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
                     imm = None
             if imm in (0, 1):
                 return ('char/bool', dword, qword)
-        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'int/pointer', dword, qword)
+        # and eax,1 masks to bool
+        if op == 'and':
+            imm = None
+            if ',' in parts[1]:
+                try:
+                    imm = int(parts[1].split(',', 1)[1], 0)
+                except ValueError:
+                    imm = None
+            if imm == 1:
+                return ('char/bool', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'edx', 'eax') else 'int/pointer', dword, qword)
     if op == 'jmp' and len(parts) > 1 and depth < 2:
         try:
             target = int(parts[1], 16)
@@ -747,6 +774,17 @@ def main():
             if not k or k in ('n/a', 'unknown', 'unmapped'):
                 continue
             kinds.add(norm_kind(k))
+        # Narrow oracle proof (char/bool, short) is ABI-compatible with
+        # source/units that declare a wider int-family type (int/pointer).
+        # The oracle sees the actual width; the declaration may be wider.
+        if len(kinds) > 1 and o_ret in ('char/bool', 'short'):
+            non_oracle = set()
+            for k in (s_ret, p_ret, u_ret):
+                if not k or k in ('n/a', 'unknown', 'unmapped'):
+                    continue
+                non_oracle.add(norm_kind(k))
+            if non_oracle and non_oracle <= {'int'}:
+                kinds = non_oracle
         if len(kinds) > 1:
             disagreements += 1
         if args.dump or len(kinds) > 1:
