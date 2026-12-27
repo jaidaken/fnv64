@@ -581,7 +581,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     # low half (EAX) was written right before; a bare EDX write with no
     # EAX half is not a return at all ('unknown', never 'unknown' int).
     if _writes(parts, ('edx',)):
-        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'unknown', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'edx', r'\be?[ad][xhl]\b', 'eax') else 'unknown', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('al,'):
         return ('char/bool', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('ax,'):
@@ -598,7 +598,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
         # xor eax,eax is the /Od shape for both `return 0` (int) and
         # `return false` (bool) -- indistinguishable from bytes alone, so
         # only an adjacent EDX write (int64) is proof. Otherwise no verdict.
-        if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx'):
+        if _half_adjacent(insns, i, 'edx', r'\be?[ad][xhl]\b', 'eax'):
             return ('int64', dword, qword)
         return ('unknown', dword, qword)
     if op == 'xor' and len(parts) > 1 and parts[1].startswith('al,al'):
@@ -623,7 +623,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
                     imm = None
             if imm in (0, 1):
                 return ('char/bool', dword, qword)
-        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'int/pointer', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'edx', r'\be?[ad][xhl]\b', 'eax') else 'int/pointer', dword, qword)
     if op == 'jmp' and len(parts) > 1 and depth < 2:
         try:
             target = int(parts[1], 16)
