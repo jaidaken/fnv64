@@ -113,6 +113,8 @@ Each subsystem the playable slice needs has a document with addresses, sizes, ca
 | `PORTING_MAP.md` | the classification rules and the `TESFile` worked example |
 | `ABI_AUDIT.md` | the reference tree's debt and the x64 target's current state |
 | `ALLOCATOR.md` | heaps, pools, scrap, locks, TLS, and the `ptr >> 24` pool invariant |
+| `DEFECTS.md` | the structural defects the port inherits or fixes: address space, save growth, FormID width, timing, threading, audio, renderer, packaging |
+| `PATCHES.md` | the opt-in replacement plan for those defects: flags, tiers, seams, gates, and per-patch accept tests |
 | `FORMS.md` | `TESForm` layout, the 121-entry type table, the 104-case factory, registries, explicit deletion |
 | `SAVELOAD.md` | the two-pass change-form load, buffer layouts, payload order, and two gaps in the port's save code |
 | `SAVEWRITE.md` | the save-writer buffers, the walk, and the invariants a byte-exact writer must reproduce |

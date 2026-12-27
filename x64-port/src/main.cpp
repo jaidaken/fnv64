@@ -29,6 +29,7 @@
 #include "monitor_ticks.hpp"
 #include "tes_object_stat.hpp"
 #include "nif_index.hpp"
+#include "patch_report.h"
 #include "path_util.hpp"
 #include "plugin_header.hpp"
 #include "save_index.hpp"
@@ -318,6 +319,19 @@ int main(int argc, char** argv)
         std::cout << "Archive load order (" << archives.size() << "):\n";
         for (std::size_t i = 0; i < archives.size(); ++i)
             std::cout << (i + 1) << ". " << archives[i] << '\n';
+        return 0;
+    }
+    if (argc == 2 && command == "--patches")
+    {
+        const std::size_t count = enabled_patch_count();
+        if (count == 0)
+        {
+            std::cout << "No structural patches enabled.\n";
+            return 0;
+        }
+        std::cout << count << " structural patch(es) enabled (see PATCHES.md):\n";
+        for (std::size_t i = 0; i < count; ++i)
+            std::cout << "tier " << enabled_patch_tier(i) << "  " << enabled_patch_name(i) << '\n';
         return 0;
     }
     if (argc == 2 && command == "--check-crash-dump")

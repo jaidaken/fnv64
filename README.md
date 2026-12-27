@@ -13,6 +13,22 @@ The x64 executable is a diagnostic build. It reads retail GOG archives and plugi
 
 Gameplay, full save restoration, rendering and audio integration, and native plugin support are still in development. The [progress tracker](x64-port/STATUS.md) records verified milestones and the work that remains.
 
+## Development environment (Nix)
+
+The repository carries a dev flake for the parts that do not need Windows, and for the native i386 reference build.
+
+```sh
+nix develop                 # host toolchain: cmake, clang, gcc, debuggers, linters
+nix develop .#i686          # the pinned i686 reference toolchain (same as linux/shell.sh)
+nix run .#portable-tests    # run the x64 unit tests that work without windows.h
+nix run .#reference-smoke   # build and run the Win32 compatibility smoke test
+nix flake check             # both of the above, as checks
+nix fmt .                   # alejandra
+```
+
+`direnv allow` picks the default shell up automatically. The flake is not a substitute for the Windows build: the
+full `fnv64_x64` target still needs MSVC, and the flake does not build it.
+
 ## Run the x64 diagnostic
 
 Use Windows with Visual Studio 2022 Build Tools (Desktop development with C++) and CMake. From the repository root:

@@ -10,6 +10,16 @@ retail evidence passes.
 2. Anything with an unnamed alias or an address-only table gets a probe first (`ALIASES.md`, `tests/probe`).
 3. Every port gets a corpus and at least one planted fault that the corpus catches.
 4. Tables read out of the image carry provenance and are cross-checked by meaning, not just by number.
+5. A structural patch is opt-in, tiered and evidence-gated (`PATCHES.md`): off by default, one patch per package, and
+   never a fork of the reference.
+
+## Do the reference first, patch second
+
+A package lands in the same retail shape as the reference. A patch may then replace it behind its flag. The order is
+not negotiable: a rewrite without a passing reference comparison has nothing to be wrong against.
+
+**Exception, decided before the work starts**: the physics path (WP10). `FEASIBILITY.md` puts the Havok decision before
+cell work, so `PHYSICS_JOLT` or `PHYSICS_NATIVE` is chosen there, not after a Havok port that may be thrown away.
 
 ## WP1 — Form model and ownership (blocks everything)
 
@@ -141,6 +151,13 @@ stage the record data says.
 
 Deferred by dependency: audio is independent (can be done any time after WP2), physics needs WP5, and save writing
 needs WP1 and WP4 to have stable identity and ownership.
+
+## WP12 — Structural patches (runs beside every other package)
+
+Not a stage: the flags are small enough to land early and each one only becomes useful once the package it rewrites has
+a reference path to compare against. Order, tiers, seams, accept tests and the conflict rules are in `PATCHES.md`.
+The one scheduling constraint it adds here is that `MEMORY`, `CLOCK`, `JOBS` and `RENDERER` rewrite the same frame
+path, so they land in that order and each keeps the previous one's tests green.
 
 ## Definition of done for the slice
 
