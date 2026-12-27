@@ -8957,10 +8957,10 @@ void ::NiTransform::InvertTransform(::NiTransform& kDest) const
     reinterpret_cast< ::NiMatrix3*>(const_cast< ::NiTransform*>(this))->Inverse(*reinterpret_cast< ::NiMatrix3*>(&kDest));
     *reinterpret_cast<float*>(reinterpret_cast<char*>(&kDest) + 0x30) =
         1.0f / *reinterpret_cast<float*>(reinterpret_cast<char*>(const_cast< ::NiTransform*>(this)) + 0x30);
-    NiPoint3 neg = reinterpret_cast< ::NiPoint3*>(reinterpret_cast<char*>(const_cast< ::NiTransform*>(this)) + 0x24)->GetNegatedVector();
-    NiPoint3 rotated = *reinterpret_cast< ::NiMatrix3*>(&kDest) * neg;
     *reinterpret_cast<NiPoint3*>(reinterpret_cast<char*>(&kDest) + 0x24) = ::NiPosData::ComputePositionAtTime(
-        *reinterpret_cast<float*>(reinterpret_cast<char*>(&kDest) + 0x30), rotated);
+        *reinterpret_cast<float*>(reinterpret_cast<char*>(&kDest) + 0x30),
+        *reinterpret_cast< ::NiMatrix3*>(&kDest) *
+            reinterpret_cast< ::NiPoint3*>(reinterpret_cast<char*>(const_cast< ::NiTransform*>(this)) + 0x24)->GetNegatedVector());
 }
 
 struct TESObjectREFR_GetFlags_Helper : public TESObjectREFR
@@ -31737,11 +31737,11 @@ bool IsPathValid_Class::Actor_IsPathValid()
 
 struct GetByteAtOffset114_Class_008b3c90
 {
-    int GetByteAtOffset114();
+    char GetByteAtOffset114();
 };
 
 // @fnv 0x008b3c90
-int GetByteAtOffset114_Class_008b3c90::GetByteAtOffset114()
+char GetByteAtOffset114_Class_008b3c90::GetByteAtOffset114()
 {
     return ((unsigned char*)this)[0x72];
 }
@@ -108875,10 +108875,11 @@ struct SetFlag_Class
 {
     unsigned int state;
     SetFlag_Class(unsigned char flag);
+    SetFlag_Class(const SetFlag_Class&);
 };
 struct hkpLimitedHingeConstraintData
 {
-    void __thiscall hkpLimitedHingeConstraintData_setMotorActive(unsigned char abActive);
+    void __thiscall hkpLimitedHingeConstraintData_setMotorActive(void*, SetFlag_Class);
 };
 struct SetMotorActive_Class
 {
@@ -108893,10 +108894,10 @@ struct SetMotorActive_Class
 // pdb locals: pd
 void SetMotorActive_Class::bhkLimitedHingeConstraint_SetMotorActive(unsigned char abActive)
 {
-    hkpLimitedHingeConstraintData* receiver = bhkLimitedHingeConstraint_GetMotor();
-    if (receiver)
+    hkpLimitedHingeConstraintData* pd = bhkLimitedHingeConstraint_GetMotor();
+    if (pd)
     {
-        receiver->hkpLimitedHingeConstraintData_setMotorActive(abActive);
+        pd->hkpLimitedHingeConstraintData_setMotorActive(Bipedanim_GetReferenceFlagsOrZero(), SetFlag_Class(abActive));
     }
 }
 
@@ -116544,40 +116545,40 @@ int ActorMethods::Actor_GetDetectionLevelAgainstActor(bool abRunFormula, ActorMe
     {
         if (abRunFormula)
         {
-            bool current = false;          // useLOS
-            bool result5 = false;          // los
-            int valueX = 0;            // perception
-            ::TESPackage* actorTmp = 0;  // package
-            bool result4 = false;          // sneaking
-            int value4 = 0;            // sneak
-            Item* item5 = 0;           // item
-            bool state6 = false;           // targetMoving
-            float resultTmp = 0.0f;       // soundScore
-            int valueTmp = 0;          // targetLevel
-            float result3 = 0.0f;         // packageType
-            bool object5 = false;          // noisy
-            bool objectB = false;          // invisible
-            float state_2 = 0.0f;         // visualScore
-            int value9 = 0;            // zero
-            bool stateB = false;           // otherTarget
-            int currentVal = 0;        // light
-            int result6 = 0;           // armorPenalty
-            float value8 = 0.0f;          // modifier
-            int value5 = 0;            // itemWeight
-            bool target9 = false;          // combatCopy
-            int targetX = 0;           // observerLevel
-            int indexX = 0;            // seen
-            float current2 = 0.0f;        // distance
-            bool index7 = false;           // observerOutdoors
-            bool state8 = false;           // observerState
-            float result_ = 0.0f;         // movementScore
-            bool object2 = false;          // observerFlag
-            int state5 = 0;            // mode
-            int resultA = 0;           // sound
-            bool actor6 = false;           // inWater
-            bool indexVal = false;         // outdoors
-            Armor* object7 = 0;        // armor
-            int value7 = 0;            // targetState
+            bool current;          // useLOS
+            bool result5;          // los
+            int valueX;            // perception
+            ::TESPackage* actorTmp;  // package
+            bool result4;          // sneaking
+            int value4;            // sneak
+            Item* item5;           // item
+            bool state6;           // targetMoving
+            float resultTmp;       // soundScore
+            int valueTmp;          // targetLevel
+            float result3;         // packageType
+            bool object5;          // noisy
+            bool objectB;          // invisible
+            float state_2;         // visualScore
+            int value9;            // zero
+            bool stateB;           // otherTarget
+            int currentVal;        // light
+            int result6;           // armorPenalty
+            float value8;          // modifier
+            int value5;            // itemWeight
+            bool target9;          // combatCopy
+            int targetX;           // observerLevel
+            int indexX;            // seen
+            float current2;        // distance
+            bool index7;           // observerOutdoors
+            bool state8;           // observerState
+            float result_;         // movementScore
+            bool object2;          // observerFlag
+            int state5;            // mode
+            int resultA;           // sound
+            bool actor6;           // inWater
+            bool indexVal;         // outdoors
+            Armor* object7;        // armor
+            int value7;            // targetState
             actorTmp = ((Process*)GetProcess())->Package();
             result3 = 0.0f;
             if (actorTmp && actorTmp->GetPackType() == 9)
@@ -116703,9 +116704,9 @@ int ActorMethods::Actor_GetDetectionLevelAgainstActor(bool abRunFormula, ActorMe
                 {
                     ((Process*)GetProcess())
                         ->Update(apActor, resultMode, *abLineofSight, cached, false, ap360LineOfSight ? *ap360LineOfSight : *abLineofSight, binCombat);
-                    if (cached > 0 && apActor->GetProcess())
+                    if (cached > 0)
                         ((Process*)apActor->GetProcess())
-                            ->Update(this, resultMode, *abLineofSight, cached, true, ap360LineOfSight ? *ap360LineOfSight : *abLineOfSight, binCombat);
+                            ->Update(this, resultMode, *abLineofSight, cached, true, ap360LineOfSight ? *ap360LineOfSight : *abLineofSight, binCombat);
                 }
             }
         }

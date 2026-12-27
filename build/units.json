@@ -33025,7 +33025,7 @@
     },
     {
      "address": "0x008a0cd0",
-     "symbol": "?Actor_GetInventoryWeight@@YAXPAUDummySub@@@Z",
+     "symbol": "?Actor_GetInventoryWeight@@YAMPAUDummySub@@@Z",
      "size": 63
     },
     {
@@ -37729,7 +37729,6 @@
     "?TESObjectREFR_GetWorldSpace@fnv_Move@@YIPAUWSpace@1@PAUActorX@1@@Z": "0x00575d70",
     "?TESObjectREFR_GetInventoryItem@AttackActor@@QAEPAUAttackAmmo@@PAVTESForm@@H@Z": "0x00576260",
     "?TESForm_IsStillLoading@Actor89@@QAE_NXZ": "0x00576d30",
-    "?TESObjectREFR_GetWeightInContainer@DummyClass@@QAEX_N@Z": "0x00577250",
     "?TESObjectREFR_RestoreRagDollData@LoadGame_Class@fnv_LoadGame@@QAEXPAX@Z": "0x00577330",
     "?TESObjectREFR_RestoreRagDollData@ThisC1@@QAEXH@Z": "0x00577330",
     "?TESObjectREFR_SetLastFinishedSequence@RestoreRagDollData_Class@fnv_UpdateAnimation@@QAEXPBD@Z": "0x00578a30",
@@ -41326,7 +41325,9 @@
     "$SG138936": "0x01086f50",
     "$SG139258": "0x0106f354",
     "??2TimedItemEffect_B4E10Effect@@SAPAXI@Z": "0x00aa13e0",
-    "??0TimedItemEffect_B4E10Effect@@QAE@PAVB4E10Outer@@PAVB4E10Item@@M@Z": "0x0081f580"
+    "??0TimedItemEffect_B4E10Effect@@QAE@PAVB4E10Outer@@PAVB4E10Item@@M@Z": "0x0081f580",
+    "?TESObjectREFR_GetWeightInContainer@DummyClass@@QAEAM_N@Z": "0x00577250",
+    "?TESObjectREFR_GetWeightInContainer@DummyClass@@QAEM_N@Z": "0x00577250"
    },
    "eh_tails": [
     {
@@ -542785,15 +542786,15 @@
     "?SetNearAndFarRange@SetNearAndFarRange_Class@@QAEXMM@Z": "0x00b2bdc0",
     "?CIndexedGeometry_GetStripsPointer@CIndexedGeometry_engine@@QAEHG@Z": "0x00b30730",
     "?CProjectedShadow_ComputeTexCoords@T3ea10@@QAEXPAXUV3cdd0@@M0@Z": "0x00b3ea10",
-    "?FUN_00b4b0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b4b0",
-    "?FUN_00b530@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b530",
-    "?FUN_00b5b0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b5b0",
-    "?FUN_00b630@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b630",
-    "?FUN_00b6b0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b6b0",
-    "?FUN_00b730@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b730",
-    "?FUN_00b7b0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b7b0",
-    "?FUN_00b830@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b830",
-    "?FUN_00b8b0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b8b0",
+    "?GetVertexColors@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b4b0",
+    "?GetVertexCoords@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b530",
+    "?GetVertexNormals@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b5b0",
+    "?GetVertexBinormals@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b630",
+    "?GetVertexTangents@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b6b0",
+    "?GetVertexTexCoords0@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b730",
+    "?GetVertexTexCoords1@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b7b0",
+    "?GetVertexWindWeights@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b830",
+    "?GetVertexWindMatrixIndices@CIndexedGeometry_engine@@QAEHXZ": "0x00b0b8b0",
     "?DestroyExceptionBase@InitVtblAndCall_Class@@QAEXXZ": "0x00ec79a1",
     "?InvalidParameterNoInfoS_00ec7c56@@YAXXZ": "0x00ec7c56",
     "?CLeafGeometry_FreeLODDataArrays@SpeedTreeLodData@fnv_FreeLeafLODDataArrays@@QAEXXZ": "0x00b28ed0",
@@ -566049,7 +566050,9 @@
     "$SG23893": "0x01012058",
     "$SG23895": "0x01019f08",
     "$SG23897": "0x01019f08",
-    "$SG27811": "0x010173c4"
+    "$SG27811": "0x010173c4",
+    "??0bad_alloc@std@@QAE@XZ": "0x0044d6c0",
+    "__TI2?AVbad_alloc@std@@": "0x01140ef8"
    },
    "eh_tails": [
     {
