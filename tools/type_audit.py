@@ -80,7 +80,9 @@ RET_WORDS = {'void': 'void', 'char': 'char/bool', 'bool': 'char/bool', 'unsigned
              'float': 'float', 'double': 'double', 'int': 'int', 'unsigned int': 'int',
              'long': 'int', 'unsigned long': 'int', 'short': 'short', 'unsigned short': 'short',
              'signed short': 'short', '__int64': 'int64',
-             'unsigned __int64': 'int64', 'signed char': 'char/bool'}
+             'unsigned __int64': 'int64', 'long long': 'int64', 'unsigned long long': 'int64',
+             'signed __int64': 'int64', 'signed long long': 'int64', 'long double': 'long double',
+             'signed char': 'char/bool'}
 
 def norm_kind(k):
     # Normalized comparison buckets: pointer and int both materialize in EAX,
@@ -596,13 +598,17 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
         if p and p[0] == 'sbb' and len(p) >= 2 and p[1] == 'eax,eax':
             has_sbb_eax_eax = True   # MSVC /Od bool-negation idiom: sbb eax,eax
 
-    if op in ('fld', 'fild'):
+    if op == 'fld':
         # only this instruction's own operand width counts; a QWORD load
         # elsewhere in the body (e.g. fcomp against a double constant)
         # says nothing about the return type.
         if 'TBYTE PTR' in text:
             return ('long double', dword, qword)
         return ('double' if 'QWORD PTR' in text else 'float', dword, qword)
+    if op == 'fild':
+        # integer load converted to x87; operand width is integer source, not
+        # the function's return type.
+        return ('unknown', dword, qword)
     if op == 'rdtsc' or op == 'rdtscp':
         # rdtsc writes EDX:EAX (64-bit timestamp) natively.
         return ('int64', dword, qword)
@@ -620,18 +626,20 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
         return ('int64' if _half_adjacent(insns, i, 'edx', 'eax') else 'int/pointer', dword, qword)
     if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,'):
         src = ' '.join(parts[1:])
-        if 'WORD PTR' in src or src.startswith('eax,ax'):
+        src_reg = src.split(',', 1)[1] if ',' in src else ''
+        if 'WORD PTR' in src or src_reg in ('ax','bx','cx','dx','si','di','bp','sp'):
             return ('short', dword, qword)
-        if 'BYTE PTR' in src or src.startswith('eax,al'):
+        if 'BYTE PTR' in src or src_reg in ('al','ah','bl','bh','cl','ch','dl','dh'):
             return ('char/bool', dword, qword)
-        return ('char/bool', dword, qword)
+        return ('unknown', dword, qword)
     if op == 'movsx' and len(parts) > 1 and parts[1].startswith('eax,'):
         src = ' '.join(parts[1:])
-        if 'WORD PTR' in src or src.startswith('eax,ax'):
+        src_reg = src.split(',', 1)[1] if ',' in src else ''
+        if 'WORD PTR' in src or src_reg in ('ax','bx','cx','dx','si','di','bp','sp'):
             return ('short', dword, qword)
-        if 'BYTE PTR' in src or src.startswith('eax,al'):
+        if 'BYTE PTR' in src or src_reg in ('al','ah','bl','bh','cl','ch','dl','dh'):
             return ('char/bool', dword, qword)
-        return ('char/bool', dword, qword)   # signed char / plain char on x86
+        return ('unknown', dword, qword)
     if op == 'xor' and len(parts) > 1 and parts[1].startswith('eax,eax'):
         # xor eax,eax is the /Od shape for both `return 0` (int) and
         # `return false` (bool) -- indistinguishable from bytes alone, so
@@ -809,6 +817,12 @@ def main():
         # ctor/this-return pattern; not enough evidence to call a mismatch.
         if p_ret == 'void' and not s_ret and not u_ret and o_ret == 'int/pointer':
             o_ret = 'unknown'
+        # All known decls say void but oracle sees a return-width signal:
+        # likely eax/x87 clobber, not a real return.
+        if o_ret not in ('n/a', 'unknown', 'unmapped'):
+            non_oracle = [k for k in (s_ret, p_ret, u_ret) if k and k not in ('n/a','unknown','unmapped')]
+            if non_oracle and all(norm_kind(k) == 'void' for k in non_oracle):
+                o_ret = 'unknown'
         kinds = set()
         for k in (s_ret, p_ret, u_ret, o_ret):
             if not k or k in ('n/a', 'unknown', 'unmapped'):
