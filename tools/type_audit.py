@@ -305,26 +305,15 @@ def units_return_types(index, target_addrs=None):
 
 # Counts explicit writes to the high half of a 64-bit return register.
 # Implicit writers (cdq/mul/div/idiv) do NOT count -- they clobber EDX without writing it explicitly.
-def _writes_edx(parts):
-    """True if parts[1] starts with 'edx' (mov edx,...), 'xor edx,edx', 'lea edx,...', ..."""
+def _writes(parts, prefixes):
+    """True if parts[0] is a opcode from the whitelist and parts[1] starts with
+    any of the given register prefixes (e.g. 'edx', 'eax', 'ax', 'al')."""
     if not parts:
         return False
     op = parts[0]
     if op in ('mov', 'movzx', 'movsx', 'xor', 'add', 'sub', 'and', 'or',
               'imul', 'inc', 'dec', 'lea', 'neg', 'sbb'):
-        return len(parts) > 1 and (parts[1].startswith('edx') or parts[1].startswith('edx,'))
-    return False
-
-
-def _writes_eax(parts):
-    """True if parts[1] starts with 'eax'/'ax'/'al' (mov eax..., mov ax..., mov al...)."""
-    if not parts:
-        return False
-    op = parts[0]
-    if op in ('mov', 'movzx', 'movsx', 'xor', 'add', 'sub', 'and', 'or',
-              'imul', 'inc', 'dec', 'lea', 'neg', 'sbb'):
-        return len(parts) > 1 and (parts[1].startswith('eax') or parts[1].startswith('eax,')
-                                 or parts[1].startswith('ax,' ) or parts[1].startswith('al,'))
+        return len(parts) > 1 and any(parts[1].startswith(p) for p in prefixes)
     return False
 
 
@@ -348,41 +337,27 @@ def _is_store(parts):
     return not _GPR_DEST.match(parts[1])
 
 
-def _edx_adjacent(insns, i):
-    """True if the insn immediately before insns[i] is a pure EDX definition
-    forming the high half of an int64 return with insns[i] (the EAX half).
-    Neither half may depend on the other: `mov edx,[ecx+eax*4]; mov eax,
-    [edx+..]` is pointer chasing through TLS, not a 64-bit pair."""
+def _half_adjacent(insns, i, prev_reg, cur_reg_search, cur_reg):
+    """True if the insn immediately before insns[i] writes prev_reg
+    (forming the low/high half of a return) and the current insn writes cur_reg,
+    with no cross-dependency between the two halves.
+
+    prev_reg: register name the preceding insn must write (e.g. 'eax', 'edx')
+    cur_reg_search: regex pattern the current insn's tokens must NOT match
+                    (e.g. r'\\bedx\\b' means current insn must not read EDX)
+    cur_reg: register name the current insn must write (e.g. 'edx', 'eax')"""
     if i <= 0:
         return False
     p = insns[i - 1]
     if not p or p[0] not in ('mov', 'movzx', 'movsx', 'xor') or len(p) < 2 \
-            or not p[1].startswith('edx'):
+            or not p[1].startswith(prev_reg):
         return False
     src = p[1].split(',', 1)[1] if ',' in p[1] else ''
-    if re.search(r'\be?[ad][xhl]\b', src):
-        return False  # EDX half reads EAX: dependent, not a pair
+    if re.search(cur_reg_search, src):
+        return False  # preceding half reads the other family: dependent, not a pair
     cur = ' '.join(insns[i][1:])
-    if re.search(r'\bedx\b', cur):
-        return False  # EAX half reads EDX: pointer chase, not a pair
-    return True
-
-
-def _eax_adjacent(insns, i):
-    """Mirror of _edx_adjacent: preceding insn is the EAX (low) half; the
-    current EDX write is the high half. Same no-cross-dependency rule."""
-    if i <= 0:
-        return False
-    p = insns[i - 1]
-    if not p or p[0] not in ('mov', 'movzx', 'movsx', 'xor') or len(p) < 2 \
-            or not p[1].startswith('eax'):
-        return False
-    src = p[1].split(',', 1)[1] if ',' in p[1] else ''
-    if re.search(r'\bedx\b', src):
-        return False
-    cur = ' '.join(insns[i][1:])
-    if re.search(r'\be?[ad][xhl]\b', cur):
-        return False  # current EDX write reads an EAX-family reg: dependent
+    if re.search(cur_reg_search, cur):
+        return False  # current half reads the other family: dependent
     return True
 
 
@@ -553,7 +528,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
                             and q[1].startswith(src + ',') and q[1].split(',', 1)[1] == dest):
                         return ('unknown', 0, 0)
         first_walk = False
-        if _writes_eax(p) or _writes_edx(p) or (p and p[0].startswith('f')):
+        if _writes(p, ('eax', 'ax', 'al')) or _writes(p, ('edx',)) or (p and p[0].startswith('f')):
             break
         if _is_store(p):
             # a store whose dest isn't a stack-frame local consumed the value
@@ -605,14 +580,14 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     # materialized last (mov edx,.. / xor edx,edx). Only int64 when the
     # low half (EAX) was written right before; a bare EDX write with no
     # EAX half is not a return at all ('unknown', never 'unknown' int).
-    if _writes_edx(parts):
-        return ('int64' if _eax_adjacent(insns, i) else 'unknown', dword, qword)
+    if _writes(parts, ('edx',)):
+        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'unknown', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('al,'):
         return ('char/bool', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('ax,'):
         return ('short', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('eax,'):
-        return ('int64' if _edx_adjacent(insns, i) else 'int/pointer', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'edx', r'\be?[ad][xhl]\b', 'eax') else 'int/pointer', dword, qword)
     if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,al'):
         return ('char/bool', dword, qword)
     if op == 'movzx' and len(parts) > 1 and parts[1].startswith('eax,ax'):
@@ -623,7 +598,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
         # xor eax,eax is the /Od shape for both `return 0` (int) and
         # `return false` (bool) -- indistinguishable from bytes alone, so
         # only an adjacent EDX write (int64) is proof. Otherwise no verdict.
-        if _edx_adjacent(insns, i):
+        if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx'):
             return ('int64', dword, qword)
         return ('unknown', dword, qword)
     if op == 'xor' and len(parts) > 1 and parts[1].startswith('al,al'):
@@ -648,7 +623,7 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
                     imm = None
             if imm in (0, 1):
                 return ('char/bool', dword, qword)
-        return ('int64' if _edx_adjacent(insns, i) else 'int/pointer', dword, qword)
+        return ('int64' if _half_adjacent(insns, i, 'eax', r'\bedx\b', 'edx') else 'int/pointer', dword, qword)
     if op == 'jmp' and len(parts) > 1 and depth < 2:
         try:
             target = int(parts[1], 16)
@@ -755,12 +730,17 @@ def main():
         # (all materialize in EAX); int64 and long double stay distinct.
         #
         # A PDB comment names the method the translator *guessed*; when
-        # source, units and oracle bytes all agree, a lone PDB dissent is
-        # comment noise (e.g. a misattributed void method name), not proof.
+        # source and units agree, a lone PDB dissent is comment noise (e.g.
+        # a misattributed void method name), not proof. The oracle only
+        # strengthens the case: when it also proves the same kind, the
+        # dissent is certainly noise; when oracle is 'unknown' (no proof,
+        # e.g. trailing-call returns the classifier refuses to follow),
+        # source+units agreement still outweighs a guessed PDB name.
         if (p_ret and s_ret and u_ret
-                and o_ret not in ('n/a', 'unknown', 'unmapped')
-                and norm_kind(s_ret) == norm_kind(u_ret) == norm_kind(o_ret)
-                and norm_kind(p_ret) != norm_kind(s_ret)):
+                and norm_kind(s_ret) == norm_kind(u_ret)
+                and norm_kind(p_ret) != norm_kind(s_ret)
+                and (o_ret in ('n/a', 'unknown', 'unmapped')
+                     or norm_kind(o_ret) == norm_kind(s_ret))):
             p_ret = None
         kinds = set()
         for k in (s_ret, p_ret, u_ret, o_ret):
