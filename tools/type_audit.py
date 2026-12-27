@@ -563,6 +563,27 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     op = parts[0] if parts else ''
     text = ' '.join(parts)
 
+    # If the candidate eax write is consumed by a later store (not returned),
+    # it's scratch, not a return materialization.
+    if _writes(parts, ('eax', 'ax', 'al')):
+        for j in range(i + 1, len(insns)):
+            q = insns[j]
+            if not q:
+                continue
+            if q[0] in ('ret', 'retn', 'pop', 'leave'):
+                continue
+            if q[0] == 'mov' and len(q) > 1 and q[1].startswith('esp,ebp'):
+                continue
+            if q[0] == 'add' and len(q) > 1 and q[1].startswith('esp,'):
+                continue
+            if _is_store(q):
+                dest = next((t for t in q[1:] if '[' in t), None)
+                src = dest.split(',', 1)[1] if dest and ',' in dest else ''
+                if src in ('eax', 'ax', 'al'):
+                    return ('unknown', 0, 0)
+            if _writes(q, ('eax', 'ax', 'al')):
+                break
+
     dword = qword = 0
     has_sbb_eax_eax = False
     for p in insns:
@@ -763,12 +784,31 @@ def main():
         # dissent is certainly noise; when oracle is 'unknown' (no proof,
         # e.g. trailing-call returns the classifier refuses to follow),
         # source+units agreement still outweighs a guessed PDB name.
+        def _oracle_agrees(oracle_ret, ref_ret):
+            if oracle_ret in ('n/a', 'unknown', 'unmapped'):
+                return True
+            if norm_kind(oracle_ret) == norm_kind(ref_ret):
+                return True
+            # narrow oracle (char/bool, short) is ABI-compatible with int-family
+            if oracle_ret in ('char/bool', 'short') and norm_kind(ref_ret) == 'int':
+                return True
+            return False
+
         if (p_ret and s_ret and u_ret
                 and norm_kind(s_ret) == norm_kind(u_ret)
                 and norm_kind(p_ret) != norm_kind(s_ret)
-                and (o_ret in ('n/a', 'unknown', 'unmapped')
-                     or norm_kind(o_ret) == norm_kind(s_ret))):
+                and _oracle_agrees(o_ret, s_ret)):
             p_ret = None
+        # Same idea when source is missing: units (mangled symbol) is strong
+        # evidence; suppress lone PDB dissent when oracle agrees or has no proof.
+        if (p_ret and not s_ret and u_ret
+                and norm_kind(p_ret) != norm_kind(u_ret)
+                and _oracle_agrees(o_ret, u_ret)):
+            p_ret = None
+        # PDB-only void vs oracle int/pointer with no source/units: common
+        # ctor/this-return pattern; not enough evidence to call a mismatch.
+        if p_ret == 'void' and not s_ret and not u_ret and o_ret == 'int/pointer':
+            o_ret = 'unknown'
         kinds = set()
         for k in (s_ret, p_ret, u_ret, o_ret):
             if not k or k in ('n/a', 'unknown', 'unmapped'):
@@ -784,6 +824,15 @@ def main():
                     continue
                 non_oracle.add(norm_kind(k))
             if non_oracle and non_oracle <= {'int'}:
+                kinds = non_oracle
+        # Wide oracle (int/pointer) can't disprove narrow int-family decls.
+        if len(kinds) > 1 and o_ret == 'int/pointer':
+            non_oracle = set()
+            for k in (s_ret, p_ret, u_ret):
+                if not k or k in ('n/a', 'unknown', 'unmapped'):
+                    continue
+                non_oracle.add(norm_kind(k))
+            if non_oracle and non_oracle <= {'int', 'char/bool', 'short'}:
                 kinds = non_oracle
         if len(kinds) > 1:
             disagreements += 1
