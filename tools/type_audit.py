@@ -483,6 +483,18 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     insns = _disasm(image_path, address, size)
     if insns is None:
         return ('unmapped', 0, 0)
+    # units.json sizes can overcount (alignment padding, hot-patch `mov edi,edi`
+    # stubs, jump tables) -- bytes after the function's final `ret` are data
+    # misdisassembled into plausible-looking code, and classifying them yields
+    # garbage verdicts. Truncate after the last `ret` in range when one exists
+    # (jmp-tail sibling calls have no ret; their range is left as-is).
+    last_ret = None
+    for k in range(len(insns) - 1, -1, -1):
+        if insns[k] and insns[k][0] in ('ret', 'retn'):
+            last_ret = k
+            break
+    if last_ret is not None and last_ret != len(insns) - 1:
+        insns = insns[:last_ret + 1]
 
     i = len(insns) - 1
     while i >= 0:
