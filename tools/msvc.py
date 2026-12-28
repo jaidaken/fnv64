@@ -21,13 +21,20 @@ import tempfile
 
 ROOTS = {'sp1': 'FNV_MSVC9_ROOT', 'rtm': 'FNV_MSVC9_RTM_ROOT', 'vc8': 'FNV_MSVC8_ROOT'}
 WINDOWS = os.name == 'nt'
+DEFAULT_ROOTS = {'sp1': '~/msvc9root', 'rtm': '~/msvc9rtm', 'vc8': '~/msvc8'}
+DEFAULT_PREFIX = '~/msvc/wineprefix'
 
 
 def compiler_root(name):
     variable = ROOTS[name]
-    if not os.environ.get(variable):
-        raise SystemExit('msvc.py: set %s to the folder holding VC/ and SDK/ for compiler %s' % (variable, name))
-    root = Path(os.environ[variable])
+    value = os.environ.get(variable)
+    if not value:
+        fallback = Path(DEFAULT_ROOTS[name]).expanduser()
+        if (fallback / 'VC/bin/cl.exe').exists():
+            value = str(fallback)
+        else:
+            raise SystemExit('msvc.py: set %s to the folder holding VC/ and SDK/ for compiler %s' % (variable, name))
+    root = Path(value)
     if not (root / 'VC/bin/cl.exe').exists():
         raise SystemExit('msvc.py: %s=%s has no VC/bin/cl.exe' % (variable, root))
     return root
@@ -49,7 +56,11 @@ def run(tool, compiler, arguments):
     prefix = os.environ.get('FNV_MSVC8_PREFIX') if compiler == 'vc8' else None
     prefix = prefix or os.environ.get('FNV_MSVC9_PREFIX')
     if not prefix:
-        raise SystemExit('msvc.py: set FNV_MSVC9_PREFIX to a folder for the Wine prefix (created on first use)')
+        fallback = Path(DEFAULT_PREFIX).expanduser()
+        if fallback.is_dir():
+            prefix = str(fallback)
+        else:
+            raise SystemExit('msvc.py: set FNV_MSVC9_PREFIX to a folder for the Wine prefix (created on first use)')
     env = os.environ.copy()
     env.update(WINEPREFIX=str(Path(prefix).resolve()), WINEDEBUG='-all', WINEPATH=windows_path(root / 'VC/bin'),
                INCLUDE=';'.join(windows_path(p) for p in [root / 'VC/include', root / 'SDK/Include']),

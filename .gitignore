@@ -15,3 +15,6 @@ results*.json
 /logs/
 __pycache__/
 linux/out/
+
+# local source atlas data (multi-GB sqlite, not for git)
+fnv-source-atlas-data-*/

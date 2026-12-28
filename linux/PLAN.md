@@ -54,9 +54,10 @@ because code compiles.
 ## Byte-match verification status
 
 The 2008 MSVC toolchain is installed at `/home/jaidaken/msvc9root/` (cl.exe 15.00.30729.01, Wine prefix at
-`/home/jaidaken/msvc/wineprefix/`). `tools/build_and_match.py` can run, but the retail image at
-`~/.nvz-oracle/game/FalloutNV.exe` is the GOG-patched build (modified entry point `0x014092ee`), not the plain
-Steam 1.4.0.525 that the check probes. The check needs a Steam copy's exe.
+`/home/jaidaken/msvc/wineprefix/`). `tools/build_and_match.py` can run against the clean oracle at
+`~/.nvz-oracle/game/FalloutNV.clean.exe`, produced from the wrapped Steam image by
+`tools/unwrap_oracle.py`. Its whole-image SHA-256 (`19406942…`) is pinned in
+`build/image_check.json`; any other image is rejected outright.
 
 ## Rules
 

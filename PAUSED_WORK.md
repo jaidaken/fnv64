@@ -24,8 +24,21 @@
 - **Status:** Blocked — build fails on `blk_00640000_od.cpp` and 6 other files
 - **Next:** Fix build or isolate bssoundhandle testing
 
-## Pivot: Upstream Merge
-- **Action:** Merge `upstream/main` carefully, preserving worthwhile local changes
-- **Local commits worth keeping:** `a9184ff0` (naming pass), `39b04cae` (linking), `280ba814` (byte-for-byte build)
-- **Upstream work:** `9b5571ae` (function-cleanup PR #15), naming conventions, cleanup
-- **Risk:** Merge conflicts in `src/`, `include/`, `patches/`
+## Pivot: Upstream Merge (COMPLETED — on main)
+- **Status:** Merged `upstream/main` into `main` (commit `4a5573f73`)
+- **Upstream changes incorporated:** All 4 commits from function-cleanup PR #15
+  - `8b417655` finish function rename cleanup, preserve upstream names
+  - `86e2d810` merge upstream main, preserve resolved function names
+  - `7b2c97ac` use sourced point load name, correct stale comment
+  - `9b5571ae` Merge pull request #15 from k0shir0/function-cleanup
+- **Local commits preserved:** All 80+ main commits not in upstream (build infra, naming pass, operator delete, start-up functions, class tables)
+- **Conflicts:** 10 files auto-conflicted; resolved in favor of main's naming convention
+  - `build/units.json`: kept both old and new aliases (name→address map)
+  - Comment/variable-style disagreements: kept main's more complete names
+- **Upstream rename changes all survived:** `SetEnabled`, `FindIndexedValue`,
+  `RemoveBlockFromFreeList_00aa9e50`, `NiPoint2_LoadBinary`, `AddFirstEmpty`
+- **Legitimate divergences preserved (our approach kept):**
+  - `actor.cpp`: `B4E10Effect_f157c0` class + `operator delete(void*, size)` (sized delete)
+  - `startmenu.cpp`: `extern int DAT_01000000` named symbol vs raw `0x1000000`
+  - `main.cpp`: `operator delete(void* memory, unsigned int size)` sized delete
+- **Merge commit:** `4a5573f73` "Merge upstream function cleanup (PR #15)"

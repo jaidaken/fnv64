@@ -46,6 +46,9 @@ NEED = 12   # reference functions that must match; leaves room for a few that di
 
 def image_ok(pe):
     spec = json.loads((ROOT / 'build/image_check.json').read_text())
+    digest = hashlib.sha256(pe.data).hexdigest()
+    if spec.get('sha256'):
+        return digest == spec['sha256'], 0 if digest == spec['sha256'] else len(spec['probes']), len(spec['probes'])
     ok = 0
     for address, size, digest in spec['probes']:
         try:
