@@ -1649,15 +1649,15 @@ struct hkpAgentMachineUtil_Track
 };
 
 // Returns a pointer to base advanced by offset bytes.
+template <typename T> inline T* hkAddByteOffset(T* base, int offset)
+{
+    return (T*)((char*)base + offset);
+}
 // @fnv 0x00d97130
 // src: XBOX_RETAIL_PDB 0x00d97130
 // pdb: hkpAgentMachineUtil::calcNnStatistics | hkpAgentMachineUtil.obj | retail, string-set bridge, high
 // pdb params: track, input, collector
 // pdb locals: assertBuf, ostr
-template <typename T> inline T* hkAddByteOffset(T* base, int offset)
-{
-    return (T*)((char*)base + offset);
-}
 // src: HAVOK_LIB 0x00d97130
 void __cdecl hkpAgentMachineUtil_calcNnStatistics(hkpAgentMachineUtil_Track& track, const hkpAgentMachineUtil_Input* input, hkStatisticsCollector_Collector* collector)
 {

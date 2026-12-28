@@ -807,7 +807,6 @@ namespace fnv_deallocateInternalArrays {
 // src: XBOX_RETAIL_PDB 0x00d1f960
 // pdb: hkpSimpleShapePhantom::deallocateInternalArrays | hkpSimpleShapePhantom.obj | retail, upstream name already matches, high
 // pdb locals: assertBuf, ostr
-hkMemoryRouter* hkMemoryRouter_getInstance();
 struct C : hkpSimpleShapePhantom
 {
     void hkpSimpleShapePhantom_deallocateInternalArrays();

@@ -372,9 +372,6 @@ struct ScrapHeapManager_View
     char data[0x240];
     ScrapHeapManager_View();
     // Overloaded operator new that forwards the requested size to the memory manager's Allocate method and returns the allocated pointer.
-// @fnv 0x00aa58d0
-// src: XBOX_RETAIL_PDB 0x00aa58d0
-// pdb: ScrapHeapManager::Init | ScrapHeap.obj | retail, upstream name already matches, high
     void* operator new(unsigned int uiSize)
     {
         return g_memoryManager.Allocate(uiSize);
@@ -384,6 +381,9 @@ struct ScrapHeapManager_View
 
 extern ScrapHeapManager_View* g_pScrapHeapManager;
 
+// @fnv 0x00aa58d0
+// src: XBOX_RETAIL_PDB 0x00aa58d0
+// pdb: ScrapHeapManager::Init | ScrapHeap.obj | retail, upstream name already matches, high
 // src: COMMUNITY 0x00aa58d0
 void ScrapHeapManager_Init()
 {

@@ -247,13 +247,13 @@ unsigned int __cdecl InitScriptRunLock(void*);
 // Calls InitScriptRunLock on the object at offset 0x7c and returns its result.
 // @fnv 0x008c6100
 // src: XBOX_DEBUG_PDB 0x008c6100
-// pdb: TESPackage::IncRefCount | ActorPackage.obj | debug, call graph, medium
 // pdb locals: newRefCount
-void TESPackage::AddRef()
+unsigned int TESPackage::AddRef()
 {
     unsigned int newRefCount = InitScriptRunLock(&uiRefCount);
-    // The original leaves the updated count in EAX, despite the shared void return.
+    // The original leaves the updated count in EAX.
     __asm mov eax, newRefCount
+    return newRefCount;
 }
 
 // @fnv 0x008c6130

@@ -332,7 +332,6 @@ bool BSFaceGenModel::LoadModelTexture(const char* apEGTFilename)
 // Resolves the given object via GetGeomExtraData and returns the result of its vfn_94 virtual call, or null if resolution fails.
 // @fnv 0x006530e0
 // src: XBOX_DEBUG_PDB 0x006530e0
-// pdb: BSFaceGenManager::GetFaceGenModel | BSFaceGenManager.obj | debug, call graph, high
 // pdb params: apGeom
 // pdb locals: pextra
 NiAVObject* BSFaceGenModel::GetFaceGenModelNode(NiAVObject* apGeom)

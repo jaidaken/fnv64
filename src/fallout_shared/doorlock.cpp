@@ -470,7 +470,6 @@ void DoorLock::DoorLock_SetFromDoorRef(TESObjectREFR* apDoorRef)
 // Copies the actor's base, inventory changes and lock flag, then returns this.
 // @fnv 0x00502630
 // src: XBOX_DEBUG_PDB 0x00502630
-// pdb: DoorLock::IsLocked | DoorLock.obj | debug, object-file gap fill, medium
 PathingActorData& PathingActorData::CopyFrom(const ActorData& other)
 {
     m_pActorBaseFormItem = other.m_pActorBaseFormItem;
