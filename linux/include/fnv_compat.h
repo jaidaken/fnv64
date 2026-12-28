@@ -65,6 +65,11 @@ typedef double _Float64;
 #include <intrin.h>
 #include <type_traits>
 
+// Units rename _ULARGE_INTEGER around shared-header includes (`#define _ULARGE_INTEGER <alias>`);
+// the alias names resolve to the same struct.
+typedef struct _ULARGE_INTEGER FNV64_ULARGE_INTEGER_Unused;
+typedef struct _ULARGE_INTEGER Shared_ULARGE_INTEGER;
+
 typedef __m128 LocalM128;
 
 // MSVC accepts reinterpret_cast to a reference of an rvalue; a value-reference helper keeps the bit interpretation.
@@ -99,6 +104,12 @@ inline void *operator new(size_t, void *p, int) { return p; }
 inline void *operator new[](size_t, void *p, int) { return p; }
 inline void *operator new(size_t, void *p, unsigned int) { return p; }
 inline void *operator new[](size_t, void *p, unsigned int) { return p; }
+// Placement deletes for the units' `operator new(size_t, unsigned long offset)` forms (msvc-sites.py
+// renames those from unsigned int: (void*, unsigned int) is the usual sized delete, which clang
+// refuses for a placement new). The game ships no matching delete (MSVC C4291 leaks on a throwing
+// ctor); the no-op bodies keep that behaviour.
+inline void operator delete(void *, unsigned long) noexcept {}
+inline void operator delete[](void *, unsigned long) noexcept {}
 
 extern "C"
 {
@@ -128,4 +139,7 @@ extern "C"
     char *_fullpath(char *abs, const char *rel, size_t size);
     int _access(const char *path, int mode);
     char *_gcvt(double value, int digits, char *buffer);
+    unsigned int _msize(void *block);
+    char *strtok_s(char *str, const char *delim, char **context);
+    int fopen_s(FILE **file, const char *name, const char *mode);
 }

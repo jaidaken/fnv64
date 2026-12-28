@@ -262,11 +262,25 @@ extern "C"
 
     int _access(const char *path, int mode) { return access(path, mode); }
 
-    unsigned int _msize(const void *block) { return (unsigned int)malloc_usable_size((void *)(uintptr_t)block); }
+    unsigned int _msize(void *block) { return (unsigned int)malloc_usable_size(block); }
 
     char *_gcvt(double value, int digits, char *buffer)
     {
         sprintf(buffer, "%.*g", digits, value);
         return buffer;
+    }
+
+    char *strtok_s(char *str, const char *delim, char **context)
+    {
+        return strtok_r(str, delim, context);
+    }
+
+    int fopen_s(FILE **file, const char *name, const char *mode)
+    {
+        if (!file)
+            return 22;
+        FILE *f = fopen(name, mode);
+        *file = f;
+        return f ? 0 : 2;
     }
 }

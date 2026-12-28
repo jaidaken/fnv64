@@ -69,6 +69,28 @@ CRT_NAMES = (
     'sprintf_s',
     'strcat_s',
     'strncpy_s',
+    'strncat_s',
+    'vsprintf_s',
+    '_vsnprintf',
+    '_snprintf',
+    'strtok_s',
+    'fopen_s',
+    '_msize',
+    '_stricmp',
+    '_strnicmp',
+    'stricmp',
+    'strnicmp',
+    '_itoa',
+    '_ltoa',
+    '_ultoa',
+    '_atoi64',
+    'strlwr',
+    'strupr',
+    '_splitpath',
+    '_makepath',
+    '_fullpath',
+    '_access',
+    '_gcvt',
     'CreateSemaphoreA',
     'CreateSemaphoreW',
     'CreateEventA',
@@ -209,12 +231,141 @@ INTRIN_UNION_PLAIN = re.compile(r'^[ \t]*union[ \t]+__declspec\(intrin_type\)[ \
 # the units redefine the SSE union per file; one shared type is enough
 INTRIN_UNION = re.compile(r'typedef[ \t]+(?:union|struct)[ \t]+__declspec\(intrin_type\)[^{]*\{.*?\}[ \t]*(__m128(?:i|d)?)[ \t]*(?:,[ \t]*LocalM128)?[ \t]*;[ \t]*\n', re.S)
 CONFLICTING_TREE_FUNCTIONS = ()
+# comment, string and char literal text, blanked before brace counting (SCOPE_TOKEN-style)
+CODE_NOISE = re.compile(r'//[^\n]*|/\*.*?\*/|"(?:\\.|[^"\\\n])*"|\'(?:\\.|[^\'\\\n])*\'', re.S)
+# MSVC lets units restate the <cmath>/<math.h> helpers after the C++ headers; clang rejects the
+# redeclarations of the constexpr std overloads pulled in through using-declarations. Only
+# unindented (global-scope) restatements conflict; a restatement inside a unit's own namespace is
+# that scope's only copy, so it stays. libstdc++ provides the same overloads, so the restatements drop.
+ABS_DECL = re.compile(
+    r'(?m)^[ \t]*(?:namespace[ \t]+std[ \t]*\{[ \t]*)?(?:extern[ \t]+"C"[ \t]+)?(?:float|double|int)[ \t]+(?:__cdecl[ \t]+)?abs[ \t]*\([ \t]*(?:float|int)[ \t]*\w*\)[ \t]*;[ \t]*(?:\}[ \t]*)?\n')
+MATH_NAMES = r'(?:fabsf?|sinf?|cosf?|tanf?|sqrtf?|floorf?|ceilf?|fmodf?|atanf?|atan2f?|asinf?|acosf?|expf?|logf?|log10f?|powf?)'
+# inline definitions with a single-statement body (the MSVC cmath wrappers)
+MATH_DECL = re.compile(
+    r'(?m)^[ \t]*(?:extern[ \t]+"C"[ \t]+)?inline[ \t]+(?:float|double)[ \t]+(?:__cdecl[ \t]+)?' + MATH_NAMES +
+    r'[ \t]*\([^;{]*\)\s*(?:throw[ \t]*\([ \t]*\)\s*)?\{[^}]*\}[ \t]*\n')
+# plain declarations
+MATH_DECL_SIMPLE = re.compile(
+    r'(?m)^[ \t]*(?:extern[ \t]+"C"[ \t]+)?(?:float|double)[ \t]+(?:__cdecl[ \t]+)?' + MATH_NAMES +
+    r'[ \t]*\([^;{]*\)[ \t]*(?:throw[ \t]*\([ \t]*\)[ \t]*)?;[ \t]*\n')
+# The MSVC <xutility> min/max restated in namespace std; libstdc++ owns the real ones (calls there are std::qualified).
+STD_MINMAX = re.compile(
+    r'(?ms)^[ \t]*namespace[ \t]+std[ \t]*\{[ \t]*\n'
+    r'(?:[ \t]*template[ \t]*<class[ \t]+_Ty>[ \t]+__forceinline[ \t]+const[ \t]+_Ty&[ \t]+(?:max|min)\(const[ \t]+_Ty&[ \t]+_Left,[ \t]+const[ \t]+_Ty&[ \t]+_Right\)\s*\{[^}]*\}[ \t]*\n?)+'
+    r'[ \t]*\}[ \t]*\n')
+
+
+def strip_global_math(text):
+    """Apply the abs/math restatement strips at global scope and in a top-level `namespace std` only.
+
+    A restatement inside a unit's own namespace (a nested `unit::std` included) is that scope's only
+    copy of the function and stays. An empty `namespace std` nested in a unit namespace is dropped:
+    it shadows the global std there, and MSVC falls through to ::std where clang does not.
+    Comments, strings and char literals are blanked before the braces are counted, and an
+    `extern "C++"` block counts as global scope (its declarations keep C++ linkage)."""
+    blanked = CODE_NOISE.sub(lambda m: re.sub(r'[^\n]', ' ', m.group(0)), text)
+    lines = text.splitlines(keepends=True)
+    clean = blanked.splitlines(keepends=True)
+    out = []
+    stack = []          # 'std' for a top-level std namespace open, 'cpp' for extern "C++", 'other' otherwise
+    cpp_open = False    # the next `{` belongs to an `extern "C++"` on an earlier line
+    index = 0
+    total = len(lines)
+    while index < total:
+        line = lines[index]
+        cline = clean[index]
+        if re.match(r'^[ \t]*namespace[ \t]+std[ \t]*\{[ \t]*\}[ \t]*$', cline) and stack:
+            index += 1
+            continue
+        if re.match(r'^[ \t]*namespace[ \t]+std[ \t]*\{[ \t]*$', cline) and stack \
+                and index + 1 < total and re.match(r'^[ \t]*\}[ \t]*$', clean[index + 1]):
+            index += 2
+            continue
+        consumed = None
+        window = ''.join(clean[index:index + 10])
+        for pattern in (ABS_DECL, MATH_DECL, MATH_DECL_SIMPLE):
+            match = pattern.match(window)
+            if match:
+                consumed = match.group(0).count('\n')
+                break
+        if consumed is not None:
+            effective = list(stack)
+            if re.match(r'^[ \t]*namespace[ \t]+std[ \t]*\{', cline):
+                effective.append('std')
+            if all(name in ('std', 'cpp') for name in effective):
+                index += consumed
+                continue
+        out.append(line)
+        line_cpp = bool(re.search(r'extern[ \t]+"C\+\+"', line))
+        opens = cline.count('{')
+        closes = cline.count('}')
+        for _ in range(opens):
+            if line_cpp or cpp_open:
+                stack.append('cpp')
+            elif opens == 1 and re.match(r'^[ \t]*namespace[ \t]+std[ \t]*\{[ \t]*$', cline):
+                stack.append('std')
+            else:
+                stack.append('other')
+        cpp_open = line_cpp and opens == 0
+        for _ in range(closes):
+            if stack:
+                stack.pop()
+        index += 1
+    return ''.join(out)
 INTRINSIC_USING = re.compile(r'^[ \t]*using[ \t]+[A-Za-z_0-9:]+::_mm_[a-z0-9_]+[ \t]*;[ \t]*\n', re.M)
 OPERATOR = re.compile(r'^[ \t]*(?:extern[ \t]+(?:"C"[ \t]+)?)?(?:inline[ \t]+)?void[ \t]*\*?[ \t]*(?:__cdecl[ \t]+)?operator[ \t]+(?:new|delete)(?:\[\])?[ \t]*\([^)]*\)[ \t]*(?:(?:throw[ \t]*\([ \t]*\)|noexcept)[ \t]*)?[ \t]*;[ \t]*\n', re.M)
 
 
 NAMESPACE = re.compile(r'^[ \t]*namespace[ \t]+([A-Za-z_0-9:]+)[ \t]*{[ \t]*$')
 OPERATOR_DEF = re.compile(r'^[ \t]*(?:inline[ \t]+)?void[ \t]*\*?[ \t]*(?:__cdecl[ \t]+)?operator[ \t]+(?:new|delete)(?:\[\])?[ \t]*\([^)]*\)[ \t]*(?:noexcept|throw[ \t]*\([ \t]*\))?[ \t]*(?:\{.*\})?[ \t]*$')
+
+
+def rewrite_pt_rvalue_casts(text):
+    """`((Pt&)((PtOp*)&x)->operator-(y))` binds the by-value operator- result to a non-const
+    reference, which MSVC allows and clang rejects. fnv_as<Pt> reinterprets the temporary instead
+    (Pt::Length() is const, so the const reference the helper returns keeps the call valid)."""
+    token = '((Pt&)((PtOp*)'
+    out = []
+    index = 0
+    while True:
+        at = text.find(token, index)
+        if at < 0:
+            out.append(text[index:])
+            return ''.join(out)
+        call_start = at + len('((Pt&)')
+        depth = 1
+        scan = call_start
+        end = -1
+        while scan < len(text):
+            if text[scan] == '(':
+                depth += 1
+            elif text[scan] == ')':
+                depth -= 1
+                if depth == 0:
+                    end = scan
+                    break
+            scan += 1
+        if end < 0:
+            out.append(text[index:at + len(token)])
+            index = at + len(token)
+            continue
+        call = text[call_start:end]
+        out.append(text[index:at])
+        out.append('(fnv_as<Pt>(' + call + '))')
+        index = end + 1
+
+
+def duplicates_standard_operator_new(line):
+    """True when a global-scope definition restates a form <new> already declares: any delete, a
+    usual one-argument new, or a placement new whose extra argument is void*. A definition whose
+    extra argument is another type (an offset, an allocator object) is the unit's only form and stays."""
+    match = re.search(r'operator[ \t]+(new|delete)(?:\[\])?[ \t]*\(([^()]*)\)', line)
+    if not match:
+        return True
+    if match.group(1) == 'delete':
+        return True
+    parameters = match.group(2).split(',')
+    return len(parameters) == 1 or bool(re.match(r'[ \t]*void[ \t]*\*', parameters[1]))
 
 
 def split_operator_definitions(text):
@@ -244,7 +395,7 @@ def split_operator_definitions(text):
             elif character == '}':
                 if scopes:
                     scopes.pop()
-        if OPERATOR_DEF.match(line) and '::operator' not in line and not scopes:
+        if OPERATOR_DEF.match(line) and '::operator' not in line and not scopes and duplicates_standard_operator_new(line):
             # Global scope: the definition duplicates <new>; drop it.
             brace_balance = 0
             opened = False
@@ -419,14 +570,24 @@ def rewrite(path):
     updated = re.sub(r'reinterpret_cast<const NiPoint3 ?&>\(', 'fnv_as_nipoint3(', updated)
     updated = re.sub(r'reinterpret_cast<const ([A-Za-z_][A-Za-z_0-9:]*) ?&>\(', r'fnv_as<\1>(', updated)
     updated = updated.replace('(const NiPoint3 &)radii)', 'fnv_as_nipoint3(radii)')
+    updated = rewrite_pt_rvalue_casts(updated)
     updated = OPERATOR.sub('', updated)
     updated = drop_throw_specs(updated)
     updated = repair_parens(updated)
     updated = split_operator_definitions(updated)
+    # The units' `operator new(size_t, unsigned int x)` placement forms have no matching deallocation
+    # function: (void*, unsigned int) is the usual sized delete, which clang refuses for a placement
+    # new. `unsigned long` is a distinct type on i386 and its matching placement delete ships in
+    # fnv_compat.h; every call argument converts to it unchanged.
+    updated = re.sub(r'(operator[ \t]+new(?:\[\])?[ \t]*\([^,()]+,[ \t]*)unsigned int([ \t]*\w*\))', r'\1unsigned long\2', updated)
+    # Direct `operator delete(p, size)` calls: an int literal argues for both the sized delete and the
+    # (void*, unsigned long) placement delete above with equal rank. Cast it to size_t so the sized
+    # delete wins again, as it did before the placement delete existed.
+    updated = re.sub(r'((?:::)?operator[ \t]+delete(?:\[\])?[ \t]*\([^()]*(?:\([^()]*\)[^()]*)*,[ \t]*)(0x[0-9A-Fa-f]+[Uu]?|[0-9]+[Uu]?)([ \t]*\))', r'\1(size_t)\2\3', updated)
     updated = updated.replace('__try', 'fnv_try').replace('__except', 'fnv_except')
     updated = split_c_linkage(updated)
     updated = use_libc_char_search(updated)
-    updated = re.sub(r'^const void\* (DAT_\w+)\[\];', r'extern const void* \1[];', updated, flags=re.M)
+    updated = re.sub(r'^const void\* (\w+)\[\];', r'extern const void* \1[];', updated, flags=re.M)
     # return-type-only conflicts on the same tree function: one declaration per function, keep the typed one
     # The tree's per-unit matrix definitions duplicate d3d9.h's; keep one.
     updated = re.sub(r'[ \t]*class _D3DMATRIX[ \t]*\{[^}]*\}(?:[ \t]*;)?[ \t]*\n', '', updated)
@@ -482,6 +643,8 @@ def rewrite(path):
     updated = re.sub(r'(?m)^[ \t]*(?:__forceinline\s+|inline\s+)?void\s*\*?\s*__cdecl\s+operator\s+(?:new|delete)(?:\[\])?\s*\(\s*(?:unsigned\s+int|size_t)\s*,\s*void\s*\*\s*\w*\s*\)\s*noexcept\s*;\s*\n?', '', updated)
     updated = BUILTIN_DECL.sub('', updated)
     updated = CRT_DECL.sub('', updated)
+    updated = strip_global_math(updated)
+    updated = STD_MINMAX.sub('', updated)
     if updated != text:
         with open(path, 'w') as stream:
             stream.write(updated)

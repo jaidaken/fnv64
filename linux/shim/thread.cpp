@@ -103,16 +103,16 @@ extern "C"
         clock_gettime(CLOCK_MONOTONIC, &now);
         return ((ULONGLONG)now.tv_sec * 1000u) + ((ULONGLONG)now.tv_nsec / 1000000u);
     }
-    BOOL __stdcall QueryPerformanceCounter(LARGE_INTEGER *value)
+    BOOL __stdcall QueryPerformanceCounter(void *value)
     {
         struct timespec now;
         clock_gettime(CLOCK_MONOTONIC, &now);
-        value->QuadPart = ((LONGLONG)now.tv_sec * 1000000000LL) + now.tv_nsec;
+        ((LARGE_INTEGER *)value)->QuadPart = ((LONGLONG)now.tv_sec * 1000000000LL) + now.tv_nsec;
         return TRUE;
     }
-    BOOL __stdcall QueryPerformanceFrequency(LARGE_INTEGER *value)
+    BOOL __stdcall QueryPerformanceFrequency(void *value)
     {
-        value->QuadPart = 1000000000LL;
+        ((LARGE_INTEGER *)value)->QuadPart = 1000000000LL;
         return TRUE;
     }
 
@@ -133,7 +133,7 @@ extern "C"
     HMODULE __stdcall GetModuleHandleA(LPCSTR) { return (HMODULE)0; }
     HMODULE __stdcall LoadLibraryA(LPCSTR) { return (HMODULE)0; }
     HMODULE __stdcall LoadLibraryExA(LPCSTR, HANDLE, DWORD) { return (HMODULE)0; }
-    FARPROC __stdcall GetProcAddress(HMODULE, LPCSTR) { return nullptr; }
+    FARPROC __stdcall GetProcAddress(void *, const char *) { return nullptr; }
     BOOL __stdcall FreeLibrary(HMODULE) { return TRUE; }
     HANDLE __stdcall GetStdHandle(DWORD which)
     {
