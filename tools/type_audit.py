@@ -12,7 +12,7 @@
 
 Prints rows where sources disagree, plus a summary.
 
-usage: python3 tools/type_audit.py [--image <FalloutNV.exe>] [--units build/units.json]
+usage: python3 tools/type_audit.py --image <FalloutNV.exe> [--units build/units.json]
                                    [--src src] [--only-addr 0xADDR] [--dump]
 """
 import argparse
@@ -25,6 +25,8 @@ import sys
 import tempfile
 from multiprocessing import Pool
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 # MSVC builtin type codes (Clang lib/AST/MicrosoftMangle.cpp, authoritative):
 #   X void, C signed char, D char, E unsigned char, F short, G unsigned short,
@@ -43,7 +45,9 @@ RET_PREFIX = {'X': 'void', 'C': 'char/bool', 'D': 'char/bool', 'E': 'char/bool',
 CC_PREFIXES = ('QAE', 'QBE', 'QAI', 'QBI', 'QAG', 'QBG',
                'UAE', 'UBE', 'UAI', 'UBI', 'UAG', 'UBG',
                'AAE', 'ABE', 'AAI', 'ABI', 'AAG', 'ABG',
-               'CDE', 'CBE', 'CDI', 'CBI', 'YA', 'YG', 'YI', 'YQ', 'YH')
+               'CDE', 'CBE', 'CDI', 'CBI',
+               'SA', 'SG', 'SI', 'SQ', 'SH',
+               'YA', 'YG', 'YI', 'YQ', 'YH')
 
 
 def parse_return_type(sym):
@@ -321,10 +325,12 @@ def _writes(parts, prefixes):
 
 # x87 instructions that never write ST(0) -- FPU control-word / env ops.
 # They must not stop the backward walk (they're not the return materializer).
+# fcom/fcomp/fcompp/f*ucom* compare (and may pop) but do not materialize a
+# return value; skipping them lets the walk misread the compared operand as a
+# float return. Leave them out so the walk stops and classifies as unknown.
 _X87_NON_ST0 = {'fnstcw', 'fldcw', 'fstcw', 'fnstenv', 'fldenv', 'fnstsw',
                 'fstsw', 'fninit', 'fnop', 'fwait', 'fsave', 'frstor',
-                'fsetpm', 'fnclex', 'fnstprec', 'fldprec', 'fcomi', 'fcomip',
-                'fcom', 'fcomp', 'fcompp'}
+                'fsetpm', 'fnclex', 'fnstprec', 'fldprec'}
 
 
 _GPR_DEST = re.compile(r'^(e?[a-d][xhl]|e?[sd]i|e?bp|e?sp|e?[a-d][xhl])(?:,|$)')
@@ -340,34 +346,115 @@ def _is_store(parts):
 
 
 def _half_adjacent(insns, i, prev_reg, cur_reg):
-    """True if insn i-1 writes prev_reg and insn i writes cur_reg,
-    forming an independent 64-bit EDX:EAX return pair."""
+    """True if some insn near i-1 writes prev_reg and insn i writes cur_reg,
+    forming an independent 64-bit EDX:EAX return pair.
+
+    MSVC /Od can place the low half after the high half in the instruction
+    stream, separated by pop/epilogue instructions (e.g. 0x00dc5c80: mov edx,edi;
+    pop edi; ...; mov eax,ebx). So we scan backward from i-1, skipping pop/leave/
+    add-esp/mov-esp,ebp (epilogue noise) up to 12 instructions, looking for a
+    write to prev_reg. Independence is checked on source operands only."""
     if i <= 0:
         return False
-    p = insns[i - 1]
-    if not p or p[0] not in ('mov', 'movzx', 'movsx', 'xor') or len(p) < 2:
+    eax_family = r'\beax\b|\bax\b|\bal\b|\bah\b'
+    edx_family = r'\bedx\b|\bdx\b|\bdl\b|\bdh\b'
+    j = i - 1
+    limit = max(0, i - 12)
+    p = None
+    p_idx = -1
+    while j >= limit:
+        cand = insns[j]
+        if not cand:
+            j -= 1
+            continue
+        op = cand[0]
+        # skip epilogue noise
+        if op in ('pop', 'leave'):
+            j -= 1
+            continue
+        if op == 'mov' and len(cand) > 1 and cand[1].startswith('esp,ebp'):
+            j -= 1
+            continue
+        if op == 'add' and len(cand) > 1 and cand[1].startswith('esp,'):
+            j -= 1
+            continue
+        # accept any write to prev_reg (mov, or, and, xor, add, sub, etc.)
+        if not _writes(cand, (prev_reg,)):
+            break
+        p = cand
+        p_idx = j
+        break
+    if p is None:
         return False
-    prev_text = ' '.join(p[1:])
-    if not prev_text.startswith(prev_reg + ',') and prev_text != prev_reg:
-        return False
-    prev_src = prev_text.split(',', 1)[1] if ',' in prev_text else ''
+    prev_src = ' '.join(p[1:]).split(',', 1)[1] if ',' in ' '.join(p[1:]) else ''
     cur = insns[i]
     cur_text = ' '.join(cur[1:]) if len(cur) > 1 else ''
     cur_src = cur_text.split(',', 1)[1] if ',' in cur_text else ''
-
     if cur_reg == 'edx':
-        # prev=eax, cur=edx: independent halves?
-        if re.search(r'\bedx\b|\bdx\b|\bdl\b|\bdh\b', prev_src):
-            return False
-        if re.search(r'\beax\b|\bax\b|\bal\b|\bah\b', cur_src):
+        # If prev_src references eax family, check if eax is provably zero
+        # at this point (xor eax,eax / mov eax,0 / sub eax,eax between last
+        # eax redefinition and this instruction). If so, the write is
+        # effectively independent (eax contributes nothing).
+        if re.search(eax_family, prev_src):
+            # scan backward from p's index for last eax write
+            eax_zero = False
+            if p_idx >= 0:
+                for k in range(p_idx - 1, max(0, p_idx - 12) - 1, -1):
+                    kk = insns[k]
+                    if not kk:
+                        continue
+                    if kk[0] in ('mov', 'xor', 'sub', 'and', 'or') and len(kk) > 1 and kk[1].startswith('eax,'):
+                        src = kk[1].split(',', 1)[1] if ',' in kk[1] else ''
+                        if kk[0] == 'xor' and src == 'eax':
+                            eax_zero = True
+                        elif kk[0] == 'sub' and src == 'eax':
+                            eax_zero = True
+                        elif kk[0] == 'mov' and src in ('0', '0x0', '0x00'):
+                            eax_zero = True
+                        break
+                    if kk[0] in ('mov', 'xor', 'sub') and len(kk) > 1 and kk[1].startswith('eax,'):
+                        break
+            if not eax_zero and re.search(eax_family, prev_src):
+                return False
+        if re.search(edx_family, cur_src):
             return False
         return _writes(cur, ('edx',))
     if cur_reg == 'eax':
-        # prev=edx, cur=eax
-        if re.search(r'\beax\b|\bax\b|\bal\b|\bah\b', prev_src):
+        if re.search(edx_family, cur_src):
             return False
-        if re.search(r'\bedx\b|\bdx\b|\bdl\b|\bdh\b', cur_src):
-            return False
+        if re.search(eax_family, prev_src):
+            # The edx write reads an eax-family register. Two cases make
+            # the pair independent:
+            #  (a) eax was redefined between the edx-write and the current
+            #      eax-write (edx used an older eax).
+            #  (b) eax was provably zero at the edx-write (xor eax,eax /
+            #      sub eax,eax / mov eax,0 with no intervening eax write),
+            #      so edx's contribution from eax is nil.
+            redefined = False
+            for k in range(p_idx + 1, i):
+                kk = insns[k]
+                if kk and len(kk) > 1 and kk[1].startswith('eax,'):
+                    redefined = True
+                    break
+            if not redefined:
+                eax_zero = False
+                for k in range(p_idx - 1, max(0, p_idx - 12) - 1, -1):
+                    kk = insns[k]
+                    if not kk:
+                        continue
+                    if kk[0] in ('mov', 'xor', 'sub', 'and', 'or') and len(kk) > 1 and kk[1].startswith('eax,'):
+                        src = kk[1].split(',', 1)[1] if ',' in kk[1] else ''
+                        if kk[0] == 'xor' and src == 'eax':
+                            eax_zero = True
+                        elif kk[0] == 'sub' and src == 'eax':
+                            eax_zero = True
+                        elif kk[0] == 'mov' and src in ('0', '0x0', '0x00'):
+                            eax_zero = True
+                        break
+                    if kk[0] in ('mov', 'xor', 'sub') and len(kk) > 1 and kk[1].startswith('eax,'):
+                        break
+                if not eax_zero:
+                    return False
         return _writes(cur, ('eax', 'ax', 'al'))
     return False
 
@@ -617,7 +704,24 @@ def _oracle_width_uncached(image_path, address, size, depth=0, known_sizes=None)
     # low half (EAX) was written right before; a bare EDX write with no
     # EAX half is not a return at all ('unknown', never 'unknown' int).
     if _writes(parts, ('edx',)):
-        return ('int64' if _half_adjacent(insns, i, 'eax', 'edx') else 'unknown', dword, qword)
+        if _half_adjacent(insns, i, 'eax', 'edx'):
+            return ('int64', dword, qword)
+        # Fallback: scan ALL EDX writes in the last 20 insns before epilogue.
+        # If any is an independent mov edx,<non-eax-reg>, it's int64.
+        for j in range(max(0, i - 20), i + 1):
+            jj = insns[j]
+            if not jj or not _writes(jj, ('edx',)):
+                continue
+            txt = ' '.join(jj[1:])
+            src = txt.split(',', 1)[1] if ',' in txt else ''
+            if re.search(r'\beax\b|\bax\b|\bal\b', src):
+                continue  # dependent on eax family
+            # independent edx write found — check eax was written somewhere
+            for k in range(max(0, j - 20), j):
+                kk = insns[k]
+                if kk and _writes(kk, ('eax', 'ax', 'al')):
+                    return ('int64', dword, qword)
+        return ('unknown', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('al,'):
         return ('char/bool', dword, qword)
     if op == 'mov' and len(parts) > 1 and parts[1].startswith('ax,'):
@@ -712,14 +816,15 @@ def _oracle_worker(task):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--image', default=os.environ.get('FNV_ORACLE',
-        str(Path.home() / '.nvz-oracle' / 'game' / 'FalloutNV.clean.exe')))
-    ap.add_argument('--units', default='build/units.json')
-    ap.add_argument('--src', default='src')
+    ap.add_argument('--image', default=os.environ.get('FNV_IMAGE'))
+    ap.add_argument('--units', default=str(ROOT / 'build/units.json'))
+    ap.add_argument('--src', default=str(ROOT / 'src'))
     ap.add_argument('--only-addr', type=lambda x: int(x, 0), default=None)
     ap.add_argument('--dump', action='store_true')
     ap.add_argument('--jobs', type=int, default=os.cpu_count() or 4)
     args = ap.parse_args()
+    if not args.image:
+        ap.error('--image is required (or set FNV_IMAGE)')
 
     target = {args.only_addr} if args.only_addr is not None else None
 
@@ -734,27 +839,28 @@ def main():
     # Oracle proof: parallel disassembly. No disk cache: the pass is one
     # objdump over .text and takes seconds.
     oracle = {}
-    if Path(args.image).exists():
-        _pe_info(args.image)
-        known_sizes = dict(size_by_addr)
-        if target is not None:
-            for addr in target:
-                oracle[addr] = _oracle_width_uncached(
-                    args.image, addr, size_by_addr.get(addr, 32),
-                    known_sizes=known_sizes)
+    if not Path(args.image).exists():
+        ap.error('image not found: %s' % args.image)
+    _pe_info(args.image)
+    known_sizes = dict(size_by_addr)
+    if target is not None:
+        for addr in target:
+            oracle[addr] = _oracle_width_uncached(
+                args.image, addr, size_by_addr.get(addr, 32),
+                known_sizes=known_sizes)
+    else:
+        tasks = [(args.image, addr, size_by_addr.get(addr, 32))
+                 for addr in sorted(size_by_addr)]
+        if args.jobs and args.jobs > 1:
+            with Pool(processes=args.jobs, initializer=_worker_init,
+                      initargs=(args.image, known_sizes)) as pool:
+                for addr, result in pool.imap_unordered(
+                        _oracle_worker, tasks, chunksize=256):
+                    oracle[addr] = result
         else:
-            tasks = [(args.image, addr, size_by_addr.get(addr, 32))
-                     for addr in sorted(size_by_addr)]
-            if args.jobs and args.jobs > 1:
-                with Pool(processes=args.jobs, initializer=_worker_init,
-                          initargs=(args.image, known_sizes)) as pool:
-                    for addr, result in pool.imap_unordered(
-                            _oracle_worker, tasks, chunksize=256):
-                        oracle[addr] = result
-            else:
-                for image_path, addr, size in tasks:
-                    oracle[addr] = _oracle_width_uncached(
-                        image_path, addr, size, known_sizes=known_sizes)
+            for image_path, addr, size in tasks:
+                oracle[addr] = _oracle_width_uncached(
+                    image_path, addr, size, known_sizes=known_sizes)
 
     rows = []
     addrs = sorted(set(src_decls) | set(pdb_hints) | set(units))
@@ -807,6 +913,13 @@ def main():
                 and norm_kind(p_ret) != norm_kind(s_ret)
                 and _oracle_agrees(o_ret, s_ret)):
             p_ret = None
+        # Source+units agree, PDB is a name-inferred heuristic and disagrees,
+        # oracle has no proof: trust the two direct proofs.
+        if (p_ret and s_ret and u_ret
+                and norm_kind(s_ret) == norm_kind(u_ret)
+                and norm_kind(p_ret) != norm_kind(s_ret)
+                and o_ret in ('n/a', 'unknown', 'unmapped')):
+            p_ret = None
         # Same idea when source is missing: units (mangled symbol) is strong
         # evidence; suppress lone PDB dissent when oracle agrees or has no proof.
         if (p_ret and not s_ret and u_ret
@@ -847,6 +960,15 @@ def main():
                     continue
                 non_oracle.add(norm_kind(k))
             if non_oracle and non_oracle <= {'int', 'char/bool', 'short'}:
+                kinds = non_oracle
+        # Small struct returned by value in edx:eax looks like int64 to oracle.
+        if len(kinds) > 1 and o_ret == 'int64':
+            non_oracle = set()
+            for k in (s_ret, p_ret, u_ret):
+                if not k or k in ('n/a', 'unknown', 'unmapped'):
+                    continue
+                non_oracle.add(norm_kind(k))
+            if non_oracle == {'int'} and any(k == 'struct' for k in (s_ret, p_ret, u_ret)):
                 kinds = non_oracle
         if len(kinds) > 1:
             disagreements += 1

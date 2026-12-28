@@ -2902,7 +2902,7 @@ struct FindValueByKey_Node
 
 struct FindValueByKey_Class
 {
-    virtual void vf00();
+    virtual bool vf00();
     virtual int vf04(unsigned char key);
     virtual bool vf08(unsigned char key, unsigned char nodeKey);
 
@@ -2915,8 +2915,10 @@ struct FindValueByKey_Class
 // @fnv 0x00863b40
 // pdb: InventoryChanges::InitLoadGame | InventoryChanges.obj | retail, object-file run extension, low
 // pdb locals: plist, pchange
-inline void FindValueByKey_Class::vf00()
-{}
+inline bool FindValueByKey_Class::vf00()
+{
+    return false;
+}
 inline int FindValueByKey_Class::vf04(unsigned char)
 {
     return 0;
@@ -7075,8 +7077,10 @@ class BSTaskManager___int64
     virtual void v17()
     {}
 // @fnv 0x00c3e690
-    virtual void v18(BSTaskManager_int64_RequeueTask_Req* apRequest)
-    {}
+    virtual bool v18(BSTaskManager_int64_RequeueTask_Req* apRequest)
+    {
+        return false;
+    }
     void BSTaskManager_int64_RemoveTask(BSTaskManager_int64_RequeueTask_Req* p);
     bool BSTaskManager_int64_RequeueTask(BSTaskManager_int64_RequeueTask_Req* p, RequestValue value);
 };

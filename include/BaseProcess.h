@@ -779,7 +779,7 @@ class BaseProcess
     virtual DIALOGUE_EMOTION GetCurrentDialogueEmotion() const;
     virtual void SetDialogueEmotion(DIALOGUE_EMOTION aeEmotion);
     virtual void RunDetection(Actor* apActor, float afTimeDelta); // slot 188: HighProcess 0x008e40d0 (ret 8)
-    virtual double GetDetectionStrength();
+    virtual float GetDetectionStrength();
     virtual void ResetDetectionState();
     virtual void UpdateActorLighting(float afVal);
     virtual float UpdateProcessTiming() const;

@@ -3,6 +3,7 @@
 // (128 KB address window, od code style). Not a real source path: move functions to their real units once identified.
 
 // Use the shared scene declarations alongside legacy layout-support containers.
+#include <new>
 #include "../../include/layout_support.h"
 #define FNV64_BSSIMPLELIST_DEFINED
 #include "../../include/BSSimpleArray.h"
@@ -4022,7 +4023,7 @@ extern double g_maxLen_01012070;
 
 struct BSFaceGenAnimationData_View
 {
-    virtual void vf00();
+    virtual int vf00();
     virtual void vf04();
     virtual void vf08();
     virtual void vf0c();
@@ -4068,8 +4069,10 @@ struct BSFaceGenAnimationData_View
 // src: XBOX_RETAIL_PDB 0x0064bda0
 // pdb: BSFaceGenAnimationData::GetCurrentExpression | BSFaceGenAnimationData.obj | retail, upstream name already matches, high
 // pdb locals: fgreatestFVal, mostSignificantExpression, eexp, fval
-inline void BSFaceGenAnimationData_View::vf00()
-{}
+inline int BSFaceGenAnimationData_View::vf00()
+{
+    return 0;
+}
 inline void BSFaceGenAnimationData_View::vf04()
 {}
 inline void BSFaceGenAnimationData_View::vf08()
@@ -4530,18 +4533,6 @@ Increment_Iter* Increment_Iter::Increment()
     return this;
 }
 
-namespace std {
-struct exception
-{
-    virtual ~exception() throw();
-    const char* _Mywhat; // src: XBOX_RETAIL_PDB +0x4 (old: message)
-    bool _Mydofree; // src: XBOX_RETAIL_PDB +0x8 (old: ownsMessage)
-};
-struct bad_alloc : public exception
-{
-    bad_alloc(const char* = 0) throw();
-};
-}
 // @fnv 0x0064e430
 // src: GUESS 0x0064e430 (confidence: high)
 extern "C" void __cdecl Array_AllocateElements16Checked(int count, int unused)
@@ -4549,7 +4540,7 @@ extern "C" void __cdecl Array_AllocateElements16Checked(int count, int unused)
     if ((unsigned int)count <= 0u)
         count = 0;
     else if (0xffffffffu / (unsigned int)count < 16u)
-        throw std::bad_alloc();
+        throw std::bad_alloc(0);
     ::operator new((unsigned int)count * 16u);
 }
 
@@ -6316,17 +6307,6 @@ extern "C" void __cdecl Array_AllocateElements12Checked(int count, int)
 }  // namespace fnv_Array_AllocateElements12Checked
 
 namespace fnv_AllocateArrayOf32ByteElements {
-namespace std {
-class bad_alloc
-{
-  public:
-    virtual ~bad_alloc();
-    bad_alloc(const char* message = 0);
-    const char* message;
-    bool ownsMessage;
-};
-}
-
 // @fnv 0x0065e430
 // src: GUESS 0x0065e430 (confidence: high)
 void* __cdecl AllocateArrayOf32ByteElements(unsigned int count)
@@ -6334,7 +6314,7 @@ void* __cdecl AllocateArrayOf32ByteElements(unsigned int count)
     if (count <= 0u)
         count = 0;
     else if (0xffffffffu / count < 32u)
-        throw std::bad_alloc();
+        throw std::bad_alloc(0);
 
     return ::operator new(count * 32u);
 }
@@ -6820,19 +6800,6 @@ char* __cdecl C65F700Unlink_0065f8c0_2(char* first, char* last, char* dest)
 }
 
 namespace fnv_AllocateArrayOf6ByteItems {
-namespace std {
-class bad_alloc
-{
-  public:
-    bad_alloc(const char* message);
-    virtual ~bad_alloc();
-    virtual const char* what() const;
-
-  private:
-    const char* message_;
-    bool owns_message_;
-};
-}
 // @fnv 0x0065f9e0
 // src: GUESS 0x0065f9e0 (confidence: high)
 extern "C" void __cdecl AllocateArrayOf6ByteItems(int count, int unused)
@@ -6850,16 +6817,6 @@ extern "C" void __cdecl AllocateArrayOf6ByteItems(int count, int unused)
 }  // namespace fnv_AllocateArrayOf6ByteItems
 
 namespace fnv_AllocateChecked {
-namespace std {
-class bad_alloc
-{
-  public:
-    virtual ~bad_alloc();
-    bad_alloc(const char* message = 0);
-    const char* description;
-    int ownsMessage;
-};
-}
 // @fnv 0x0065fa30
 void* __cdecl AllocateChecked(unsigned int count)
 {
@@ -6870,7 +6827,7 @@ void* __cdecl AllocateChecked(unsigned int count)
     else
     {
         if (0xffffffffu / count < 1u)
-            throw std::bad_alloc();
+            throw std::bad_alloc(0);
     }
     return ::operator new(count);
 }

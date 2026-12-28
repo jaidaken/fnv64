@@ -121,7 +121,7 @@ bool HighProcess::IsAsleep() const
 }
 
 // @fnv 0x008d93f0
-double HighProcess::GetDetectionStrength(void)
+float HighProcess::GetDetectionStrength(void)
 {
     return fDetectionTimer;
 }

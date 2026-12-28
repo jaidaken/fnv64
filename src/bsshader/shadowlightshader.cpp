@@ -14824,14 +14824,14 @@ extern ShaderPass* g_spDepthPass2x_2;
 extern RefObject* g_spDepthVertexShader_2;
 extern unsigned int g_uiDepth2xPassFlags_2, g_uiDepthPassFlags_2x_2;
 // Returns the 32-bit value read from the address of the float parameter as an unsigned integer.
-// @fnv 0x00c017c0
-// src: XBOX_RETAIL_PDB 0x00c017c0
-// pdb: ShadowLightShader::PresetDepthPasses_2x | ShadowLightShader_Preset_2x.obj | retail, upstream name already matches, high
-// pdb locals: sppass, spstage
 inline unsigned int FloatBits(float value)
 {
     return *(unsigned int*)&value;
 }
+// @fnv 0x00c017c0
+// src: XBOX_RETAIL_PDB 0x00c017c0
+// pdb: ShadowLightShader::PresetDepthPasses_2x | ShadowLightShader_Preset_2x.obj | retail, upstream name already matches, high
+// pdb locals: sppass, spstage
 // src: COMMUNITY 0x00c017c0
 void ShadowLightShader_PresetDepthPasses_2x()
 {

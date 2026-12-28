@@ -7859,7 +7859,7 @@ void UpdateParticleSystemList_Class::BSMasterParticleSystem_UpdateParticleSystem
 extern int BSPSysMultiTargetEmitterCtlr_ms_RTTI;
 
 struct EmptyNodeVirtual_Node {
-    virtual void vf00();
+    virtual bool vf00();
     virtual void vf04();
     virtual int vf08();
 
@@ -7881,7 +7881,7 @@ struct EmptyNodeVirtual_Node {
 // src: GUESS 0x00c5e010 (confidence: low)
 // pdb: BSMasterParticleSystem::~BSMasterParticleSystem | BSMasterParticleSystem.obj | retail, object-file run extension, low
 // pdb note: debug build links it to BSMasterParticleSystem::IsMasterParticleSystem
-inline void EmptyNodeVirtual_Node::vf00() {}
+inline bool EmptyNodeVirtual_Node::vf00() { return false; }
 inline void EmptyNodeVirtual_Node::vf04() {}
 inline int EmptyNodeVirtual_Node::vf08() { return 0; }
 

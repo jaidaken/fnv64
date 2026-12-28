@@ -9529,7 +9529,7 @@ void __cdecl NiBoundingVolume_TestTriIntersect(float fTime, DispatchObj_b4010* k
 
 struct ReturnArgument_Class
 {
-    virtual int m_virtual00(int value);
+    virtual bool m_virtual00(int value);
     virtual int m_virtual01(int value);
     virtual int m_virtual02(int value);
     virtual int m_virtual03(int value);
@@ -9545,9 +9545,9 @@ struct ReturnArgument_Class
 
 // @fnv 0x00e9e840
 // src: GUESS 0x00e9e840 (confidence: low)
-inline int ReturnArgument_Class::m_virtual00(int value)
+inline bool ReturnArgument_Class::m_virtual00(int value)
 {
-    return value;
+    return value != 0;
 }
 
 inline int ReturnArgument_Class::m_virtual01(int value)

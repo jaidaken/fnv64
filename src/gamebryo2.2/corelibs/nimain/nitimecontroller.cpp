@@ -535,16 +535,16 @@ template <class T> inline void NiTimeController_SaveBinary(NiStream& stream, T& 
     SaveBinary_00a6d730(*stream.m_pkOstr, &value, 1);
 }
 
-// @fnv 0x00a6d730
-// src: XBOX_RETAIL_PDB 0x00a6d730
-// pdb: NiTimeController::SaveBinary | NiTimeController.obj | retail, vtable slot, high
-// pdb params: kStream
-// pdb locals: pkController
 inline bool CanSaveController(NiTimeController* controller)
 {
     typedef bool (__thiscall* Query)(NiTimeController*);
     return reinterpret_cast<Query>((*reinterpret_cast<void***>(controller))[43])(controller);
 }
+// @fnv 0x00a6d730
+// src: XBOX_RETAIL_PDB 0x00a6d730
+// pdb: NiTimeController::SaveBinary | NiTimeController.obj | retail, vtable slot, high
+// pdb params: kStream
+// pdb locals: pkController
 void __fastcall SaveTimeController(NiTimeController* controller, int, NiStream& stream)
 {
     controller->NiObject::SaveBinary(stream);

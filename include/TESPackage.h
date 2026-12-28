@@ -157,7 +157,7 @@ public:
     void SetMustReachLocation(bool enabled);
     void SetMustComplete(bool enabled);
     void SetTargetFromReference(TESObjectREFR* reference);
-    void AddRef();
+    unsigned int AddRef();
     int Release();
     unsigned int GetRefCount();
     void RemoveAvoidedRef(TESObjectREFR* reference);

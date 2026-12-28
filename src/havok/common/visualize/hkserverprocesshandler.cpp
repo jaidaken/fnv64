@@ -172,7 +172,7 @@ void consumeCommand_Class::HandleCommand(unsigned char command)
 
 struct hkServerProcessHandler_Element
 {
-    virtual void findProcessByTag_Dummy();
+    virtual int findProcessByTag_Dummy();
     virtual int findProcessByTag_GetValue();
 };
 
@@ -181,8 +181,10 @@ struct hkServerProcessHandler_Element
 // src: XBOX_RETAIL_PDB 0x00d60d40
 // pdb: hkServerProcessHandler::findProcessByTag | hkServerProcessHandler.obj | retail, upstream name already matches, high
 // pdb params: tag
-inline void hkServerProcessHandler_Element::findProcessByTag_Dummy()
-{}
+inline int hkServerProcessHandler_Element::findProcessByTag_Dummy()
+{
+    return 0;
+}
 
 inline int hkServerProcessHandler_Element::findProcessByTag_GetValue()
 {

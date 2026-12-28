@@ -8,8 +8,10 @@ struct hkpShapeContainer_View
 // @fnv 0x00d1f1e0
 // src: XBOX_RETAIL_PDB 0x00d1f1e0
 // pdb: hkpShapeContainer::getNumChildShapes | hkpShapeContainer.obj | retail, upstream name already matches, high
-    virtual void getNumChildShapes_0()
-    {}
+    virtual int getNumChildShapes_0()
+    {
+        return 0;
+    }
     virtual void getNumChildShapes_1()
     {}
     virtual int getNumChildShapes_2()

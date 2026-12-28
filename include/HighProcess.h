@@ -356,7 +356,7 @@ public:
     virtual float GetControllerPhase() const; // RTTI slot 475
     virtual void UpdateActorLighting(float afVal); // RTTI slot 191
     virtual bool IsAsleep() const; // RTTI slot 30
-    virtual double GetDetectionStrength();
+    virtual float GetDetectionStrength();
     virtual bool IsCurrentlyDetected() const; // RTTI slot 385
     virtual bool IsDetecting() const; // RTTI slot 195
     virtual bool HasAssignedAnimation() const; // RTTI slot 312

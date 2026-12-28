@@ -251,8 +251,6 @@ unsigned int __cdecl InitScriptRunLock(void*);
 unsigned int TESPackage::AddRef()
 {
     unsigned int newRefCount = InitScriptRunLock(&uiRefCount);
-    // The original leaves the updated count in EAX.
-    __asm mov eax, newRefCount
     return newRefCount;
 }
 

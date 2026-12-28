@@ -43255,10 +43255,6 @@ struct PlayerCharacter_VTableBase
 struct ActorV_S : PlayerCharacter_VTableBase
 {
     // Virtual function that returns 0.0.
-// @fnv 0x0094ca50
-// src: XBOX_RETAIL_PDB 0x0094ca50
-// pdb: PlayerCharacter::GetTouchTarget | PlayerCharacter.obj | retail, upstream name already matches, high
-// pdb locals: freach, ptargetRef, ptarget
     virtual double GetTouchTarget_virtual_380()
     {
         return 0.0;
@@ -43501,7 +43497,10 @@ struct GetTouchTarget_Class
     int PlayerCharacter_GetTouchTarget();
 };
 
-// src: COMMUNITY 0x0094ca50
+// @fnv 0x0094ca50
+// src: XBOX_RETAIL_PDB 0x0094ca50
+// pdb: PlayerCharacter::GetTouchTarget | PlayerCharacter.obj | retail, upstream name already matches, high
+// pdb locals: freach, ptargetRef, ptarget
 int GetTouchTarget_Class::PlayerCharacter_GetTouchTarget()
 {
     int iResult = 0;

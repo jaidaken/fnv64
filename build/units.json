@@ -43690,7 +43690,7 @@
     },
     {
      "address": "0x008c6100",
-     "symbol": "?AddRef@TESPackage@@QAEXXZ",
+     "symbol": "?AddRef@TESPackage@@QAEIXZ",
      "size": 34
     },
     {
@@ -67855,7 +67855,7 @@
     },
     {
      "address": "0x008d93f0",
-     "symbol": "?GetDetectionStrength@HighProcess@@UAENXZ",
+     "symbol": "?GetDetectionStrength@HighProcess@@UAEMXZ",
      "size": 20
     },
     {

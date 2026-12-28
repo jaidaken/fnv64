@@ -2617,9 +2617,6 @@ struct Prepare_Class
         return 0;
     }
     // Returns a null pointer for the requested size; a stub allocator that never allocates memory.
-// @fnv 0x006d01d0
-// pdb: BSSimpleArray<NavMeshEdgeLocation,1024>::SetSize | PathBuilder.obj | debug, object-file run extension, low
-// pdb params: aiNewSize, abFreeMemory
     virtual void* Prepare_alloc(unsigned int size)
     {
         return 0;
@@ -2634,6 +2631,7 @@ struct Prepare_Class
     void Prepare(unsigned int count, bool clear);
 };
 
+// @fnv 0x006d01d0
 // src: GUESS 0x006d01d0 (confidence: low)
 void Prepare_Class::Prepare(unsigned int count, bool clear)
 {

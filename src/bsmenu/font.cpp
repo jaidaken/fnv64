@@ -370,9 +370,6 @@ extern MemoryManager g_memoryManager;
 struct Free_Class {
     void FontManager_Destruct();
 // Calls FontManager::~FontManager, deallocates this via g_memoryManager when flags has bit 1 set, and returns this.
-// @fnv 0x00a16850
-// src: XBOX_RETAIL_PDB 0x00a16850
-// pdb: FontManager::Free | Font.obj | retail, upstream name already matches, high
     Free_Class* Destroy(unsigned int flags)
     {
         FontManager_Destruct();
@@ -383,6 +380,9 @@ struct Free_Class {
 };
 }
 
+// @fnv 0x00a16850
+// src: XBOX_RETAIL_PDB 0x00a16850
+// pdb: FontManager::Free | Font.obj | retail, upstream name already matches, high
 void FontManager::Free()
 {
     using namespace fnv_Free;
@@ -399,10 +399,6 @@ extern MemoryManager g_memoryManager;
 // Font has no deleting-destructor helper declaration.
 struct FontDeletion : Font {
 // Calls DestroyFont, then deallocates this via g_memoryManager when flags has bit 1 set, and returns this.
-// @fnv 0x00a16d20
-// src: XBOX_RETAIL_PDB 0x00a16d20
-// pdb: FontManager::~FontManager | Font.obj | retail, call graph, medium
-// pdb locals: n
     FontDeletion* Destroy(unsigned int flags)
     {
         DestroyFont();
@@ -415,6 +411,10 @@ struct FontManager_Class {
     FontDeletion* pFont[8];
     void FontManager_Destruct();
 };
+// @fnv 0x00a16d20
+// src: XBOX_RETAIL_PDB 0x00a16d20
+// pdb: FontManager::~FontManager | Font.obj | retail, call graph, medium
+// pdb locals: n
 // src: GUESS 0x00a16d20 (confidence: low)
 void FontManager_Class::FontManager_Destruct()
 {

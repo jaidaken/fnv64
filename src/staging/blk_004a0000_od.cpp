@@ -2457,8 +2457,10 @@ struct NiTMapBase_DFALL_NiTMapItem_unsigned_int_VertexDist_unsigned_int_VertexDi
 {
     // Empty virtual function stub that does nothing.
 // @fnv 0x004b9b20
-    virtual void NiTMapBase_DFALL_NiTMapItem_unsigned_int_VertexDist_unsigned_int_VertexDist_GetAt_unused()
-    {}
+    virtual bool NiTMapBase_DFALL_NiTMapItem_unsigned_int_VertexDist_unsigned_int_VertexDist_GetAt_unused()
+    {
+        return false;
+    }
     virtual int NiTMapBase_DFALL_NiTMapItem_unsigned_int_VertexDist_unsigned_int_VertexDist_GetAt_GetIndex(int arg);
     virtual bool NiTMapBase_DFALL_NiTMapItem_unsigned_int_VertexDist_unsigned_int_VertexDist_GetAt_Check(int arg, int id);
 
