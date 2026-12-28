@@ -56,28 +56,28 @@ public:
 
         ~PlanStorage()
         {
-            ReleaseStorage_00995910();
+            CombatPlannerData_Destruct();
         }
         PlanStorage* CombatPlannerData_CombatPlannerData();
-        void ReleaseStorage_00995910();
+        void CombatPlannerData_Destruct();
         void SetQuantity(unsigned int quantity);
     };
 
     CombatPlanner();
     virtual ~CombatPlanner();
     virtual bool ExpandNode(CPNode* apNode, CPOutArray* apRetNodes);
-    virtual bool IsGoalNode_00995800(const AStarNode<CombatPlanNode *, CombatPlanLink *>* p);
+    virtual bool IsGoalNode(const AStarNode<CombatPlanNode *, CombatPlanLink *>* p);
 
     Owner* BuildPlan(void*, int);
     Owner* CreatePlan_0(void*, int);
     Owner* CreatePlan_0(void*, bool);
-    void* FUN_0097e460(unsigned int flags);
-    void FUN_0097e3e0();
-    void CleanUp_00995830();
+    void* AStarSearch_CombatPlanNode_CombatPlanLink_ScalarDeletingDestructor(unsigned int flags);
+    void CombatPlanner_Destruct();
+    void CleanUp();
     int CombatPlanner_GetNodeKey(CombatPlanNode** ppkState);
     template <class State>
     int CombatPlanner_GetNodeKey(State** ppkState);
-    int FUN_006b8fe0(int iState, float m_fPathingCostCur, CPOutItem** ppkItem);
+    int CreateOrUpdateNode_006b8fe0(int iState, float m_fPathingCostCur, CPOutItem** ppkItem);
     bool vf02(const AStarNode<CombatPlanNode *, CombatPlanLink *>* p);
 
     int pad[0x815];
@@ -87,7 +87,11 @@ public:
     PlanStorage field_20c8;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 90
 typedef char CombatPlannerSizeCheck[sizeof(CombatPlanner) == 8664 ? 1 : -1];
+#endif
+#line 91
 typedef char CombatPlannerOwnerOffsetCheck[offsetof(CombatPlanner, field_2058) == 0x2058 ? 1 : -1];
 typedef char CombatPlannerWorldStateOffsetCheck[offsetof(CombatPlanner, field_205c) == 0x205c ? 1 : -1];
 typedef char CombatPlannerAllocatorOffsetCheck[offsetof(CombatPlanner, field_20b8) == 0x20b8 ? 1 : -1];

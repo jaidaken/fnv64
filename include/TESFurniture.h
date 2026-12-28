@@ -33,12 +33,16 @@ public:
     void InitializeMarkerFlags();
     NiPoint3 GetMarkerOffset(unsigned int aiIndex, float afScale);
     float GetMarkerRotation(unsigned int auMarker);
-    NiPoint3 FUN_00509920(unsigned int aiIndex, float afScale);
+    NiPoint3 GetMarkerTargetOffset(unsigned int aiIndex, float afScale);
     float GetFurnitureHeading(unsigned int auMarker);
     int _FNV_GetFormType();
 
     int m_iMarkerCount;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 43
 typedef char TESFurniture_size_check[(sizeof(TESFurniture) == 0x94) ? 1 : -1];
+#endif
+#line 44
 typedef char TESFurniture_marker_count_offset_check[(offsetof(TESFurniture, m_iMarkerCount) == 0x90) ? 1 : -1];

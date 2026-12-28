@@ -37,12 +37,12 @@ class NiGeometry : public NiAVObject
     NiGeometry* CopyMemberData();
     void UpdatePropertyControllers(NiGeometryProperties& properties);
 
-    bool FUN_00a59f00(NiStream& stream);
-    bool FUN_00a5a260(NiGeometry* object);
-    void FUN_00a5ad00(void* strings);
+    bool NiAVObject_RegisterStreamables(NiStream& stream);
+    bool NiAVObject_IsEqual(NiGeometry* object);
+    void NiAVObject_GetViewerStrings(void* strings);
     NiGeometryData* NiGeometry_GetModelData();
-    NiObjectNET* FUN_0050d100();
-    GeomInfo* FUN_00a59d30(int index);
+    NiObjectNET* GetLightData();
+    GeomInfo* NiAVObject_GetProperty(int index);
 
     virtual const NiRTTI* GetRTTI() const;
     using NiAVObject::GetRTTI;
@@ -122,7 +122,11 @@ class NiGeometry : public NiAVObject
     NiShader* m_spShader;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 125
 typedef char NiGeometry_size_check[(sizeof(NiGeometry) == 196) ? 1 : -1];
+#endif
+#line 126
 typedef char NiGeometry_property_state_offset_check[(offsetof(NiGeometry, m_PropertyState) == 0x9C) ? 1 : -1];
 typedef char NiGeometry_model_data_offset_check[(offsetof(NiGeometry, m_spModelData) == 0xB8) ? 1 : -1];
 typedef char NiGeometry_skin_instance_offset_check[(offsetof(NiGeometry, m_spSkinInstance) == 0xBC) ? 1 : -1];

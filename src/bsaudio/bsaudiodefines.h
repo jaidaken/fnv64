@@ -44,6 +44,7 @@ class BSAudioDefinition
     unsigned int m_uiSoundParameter6;  // +0x238, 4 bytes
 
 // @fnv 0x00ae8770
+// src: GUESS 0x00ae8770 (confidence: high)
 // pdb: BSSoundMessage::SetSPData | BSAudioManager.obj | retail, object-file run extension, low
 // pdb params: aspIn
     BSAudioDefinition()
@@ -64,6 +65,7 @@ class BSAudioDefinition
     }
 
 // @fnv 0x00ae8830
+// src: GUESS 0x00ae8830 (confidence: high)
 // pdb: BSSoundMessage::Set | BSAudioManager.obj | retail, object-file run extension, low
 // pdb params: m, i, d, p, sp, vec
     ~BSAudioDefinition()
@@ -81,6 +83,7 @@ class BSAudioDefinition
     }
 
 // @fnv 0x00ae88c0
+// src: GUESS 0x00ae88c0 (confidence: high)
     BSAudioDefinition& operator=(const BSAudioDefinition& aCopy)
     {
         Name[0] = 0;
@@ -110,7 +113,11 @@ class BSAudioDefinition
     }
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 113
 FNV_STATIC_ASSERT(sizeof(BSAudioDefinition) == 572);
+#endif
+#line 114
 FNV_STATIC_ASSERT(offsetof(BSAudioDefinition, pName) == 0);
 FNV_STATIC_ASSERT(offsetof(BSAudioDefinition, Name) == 4);
 FNV_STATIC_ASSERT(offsetof(BSAudioDefinition, pFileName) == 264);
@@ -140,6 +147,7 @@ class BSSoundInfo
     BSAudioDefinition m_kAudioDefinition;  // +0x18, 572 bytes
 
 // @fnv 0x00ae8a40
+// src: XBOX_RETAIL_PDB 0x00ae8a40
 // pdb: BSSoundInfo::BSSoundInfo | BSAudioManager.obj | retail, upstream name already matches, high
     BSSoundInfo(BSSoundInfo* si)
     {
@@ -153,6 +161,7 @@ class BSSoundInfo
     }
 
 // @fnv 0x00ae8af0
+// src: XBOX_DEBUG_PDB 0x00ae8af0
 // pdb: BSSoundInfo::~BSSoundInfo | BSAudioManager.obj | debug, upstream name already matches, high
     ~BSSoundInfo()
     {
@@ -165,7 +174,11 @@ class BSSoundInfo
     }
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 168
 FNV_STATIC_ASSERT(sizeof(BSSoundInfo) == 596);
+#endif
+#line 169
 FNV_STATIC_ASSERT(offsetof(BSSoundInfo, m_uiSoundID) == 0);
 FNV_STATIC_ASSERT(offsetof(BSSoundInfo, m_fSoundVolume) == 4);
 FNV_STATIC_ASSERT(offsetof(BSSoundInfo, m_fFadeDuration) == 8);
@@ -200,6 +213,7 @@ T NiTPointerListBase<Allocator, T>::RemoveHead()
 }
 
 // @fnv 0x00ae86d0
+// src: XBOX_RETAIL_PDB 0x00ae86d0
 // pdb: BSSoundMessage::~BSSoundMessage | BSAudioManager.obj | retail, call graph, high
 SoundMessageRecord::~SoundMessageRecord()
 {

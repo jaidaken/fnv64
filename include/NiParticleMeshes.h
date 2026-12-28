@@ -25,7 +25,7 @@ class NiParticleMeshes : public NiParticles
     void Init();
     void* Delete(unsigned int flags);
     void UpdatePropertyState(NiPropertyState* parentState);
-    void FUN_00a59f90(NiUpdateData* UpdateData, int uFlags);
+    void NiAVObject_UpdateDownwardPass(NiUpdateData* UpdateData, int uFlags);
     void UpdateDownwardPassIfSelective(NiUpdateData& data);
     void RenderTarget(NiRenderer* renderer);
     void NiParticleMeshes_CopyMembers(NiParticleMeshes* object, void* arg);
@@ -41,6 +41,10 @@ class NiParticleMeshes : public NiParticles
     static const void* vftable;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 44
 typedef char NiParticleMeshes_size_check[(sizeof(NiParticleMeshes) == 204) ? 1 : -1];
+#endif
+#line 45
 typedef char NiParticleMeshes_last_time_offset_check[(offsetof(NiParticleMeshes, m_fLastTime) == 0xC4) ? 1 : -1];
 typedef char NiParticleMeshes_update_offset_check[(offsetof(NiParticleMeshes, m_bUpdate) == 0xC8) ? 1 : -1];

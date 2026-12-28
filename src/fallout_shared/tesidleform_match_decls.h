@@ -37,15 +37,15 @@ class TESFileFormInt_tesidleform
 public:
     int GetTESForm();
 };
-class FUN_005a71d0
+class TwoValues
 {
   public:
     unsigned int parent;
     unsigned int previous;
     void TwoValues_Endian();
 };
-extern "C" void* __cdecl memset(void*, int, unsigned int);
-extern "C" void* __cdecl _alloca(unsigned int);
+extern "C" void* __cdecl memset(void*, int, size_t);
+extern "C" void* __cdecl _alloca(size_t);
 #include "../../include/TESDataHandler.h"
 class IdleAnimationManager
 {
@@ -56,5 +56,5 @@ class IdleAnimationManager
     NiFormArray* TESIdleManager_AddRootIdleArray(TESIdleForm*);
 };
 extern TESDataHandler* g_dataHandler;
-extern IdleAnimationManager* DAT_011cb6a0;
+extern IdleAnimationManager* g_pSvc_011cb6a0;
 #endif

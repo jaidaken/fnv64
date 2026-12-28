@@ -67,15 +67,15 @@ class NiTriShape : public NiTriBasedGeom
     SkyShaderProperty* GetProperty(unsigned int type);
     void NiAVObject_AttachProperty(void* pkProperty);
     void NiAVObject_AttachProperty(NiObject* pkProperty);
-    void SetRotate_0043fa80(int rotation);
-    void SetRotate_0043fa80(const void* rotation);
-    using NiTriBasedGeom::SetRotate_0043fa80;
+    void NiPointer_NiGeometryData_Destruct(int rotation);
+    void NiPointer_NiGeometryData_Destruct(const void* rotation);
+    using NiTriBasedGeom::NiPointer_NiGeometryData_Destruct;
     void NiAVObject_SetTranslate(int position);
     using NiTriBasedGeom::NiAVObject_SetTranslate;
     void NiAVObject_SetScale(float scale);
     void NiAVObject_SetSelectiveUpdate(bool value);
     void NiGeometry_SetSkinInstance(ObjD* data);
-    void NiAVObject_SetTranslate_004bc1f0(float x, float y, float z);
+    void SetTranslate_004bc1f0(float x, float y, float z);
     void NiAVObject_SetWorldTranslate(int value);
     using NiTriBasedGeom::NiAVObject_SetWorldTranslate;
     void* NiGeometry_GetModelData(ObjC* data, int a, int b, int d, int e, int f, int g);
@@ -88,4 +88,8 @@ class NiTriShape : public NiTriBasedGeom
     void __local_vftable_ctor_closure();
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 91
 typedef char NiTriShape_size_check[(sizeof(NiTriShape) == 196) ? 1 : -1];
+#endif
+#line 92

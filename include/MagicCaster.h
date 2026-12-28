@@ -75,7 +75,7 @@ class MagicCaster
     void ExplodeRigidBody(hkpRigidBody* body, blob12 position, EffectItem* effect, float value);
     bool CanCastOnTarget(MagicTarget* target, MagicItem* item);
     Actor* GetCasterActor();
-    Actor* FUN_00815410();
+    Actor* MagicCaster_GetCasterAsActor();
     int GetState();
     void SetMagicLight(MagicEffectCollection* light);
     MagicEffectCollection* GetMagicLight();
@@ -96,6 +96,10 @@ class MagicCaster
     void SetCurrentSpellState(int state);
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 99
 typedef char MagicCaster_size_check[(sizeof(MagicCaster) == 12) ? 1 : -1];
+#endif
+#line 100
 typedef char MagicCaster_light_offset_check[(offsetof(MagicCaster, apTargetLight) == 4) ? 1 : -1];
 typedef char MagicCaster_state_offset_check[(offsetof(MagicCaster, eState) == 8) ? 1 : -1];

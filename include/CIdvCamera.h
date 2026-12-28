@@ -11,9 +11,9 @@ public:
 
     CIdvCamera();
     virtual ~CIdvCamera();
-    virtual CIdvCamera& AssignFields_00b3f0c0(const CIdvCamera& other);
+    virtual CIdvCamera& AssignCameraPosition(const CIdvCamera& other);
 
-    CIdvCamera& UpdateState_00b402d0(const CIdvCamera& src);
+    CIdvCamera& AssignBillboardLeaf(const CIdvCamera& src);
     CIdvCamera& CloneCamera();
     NiPoint3 CBillboardLeaf_GetColor();
     float* CBillboardLeaf_GetColor(float* pOut);
@@ -37,11 +37,15 @@ public:
     int unk48;
 
     CIdvCameraClone();
-    CIdvCamera& UpdateState_00b402d0(const CIdvCamera& src);
+    CIdvCamera& AssignBillboardLeaf(const CIdvCamera& src);
     CIdvCamera& CloneCamera();
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 44
 typedef char CIdvCameraClone_size_check[(sizeof(CIdvCameraClone) == 76) ? 1 : -1];
+#endif
+#line 45
 typedef char CIdvCameraClone_unk10_offset_check[(offsetof(CIdvCameraClone, unk10) == 0x10) ? 1 : -1];
 typedef char CIdvCameraClone_unk14_offset_check[(offsetof(CIdvCameraClone, unk14) == 0x14) ? 1 : -1];
 typedef char CIdvCameraClone_unk18_offset_check[(offsetof(CIdvCameraClone, unk18) == 0x18) ? 1 : -1];

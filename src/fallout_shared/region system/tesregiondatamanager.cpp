@@ -52,34 +52,66 @@ FNV_STATIC_ASSERT(offsetof(RegionDataEntry, m_eRegionDataId) == 0);
 FNV_STATIC_ASSERT(offsetof(RegionDataEntry, bOverride) == 4);
 FNV_STATIC_ASSERT(offsetof(RegionDataEntry, m_ucRegionPriority) == 5);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 55
 FNV_STATIC_ASSERT(sizeof(TESRegionData) == 8);
+#endif
+#line 56
 FNV_STATIC_ASSERT(offsetof(TESRegionData, bOverride) == 4);
 FNV_STATIC_ASSERT(offsetof(TESRegionData, m_bHasRegionData) == 5);
 FNV_STATIC_ASSERT(offsetof(TESRegionData, m_ucRegionPriority) == 6);
 
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 61
 FNV_STATIC_ASSERT(sizeof(TESRegionDataWeather) == 16);
+#endif
+#line 62
 FNV_STATIC_ASSERT(offsetof(TESRegionDataWeather, weatherList) == 8);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 64
 FNV_STATIC_ASSERT(sizeof(TESRegionDataMap) == 16);
+#endif
+#line 65
 FNV_STATIC_ASSERT(offsetof(TESRegionDataMap, m_kMapName) == 8);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 67
 FNV_STATIC_ASSERT(sizeof(TESRegionDataLandscape) == 12);
+#endif
+#line 68
 FNV_STATIC_ASSERT(offsetof(TESRegionDataLandscape, m_pLandscapeTexture) == 8);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 70
 FNV_STATIC_ASSERT(sizeof(TESRegionDataGrass) == 12);
+#endif
+#line 71
 FNV_STATIC_ASSERT(offsetof(TESRegionDataGrass, m_pObjectList) == 8);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 73
 FNV_STATIC_ASSERT(sizeof(RegionMusicData) == 24);
+#endif
+#line 74
 FNV_STATIC_ASSERT(offsetof(RegionMusicData, pType) == 0);
 FNV_STATIC_ASSERT(offsetof(RegionMusicData, soundList) == 4);
 FNV_STATIC_ASSERT(offsetof(RegionMusicData, uiIncidentalMediaSet) == 12);
 FNV_STATIC_ASSERT(offsetof(RegionMusicData, battleMediaSetList) == 16);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 79
 FNV_STATIC_ASSERT(sizeof(TESRegionDataSound) == 32);
+#endif
+#line 80
 FNV_STATIC_ASSERT(offsetof(TESRegionDataSound, sounds) == 8);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 82
 FNV_STATIC_ASSERT(sizeof(TESRegionDataImposter) == 16);
+#endif
+#line 83
 FNV_STATIC_ASSERT(offsetof(TESRegionDataImposter, imposters) == 8);
 
 class RegionDataList : public BSSimpleList<TESRegionData*>
@@ -89,7 +121,11 @@ class RegionDataList : public BSSimpleList<TESRegionData*>
 };
 
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 92
 FNV_STATIC_ASSERT(sizeof(TESRegionDataManager) == 8);
+#endif
+#line 93
 FNV_STATIC_ASSERT(offsetof(TESRegionDataManager, m_pLastLoadedRegion) == 4);
 
 TESRegionData* g_pLastLoadedRegionData;
@@ -111,6 +147,7 @@ template <class T> void BSSimpleList<T>::AddHead(T& item)
 
 // Allocates and returns a new TESRegionData subclass instance matching the given REGION_DATA_ID, or null for unknown IDs.
 // @fnv 0x004f3690
+// src: XBOX_RETAIL_PDB 0x004f3690
 // pdb: TESRegionDataManager::ConstructRegionData | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: aType
 // pdb locals: pdata
@@ -143,6 +180,7 @@ TESRegionData* TESRegionDataManager::GetRegionDataForID(REGION_DATA_ID aType)
 
 // Returns apData cast to TESRegionDataWeather if it is non-null and of the weather region data type, otherwise returns 0.
 // @fnv 0x004f38e0
+// src: XBOX_RETAIL_PDB 0x004f38e0
 // pdb: TESRegionDataManager::IsRegionDataWeather | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataWeather* TESRegionDataManager::GetRegionDataWeather(TESRegionData* apData)
@@ -154,6 +192,7 @@ TESRegionDataWeather* TESRegionDataManager::GetRegionDataWeather(TESRegionData* 
 
 // Returns apData cast to TESRegionDataMap if it is non-null and its type is REGION_DATA_ID_REGION_DATA_MAP_ID, otherwise returns 0.
 // @fnv 0x004f3910
+// src: XBOX_RETAIL_PDB 0x004f3910
 // pdb: TESRegionDataManager::IsRegionDataMap | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataMap* TESRegionDataManager::GetRegionDataMap(TESRegionData* apData)
@@ -165,6 +204,7 @@ TESRegionDataMap* TESRegionDataManager::GetRegionDataMap(TESRegionData* apData)
 
 // Returns apData cast to TESRegionDataLandscape if its type is REGION_DATA_ID_REGION_DATA_LANDSCAPE_ID, otherwise null.
 // @fnv 0x004f3940
+// src: XBOX_RETAIL_PDB 0x004f3940
 // pdb: TESRegionDataManager::IsRegionDataLandscape | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataLandscape* TESRegionDataManager::GetRegionDataLandscape(TESRegionData* apData)
@@ -176,6 +216,7 @@ TESRegionDataLandscape* TESRegionDataManager::GetRegionDataLandscape(TESRegionDa
 
 // Returns apData cast to TESRegionDataSound if it is non-null and its type is REGION_DATA_ID_REGION_DATA_SOUND_ID, otherwise returns 0.
 // @fnv 0x004f39a0
+// src: XBOX_RETAIL_PDB 0x004f39a0
 // pdb: TESRegionDataManager::IsRegionDataSound | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataSound* TESRegionDataManager::GetRegionDataSound(TESRegionData* apData)
@@ -187,6 +228,7 @@ TESRegionDataSound* TESRegionDataManager::GetRegionDataSound(TESRegionData* apDa
 
 // Returns apData cast to TESRegionDataImposter if it is non-null and of type REGION_DATA_ID_REGION_DATA_IMPOSTER_ID, otherwise returns 0.
 // @fnv 0x004f39d0
+// src: XBOX_RETAIL_PDB 0x004f39d0
 // pdb: TESRegionDataManager::IsRegionDataImposter | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataImposter* TESRegionDataManager::GetRegionDataImposter(TESRegionData* apData)
@@ -197,6 +239,7 @@ TESRegionDataImposter* TESRegionDataManager::GetRegionDataImposter(TESRegionData
 }
 
 // @fnv 0x004f3a00
+// src: XBOX_RETAIL_PDB 0x004f3a00
 // pdb: TESRegionDataManager::LoadRegionData | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apFile, apRegion
 // pdb locals: data, pRegDataWea, pRegDataMap, pRegDataGrass, pRegDataSound, pRegDataLandscape, pRegDataImposter
@@ -257,6 +300,7 @@ struct RegionDataManager_StandIn
     RegionDataBlock* GetRegionObjectsData(TESRegionData* apData);
 };
 // @fnv 0x004f38b0
+// src: XBOX_RETAIL_PDB 0x004f38b0
 // pdb: TESRegionDataManager::IsRegionDataObjects | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 RegionDataBlock* RegionDataManager_StandIn::GetRegionObjectsData(TESRegionData* apData)
@@ -272,6 +316,7 @@ struct MyMgr
 };
 // Returns apData cast to TESRegionDataGrass if it is non-null and its type is REGION_DATA_ID_REGION_DATA_GRASS_ID, otherwise returns 0.
 // @fnv 0x004f3970
+// src: XBOX_RETAIL_PDB 0x004f3970
 // pdb: TESRegionDataManager::IsRegionDataGrass | TESRegionDataManager.obj | retail, vtable slot, high
 // pdb params: apData
 TESRegionDataGrass* MyMgr::GetGrassData(TESRegionData* apData)

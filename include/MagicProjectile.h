@@ -30,11 +30,11 @@ public:
         unsigned int state;
         unsigned int flags;
         AudioPlaybackHandle& operator=(const AudioPlaybackHandle&);
-        bool FUN_00ad8ce0();
-        void FUN_00ad8d10();
-        bool FUN_00ad8b60(float x, float y, float z);
-        void FUN_00ad8f20(SceneNode*);
-        bool FUN_00ad8830(bool);
+        bool IsValid();
+        void Release();
+        bool SetPosition(float x, float y, float z);
+        void SetObjectToFollow(SceneNode*);
+        bool Play(bool);
     };
 
     int unk88;
@@ -68,8 +68,8 @@ public:
     virtual void vf199();
 
     unsigned short GetSaveRecordSize(unsigned int);
-    void SaveGame_0081e8c0(unsigned int);
-    void LoadGame_0081e980(unsigned int, unsigned int);
+    void MagicProjectile_SaveGame(unsigned int);
+    void MagicProjectile_LoadGame(unsigned int, unsigned int);
     void ResolveMagicReferences(unsigned int, unsigned int);
     void ResolveMagicReferences(int arg1, int arg2);
     void InitEffect();
@@ -84,7 +84,11 @@ public:
     EffectSetting* GetAVEffect();
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 87
 typedef char MagicProjectile_size_check[(sizeof(MagicProjectile) == 0x150) ? 1 : -1];
+#endif
+#line 88
 typedef char MagicProjectile_unk88_offset_check[(offsetof(MagicProjectile, unk88) == 0x88) ? 1 : -1];
 typedef char MagicProjectile_unk8C_offset_check[(offsetof(MagicProjectile, unk8C) == 0x8C) ? 1 : -1];
 typedef char MagicProjectile_unk90_offset_check[(offsetof(MagicProjectile, unk90) == 0x90) ? 1 : -1];

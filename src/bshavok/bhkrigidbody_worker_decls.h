@@ -12,11 +12,11 @@
 #include "NiPoint3.h"
 class NiQuaternion;
 
-extern __declspec(align(16)) float DAT_01267e30;
-extern __declspec(align(16)) float DAT_012683b0;
-extern NiRTTI DAT_012681c0;
-extern float DAT_01022958;
-extern float DAT_010c60d8;
+extern __declspec(align(16)) float g_vZero_01267e30;
+extern __declspec(align(16)) float g_kIdentityQuaternion;
+extern NiRTTI g_kPSRTTI_RigidBody_012681c0;
+extern float kFloat_10000_01022958;
+extern float kFloat_31p4159;
 
 
 class WorldPhysicsSettings
@@ -83,7 +83,11 @@ class bhkRigidBodyPrefix
     }
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 86
 FNV_STATIC_ASSERT(sizeof(bhkRigidBodyPrefix) == 0x20);
+#endif
+#line 87
 FNV_STATIC_ASSERT(offsetof(bhkRigidBodyPrefix, m_pHavokObject) == 8);
 struct __declspec(align(16)) bhkrigidbody_vector
 {

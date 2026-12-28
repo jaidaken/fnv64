@@ -9,7 +9,11 @@
 #define FNV_JOIN_IMPL(a, b) a##b
 #define FNV_JOIN(a, b) FNV_JOIN_IMPL(a, b)
 #define FNV_STATIC_ASSERT(condition) typedef char FNV_JOIN(fnv_static_assert_, __LINE__)[(condition) ? 1 : -1]
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 12
 FNV_STATIC_ASSERT(sizeof(void*) == 4);
+#endif
+#line 13
 FNV_STATIC_ASSERT(sizeof(long) == 4);
 class EffectSetting;
 class TESFaction;
@@ -33,25 +37,41 @@ class TESSound;
 #include "../../include/TESObjectWEAP.h"
 #include "../../include/TESTexture.h"
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 36
 FNV_STATIC_ASSERT(sizeof(BSSimpleList<void*>) == 8);
 FNV_STATIC_ASSERT(sizeof(BSStringT<char>) == 8);
+#endif
+#line 38
 #include "../../include/ENUM_FORM_ID.h"
 
 extern "C" void* __cdecl _alloca(size_t auiBytes);
 #include "../../include/CHUNK_ID.h"
 
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 44
 FNV_STATIC_ASSERT(sizeof(BaseFormComponent) == 0x4);
+#endif
+#line 45
 
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 47
 FNV_STATIC_ASSERT(sizeof(TESForm) == 0x18);
+#endif
+#line 48
 FNV_STATIC_ASSERT(offsetof(TESForm, cFormType) == 0x4);
 FNV_STATIC_ASSERT(offsetof(TESForm, iFormFlags) == 0x8);
 FNV_STATIC_ASSERT(offsetof(TESForm, iFormID) == 0xC);
 FNV_STATIC_ASSERT(offsetof(TESForm, m_kSourceFiles) == 0x10);
 
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 54
 FNV_STATIC_ASSERT(sizeof(TESFullName) == 0xC);
+#endif
+#line 55
 FNV_STATIC_ASSERT(offsetof(TESFullName, m_kName) == 0x4);
 
 #include "../../include/ActorValue.h"
@@ -64,7 +84,7 @@ namespace ActorValue {
 void RegisterActorValue(Index, char*, Section, unsigned int, ActorValueDeriveCallback, ActorValueMappingCallback,
                         ActorValueModifiedCallback, int, ...);
 }
-extern bool DAT_011d6154;
+extern bool g_bActorValuesRegistered;
 
 void AV_Aggression_HandleChange(ActorValueOwner*, ActorValue::Index, float, float, ActorValueOwner*);
 void SetProcessFlagIfActive(ActorValueOwner*, ActorValue::Index, float, float, ActorValueOwner*);
@@ -98,7 +118,7 @@ float ActorValueOwner_GetTotalArmorDT(ActorValueOwner*, ActorValue::Index);
 FNV_STATIC_ASSERT(offsetof(ActorValueInfo, m_pName) == 0x38);
 FNV_STATIC_ASSERT(offsetof(ActorValueInfo, m_pDerivedValueFunction) == 0x4c);
 
-float BSMAX_00404010(float, float);
+float PrjMax_00404010(float, float);
 float BSMIN(float, float);
 namespace ActorValue {
 bool GetFlag(Index, unsigned int);
@@ -129,14 +149,14 @@ unsigned char ToArrayIndex(int, Index);
 }
 bool ActorValue_IsAttribute(ActorValue::Index);
 int MinInt(int, int);
-extern "C" int __cdecl sprintf_s(char*, unsigned int, const char*, ...);
-class GlobalObject_0066ef90
+extern "C" int __cdecl sprintf_s(char*, size_t, const char*, ...);
+class ConstructActorValueArray_GlobalObject
 {
   public:
     ActorValueInfo* values[77];
-    GlobalObject_0066ef90();
+    ConstructActorValueArray_GlobalObject();
 };
-extern GlobalObject_0066ef90 g_011d61c8;
+extern ConstructActorValueArray_GlobalObject g_apActorValueInfoTable;
 void* __cdecl operator new(size_t) throw();
 void __cdecl operator delete(void*);
 bool ActorValue_IsResistance(ActorValue::Index);

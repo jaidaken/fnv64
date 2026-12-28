@@ -36,7 +36,11 @@
 #define FNV_JOIN(a, b) FNV_JOIN_IMPL(a, b)
 #define FNV_STATIC_ASSERT(condition) typedef char FNV_JOIN(fnv_static_assert_, __LINE__)[(condition) ? 1 : -1]
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 39
 FNV_STATIC_ASSERT(sizeof(void*) == 4);
+#endif
+#line 40
 FNV_STATIC_ASSERT(sizeof(long) == 4);
 
 #include "../../include/ENUM_FORM_ID.h"
@@ -59,8 +63,12 @@ class RegionDataEntry
 };
 
 #ifndef __GNUC__
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 62
 FNV_STATIC_ASSERT(sizeof(BGSPerkEntry) == 0x8);
 FNV_STATIC_ASSERT(sizeof(BGSEntryPointPerkEntry) == 0x14);
+#endif
+#line 64
 FNV_STATIC_ASSERT(offsetof(BGSEntryPointPerkEntry, Data) == 0x8);
 FNV_STATIC_ASSERT(offsetof(BGSEntryPointPerkEntry, m_pFunctionData) == 0xC);
 FNV_STATIC_ASSERT(offsetof(BGSEntryPointPerkEntry, m_pConditions) == 0x10);
@@ -89,23 +97,35 @@ void __cdecl operator delete[](void*);
 BGSEntryPointFunctionData* BGSEntryPointFunctionData_CreateFunctionDataOfType(unsigned char);
 int Warning(const char*, ...);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 92
 FNV_STATIC_ASSERT(sizeof(TESObjectREFR) == 0x68);
+#endif
+#line 93
 
 template <int N> struct EndianSizeTag
 {
 };
 void BSEndian(unsigned int*, EndianSizeTag<4>);
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 99
 FNV_STATIC_ASSERT(sizeof(TESForm) == 0x18);
 FNV_STATIC_ASSERT(sizeof(TESFullName) == 0x0c);
 FNV_STATIC_ASSERT(sizeof(TESDescription) == 0x08);
 FNV_STATIC_ASSERT(sizeof(TESIcon) == 0x0c);
 FNV_STATIC_ASSERT(sizeof(BGSPerk) == 0x50);
+#endif
+#line 104
 FNV_STATIC_ASSERT(offsetof(BGSPerk, Data) == 0x38);
 FNV_STATIC_ASSERT(offsetof(BGSPerk, m_kConditions) == 0x40);
 FNV_STATIC_ASSERT(offsetof(BGSPerk, m_kEntryList) == 0x48);
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 107
 FNV_STATIC_ASSERT(sizeof(BGSQuestPerkEntry) == 0x10);
 FNV_STATIC_ASSERT(sizeof(BGSAbilityPerkEntry) == 0x0c);
+#endif
+#line 109
 
 int ComparePerkEntries(BGSPerkEntry*, BGSPerkEntry*);
 
@@ -121,6 +141,7 @@ unsigned char BGSEntryPointPerkEntry::GetFunction()
 
 // Calls the actor's virtual method at vtable index 0x129, passing this entry point and the apply flag.
 // @fnv 0x005eaa50
+// src: XBOX_DEBUG_PDB 0x005eaa50
 // pdb: BGSEntryPointPerkEntry::ApplyPerkEntry | BGSPerk.obj | debug, vtable slot, medium
 // pdb params: apActor, bAlt
 void BGSEntryPointPerkEntry::ApplyEntryPointEffect(Actor* actor, bool apply)
@@ -130,6 +151,7 @@ void BGSEntryPointPerkEntry::ApplyEntryPointEffect(Actor* actor, bool apply)
 }
 
 // @fnv 0x005ea330
+// src: XBOX_RETAIL_PDB 0x005ea330
 // pdb: BGSEntryPointPerkEntry::InitItem | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apOwner
 // pdb locals: i
@@ -145,6 +167,7 @@ void BGSEntryPointPerkEntry::InitItem(TESForm* apOwner)
 }
 
 // @fnv 0x005ead20
+// src: XBOX_RETAIL_PDB 0x005ead20
 // pdb: BGSPerk::InitItem | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: plist, pentry
 void BGSPerk::InitItem()
@@ -197,6 +220,7 @@ void BGSPerk::ApplyPerkEntries(Actor* actor, unsigned char rank, bool alternate)
 }
 
 // @fnv 0x005eada0
+// src: XBOX_RETAIL_PDB 0x005eada0
 // pdb: BGSPerk::Load | BGSPerk.obj | retail, vtable slot, high
 // pdb params: apFile
 // pdb locals: chunkid, formid, pMessage, saveData, pperkEntry, isize, temp
@@ -310,6 +334,7 @@ bool BGSPerk::LoadForm(TESFile* apFile)
 }
 
 // @fnv 0x005ea790
+// src: XBOX_RETAIL_PDB 0x005ea790
 // pdb: BGSEntryPointPerkEntry::Load | BGSPerk.obj | retail, string-set bridge, high
 // pdb params: apFile
 // pdb locals: ccurrentConditionsIndex, chunkid, isize, cfunctionDataType
@@ -372,6 +397,7 @@ bool BGSEntryPointPerkEntry::Load(TESFile* apFile)
 }
 
 // @fnv 0x005ea060
+// src: XBOX_RETAIL_PDB 0x005ea060
 // pdb: BGSEntryPointPerkEntry::CheckConditionFilters | BGSPerk.obj | retail, string-set bridge, high
 // pdb params: aiNumFilterForms, apFilterForms
 // pdb locals: i, pref, tempRef, pform, bignore
@@ -413,6 +439,7 @@ bool BGSEntryPointPerkEntry::CheckConditionFilters(unsigned int aiNumFilterForms
 }
 
 // @fnv 0x005eaab0
+// src: XBOX_RETAIL_PDB 0x005eaab0
 // pdb: BGSPerk::BGSPerk | BGSPerk.obj | retail, upstream name already matches, high
 BGSPerk::BGSPerk()
 {
@@ -422,6 +449,7 @@ BGSPerk::BGSPerk()
 
 // Resolves Data.pQuest by form ID and warns if the quest cannot be found, naming the owner object by name or form ID.
 // @fnv 0x005e9880
+// src: XBOX_RETAIL_PDB 0x005e9880
 // pdb: BGSQuestPerkEntry::InitItem | BGSPerk.obj | retail, string-set bridge, high
 // pdb params: apOwner
 // pdb locals: itempint
@@ -444,6 +472,7 @@ void BGSQuestPerkEntry::InitItem(TESForm* apOwner)
 
 // Resolves the stored ability form ID against the owner's file and warns if the resulting form is not a SpellItem.
 // @fnv 0x005e9c00
+// src: XBOX_RETAIL_PDB 0x005e9c00
 // pdb: BGSAbilityPerkEntry::InitItem | BGSPerk.obj | retail, string-set bridge, high
 // pdb params: apOwner
 // pdb locals: itempint
@@ -466,6 +495,7 @@ void BGSAbilityPerkEntry::InitItem(TESForm* apOwner)
 
 // Reads the DATA chunk (4-byte spell id, endian-swapped if needed) into the perk entry and stops at the PKRF chunk.
 // @fnv 0x005e9e20
+// src: XBOX_RETAIL_PDB 0x005e9e20
 // pdb: BGSAbilityPerkEntry::Load | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apFile
 // pdb locals: chunkid, isize, iabilityID
@@ -498,6 +528,7 @@ bool BGSAbilityPerkEntry::Load(TESFile* apFile)
 
 // Reads chunks from the file, loading the 8-byte DATA chunk into Data and converting endianness if required, until the FKRP chunk or end of chunks.
 // @fnv 0x005e9b00
+// src: XBOX_RETAIL_PDB 0x005e9b00
 // pdb: BGSQuestPerkEntry::Load | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apFile
 // pdb locals: chunkid, isize
@@ -663,6 +694,7 @@ bool TESForm_QEndianSwapOnSave();
 void AppendChunk(unsigned int, void*, unsigned int);
 
 // @fnv 0x005e9a70
+// src: XBOX_RETAIL_PDB 0x005e9a70
 // pdb: BGSQuestPerkEntry::Save | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: ptempQuest
 void BGSQuestPerkEntry::Save()
@@ -683,6 +715,7 @@ void BGSQuestPerkEntry::Save()
 
 // Deletes the condition list and function data, zeroes the entry point data bytes, and nulls both pointers.
 // @fnv 0x005ea230
+// src: XBOX_RETAIL_PDB 0x005ea230
 // pdb: BGSEntryPointPerkEntry::ClearData | BGSPerk.obj | retail, upstream name already matches, high
 void BGSEntryPointPerkEntry::ClearData()
 {
@@ -696,7 +729,7 @@ void BGSEntryPointPerkEntry::ClearData()
 }
 
 // @fnv 0x005eb550
-// src: COMMUNITY 0x005eb550
+// src: XBOX_DEBUG_PDB 0x005eb550
 // pdb: BGSPerk::PerkEntryPrioritySortFunction | BGSPerk.obj | debug, upstream name already matches, high
 // pdb params: apPerkEntry1, apPerkEntry2
 int BGSPerk_PerkEntryPrioritySortFunction(BGSPerkEntry* apPerkEntry1, BGSPerkEntry* apPerkEntry2)
@@ -719,16 +752,17 @@ class PlayerCharacter;
 extern PlayerCharacter* g_thePlayer;
 struct ConditionList_t
 {
-    bool FUN_008256d0() const;
-    TESConditionItem* const* FUN_006815c0() const;
-    const ConditionList_t* FUN_00726070() const;
+    bool IsEmpty_Class_008256d0() const;
+    TESConditionItem* const* GetItem_Class_006815c0() const;
+    const ConditionList_t* BSstrcat_00726070() const;
 };
 struct Conditions_t
 {
-    const ConditionList_t* FUN_006815c0();
+    const ConditionList_t* GetItem_Class_006815c0();
 };
 // If the flag at offset 0x3b is set, walks the condition list and evaluates each item of type 0x46 against the player, returning the last result.
 // @fnv 0x005eb5e0
+// src: XBOX_RETAIL_PDB 0x005eb5e0
 // pdb: BGSPerk::GetIsPlayable | BGSPerk.obj | retail, call graph (shared callers), medium
 // pdb locals: bresult, plist, pitem, bignore
 bool BGSPerk::CheckPlayerConditions()
@@ -738,28 +772,28 @@ bool BGSPerk::CheckPlayerConditions()
     bresult = *(reinterpret_cast<bool*>(this) + 0x3b);
     if (bresult)
     {
-        pCurrentElementNext = reinterpret_cast<Conditions_t*>(reinterpret_cast<char*>(this) + 0x40)->FUN_006815c0();
-        while (bresult && pCurrentElementNext && !pCurrentElementNext->FUN_008256d0())
+        pCurrentElementNext = reinterpret_cast<Conditions_t*>(reinterpret_cast<char*>(this) + 0x40)->GetItem_Class_006815c0();
+        while (bresult && pCurrentElementNext && !pCurrentElementNext->IsEmpty_Class_008256d0())
         {
-            TESConditionItem* pConditionItem = *pCurrentElementNext->FUN_006815c0();
+            TESConditionItem* pConditionItem = *pCurrentElementNext->GetItem_Class_006815c0();
             if (pConditionItem && pConditionItem->GetConditionFunction() == 0x46)
             {
                 bool bignore;
                 bresult = pConditionItem->IsTrue(reinterpret_cast<TESObjectREFR*>(g_thePlayer), 0, bignore);
             }
-            pCurrentElementNext = pCurrentElementNext->FUN_00726070();
+            pCurrentElementNext = pCurrentElementNext->BSstrcat_00726070();
         }
     }
     return bresult;
 }
 
-struct FUN_00470440
+struct ConstructSimpleListNode_Class
 {
-    FUN_00470440(BGSPerkEntry* const& apItem);
-    void FUN_005ae3d0(BGSPerkEntry* const& apItem);
+    ConstructSimpleListNode_Class(BGSPerkEntry* const& apItem);
+    void AddHead_005ae3d0(BGSPerkEntry* const& apItem);
     void BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int(__cdecl* apCompareFn)(BGSPerkEntry*, BGSPerkEntry*));
     BGSPerkEntry* m_item;
-    FUN_00470440* m_pkNext;
+    ConstructSimpleListNode_Class* m_pkNext;
 };
 // Inserts apNewItem into the linked list in sorted order using apCompareFn, filling an empty node or allocating a new node as needed.
 // @fnv 0x007a7eb0
@@ -768,11 +802,11 @@ struct FUN_00470440
 // pdb note: debug build links it to BSSimpleList<MiscSaveStat *>::Insert
 // pdb params: apNewItem, apCompareFn
 // pdb locals: pkPrev, bdone, pkCur, pkNew
-void FUN_00470440::BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int(__cdecl* apCompareFn)(BGSPerkEntry*, BGSPerkEntry*))
+void ConstructSimpleListNode_Class::BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int(__cdecl* apCompareFn)(BGSPerkEntry*, BGSPerkEntry*))
 {
-    FUN_00470440* pkPrev;
+    ConstructSimpleListNode_Class* pkPrev;
     bool bdone;
-    FUN_00470440* pkCur;
+    ConstructSimpleListNode_Class* pkCur;
     if (!apNewItem)
         return;
     pkCur = this;
@@ -789,11 +823,11 @@ void FUN_00470440::BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int
         {
             if (!pkPrev)
             {
-                FUN_005ae3d0(apNewItem);
+                AddHead_005ae3d0(apNewItem);
             }
             else
             {
-                FUN_00470440* pkNew = new FUN_00470440(apNewItem);
+                ConstructSimpleListNode_Class* pkNew = new ConstructSimpleListNode_Class(apNewItem);
                 pkPrev->m_pkNext = pkNew;
                 pkNew->m_pkNext = pkCur;
             }
@@ -801,7 +835,7 @@ void FUN_00470440::BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int
         }
         else if (!pkCur->m_pkNext)
         {
-            FUN_00470440* pkNew = new FUN_00470440(apNewItem);
+            ConstructSimpleListNode_Class* pkNew = new ConstructSimpleListNode_Class(apNewItem);
             pkCur->m_pkNext = pkNew;
             bdone = true;
         }
@@ -810,7 +844,7 @@ void FUN_00470440::BSSimpleList_ActiveEffect_Insert(BGSPerkEntry* apNewItem, int
     }
 }
 
-void __fastcall FUN_00483710(void* apData);
+void __fastcall DoIdle_Class(void* apData);
 void _Deallocate(void*);
 
 // @fnv 0x005e9560
@@ -825,6 +859,7 @@ void* BGSPerkEntry::Destroy(unsigned int flags)
 
 void WritePerkAbilityID(unsigned int, unsigned int);
 // @fnv 0x005e9dd0
+// src: XBOX_RETAIL_PDB 0x005e9dd0
 // pdb: BGSAbilityPerkEntry::Save | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: iabilityID
 void BGSAbilityPerkEntry::Save()
@@ -852,6 +887,7 @@ void* BGSEntryPointPerkEntry::Destroy(unsigned int flags)
 }
 
 // @fnv 0x005ea000
+// src: XBOX_DEBUG_PDB 0x005ea000
 // pdb: BGSEntryPointPerkEntry::~BGSEntryPointPerkEntry | BGSPerk.obj | debug, upstream name already matches, high
 BGSEntryPointPerkEntry::~BGSEntryPointPerkEntry()
 {
@@ -860,6 +896,7 @@ BGSEntryPointPerkEntry::~BGSEntryPointPerkEntry()
 
 // Calls the actor virtual method at index 0x12A with this entry and bAlt.
 // @fnv 0x005eaa80
+// src: XBOX_DEBUG_PDB 0x005eaa80
 // pdb: BGSEntryPointPerkEntry::RemovePerkEntry | BGSPerk.obj | debug, vtable slot, medium
 // pdb params: apActor, bAlt
 void BGSEntryPointPerkEntry::RemoveEntryPointEffect(Actor* apActor, bool bAlt)
@@ -871,6 +908,7 @@ void BGSEntryPointPerkEntry::RemoveEntryPointEffect(Actor* apActor, bool bAlt)
 void _Deallocate(void*);
 
 // @fnv 0x005e9ba0
+// src: XBOX_DEBUG_PDB 0x005e9ba0
 // pdb: BGSQuestPerkEntry::ApplyPerkEntry | BGSPerk.obj | debug, vtable slot, medium
 // pdb params: apActor, bAlt
 void BGSQuestPerkEntry::ApplyEntryPointEffect(Actor* apActor, bool bAlt)
@@ -880,6 +918,7 @@ void BGSQuestPerkEntry::ApplyEntryPointEffect(Actor* apActor, bool bAlt)
 }
 
 // @fnv 0x005e9ee0
+// src: XBOX_RETAIL_PDB 0x005e9ee0
 // pdb: BGSAbilityPerkEntry::ApplyPerkEntry | BGSPerk.obj | retail, vtable slot, high
 // pdb params: apActor, bAlt
 void BGSAbilityPerkEntry::ApplyEntryPointEffect(Actor* apActor, bool bAlt)
@@ -893,6 +932,7 @@ void BGSAbilityPerkEntry::ApplyEntryPointEffect(Actor* apActor, bool bAlt)
 }
 
 // @fnv 0x005e9f20
+// src: XBOX_RETAIL_PDB 0x005e9f20
 // pdb: BGSAbilityPerkEntry::RemovePerkEntry | BGSPerk.obj | retail, vtable slot, high
 // pdb params: apActor, bAlt
 void BGSAbilityPerkEntry::RemoveEntryPointEffect(Actor* apActor, bool bAlt)
@@ -905,12 +945,12 @@ void BGSAbilityPerkEntry::RemoveEntryPointEffect(Actor* apActor, bool bAlt)
     }
 }
 
-struct FUN_004855a0
+struct StartForm_Class
 {
     void M();
 };
 
-struct FUN_00485680
+struct CloseForm_Class
 {
     void M();
 };
@@ -919,20 +959,21 @@ bool TESForm_QEndianSwapOnSave();
 void AppendChunk(unsigned int, void*, int);
 // Calls M on several subobjects, clears and serializes the data at offset 0x38, then iterates the perk-entry list calling vfn_28 on each entry.
 // @fnv 0x005eb0e0
+// src: XBOX_RETAIL_PDB 0x005eb0e0
 // pdb: BGSPerk::Save | BGSPerk.obj | retail, vtable slot, high
 // pdb locals: plist, pentry
 void PerkOperations::Save()
 {
-    ((FUN_004855a0*)this)->M();
-    ((TESFullName*)((char*)this + 0x18))->Save_00487010();
-    ((TESDescription*)((char*)this + 0x24))->Save_00482cb0();
+    ((StartForm_Class*)this)->M();
+    ((TESFullName*)((char*)this + 0x18))->SaveName_00487010();
+    ((TESDescription*)((char*)this + 0x24))->TESDescription_Save();
     ((TESTexture*)((char*)this + 0x2c))->Save(0x4e4f4349);
     ((PerkEntryConditionSet*)((char*)this + 0x40))->Save();
     if (TESForm_QEndianSwapOnSave())
-        FUN_00483710((char*)this + 0x38);
+        DoIdle_Class((char*)this + 0x38);
     AppendChunk(0x41544144, (char*)this + 0x38, 5);
     if (TESForm_QEndianSwapOnSave())
-        FUN_00483710((char*)this + 0x38);
+        DoIdle_Class((char*)this + 0x38);
     BSSimpleList<BGSPerkEntry*>* pCurrentElementNext = (BSSimpleList<BGSPerkEntry*>*)((char*)this + 0x48);
     while (pCurrentElementNext)
     {
@@ -941,10 +982,11 @@ void PerkOperations::Save()
             pPerkEntry->Save();
         pCurrentElementNext = pCurrentElementNext->GetNext();
     }
-    ((FUN_00485680*)this)->M();
+    ((CloseForm_Class*)this)->M();
 }
 
 // @fnv 0x005e9940
+// src: XBOX_RETAIL_PDB 0x005e9940
 // pdb: BGSQuestPerkEntry::Duplicate | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: pduplicate
 BGSPerkEntry* BGSQuestPerkEntry::Duplicate()
@@ -962,6 +1004,7 @@ struct PerkConditionCopier
 };
 
 // @fnv 0x005ea3a0
+// src: XBOX_RETAIL_PDB 0x005ea3a0
 // pdb: BGSEntryPointPerkEntry::Duplicate | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: pduplicate, i
 BGSPerkEntry* BGSEntryPointPerkEntry::Duplicate()
@@ -992,21 +1035,22 @@ BGSPerkEntry* BGSEntryPointPerkEntry::Duplicate()
     return pduplicate;
 }
 
-extern unsigned int _data_011c16bc;
+extern unsigned int g_uiSharedDword;
 
 // @fnv 0x005eabb0
+// src: XBOX_RETAIL_PDB 0x005eabb0
 // pdb: BGSPerk::~BGSPerk | BGSPerk.obj | retail, upstream name already matches, high
 BGSPerk::~BGSPerk()
 {
     reinterpret_cast<PerkOperations*>(this)->ClearConditions();
 }
 
-struct FUN_005a4910_Class
+struct GetFieldD68_Class
 {
     unsigned int GetFieldD68(void) const;
 };
 
-extern FUN_005a4910_Class* _g_thePlayer;
+extern GetFieldD68_Class* _g_thePlayer;
 void* __fastcall PlayerCharacter_GetTeammates(void*);
 
 // @fnv 0x005eb6a0
@@ -1065,12 +1109,12 @@ void PerkOperations::UpdateEntries(void* data, unsigned char value1, unsigned ch
 }
 
 namespace perk_removal {
-struct FUN_005a4910_Class
+struct GetFieldD68_Class
 {
     unsigned int GetFieldD68() const;
 };
 
-extern FUN_005a4910_Class* _g_thePlayer;
+extern GetFieldD68_Class* _g_thePlayer;
 void* __fastcall PlayerCharacter_GetTeammates(void*);
 
 struct PerkOperations
@@ -1150,7 +1194,7 @@ struct PerkConditionLookup
 };
 
 // @fnv 0x005eba00
-// src: COMMUNITY 0x005eba00
+// src: XBOX_RETAIL_PDB 0x005eba00
 // pdb: BGSPerk::IsPerkAttainable | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apActionRef
 // pdb locals: pcurrCondition, iconditionIndex, bresult, freturnVal
@@ -1186,57 +1230,59 @@ bool BGSPerk::IsPerkAttainable(PlayerCharacter* apActionRef)
 }
 
 // @fnv 0x005e9590
+// src: XBOX_DEBUG_PDB 0x005e9590
 // pdb: BGSPerkEntry::~BGSPerkEntry | BGSPerk.obj | debug, upstream name already matches, high
 BGSPerkEntry::~BGSPerkEntry()
 {
-    FUN_00483710(this);
+    DoIdle_Class(this);
 }
 
-extern const char DAT_01183028[];
-extern const char DAT_011861dc[];
+extern const char FNV_RTTI_TESForm[];
+extern const char RTTI_BGSPerk[];
 
-void* __cdecl FUN_00ec43fb(int, unsigned int, const char*, const char*, unsigned int);
-void __cdecl FUN_00401460(void*, void*, unsigned int);
+void* __cdecl FNV_DynamicCast_00ec43fb(int, unsigned int, const char*, const char*, unsigned int);
+void __cdecl __memcpy_00401460(void*, void*, unsigned int);
 
-struct FUN_005eb1b0_node
+struct BGSPerk_node
 {
-    void*& FUN_006815c0();
-    FUN_005eb1b0_node* FUN_00726070();
-    void FUN_00905820(void* const& item);
+    void*& GetItem_Class_006815c0();
+    BGSPerk_node* BSstrcat_00726070();
+    void AddTail_00905820(void* const& item);
     void* m_item;
-    FUN_005eb1b0_node* m_pkNext;
+    BGSPerk_node* m_pkNext;
 };
 
 // @fnv 0x005eb1b0
+// src: XBOX_RETAIL_PDB 0x005eb1b0
 // pdb: BGSPerk::Copy | BGSPerk.obj | retail, vtable slot, high
 // pdb params: apCopy
 // pdb locals: plist, pperk, pperkEntry, pperkEntryCopy
 void PerkOperations::CopyFrom(int apCopy)
 {
     BGSPerk* _copy;
-    FUN_005eb1b0_node* node2;
+    BGSPerk_node* node2;
     BGSPerkEntry* entry2;
     void* result;
 
     reinterpret_cast<BGSPerk*>(this)->ClearData();
-    _copy = (BGSPerk*)FUN_00ec43fb(apCopy, 0, DAT_01183028, DAT_011861dc, 0);
+    _copy = (BGSPerk*)FNV_DynamicCast_00ec43fb(apCopy, 0, FNV_RTTI_TESForm, RTTI_BGSPerk, 0);
     if (_copy == 0)
     {
         return;
     }
-    FUN_00401460(&reinterpret_cast<BGSPerk*>(this)->Data, &_copy->Data, 5);
+    __memcpy_00401460(&reinterpret_cast<BGSPerk*>(this)->Data, &_copy->Data, 5);
     CopyFormComponents(apCopy);
     reinterpret_cast<PerkConditionCopier*>(&reinterpret_cast<BGSPerk*>(this)->m_kConditions)->Copy(&_copy->m_kConditions, 0);
-    node2 = reinterpret_cast<FUN_005eb1b0_node*>(&_copy->m_kEntryList);
+    node2 = reinterpret_cast<BGSPerk_node*>(&_copy->m_kEntryList);
     while (node2 != 0)
     {
-        entry2 = (BGSPerkEntry*)node2->FUN_006815c0();
+        entry2 = (BGSPerkEntry*)node2->GetItem_Class_006815c0();
         if (entry2 != 0)
         {
             result = entry2->Duplicate();
-            reinterpret_cast<FUN_005eb1b0_node*>(&reinterpret_cast<BGSPerk*>(this)->m_kEntryList)->FUN_00905820(result);
+            reinterpret_cast<BGSPerk_node*>(&reinterpret_cast<BGSPerk*>(this)->m_kEntryList)->AddTail_00905820(result);
         }
-        node2 = node2->FUN_00726070();
+        node2 = node2->BSstrcat_00726070();
     }
 }
 
@@ -1252,6 +1298,7 @@ template <class T> class PerkList_t
 
 // Compares this perk's playable, id, level, hidden, full name, conditions and entry list against another BGSPerk, returning true if any differ.
 // @fnv 0x005eb280
+// src: XBOX_RETAIL_PDB 0x005eb280
 // pdb: BGSPerk::Compare | BGSPerk.obj | retail, vtable slot, high
 // pdb params: apCompare
 // pdb locals: pperk, plist1, plist2, pperkEntry1, pperkEntry2
@@ -1323,6 +1370,7 @@ EB900Entry* PerkOperations::FindEntryByLevel(unsigned char ucLevel)
 
 // Returns true if other is not a BGSQuestPerkEntry, differs by base comparison, or has a different quest or stage; otherwise false.
 // @fnv 0x005e99f0
+// src: XBOX_RETAIL_PDB 0x005e99f0
 // pdb: BGSQuestPerkEntry::Compare | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apCompare
 // pdb locals: pquestPerkEntry
@@ -1349,6 +1397,7 @@ bool BGSQuestPerkEntry::Compare(BGSPerkEntry* apCompare)
 }
 
 // @fnv 0x005e9cc0
+// src: XBOX_RETAIL_PDB 0x005e9cc0
 // pdb: BGSAbilityPerkEntry::Duplicate | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: pduplicate
 BGSPerkEntry* BGSAbilityPerkEntry::Duplicate()
@@ -1361,6 +1410,7 @@ BGSPerkEntry* BGSAbilityPerkEntry::Duplicate()
 
 // Compares this entry point perk entry against another BGSEntryPointPerkEntry, returning true if any data, function or condition differs.
 // @fnv 0x005ea560
+// src: XBOX_RETAIL_PDB 0x005ea560
 // pdb: BGSEntryPointPerkEntry::Compare | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apCompare
 // pdb locals: pentryPointPerkEntry, i
@@ -1390,10 +1440,11 @@ bool BGSEntryPointPerkEntry::Compare(BGSPerkEntry* apCompare)
     return false;
 }
 
-void __fastcall FUN_00483710(void* apData);
+void __fastcall DoIdle_Class(void* apData);
 void TESForm_AddChunk_3(unsigned int, unsigned char);
 
 // @fnv 0x005ea6b0
+// src: XBOX_RETAIL_PDB 0x005ea6b0
 // pdb: BGSEntryPointPerkEntry::Save | BGSPerk.obj | retail, upstream name already matches, high
 // pdb locals: i
 void BGSEntryPointPerkEntry::Save()
@@ -1401,12 +1452,12 @@ void BGSEntryPointPerkEntry::Save()
     reinterpret_cast<PerkEntrySerialization*>(this)->WriteHeader(2);
     if (TESForm_QEndianSwapOnSave())
     {
-        FUN_00483710(&Data);
+        DoIdle_Class(&Data);
     }
     AppendChunk(0x41544144, &Data, 3u);
     if (TESForm_QEndianSwapOnSave())
     {
-        FUN_00483710(&Data);
+        DoIdle_Class(&Data);
     }
     for (unsigned char i = 0; i < Data.m_ucConditionCount; ++i)
     {
@@ -1432,14 +1483,15 @@ struct VirtualListItem
 };
 struct ListCleanup
 {
-    void FUN_00470470();
+    void BSSimpleList_VATS_COMMAND_RemoveAll();
 };
 struct ConditionCleanup
 {
-    void FUN_00680fe0();
+    void ClearAllConditionItems();
 };
 // Deletes each item returned by the condition list cursor, then calls cleanup routines on the list and m_condition.
 // @fnv 0x005eaca0
+// src: XBOX_RETAIL_PDB 0x005eaca0
 // pdb: BGSPerk::ClearData | BGSPerk.obj | retail, vtable slot, high
 // pdb locals: plist
 void PerkOperations::ClearConditions()
@@ -1447,37 +1499,37 @@ void PerkOperations::ClearConditions()
     const ConditionList_t* cursor = reinterpret_cast<const ConditionList_t*>(&reinterpret_cast<BGSPerk*>(this)->m_kEntryList);
     while (cursor != 0)
     {
-        delete reinterpret_cast<VirtualListItem*>(*cursor->FUN_006815c0());
-        cursor = cursor->FUN_00726070();
+        delete reinterpret_cast<VirtualListItem*>(*cursor->GetItem_Class_006815c0());
+        cursor = cursor->BSstrcat_00726070();
     }
-    reinterpret_cast<ListCleanup*>(&reinterpret_cast<BGSPerk*>(this)->m_kEntryList)->FUN_00470470();
-    reinterpret_cast<ConditionCleanup*>(&reinterpret_cast<BGSPerk*>(this)->m_kConditions)->FUN_00680fe0();
+    reinterpret_cast<ListCleanup*>(&reinterpret_cast<BGSPerk*>(this)->m_kEntryList)->BSSimpleList_VATS_COMMAND_RemoveAll();
+    reinterpret_cast<ConditionCleanup*>(&reinterpret_cast<BGSPerk*>(this)->m_kConditions)->ClearAllConditionItems();
 }
 
-extern "C" int __cdecl sprintf_s(char*, unsigned int, const char*, ...);
+extern "C" int __cdecl sprintf_s(char*, size_t, const char*, ...);
 int __cdecl AppendPerkDescription(char*, unsigned int, const char*);
 
 struct LocalizedText
 {
-    const char* FUN_00403df0();
+    const char* String_00403df0();
 };
-extern LocalizedText _data_011d4678;
-extern LocalizedText _data_011d3b2c;
-extern LocalizedText _data_011d324c;
-extern LocalizedText _data_011d40e4;
-extern const char _data_01047040[];
-extern const char _data_01047038[];
-extern const char _data_01047034[];
-extern const char _data_01047028[];
-extern const char _data_0104701c[];
-extern const char _data_01047014[];
-extern const char _data_0104700c[];
-extern const char _data_01047008[];
-extern const char _data_01046ffc[];
-extern const char _data_01020770[];
-extern const char _data_01012630[];
-extern const char _data_01012648[];
-extern const char _data_01019f08[];
+extern LocalizedText sRequirementsText;
+extern LocalizedText sLevelAbbrev;
+extern LocalizedText sOr;
+extern LocalizedText sRanksText;
+extern const char kPerkRequirementsLevelFormat[];
+extern const char kPerkRequirementsHeaderFormat[];
+extern const char kPerkComparisonText[];
+extern const char kPerkActorValueFormat_2[];
+extern const char kPerkActorValueFormat_1[];
+extern const char kPerkActorValueFormat_0[];
+extern const char kPerkRequirementFormat_0[];
+extern const char kBlankStatText[];
+extern const char kPerkRankCountFormat[];
+extern const char xszSpace[];
+extern const char kSharedShortString[];
+extern const char kPerkDescriptionAppendText[];
+extern const char ammoStringFormat[];
 
 struct FormNameData
 {
@@ -1487,6 +1539,7 @@ const char* __cdecl ActorValue_GetActorValueAbbreviation(int);
 
 // Builds the perk description string from level, condition items and description data into output, bounded by outputSize.
 // @fnv 0x005ebac0
+// src: XBOX_RETAIL_PDB 0x005ebac0
 // pdb: BGSPerk::BuildDescriptionString | BGSPerk.obj | retail, unique string literal, high
 // pdb params: apOutText, aiOutSize
 // pdb locals: pcurrConditon, bHasRequirement, bIgnoreComma, strtemp, iConditionIndex, pfuncData, eindex, iValueMod, cSymbol, iRank, pPerk
@@ -1498,12 +1551,12 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
         TESConditionItem* kItem = reinterpret_cast<PerkConditionLookup*>(&m_kConditions)->GetItemByIndex(0);
         if (Data.cLevel > 1)
         {
-            sprintf_s(apOutText, aiOutSize, _data_01047040, _data_011d4678.FUN_00403df0(), _data_011d3b2c.FUN_00403df0(),
+            sprintf_s(apOutText, aiOutSize, kPerkRequirementsLevelFormat, sRequirementsText.String_00403df0(), sLevelAbbrev.String_00403df0(),
                       Data.cLevel);
         }
         else
         {
-            sprintf_s(apOutText, aiOutSize, _data_01047038, _data_011d4678.FUN_00403df0());
+            sprintf_s(apOutText, aiOutSize, kPerkRequirementsHeaderFormat, sRequirementsText.String_00403df0());
             first = true;
         }
         bool foundVal = false;
@@ -1514,7 +1567,7 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
             {
                 ConditionParameters* node = reinterpret_cast<ConditionItemParameters*>(kItem)->GetParameters();
                 int form = node->value;
-                const char* value = _data_01020770;
+                const char* value = xszSpace;
                 int offset = 0;
                 switch (kItem->GetComparisonCondition())
                 {
@@ -1527,10 +1580,10 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
                 case 3:
                     break;
                 case 4:
-                    value = _data_01047034;
+                    value = kPerkComparisonText;
                     break;
                 case 5:
-                    value = _data_01047034;
+                    value = kPerkComparisonText;
                     offset = 1;
                     break;
                 }
@@ -1544,22 +1597,22 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
                     foundVal = true;
                     if (index == 0 && !first)
                     {
-                        AppendPerkDescription(apOutText, aiOutSize, _data_01012630);
+                        AppendPerkDescription(apOutText, aiOutSize, kSharedShortString);
                     }
                     if (kItem->IsFlagSet() &&
                         reinterpret_cast<PerkConditionLookup*>(&m_kConditions)->GetItemByIndex(index + 1))
                     {
-                        sprintf_s(message, 128, _data_01047028, ActorValue_GetActorValueAbbreviation(form), value,
-                                  (static_cast<int>(kItem->GetComparisonValue()) + offset), _data_011d324c.FUN_00403df0());
+                        sprintf_s(message, 128, kPerkActorValueFormat_2, ActorValue_GetActorValueAbbreviation(form), value,
+                                  (static_cast<int>(kItem->GetComparisonValue()) + offset), sOr.String_00403df0());
                     }
                     else if (reinterpret_cast<PerkConditionLookup*>(&m_kConditions)->GetItemByIndex(index + 1))
                     {
-                        sprintf_s(message, 128, _data_0104701c, ActorValue_GetActorValueAbbreviation(form), value,
+                        sprintf_s(message, 128, kPerkActorValueFormat_1, ActorValue_GetActorValueAbbreviation(form), value,
                                   (static_cast<int>(kItem->GetComparisonValue()) + offset));
                     }
                     else
                     {
-                        sprintf_s(message, 128, _data_01047014, ActorValue_GetActorValueAbbreviation(form), value,
+                        sprintf_s(message, 128, kPerkActorValueFormat_0, ActorValue_GetActorValueAbbreviation(form), value,
                                   (static_cast<int>(kItem->GetComparisonValue()) + offset));
                     }
                     AppendPerkDescription(apOutText, aiOutSize, message);
@@ -1570,19 +1623,19 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
                 foundVal = true;
                 if (index == 0 && !first)
                 {
-                    AppendPerkDescription(apOutText, aiOutSize, _data_01012630);
+                    AppendPerkDescription(apOutText, aiOutSize, kSharedShortString);
                 }
                 ConditionParameters* dataTmp = reinterpret_cast<ConditionItemParameters*>(kItem)->GetParameters();
                 int formX = dataTmp->value;
                 unsigned int countB = dataTmp->upperBound;
                 if (formX && countB > 0)
                 {
-                    sprintf_s(message, 128, _data_0104700c,
+                    sprintf_s(message, 128, kPerkRequirementFormat_0,
                               reinterpret_cast<FormNameData*>((char*)formX + 0x18)->TESModel_GetModel(), countB);
                 }
                 else if (formX)
                 {
-                    sprintf_s(message, 128, _data_01019f08,
+                    sprintf_s(message, 128, ammoStringFormat,
                               reinterpret_cast<FormNameData*>((char*)formX + 0x18)->TESModel_GetModel());
                 }
                 AppendPerkDescription(apOutText, aiOutSize, message);
@@ -1592,15 +1645,15 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
                 foundVal = true;
                 if (index == 0 && !first)
                 {
-                    AppendPerkDescription(apOutText, aiOutSize, _data_01012630);
+                    AppendPerkDescription(apOutText, aiOutSize, kSharedShortString);
                 }
             }
             kItem = reinterpret_cast<PerkConditionLookup*>(&m_kConditions)->GetItemByIndex(++index);
         }
         if (!foundVal)
-            AppendPerkDescription(apOutText, aiOutSize, _data_01047008);
-        AppendPerkDescription(apOutText, aiOutSize, _data_01012648);
-        sprintf_s(message, 128, _data_01046ffc, _data_011d40e4.FUN_00403df0(), Data.m_ucRankCount);
+            AppendPerkDescription(apOutText, aiOutSize, kBlankStatText);
+        AppendPerkDescription(apOutText, aiOutSize, kPerkDescriptionAppendText);
+        sprintf_s(message, 128, kPerkRankCountFormat, sRanksText.String_00403df0(), Data.m_ucRankCount);
         AppendPerkDescription(apOutText, aiOutSize, message);
         AppendPerkDescription(apOutText, aiOutSize,
                               reinterpret_cast<TESDescription*>(reinterpret_cast<char*>(this) + 0x24)
@@ -1610,6 +1663,7 @@ void BGSPerk::GetDescription(char* apOutText, unsigned int aiOutSize)
 
 // Returns true if apCompare is not a BGSAbilityPerkEntry, the base comparison returns true, or the m_pSpell fields differ.
 // @fnv 0x005e9d60
+// src: XBOX_RETAIL_PDB 0x005e9d60
 // pdb: BGSAbilityPerkEntry::Compare | BGSPerk.obj | retail, upstream name already matches, high
 // pdb params: apCompare
 // pdb locals: pabilityPerkEntry

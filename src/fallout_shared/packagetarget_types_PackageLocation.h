@@ -30,7 +30,7 @@ class LocationDescriptor
     void PackageLocation_SetLocReference(TESObjectREFR* reference);
     TESObjectCELL* GetLocationCellReference();
     void PackageLocation_SetLocCell(TESObjectCELL* cell);
-    TESBoundObject* FUN_0067f430();
+    TESBoundObject* GetLocationObject_0067f430();
     void SetValue(TESForm* form);
     PACKAGE_OBJECT_TYPE GetObjectType();
     void PackageLocation_SetLocObjectType(PACKAGE_OBJECT_TYPE type);
@@ -65,7 +65,11 @@ class LocationDescriptor
     // void* __cdecl LocationDescriptor::*(unsigned int)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 68
 FNV_STATIC_ASSERT(sizeof(LocationDescriptor) == 12);
+#endif
+#line 69
 FNV_STATIC_ASSERT(offsetof(LocationDescriptor, m_ucLocationType) == 0);
 FNV_STATIC_ASSERT(offsetof(LocationDescriptor, m_pLocationData) == 4);
 FNV_STATIC_ASSERT(offsetof(LocationDescriptor, pObject) == 8);

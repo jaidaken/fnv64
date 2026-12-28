@@ -57,8 +57,12 @@ struct blob12
 {
     char b[12];
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 60
 typedef char _sizecheck_BaseFormComponent[sizeof(BaseFormComponent) == 4 ? 1 : -1];
-struct FUN_00565730_shell : public TESObjectREFR
+#endif
+#line 61
+struct TESObjectREFR_View : public TESObjectREFR
 {
     void TESObjectREFR_InitScript();
 };
@@ -72,11 +76,11 @@ struct RefH
 {
     bool IsDeleted() const;
 };
-struct FUN_00419ed0_shell
+struct SetScript_Class
 {
     void ExtraDataList_SetScript(Script*);
 };
-struct FUN_00419f80_shell
+struct SetScriptLocals_Class
 {
     void ExtraDataList_SetScriptLocals(ScriptLocals*);
 };
@@ -194,10 +198,10 @@ struct VRefStandin
 };
 
 // @fnv 0x00565730
-// src: XBOX_PDB 0x00565730
+// src: XBOX_RETAIL_PDB 0x00565730
 // pdb: TESObjectREFR::InitScript | TESObjectREFR.obj | retail, upstream name already matches, high
 // pdb locals: pObj, pExtra, pScript, pCont, tempMemContext, pinventory
-void FUN_00565730_shell::TESObjectREFR_InitScript()
+void TESObjectREFR_View::TESObjectREFR_InitScript()
 {
     TESBoundObject* pObj;
     ExtraScript* pExtra;
@@ -217,8 +221,8 @@ void FUN_00565730_shell::TESObjectREFR_InitScript()
     pScript = TESScriptableForm_GetFormScript(pObj);
     if (pScript)
     {
-        ((FUN_00419ed0_shell*)((XActor*)this)->GetExtra())->ExtraDataList_SetScript(pScript);
-        ((FUN_00419f80_shell*)((XActor*)this)->GetExtra())->ExtraDataList_SetScriptLocals(pScript->GetOrCreateScriptLocals());
+        ((SetScript_Class*)((XActor*)this)->GetExtra())->ExtraDataList_SetScript(pScript);
+        ((SetScriptLocals_Class*)((XActor*)this)->GetExtra())->ExtraDataList_SetScriptLocals(pScript->GetOrCreateScriptLocals());
     }
     pCont = TESObjectREFR_HasContainer(this);
     if (pCont)

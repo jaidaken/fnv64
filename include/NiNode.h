@@ -82,26 +82,26 @@ class NiNode : public NiAVObject
     NiAVObject* NiNode_GetAtChecked(unsigned int i);
     using NiAVObject::NiNode_GetAtChecked;
     unsigned int NiNode_GetChildCount();
-    unsigned int FUN_0043b480();
-    NiAVObject* FUN_0043b4a0(unsigned int i);
+    unsigned int GetArrayCount();
+    NiAVObject* NiNode_GetAt(unsigned int i);
 
     void BSShaderPPLightingProperty_SetLODTexParams(float x, float y, float z);
     bool PathingSolution_IsValid();
-    void SetRotate_0043fa80(const FloatMatrix3& rotation);
-    using NiAVObject::SetRotate_0043fa80;
+    void NiPointer_NiGeometryData_Destruct(const FloatMatrix3& rotation);
+    using NiAVObject::NiPointer_NiGeometryData_Destruct;
     void NiAVObject_SetTranslate(const NiPoint3* position);
     using NiAVObject::NiAVObject_SetTranslate;
     void NiNode_RemoveAllChildren();
     void NiAVObject_SetSelectiveUpdate(bool enabled);
     void NiNode_CompactChildArray();
     void NiAVObject_SetAlwaysDraw(bool enabled);
-    void DetachAllChildren_00572160();
+    void NiNode_DetachAllChildren();
     NiAVObject* NiAVObject_GetWorldRotate(bool flag);
     using NiAVObject::NiAVObject_GetWorldRotate;
     void NiAVObject_SetDisplayObject(bool enabled);
-    void FUN_006404b0(float fAngle, float x, float y, float z);
+    void SetRotate(float fAngle, float x, float y, float z);
     NiTimeController* NiObjectNET_GetController(NiRTTI* rtti);
-    void UpdateDownwardPass_00a7dae0(NiUpdateData& data, unsigned int flags);
+    void NiBillboardNode_UpdateDownwardPass(NiUpdateData& data, unsigned int flags);
     void BSMultiBoundNode_LoadBinary(NiStream& arStream);
 
     unsigned int GetNumChildren();
@@ -151,5 +151,9 @@ class NiNode : public NiAVObject
     NiTObjectArray<NiPointer<NiAVObject> > m_kChildren;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 154
 typedef char NiNode_size_check[(sizeof(NiNode) == 172) ? 1 : -1];
+#endif
+#line 155
 typedef char NiNode_children_offset_check[(offsetof(NiNode, m_kChildren) == 0x9c) ? 1 : -1];

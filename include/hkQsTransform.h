@@ -65,10 +65,14 @@ public:
     void SetBodyOrientation(const QuaternionStorage& rotation);
     void set(const VectorStorage& t, const QuaternionStorage& r, const VectorStorage& s);
     // 0x00ce5120: translation, scale and rotation (either sign) all within epsilon of other
-    hkBool ProcessAndReturnValue_00ce5120(const hkQsTransform& other, float epsilon) const;
+    hkBool IsApproximatelyEqual(const hkQsTransform& other, float epsilon) const;
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 66
 typedef char hkQsTransform_size_check[(sizeof(hkQsTransform) == 48) ? 1 : -1];
+#endif
+#line 67
 typedef char hkQsTransform_translation_offset_check[(offsetof(hkQsTransform, m_vTranslation) == 0) ? 1 : -1];
 typedef char hkQsTransform_rotation_offset_check[(offsetof(hkQsTransform, m_rotation) == 16) ? 1 : -1];
 typedef char hkQsTransform_scale_offset_check[(offsetof(hkQsTransform, m_vScale) == 32) ? 1 : -1];

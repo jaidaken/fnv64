@@ -13,7 +13,7 @@
 #include "../../include/TESWorldSpace.h"
 #include "../../include/TESImageSpace.h"
 
-extern "C" int __cdecl memcmp(const void*, const void*, unsigned int);
+extern "C" int __cdecl memcmp(const void*, const void*, size_t);
 
 // Method-only extensions for declarations not yet exposed by the shared headers.
 struct WorldImageSpaceComparison : TESImageSpace
@@ -30,7 +30,7 @@ struct WorldSpaceComparison : TESWorldSpace
     bool TESWorldSpace_Compare(TESForm*);
 };
 // @fnv 0x00585250
-// src: XBOX_PDB 0x00585250
+// src: XBOX_RETAIL_PDB 0x00585250
 // pdb: TESWorldSpace::Compare | TESWorldSpace.obj | retail, upstream name already matches, high
 // pdb params: apCompare
 // pdb locals: pComp

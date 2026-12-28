@@ -28,7 +28,11 @@ template<> void NiTArray<NiPointer<NiAVObject>, NiTNewInterface<NiPointer<NiAVOb
 template<> void NiTArray<NiPointer<NiAVObject>, NiTNewInterface<NiPointer<NiAVObject> > >::SetAt(unsigned int uiIndex, const NiPointer<NiAVObject>& element);
 
 typedef NiTArray<ActorCombatGroup*, NiTMallocInterface<ActorCombatGroup*> > NiTArray_CombatGroup_Malloc;
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 31
 typedef char NiTArraySizeCheck[(sizeof(NiTArray_CombatGroup_Malloc) == 16) ? 1 : -1];
+#endif
+#line 32
 typedef char NiTArrayBaseCheck[(offsetof(NiTArray_CombatGroup_Malloc, m_pBase) == 4) ? 1 : -1];
 typedef char NiTArrayMaxSizeCheck[(offsetof(NiTArray_CombatGroup_Malloc, m_usMaxSize) == 8) ? 1 : -1];
 typedef char NiTArraySizeMemberCheck[(offsetof(NiTArray_CombatGroup_Malloc, m_usSize) == 10) ? 1 : -1];
@@ -36,6 +40,7 @@ typedef char NiTArrayESizeCheck[(offsetof(NiTArray_CombatGroup_Malloc, m_usESize
 typedef char NiTArrayGrowByCheck[(offsetof(NiTArray_CombatGroup_Malloc, m_usGrowBy) == 14) ? 1 : -1];
 
 // @fnv 0x004afc50
+// src: XBOX_DEBUG_PDB 0x004afc50
 // pdb: NiTArray<NiPointer<NiAVObject>,NiTNewInterface<NiPointer<NiAVObject> > >::Add | BipedAnim.obj | debug, call graph, high
 // pdb params: element
 template<>
@@ -90,6 +95,7 @@ void NiTArray<NiPointer<BSTempEffect>, NiTNewInterface<NiPointer<BSTempEffect> >
 }
 
 // @fnv 0x0096ad30
+// src: XBOX_DEBUG_PDB 0x0096ad30
 // pdb: NiTArray<TESObjectREFR *,NiTMallocInterface<TESObjectREFR *> >::SetSize | TESObjectCELL.obj | debug, call graph, medium
 // pdb params: uiMaxSize
 // pdb locals: pSaveBase, i
@@ -157,6 +163,7 @@ void NiTArray<T, Allocator>::SetAt(unsigned int uiIndex, const T& element)
 }
 
 // @fnv 0x00470000
+// src: XBOX_DEBUG_PDB 0x00470000
 // pdb: NiTArray<CombatGroup *,NiTMallocInterface<CombatGroup *> >::SetAtGrow | CombatManager.obj | debug, call graph, medium
 // pdb params: uiIndex, element
 template <class T, class Allocator>

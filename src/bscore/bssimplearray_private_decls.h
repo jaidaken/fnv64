@@ -13,18 +13,18 @@
 
 
 // Canonical placeholder for the runtime copy routine at 0x00ec7230 (_memmove is 0x00ec44d0).
-void* __cdecl FUN_00ec7230(void*, const void*, unsigned int);
+void* __cdecl CopyMemoryBlock(void*, const void*, unsigned int);
 extern "C" void* __cdecl bsearch(const void*, const void*, unsigned int, unsigned int, BSSimpleArrayCompare);
 
-extern unsigned int DAT_0106c264;
-extern unsigned int DAT_0106f798;
-extern unsigned int DAT_01073e50;
+extern unsigned int BSSimpleArray_PAV_AStarNode_PBVNavMeshInfo_vtable;
+extern unsigned int BSSimpleArray_PAVTile_vtable;
+extern unsigned int BSSimpleArray_UEffectItemData_vtable;
 class BSSimpleArrayPacketEffect
 {
   public:
-    void FUN_007883b0(unsigned int, bool);
+    void RecordRequestedSize_Class(unsigned int, bool);
 };
-extern unsigned int DAT_0109504c;
+extern unsigned int BSSimpleArray_PAUsPrintData_DebugText_vtable;
 class BSSimpleArrayPacketDebug
 {
   public:
@@ -40,12 +40,12 @@ class PacketNodeRecord
 class BSSimpleArrayPacketNode
 {
   public:
-    void FUN_006d0510(unsigned int);
+    void DeleteArrayElementObject(unsigned int);
 };
 class BSSimpleArrayPacketReserve
 {
   public:
-    unsigned int FUN_00761540();
+    unsigned int ReserveIndex();
 };
 
 #include <stddef.h>
@@ -91,18 +91,34 @@ class SandboxProcedureData
 
 typedef BSSimpleArray<Tile::Value*, 8> BSSimpleArrayTileLayout;
 typedef BSScrapArray<OffsetData, 1024> BSScrapArrayOffsetLayout;
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 94
 FNV_BSSA_ASSERT(sizeof(BSSimpleArrayTileLayout) == 16);
+#endif
+#line 95
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayTileLayout, pBuffer) == 4);
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayTileLayout, iSize) == 8);
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayTileLayout, SimpleArrayStorage) == 12);
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 98
 FNV_BSSA_ASSERT(sizeof(BSScrapArrayOffsetLayout) == 20);
+#endif
+#line 99
 FNV_BSSA_ASSERT(offsetof(BSScrapArrayOffsetLayout, m_pAllocator) == 16);
 typedef BSSimpleArray<PathingAvoidNode, 1024> BSSimpleArrayAvoidLayout;
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 101
 FNV_BSSA_ASSERT(sizeof(BSSimpleArrayAvoidLayout) == 16);
+#endif
+#line 102
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayAvoidLayout, pBuffer) == 4);
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayAvoidLayout, iSize) == 8);
 FNV_BSSA_ASSERT(offsetof(BSSimpleArrayAvoidLayout, SimpleArrayStorage) == 12);
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 105
 FNV_BSSA_ASSERT(sizeof(OffsetData) == 8);
+#endif
+#line 106
 FNV_BSSA_ASSERT(offsetof(OffsetData, iOffset) == 0);
 FNV_BSSA_ASSERT(offsetof(OffsetData, m_pFormLookupMap) == 4);
 FNV_BSSA_ASSERT(sizeof(NiRect<float>) == 16);
@@ -116,7 +132,11 @@ FNV_BSSA_ASSERT(offsetof(ButtonIcon, m_fHorizontalOffset) == 4);
 FNV_BSSA_ASSERT(offsetof(ButtonIcon, m_fGlyphVerticalOffset) == 8);
 FNV_BSSA_ASSERT(offsetof(ButtonIcon, m_fHorizontalSpacing) == 12);
 FNV_BSSA_ASSERT(offsetof(ButtonIcon, m_kTextureCoordinates) == 16);
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 119
 FNV_BSSA_ASSERT(sizeof(SandboxProcedureData) == 16);
+#endif
+#line 120
 FNV_BSSA_ASSERT(offsetof(SandboxProcedureData, pTarget) == 0);
 FNV_BSSA_ASSERT(offsetof(SandboxProcedureData, eProcedure) == 4);
 FNV_BSSA_ASSERT(offsetof(SandboxProcedureData, m_iActivityState) == 8);

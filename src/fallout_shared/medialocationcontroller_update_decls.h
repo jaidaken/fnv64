@@ -31,7 +31,11 @@ struct ActorCombatEntry
     bool m_bIsEnemy;
     bool m_bIsCombatTarget;
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 34
 FNV_STATIC_ASSERT(sizeof(ActorCombatEntry) == 8);
+#endif
+#line 35
 class MusicMarkerReference
 {
   public:
@@ -44,6 +48,6 @@ extern PlayerCharacter* g_thePlayer;
 #include "../../include/DEFAULT_OBJECT.h"
 #include "../../include/BGSDefaultObjectManager.h"
 #include "../../include/BSAudio.h"
-extern MediaLocationController* DAT_011dd374;
-extern MediaLocationController* DAT_011dd378;
+extern MediaLocationController* g_pActiveMediaLocationController;
+extern MediaLocationController* g_pActiveMediaSet;
 #endif

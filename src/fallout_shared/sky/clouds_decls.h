@@ -31,7 +31,7 @@ class CloudsColorController : public NiTimeController
 };
 #include "../../../include/SETTING_VALUE.h"
 #include "../../../include/SettingT_GameSettingCollection_.h"
-extern SettingT_GameSettingCollection_ DAT_011cca6c;
+extern SettingT_GameSettingCollection_ fWeatherCloudSpeedMax;
 struct NiRTTI;
 extern NiRTTI SkyShaderProperty_ms_RTTI; // src: XBOX_RETAIL_PDB 0x012005b8 (old: DAT_012005b8/g_012005b8)
 SkyShaderProperty* NiObject_DynamicCast(const NiRTTI*, NiProperty*);
@@ -47,6 +47,10 @@ class Model
     ~Model();
     NiNode* GetObject3D();
 };
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 50
 typedef char clouds_stream_size[(sizeof(BSStream) == 0x5cc) ? 1 : -1];
 typedef char clouds_model_size[(sizeof(Model) == 0x10) ? 1 : -1];
+#endif
+#line 52
 #endif

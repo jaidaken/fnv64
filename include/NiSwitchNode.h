@@ -34,8 +34,8 @@ class NiSwitchNode : public NiNode
     // stores no NiSwitchNode vftable, only m_kChildRevID's NiTArray one, then calls ~NiNode
 
     bool __thiscall NiNode_IsEqual(NiObject* object);
-    bool __thiscall IsEqual_00a94000(NiObject* object);
-    void __thiscall FUN_00a94360();
+    bool __thiscall NiObject_IsEqual(NiObject* object);
+    void __thiscall NiSwitchNode_Construct();
 
     // flags: bit 0 update only the active child, bit 1 update controllers
     union
@@ -67,4 +67,8 @@ class NiSwitchNode : public NiNode
 };
 
 typedef char NiSwitchNode_child_rev_id_offset_check[(offsetof(NiSwitchNode, m_kChildRevID) == 0xBC) ? 1 : -1];
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 70
 typedef char NiSwitchNode_size_check[(sizeof(NiSwitchNode) == 0xCC) ? 1 : -1];
+#endif
+#line 71

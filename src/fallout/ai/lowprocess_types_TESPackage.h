@@ -59,7 +59,7 @@ FNV_STATIC_ASSERT(offsetof(PackedByteIntRecord, m_iPayloadInteger) == 4);
 class DurationData
 {
   public:
-    char FUN_0086a460();
+    char GetGameHour_0086a460();
     int GetDuration();
 
     PackedByteIntRecord m_kScheduleData;  // +0x0, 8 bytes
@@ -117,7 +117,11 @@ class PackageEventActionData
     // void* __cdecl PackageEventActionData::*(unsigned int)
 };
 #pragma pack(pop)
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 120
 FNV_STATIC_ASSERT(sizeof(PackageEventActionData) == 16);
+#endif
+#line 121
 FNV_STATIC_ASSERT(offsetof(PackageEventActionData, m_pIdleForm) == 0);
 FNV_STATIC_ASSERT(offsetof(PackageEventActionData, m_pScript) == 4);
 FNV_STATIC_ASSERT(offsetof(PackageEventActionData, pTopic) == 8);

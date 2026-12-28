@@ -32,17 +32,21 @@ class NiPointLight : public NiLight
     void SetSpecularColor(const NiPoint3& color);
     void IncRevisionID();
 
-    void FUN_0050c630(float value);
-    void FUN_0050c660(float value);
-    void FUN_0050c690(float value);
+    void NiPointLight_SetConstantAttenuation(float value);
+    void NiPointLight_SetLinearAttenuation(float value);
+    void NiPointLight_SetQuadraticAttenuation(float value);
     void NiLight_SetDimmer(float fDimmer);
-    void FUN_0050dd50(const NiPoint3& color);
-    void FUN_004bc2c0();
-    bool IsEqual_00a7d730(NiObject* object);
+    void NiLight_SetSpecularColor(const NiPoint3& color);
+    void IncRevisionID_004bc2c0();
+    bool NiObject_IsEqual(NiObject* object);
     void UpdateWorldData_00a7d7a0(NiUpdateData& update);
 
     unsigned char storage[0xfc - sizeof(NiLight)];
 };
 
+#ifndef _WIN64   // a 32-bit layout (4-byte pointers): checked on 32-bit builds
+#line 47
 typedef char NiPointLight_size_check[(sizeof(NiPointLight) == 252) ? 1 : -1];
+#endif
+#line 48
 typedef char NiPointLight_storage_offset_check[(offsetof(NiPointLight, storage) == 0xf0) ? 1 : -1];
